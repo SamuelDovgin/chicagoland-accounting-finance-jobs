@@ -1,6 +1,6 @@
 # Second-pass job screening
 
-Reviewed December 4, 2026 in Chrome. This pass used Tinley Park as the commute starting point and covered local full-time office work and selected remote roles. The candidate has confirmed fluent Spanish. The role archive contains [new and existing job cards](job-requirements.md) with their qualifications, duties, availability and résumé prompts.
+Reviewed December 4, 2026 in Chrome. Leads held during the December 5 re-check are listed [near the end](#held-on-december-5). This pass used Tinley Park as the commute starting point and covered local full-time office work and selected remote roles. The candidate has confirmed fluent Spanish. The role archive contains [new and existing job cards](job-requirements.md) with their qualifications, duties, availability and résumé prompts.
 
 ## Search coverage
 
@@ -98,9 +98,47 @@ I compared employers, titles, worksites and requisitions across results. Listing
 | Family Eye Physicians, Bilingual Call Center Representative, Oakbrook Terrace | High school, EMR scheduling and prior ophthalmology or optometry office experience. [LinkedIn posting](https://www.linkedin.com/jobs/view/4498803977/) | Prior specialty office work is listed as required. |
 | U.S. Bank, Contact Center Customer Experience Specialist, remote | Spanish preferred. High school and experience or training in a contact center. [LinkedIn posting](https://www.linkedin.com/jobs/view/4477848819/) | Older listing with a 24-hour operation. Verify Illinois eligibility and shifts before considering. |
 
+## Held on December 5
+
+Found during the [December 5 re-check](availability-recheck-2026-12-05.md) and not added as cards. The [openings archive](openings-archive.csv) keeps these alongside the wider search results.
+
+| Role | Posting evidence | What kept it off the card list |
+| --- | --- | --- |
+| Atkore, Customer Service Representative, Harvey (two requisitions) | $42,400–$58,300, full-time on-site. Order entry through invoicing and shipment release; AS/400 and SAP strongly preferred; bachelor’s preferred. [November 25 posting](https://recruiting2.ultipro.com/ATK1000ATKOR/JobBoard/18eec16a-a1ec-458b-82c9-cb3af8866255/OpportunityDetail?opportunityId=d62c94c1-f080-41ef-815f-3a138a0ced43) and [November 11 posting](https://recruiting2.ultipro.com/ATK1000ATKOR/JobBoard/18eec16a-a1ec-458b-82c9-cb3af8866255/OpportunityDetail?opportunityId=ed532117-7ecb-4db9-b26d-a20f326b7514). | Both ask for at least five years of customer service. A short commute if that tenure is met. |
+| Atkore, Staff Accountant, Harvey | $52,400–$72,050, full-time on-site. [Employer posting](https://recruiting2.ultipro.com/ATK1000ATKOR/JobBoard/18eec16a-a1ec-458b-82c9-cb3af8866255/OpportunityDetail?opportunityId=69dd3584-301e-4c8a-9258-8b1a698bf3d6). | Requires a bachelor’s in finance or accounting. A target after the degree. |
+| Walmart, AP Team Lead, Hodgkins, Evergreen Park and La Grange | $21–$35/hr across three listings, with a paid tuition program listed. [Hodgkins](https://www.indeed.com/viewjob?jk=a6f4e4234983fe98), [Evergreen Park](https://www.linkedin.com/jobs/view/4490794622/) and [La Grange](https://www.linkedin.com/jobs/view/4490571360/). | No duties are given. At a Walmart store, “AP” likely means asset protection rather than accounts payable. Confirm duties and shifts. |
+| Moraine Valley Community College, Financial Aid Assistant, Palos Hills | $16.21/hr. High school plus a year of customer service; tuition reimbursement and a college tuition waiver; weekdays with a later Tuesday. [College posting](https://jobs.morainevalley.edu/postings/7798). | Well below preferred pay. Revisit if the education benefit outweighs it. |
+| Wintrust, Accounts Payable Representative, Rosemont | $17.79–$23.08 plus bonus; associate degree preferred; tuition reimbursement; on-site. [Employer posting](https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Accounts-Payable-Representative_262073). | Low starting pay for a long commute. |
+| Solina, Customer Service Representative, Bolingbrook | High school plus two or more years of relevant experience; six to nine months of training. Posted in late September. [Employer posting](https://solina.wd502.myworkdayjobs.com/en-US/Sol_ext_car/job/Customer-Service-Representative_R-891). | Older posting with no pay shown. |
+| Interlake Mecalux, Accounting Associate (accounts payable), Melrose Park | [Employer posting](https://www.interlakemecalux.com/careers/accounts-payable-specialist-hq) asks for advanced Excel. | At least three years of related experience and no pay stated. |
+| Fort Dearborn Enterprises, AP Specialist, Bellwood | $24–$25/hr with one to three years. [Indeed posting](https://www.indeed.com/viewjob?jk=a1717b417fd32d5c). | Lists an associate degree. Ask whether experience substitutes. |
+| CBC Specialty Beverage, AP Clerk, Chicago | $23–$26/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=842b06da4a02df3e). | Requires a bachelor’s plus two years. The company’s AR clerk role has a card. |
+| Addison School District 4, Accounts Payable, Addison | $50,000–$60,000. [Indeed posting](https://www.indeed.com/viewjob?jk=4fa8b3b066de1d99). | Asks for an associate or bachelor’s in business, or five years of related experience. |
+| Midland Federal Savings, Experienced Bank Teller, Bridgeview | $20–$23/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=9abfec208dd657f7). | Requires five consecutive years at one bank. |
+| Robert-James Sales, Data Entry Clerk, Orland Park | From $18/hr; AS/400 order entry; health coverage and 401(k). [Indeed posting](https://www.indeed.com/viewjob?jk=c5e02dae05bf4326). | Starts below target, although the office is very close. |
+| PrideStaff, Accounting Assistant, University Park | $19–$21/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=18b698224e2dce5e). | Staffing agency. Confirm the permanent employer and benefits. |
+| CFS, AP Specialist, Bolingbrook | $55,000–$60,000; recent independent AP experience. [LinkedIn posting](https://www.linkedin.com/jobs/view/4494892966/). | Staffing firm. Confirm the permanent employer and benefits. |
+| Yellow Bus Group, Accounts Payable Clerk, Wilmington | $62,400 salaried. [Indeed posting](https://www.indeed.com/viewjob?jk=743244077978ca80). | Offers a health stipend instead of an employer plan, and the wording mixes part-time and full-time. |
+| Concentra, AR Representative, Lombard | On-site; pay not shown. [LinkedIn posting](https://www.linkedin.com/jobs/view/4496637059/). | Requires three or more years of collections. |
+| TransUnion, Customer Engagement Consultant, Fraud Solutions, Chicago hybrid | [LinkedIn posting](https://www.linkedin.com/jobs/view/4480277490/). | Bachelor’s or equivalent plus three or more years of consulting, project or fraud management; Pacific-time coverage. |
+| Amazon, Security and Loss Prevention Specialist, Chicago | $25.33–$31.73/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=cde4f561bee4d5ee). | Round-the-clock operation with nights, weekends and holidays. |
+| Edward Don (Sysco), Sales Assistant, Woodridge | $18.25/hr; quotes and sales support. [Employer posting](https://careers.sysco.com/en/job/woodridge/sales-assistant/1105/103081890576). | Below preferred pay. The company’s contract billing role has a card. |
+| Verdant Specialty Solutions, Payroll and Benefits Specialist, University Park | [Indeed posting](https://www.indeed.com/viewjob?jk=83f429adca1cde2a). | Requires at least five years of payroll and benefits. |
+| AVLON Industries, Purchasing Coordinator, Melrose Park | $48,000–$52,000. [Indeed posting](https://www.indeed.com/viewjob?jk=c24065871378b0bb). | Requires a bachelor’s degree. |
+| Employer not named, Automotive Biller, Burbank | $25–$28/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=37717545bfa8926d). | Requires two years of dealership billing. |
+| Premier Home Health, Bilingual Referral Specialist, Chicago 60643 | From $20/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=251df8e09c584246). | Requires medical office experience and medical coding. |
+| Service Sanitation, Billing Specialist, Gary, Indiana | $21–$23/hr. [Indeed posting](https://www.indeed.com/viewjob?jk=0d6d666bd1759541). | Outside the Illinois-first search area. |
+
+Captured but not read yet:
+
+- First Chicago Insurance, Bedford Park: [Auto Claims Adjuster Trainee](https://firstchicagoinsurance.applicantpro.com/jobs/4292230.html), [Trainee Casualty Claims Specialist](https://firstchicagoinsurance.applicantpro.com/jobs/4291892.html) and [Underwriting Operations Specialist](https://firstchicagoinsurance.applicantpro.com/jobs/4272984.html). Trainee routes worth reading next.
+- Henricksen: [Commercial Furniture Project Coordinator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4678378).
+- Onco360, Woodridge hybrid, from $24/hr: [Pharmacy Claims Adjudication Specialist](https://www.indeed.com/viewjob?jk=3f0131525191418a).
+- Family Eye Physicians: [Bilingual Call Center Representative](https://www.indeed.com/viewjob?jk=7cc4a6deca12c89a). The December 4 pass above records a specialty-office experience requirement for this employer’s call center role.
+
 ## Matches already on the site
 
 - **Atkore AP**, **Lithotype AP**, **Parksite credit**, **Securitas AR**, **Homewood-Flossmoor payroll**, **Ace AP**, **Molex collections**, **Sonova AR**, **G&W order entry**, **Fortune Fish collections**, **Old Second collections**, and **Reliable Safety & Flow international customer care** appeared again in one or more searches. Their existing cards serve those roles.
-- **Sourcebooks AR** surfaced on LinkedIn and HiringCafe. LinkedIn’s application link still leads to the same inactive JazzHR page. Use the existing card’s archived requirements and verify availability through the publisher. [LinkedIn copy](https://www.linkedin.com/jobs/view/4488305096/)
+- **Sourcebooks AR** surfaced on LinkedIn and HiringCafe. On December 4, LinkedIn’s application link led to an inactive JazzHR page. On December 5 the publisher’s application page was live again and the card is marked open. [LinkedIn copy](https://www.linkedin.com/jobs/view/4488305096/)
 - **Wintrust Fraud Analyst** appeared again on HiringCafe. Its high-school and related-experience path matches the existing Rosemont role. [HiringCafe copy](https://hiringcafe.com/job/fraud-analyst-wintrust-financial-corporation-rosemont-illinois-f32c2ti189apd1mw)
 - **Advocate AP Analyst** appears in multiple location and work-model listings. The Oak Brook employer requisition remains the source for the existing card. Confirm the exact requisition, work model and eligibility if pursuing a remote version. [Existing employer posting](https://careers.advocatehealth.org/job/24099701/accounts-payable-analyst-oak-brook-il/)

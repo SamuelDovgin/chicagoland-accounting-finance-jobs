@@ -1,6 +1,6 @@
 # Employer watchlist research
 
-Reviewed December 4, 2026. The 120 employers are search targets. The job titles below are search terms or paths to investigate. Read each linked listing for its qualifications and current availability.
+Reviewed December 4, 2026. Careers pages were re-opened on December 5; the [re-check log](availability-recheck-2026-12-05.md) records link changes and pages that would not load. The 120 employers are search targets. The job titles below are search terms or paths to investigate. Read each linked listing for its qualifications and current availability.
 
 ## Closest high-fit headquarters & distributors
 
@@ -18,7 +18,7 @@ Mokena · Tier S · Card `w2`
 
 Use the linked Mokena AP Associate lead as a title reference. Watch for vendor statement reconciliation, invoice discrepancies and customer account support in electrical distribution.
 
-**Sources**  [Company / careers](<https://www.revereelectric.com/>) · [Search relevant jobs](<https://www.google.com/search?q=Revere+Electric+Supply+Mokena+accounts+payable+credit+fraud+jobs>)
+**Sources**  [Company / careers](<https://www.revereelectric.com/>) · [Search relevant jobs](<https://www.google.com/search?q=Revere+Electric+Supply+Mokena+accounts+payable+credit+fraud+jobs>) · [Revere careers page (December 5)](<https://www.revereelectric.com/career-at-revere>)
 
 ### Ozinga
 
@@ -34,7 +34,9 @@ Harvey · Tier S · Card `w4`
 
 The company homepage now identifies the business as Prysmian Atkore following the October 2026 acquisition. Search both names for Harvey AP and invoice processing. Built In removed the older listing and Indeed shows a matching description.
 
-**Sources**  [Company / careers](<https://www.atkore.com/>) · [Search relevant jobs](<https://www.google.com/search?q=Atkore+Harvey+accounts+payable+credit+fraud+jobs>) · [Atkore AP Specialist on Indeed](<https://www.indeed.com/viewjob?jk=6cb83c532b7d2eb9>)
+On December 5 Atkore’s own board listed an Accounts Payable Specialist in Harvey, posted December 4, and two Harvey Customer Service Representative openings asking for at least five years.
+
+**Sources**  [Company / careers](<https://www.atkore.com/>) · [Search relevant jobs](<https://www.google.com/search?q=Atkore+Harvey+accounts+payable+credit+fraud+jobs>) · [Atkore AP Specialist on Indeed](<https://www.indeed.com/viewjob?jk=6cb83c532b7d2eb9>) · [Atkore careers (December 5)](<https://www.atkore.com/careers>) · [Atkore accounting and finance openings](<https://recruiting2.ultipro.com/ATK1000ATKOR/JobBoard/0d42c44b-c2a5-406d-8f0e-8e8bcef36f35/>)
 
 ### Griffith Foods
 
@@ -74,7 +76,7 @@ Bolingbrook · Tier S · Card `w9`
 
 Look for Bolingbrook corporate order support, customer returns and payment reconciliation. A useful work example would cover a fitment or fulfillment issue and the associated return or refund.
 
-**Sources**  [Find careers](<https://www.google.com/search?q=WeatherTech+Bolingbrook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=WeatherTech+Bolingbrook+accounts+payable+credit+fraud+jobs>)
+**Sources**  [Find careers](<https://www.google.com/search?q=WeatherTech+Bolingbrook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=WeatherTech+Bolingbrook+accounts+payable+credit+fraud+jobs>) · [WeatherTech careers (December 5)](<https://www.weathertech.com/careers/>)
 
 ### KeHE Distributors
 
@@ -106,7 +108,7 @@ Oak Brook · Tier S · Card `w13`
 
 Watch for commercial credit and Spanish-language collections serving automotive-parts accounts. Search by legal employer and Oak Brook. The linked B2B Collections Representative listing is expired on Indeed.
 
-**Sources**  [Find careers](<https://www.google.com/search?q=Worldpac+Oak+Brook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Worldpac+Oak+Brook+accounts+payable+credit+fraud+jobs>)
+**Sources**  [Find careers](<https://www.google.com/search?q=Worldpac+Oak+Brook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Worldpac+Oak+Brook+accounts+payable+credit+fraud+jobs>) · [Worldpac job board (December 5)](<https://worldpac.wd108.myworkdayjobs.com/Worldpac_careers>)
 
 ### Securitas Technology
 
@@ -162,7 +164,7 @@ Bolingbrook · Tier S · Card `w20`
 
 Search Bolingbrook for purchasing coordinator, cash applications and ingredient order support. Check the specific requisition and facility since production and office jobs share the location filter.
 
-**Sources**  [Find careers](<https://www.google.com/search?q=Solina+Bolingbrook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Solina+Bolingbrook+accounts+payable+credit+fraud+jobs>)
+**Sources**  [Find careers](<https://www.google.com/search?q=Solina+Bolingbrook+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Solina+Bolingbrook+accounts+payable+credit+fraud+jobs>) · [Solina careers (December 5)](<https://www.solina.com/careers/>)
 
 ## Southwest & west: strong accounting and customer operations
 
@@ -284,7 +286,7 @@ Burr Ridge · Tier A · Card `w35`
 
 Search CNH and CNH Capital separately for dealer account support, industrial invoice processing or finance operations. Confirm whether the job supports equipment manufacturing or financing and where it is based.
 
-**Sources**  [Find careers](<https://www.google.com/search?q=CNH+Industrial+Burr+Ridge+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=CNH+Industrial+Burr+Ridge+accounts+payable+credit+fraud+jobs>)
+**Sources**  [Find careers](<https://www.google.com/search?q=CNH+Industrial+Burr+Ridge+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=CNH+Industrial+Burr+Ridge+accounts+payable+credit+fraud+jobs>) · [CNH careers (December 5)](<https://www.cnh.com/careers>)
 
 ### Double Good
 
@@ -760,7 +762,9 @@ Palatine area · Tier B · Card `w94`
 
 Search Weber’s careers portal for customer care, warranty, order management and retailer deductions. An unrelated fraud posting appeared in the original search, so confirm the employer and location on each result.
 
-**Sources**  [Find careers](<https://www.google.com/search?q=Weber+Palatine+area+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Weber+Palatine+area+accounts+payable+credit+fraud+jobs>) · [Weber careers](<https://careers.weber.com/>)
+On December 5 the old careers.weber.com address returned a certificate error.
+
+**Sources**  [Find careers](<https://www.google.com/search?q=Weber+Palatine+area+official+careers+jobs>) · [Search relevant jobs](<https://www.google.com/search?q=Weber+Palatine+area+accounts+payable+credit+fraud+jobs>) · [Weber careers](<https://careers.weber.com/>) · [Weber careers (December 5)](<https://www.weber.com/US/en/careers/>) · [Weber job board](<https://weber.wd115.myworkdayjobs.com/WB>)
 
 ### John B. Sanfilippo & Son
 
@@ -881,6 +885,8 @@ Search each village’s employment page for fiscal clerk, utility billing and fr
 Regional · Tier C · Card `w109`
 
 The original County link returns a 404. The current County jobs hub links to separate agencies. Search fiscal assistant, auditor support and revenue clerk, and check civil-service grade and filing deadline.
+
+The original County address still returned 404 on December 5.
 
 **Sources**  [Company / careers](<https://www.cookcountyil.gov/service/job-opportunities>) · [Search relevant jobs](<https://www.google.com/search?q=Cook+County+Regional+accounts+payable+credit+fraud+jobs>) · [Current Cook County jobs hub](<https://www.cookcountyil.gov/service/jobs>)
 

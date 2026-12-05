@@ -2,13 +2,23 @@
 
 [Open the career search site](https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/)
 
-A Tinley Park–centered research archive for accounting support, credit and collections, fraud review, bilingual customer operations and roles that build toward a degree. The site keeps the 120 original employer cards and 39 original job cards and includes 52 additions reviewed on December 4, 2026.
+A Tinley Park–centered research archive for accounting support, credit and collections, fraud review, bilingual customer operations and roles that build toward a degree. The site keeps the 120 original employer cards and 39 original job cards, with 52 additions reviewed on December 4, 2026, 13 added on December 5 and 42 more from a December 5 search of employer career pages and public-sector job boards. Every job card’s availability was re-checked on December 5, and the job lists were reranked into tiers the same day.
+
+Besides the Strong fit, Stretch and Degree bridge lists, the site has three more tabs:
+
+- **Bilingual**: every job where Spanish is required, preferred or a plus.
+- **Public sector**: government, school district, college and transit jobs.
+- **Near misses**: 26 jobs that each miss one criterion, grouped by the catch.
+
+The Bilingual and Public sector tabs show the same cards as the main lists, so a status or note saved in one place appears in both.
 
 ## Research archive
 
-- [Job requirements and résumé research](research/job-requirements.md) covers all 91 roles. Each entry records qualifications, preferred skills, responsibilities, pay and schedule evidence, sources and résumé prompts.
-- [Second-pass job screening](research/second-pass-screening.md) records the searches and relevant leads held for eligibility, availability, commute or work terms.
+- [Job requirements and résumé research](research/job-requirements.md) covers all 146 job cards, including the 26 near misses. Each entry records qualifications, preferred skills, responsibilities, pay and schedule evidence, sources and résumé prompts.
+- [December 5 re-check log](research/availability-recheck-2026-12-05.md) records closed, unconfirmed, reopened and new postings, what was covered and which pages would not load.
+- [Openings archive](research/openings-archive.csv) is a spreadsheet of listings captured on December 5, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
+- [Second-pass job screening](research/second-pass-screening.md) records the searches and relevant leads held for eligibility, availability, commute or work terms, from December 4 and 5.
 - [Employer watchlist research](research/employer-watchlist.md) records 120 employer-specific search paths and careers sources.
-- [Original link review](research/original-link-review.csv) records all 335 original link instances. The 310 distinct destinations were opened in one Chrome tab. The final pass found 272 readable landings, 9 closed, inactive or missing pages, 26 verification or access screens, and three pages with no browser-readable text. Search results and company homepages count as readable landings, with posting availability tracked on the job cards. The association PDF was read separately.
+- [Original link review](research/original-link-review.csv) records all 335 original link instances as of December 4. The 310 distinct destinations were opened in one Chrome tab. The final pass found 272 readable landings, 9 closed, inactive or missing pages, 26 verification or access screens, and three pages with no browser-readable text. Search results and company homepages count as readable landings, with posting availability tracked on the job cards. The association PDF was read separately.
 
 The original HTML is preserved in the first commit. Candidate tracker notes and statuses are stored in your browser.
