@@ -37,7 +37,7 @@ A posting that loaded on December 5 can close at any time. Confirm with the empl
 | [John Burns Construction, Accounts Payable Assistant](<https://jbcco.com/illinois/careers>) · `bridge-S4` | Posting unavailable | Not on the company’s Illinois careers page or in an Indeed search. |
 | [Itasca Bank & Trust, Deposit Operations Specialist II](<https://www.itascabank.com/>) · `stretch-A2` | Verify availability | The bank’s careers page loads, but its applicant system returned “access denied.” |
 | [Connect Search, Credit Analyst (client not disclosed)](<https://connectsearchllc.com/>) · `stretch-A6` | Verify availability | The recruiter’s job search shows no Oak Brook credit analyst opening. |
-| [Park District of Oak Park, Accounting Assistant](<https://jobs.ilipra.org/jobs/11189-accounting-assistant.pdf>) · `bridge-S5` | Verify availability | The PDF posting is readable but has no closing date, and the district’s jobs page lists no accounting opening. |
+| [Park District of Oak Park, Accounting Assistant](<https://jobs.ilipra.org/jobs/11189-accounting-assistant.pdf>) · `bridge-S5` | Verify availability | The PDF posting is readable but has no closing date, and the district’s jobs page lists no accounting opening. Later marked closed (see below). |
 
 ## Reopened or now backed by an employer posting
 
@@ -71,8 +71,89 @@ Short or search links were also replaced with direct posting links on `strong-A5
 
 ## Dates to watch
 
+- **December 10:** RB Global holds an in-person hiring event at its Westchester head office, 9 a.m.–4 p.m. (`stretch-N17`).
 - **December 11:** both Prairie-Hills District 144 roles close, accounts payable (`bridge-N2`) and payroll (`bridge-N9`).
+- **December 11:** the Village of Oak Park’s Account Clerk II listing expires (`near-R3`).
+- **December 12:** United Airlines’ careers site is due back online (`stretch-N10`).
 - **Through December 18:** Southern Glazer’s careers page shows an applicant-system maintenance notice (`w28`).
+- **December 31:** both Thornton Township D205 clerical postings close (`near-R9` and `near-R10`).
+
+## After the application walk-through
+
+Later on December 5, every job card’s online application was followed up to, but not including, submission. The [online application audit](application-audit.md) records each one. These card changes came out of it, and the lists were reranked the same day.
+
+| Status on the card | Cards, all 146 jobs |
+| --- | --- |
+| Open on employer site | 99 |
+| Listed on job board | 33 |
+| Closed | 7 |
+| Posting unavailable | 3 |
+| Verify availability | 4 |
+
+### Status changes
+
+| Role | Now | What was found |
+| --- | --- | --- |
+| [Village of Thornton, Police Clerk](<https://www.ssmma.org/post/village-of-thorton-hiring-police-clerk>) · `near-R21` | Closed | Applications were due October 9, 2026, and the Village’s Employment page no longer lists the job. |
+| [Park District of Oak Park, Accounting Assistant](<https://jobs.ilipra.org/jobs/11189-accounting-assistant.pdf>) · `bridge-S5` | Closed | The PDF’s apply link leads to Paycom job 96024, which no longer exists, and the district’s Paycom board lists no accounting job. |
+| [Illinois Attorney General, Accountant, Charitable Trust 26-26](<https://www.governmentjobs.com/jobs/5412224-0/accountant-charitable-trust-chicago-26-26>) · `near-R23` | Open on employer site | The GovernmentJobs posting was open; it had been unconfirmed. |
+| [Village of Oak Park, Account Clerk II](<https://www.ilcma.org/jobs/village-of-oak-park-account-clerk-ii-4/>) · `near-R3` | Open on employer site | The Village’s own UKG application is live; the card now links it. Mail, email and fax are also accepted. |
+
+### Now backed by an employer posting
+
+These cards had only a job-board badge. The employer’s own posting is now the card’s main link, and the board copy stays as a secondary link.
+
+| Role | Applies through |
+| --- | --- |
+| [G&W Electric, Order Entry Representative](<https://gwelec.clearcompany.com/careers/jobs/6ad3cce0-000d-5de0-395f-34a3653f8af6>) · `strong-S5` | ClearCompany |
+| [ENTACT, Accounts Payable Clerk](<https://www.entact.com/careers/>) · `strong-A6` | Paycor |
+| [The Raymond Corporation, Accounts Receivable Specialist](<https://myjobs.adp.com/associated/cx/job-details?reqId=5001237300700>) · `strong-N13` | ADP |
+| [Levata, Accounts Receivable Specialist](<https://levatacareers.ttcportals.com/jobs/18547804-accounts-receivable-specialist>) · `strong-N14` | Jobvite |
+| [Viking Electric, Credit Analyst – Addison](<https://career.sonepar.com/job/Addison-Credit-Analyst-Addison-%28Western-Chicago-Suburbs%29-IL-60101/1459451133/>) · `strong-N18` | SAP SuccessFactors |
+| [NOW Health Group, Credit & Admin Specialist I](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611327>) · `strong-A2` | Paylocity |
+| [Parksite, Credit & Collections Administrator](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb5cdbf3-39a6-4ae1-bf8c-130fa8d3a192&ccId=9203448186182_3&jobId=575948&lang=en_US>) · `strong-N4` | ADP Workforce Now |
+| [Milton Industries, Accounts Payable Clerk](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711882>) · `strong-N10` | Paylocity |
+| [Castle Automotive Group, Accounting Clerk](<https://careers.hireology.com/castleautomotivegroup/2946256/description>) · `strong-N30` | Hireology |
+| [Dentons US LLP, Accounts Payable Clerk](<https://recruiting2.ultipro.com/DEN1009DULLP/JobBoard/0b858a6d-9fde-413d-803d-338c5597d09f/OpportunityDetail?opportunityId=917e34d5-e96f-4eb6-a6e6-10630e6dde31>) · `strong-N25` | UKG Pro |
+| [Heritage Crystal Clean, Credit & Collections Specialist](<https://myjobs.adp.com/hccexternal/cx/job-details?reqId=5001237783806>) · `strong-N5` | ADP |
+| [Odyssey Logistics, Credit & Collections Coordinator II](<https://jobs.dayforcehcm.com/en-US/olt/CANDIDATEPORTAL/jobs/19103>) · `strong-B2` | Dayforce |
+| [Alpha Baking Company, Accounts Receivable Clerk](<https://recruiting2.ultipro.com/alp1014abak/JobBoard/312284e0-28e0-4142-96d4-8776b8174b11/OpportunityDetail?opportunityId=bf40cedf-e58a-4e6a-b0ab-ed8902412651>) · `strong-N20` | UKG Pro |
+| [Sonova, Order Entry Representative](<https://jobs.sonova.com/job/Aurora-%28IL%29-Order-Entry-Representative/1457805133/>) · `strong-N21` | SAP SuccessFactors |
+| [Saddle Creek Logistics Services, Accounting Clerk](<https://sclogistics.wd501.myworkdayjobs.com/en-US/SCLS/job/Joliet-IL/Accounting-Clerk--Mon-Fri-7A-3-30P-_R29168-1>) · `strong-N29` | Workday |
+| [ITW Automotive (SCNA), Accounts Receivable Specialist](<https://careers.itw.com/us/en/job/ITWITWUSJR11565EXTERNALENUS/Accounts-Receivable-Specialist>) · `stretch-N18` | ITW careers site |
+| [Oak Street Health · CVS Health, Welcome Coordinator – Bilingual Spanish Required](<https://jobs.cvshealth.com/us/en/job/R1111347/Welcome-Coordinator-Bilingual-Spanish-Required>) · `stretch-N3` | Workday |
+| [Old Second National Bank, NSL Collections Specialist I, II or III – Early Stage](<https://www.oldsecond.com/resources-services/current-opportunities?gh_jid=8225762003>) · `stretch-N1` | Greenhouse |
+| [The Custom Companies, Collections & Reporting Specialist](<https://customco.peopleasetalent.com/careers>) · `stretch-N21` | PeopleAse (Indeed’s copy has expired) |
+| [Reverb, Trust & Safety Intelligence Analyst](<https://ats.rippling.com/reverb-careers/jobs/e1daa46b-be15-48c2-ba44-e63910ff5672>) · `stretch-N11` | Rippling |
+| [RB Global · IAA, Buyer Care Specialist I](<https://careers.rbglobal.com/job/11425/>) · `stretch-N17` | Oracle |
+| [41 North Contractors, Accounting Clerk](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666430>) · `bridge-A3` | Paylocity |
+
+### Pay and terms updated
+
+| Role | Update |
+| --- | --- |
+| [Diocese of Joliet, Bilingual Office Administrator to the Bishop](<https://www.diojoliet.org/offices/careers/diocesan-opportunities>) · `near-R19` | $26–$32/hr; Monday–Thursday 8–4:30 and Friday 8–1. Asks for at least five years of executive-level support and prefers a bachelor’s degree. |
+| [Village of Thornton, Police Clerk](<https://www.ssmma.org/post/village-of-thorton-hiring-police-clerk>) · `near-R21` | $20/hr, part-time: Monday, Wednesday and Friday, 8–4:30. |
+| [Village of Lemont, Finance Customer Service Representative](<https://www.lemont.il.us/departments/employment-opportunities>) · `near-R4` | 27.5 hours a week; PTO, paid holidays and IMRF. |
+| [Orland SD 135, Office Assistant](<https://jobs.redroverk12.com/org/osd135>) · `near-R12` | $19.00/hr for the school year, 7 hours a day. |
+| [Rich Township HSD 227, Administrative Assistant to the Assistant Superintendent of Business and Operations](<https://www.applitrack.com/rich227/onlineapp/jobpostings/view.asp?all=1>) · `near-R15` | Exempt, 12 months, full time with benefits; the board sets the salary. |
+| [ENTACT, Accounts Payable Clerk](<https://www.entact.com/careers/>) · `strong-A6` | Westmont office; hybrid after training; overtime eligible. |
+| [Milton Industries, Accounts Payable Clerk](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711882>) · `strong-N10` | Milton’s own posting shows no pay. |
+| [41 North Contractors, Accounting Clerk](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666430>) · `bridge-A3` | Medical, dental, vision, life, paid time off and a 401(k) match; asks for 3–7 years of accounting work and a high school diploma. |
+| [RB Global · IAA, Buyer Care Specialist I](<https://careers.rbglobal.com/job/11425/>) · `stretch-N17` | $18/hr; English and Spanish a plus; two openings (11425 and 9291). |
+| [United Airlines, Analyst – Fraud Operations](<https://hiringcafe.com/job/analyst-fraud-operations-remote-united-airlines-chicago-illinois-sjio5n3sieh9qlss>) · `stretch-N10` | United’s careers site and its Taleo application are offline December 4–12. |
+
+Duty lists were filled in from the posting PDFs and descriptions for `near-R9`, `near-R10`, `near-R14`, `near-R16`, `near-R17` and `near-R18`; `near-R11`’s posting has none.
+
+### Rank changes
+
+- `strong-N5` Heritage Crystal Clean: Strong fit B11 → A20, now that the employer posting is confirmed. Milton Industries moves to A21.
+- `bridge-A3` 41 North Contractors: Degree bridge A11 → A5. Its own application needs no account, and pay and benefits are confirmed.
+- `stretch-N10` United Airlines: Stretch A9 → A18 while its careers site is down.
+- `near-R19` Diocese of Joliet: Tier B → Tier C, from “Details still to read” to “Experience or work type.”
+- `near-R14` and `near-R15` Rich Township HSD 227 now lead “Details still to read.”
+- `near-R21` Village of Thornton and `near-R25` Performance Equity Partners move to a new “Closed or unconfirmed” group in Near misses.
+- `stretch-N17` RB Global joins the Bilingual tab, which now has 38 jobs.
 
 ## Cards added December 5
 
