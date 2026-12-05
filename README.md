@@ -10,7 +10,7 @@ Besides the Strong fit, Stretch and Degree bridge lists, the site has three more
 - **Public sector**: government, school district, college and transit jobs.
 - **Near misses**: 26 jobs that each miss one criterion, grouped by the catch.
 
-The Bilingual and Public sector tabs show the same cards as the main lists, so a status or note saved in one place appears in both. Jobs and employers that are schools (school districts and colleges) carry a purple graduation-cap badge, so they are easy to spot; every tier still has options that are not schools.
+The Bilingual and Public sector tabs show the same cards as the main lists, so a status or note saved in one place appears in both. Every card carries one or two tags for the kind of employer, such as Manufacturing, Banking, Government or Small business. Jobs and employers that are schools (school districts and colleges) carry a purple graduation-cap badge, so they are easy to spot; every tier still has options that are not schools.
 
 ## Research archive
 
