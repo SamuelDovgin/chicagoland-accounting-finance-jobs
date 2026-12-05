@@ -1,0 +1,3676 @@
+# Online application audit
+
+Walked through on December 5, 2026, for all 146 job cards on the [career search site](https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/) (54 strong fit, 43 stretch, 23 degree bridge, 26 near misses). Each application was opened in one Chrome tab and followed as far as it goes without creating an account, signing in, entering a one-time code, completing a CAPTCHA or accepting terms. **Nothing was submitted.** Where a form loads its whole setup into the page (Paylocity, Greenhouse, USA Staffing and similar), the screening questions and field rules were read from that setup instead of typing into the form. Indeed postings that sit behind Indeed sign-in show the employer’s screening questions in the posting text, so those are recorded from there, and the employer’s own careers site was checked for another way in. PDF applications and job descriptions were read in the browser; no files were downloaded.
+
+The same records are in [application-audit.json](application-audit.json) (source of truth) and [application-audit.csv](application-audit.csv) (one row per card). On the site, every job card has an **Online application: questions and résumé** section with the same information.
+
+[At a glance](#at-a-glance) · [Application systems](#application-systems) · [Steps you will have to do yourself](#steps-you-will-have-to-do-yourself) · [Questions that keep coming up](#questions-that-keep-coming-up) · [What to have ready](#what-to-have-ready) · [Findings that change the cards](#findings-that-change-the-cards) · [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses)
+
+## At a glance
+
+| How far the walk-through got | Cards |
+| --- | ---: |
+| Whole form read | 21 |
+| Part of the form read | 19 |
+| Stopped at a sign-in or verification step | 90 |
+| No live application found | 16 |
+
+| Résumé | Cards |  | Account | Cards |
+| --- | ---: | --- | --- | ---: |
+| Required | 29 |  | No account needed | 38 |
+| Optional | 18 |  | Account or sign-in needed | 82 |
+| Not asked for | 1 |  | Email or one-time code first | 10 |
+| Step not reached | 83 |  | Not reached | 3 |
+| No live application | 15 |  | No live application | 13 |
+
+Screening questions were captured for 42 cards (277 questions in all). On the other cards the questions sit behind a sign-in, an email step or a later page, or the form has none; each entry says which.
+
+## Application systems
+
+| System | Cards |
+| --- | ---: |
+| Indeed Apply | 30 |
+| Workday | 16 |
+| Frontline (AppliTrack) | 11 |
+| No live application | 8 |
+| Paylocity | 7 |
+| SAP SuccessFactors | 6 |
+| UKG Pro | 6 |
+| ApplicantPro | 5 |
+| ADP | 4 |
+| Agency web form | 4 |
+| Chamber job post (no application) | 3 |
+| Email or paper | 3 |
+| GovernmentJobs (NEOGOV) | 3 |
+| Pinpoint | 3 |
+| Ashby | 2 |
+| Jobvite | 2 |
+| LinkedIn Easy Apply | 2 |
+| Oracle Recruiting Cloud | 2 |
+| Taleo | 2 |
+| UKG Ready | 2 |
+| USAJOBS | 2 |
+| iCIMS | 2 |
+| Other systems, one card each | 21 |
+
+Other systems: ApplicantStack, Avature, Cadient Talent, ClearCompany, Dayforce, Greenhouse, HARIBO careers site, Hireology, ITW careers site, JazzHR, Paycom, Paycor Recruiting, PeopleAdmin, PeopleAse Talent, Recruiter, Red Rover, Rippling ATS, Skyward Applicant Tracking, Tyler Munis Employee Self Service listing, applied for through OpenGov, Viewpoint, ZipRecruiter Quick Apply.
+
+## Steps you will have to do yourself
+
+These were left for you on purpose: they create accounts in your name, send codes to your phone or email, or ask you to accept terms.
+
+- **Indeed sign-in plus a text-message code to verify your phone**: 30 cards (`strong-N19`, `strong-N7`, `strong-N8`, `strong-S6`, `strong-A5`, `strong-N15`, `strong-N11`, `strong-A4`, `strong-N6`, `strong-B6`, `strong-N31`, `strong-N29`, `strong-B5`, `strong-B1`, `strong-B3`, `strong-N22`, `strong-N32`, `stretch-S5`, `stretch-N15`, `stretch-N2`, `stretch-N19`, `stretch-N20`, `stretch-N12`, `stretch-N17`, `stretch-N22`, `bridge-N1`, `bridge-N4`, `bridge-N8`, `bridge-N6`, `bridge-A4`).
+- **Workday: a separate account (email and password) for each employer**: 13 cards (`strong-N1`, `strong-R1`, `strong-N26`, `stretch-S3`, `stretch-N5`, `stretch-S1`, `stretch-A3`, `stretch-A1`, `stretch-N3`, `stretch-N14`, `stretch-N6`, `stretch-N4`, `near-R2`).
+- **Frontline (AppliTrack): an application login per school district; IMPORT copies an application from another Frontline district**: 11 cards (`bridge-N2`, `bridge-S1`, `bridge-A1`, `bridge-N9`, `near-R16`, `near-R14`, `near-R15`, `near-R18`, `near-R17`, `near-R9`, `near-R10`).
+- **Government portals: SuccessFactors (State of Illinois), GovernmentJobs (NEOGOV), USAJOBS (login.gov), Taleo (Cook County), PeopleAdmin, OpenGov, Skyward**: 15 cards (`strong-N18`, `strong-N21`, `stretch-R1`, `stretch-R3`, `stretch-R8`, `stretch-R9`, `bridge-R3`, `bridge-R2`, `near-R1`, `near-R5`, `near-R6`, `near-R7`, `near-R11`, `near-R22`, `near-R23`).
+- **Other employer sign-ins (UKG Pro, ADP, LinkedIn, ZipRecruiter, ClearCompany, PeopleAse, Avature, Cadient)**: 13 cards (`strong-S2`, `strong-S5`, `strong-R2`, `strong-N3`, `strong-N13`, `strong-N5`, `strong-N20`, `strong-N17`, `stretch-N13`, `stretch-A5`, `stretch-N21`, `bridge-S2`, `bridge-N7`).
+- **Email address first, often followed by a one-time code (iCIMS, ApplicantPro, Oracle, Red Rover)**: 10 cards (`strong-N12`, `stretch-R4`, `stretch-N7`, `stretch-A4`, `bridge-R1`, `bridge-N10`, `near-R8`, `near-R12`, `near-R24`, `near-R26`).
+- **CAPTCHA**: 10 cards (`strong-R3`, `strong-R2`, `strong-A3`, `strong-B2`, `stretch-R2`, `stretch-R5`, `stretch-R7`, `stretch-R6`, `stretch-N21`, `near-R3`). UKG Ready asks for the picture code before the form opens; the others check at the account or submit step.
+
+## Questions that keep coming up
+
+Counted across the 42 cards whose screening questions were captured. A card counts once per theme.
+
+| Theme | Cards |
+| --- | ---: |
+| Work authorization | 17 |
+| Visa sponsorship | 9 |
+| Age 18 or older | 14 |
+| Worked here before | 13 |
+| How you heard / referral | 11 |
+| Pay expectations | 15 |
+| Commute or location | 7 |
+| Schedule, shifts or start date | 10 |
+| Years of experience | 22 |
+| Software and systems | 9 |
+| Spanish or other languages | 4 |
+| Education | 11 |
+| Background, drug test or criminal record | 3 |
+| Driver's license | 6 |
+| Essential functions / accommodation | 3 |
+
+## What to have ready
+
+- **Résumé in PDF and Word (.docx)**, plus a plain-text copy for forms that ask you to paste it (Greenhouse, Jobvite, Workday and ApplicantStack offer paste boxes). For the two USAJOBS cards the résumé must be **two pages at most**; longer ones are not reviewed past page 2.
+- **A short cover letter or letter of interest** you can adapt. It is required for Village of Riverside, Thornton Police (closed), the Diocese of Joliet, Moraine Valley, Bremen D228 and Prairie-Hills D144, and optional on most Paylocity, Paycor and Greenhouse forms.
+- **Work history with full detail**: employer address and phone, supervisor name, title, phone and email, start and end month and year, duties, reason for leaving, and whether they may be contacted. Paper and municipal forms (South Holland, Riverside, Will County Health) and Paylocity forms ask for all of it even when a résumé is attached.
+- **Two to five references** with name, relationship, company, phone, email and years known. Lemont, Riverside and Will County Health require three, South Holland asks for five and 41 North for two.
+- **Education details**: high school name, city and whether you graduated (or GED), plus any college coursework. Bremen D228 and Prairie-Hills D144 ask for transcripts or college credentials to be attached.
+- **A desired-pay figure and an available start date.** Riverside, Lemont, 41 North and many Workday and Paylocity forms ask for them. Illinois employers may not ask for your past pay, so give a desired rate only.
+- **Ready answers to the screening questions in the table above**: work authorization and sponsorship, 18 or older, previous employment with the company, how you heard about the job, commute, shifts and overtime, years of accounts payable, collections or customer service, software (Excel, AS/400, QuickBooks), and Spanish level.
+- **Skills tests**: Thornton Township D205 requires 55 wpm typing and 75% on a clerical entry exam (Word, Excel, PowerPoint); Bremen D228’s Dean’s Secretary job mentions a computer test.
+- **Public-sector extras**: a DD-214 if you claim veterans’ preference (Cook County Health, USAJOBS), and the time to answer long occupational questionnaires (USAJOBS shows 18 and 27 questions).
+- **Time**: Frontline (AppliTrack) district applications say they take 30–60 minutes and can be saved and finished within 25 days.
+
+## Findings that change the cards
+
+- `near-R21` Village of Thornton, Police Clerk: the application deadline was **October 9, 2026**, and the Village’s Employment page no longer lists the job. The job description gives the pay as **$20/hour, part-time** (Monday, Wednesday and Friday, 8:00–4:30).
+- `near-R19` Diocese of Joliet, Bilingual Office Administrator: the posting PDF lists **$26.00–$32.00/hour** (the card says pay was not posted). Apply by emailing a résumé and cover letter; professional English and Spanish are required.
+- `bridge-A3` 41 North Contractors, Accounting Clerk: the company’s own **Paylocity** application was found (no account needed; résumé required; 17 screening questions; $60,000–$70,000). It replaces ZipRecruiter Quick Apply as the main route.
+- `stretch-N17` RB Global · IAA, Buyer Care Specialist I: besides Indeed’s hiring event, the job is on RB Global’s own **Oracle** careers site (jobs 11425 and 9291, Westchester).
+- `stretch-N21` The Custom Companies: expired on Indeed but still open on the company’s **PeopleAse** careers site (accepting applications until December 31, 2027).
+- Employer-site forms that avoid Indeed’s phone-verified sign-in: `strong-S5` G&W Electric (ClearCompany), `strong-A2` NOW Foods (Paylocity), `strong-A6` ENTACT (Paycor), `strong-B2` Odyssey Logistics (Dayforce), `strong-N14` Levata (Jobvite) and `stretch-N1` Old Second (Greenhouse). `strong-N29` Saddle Creek is also on its own Workday; `strong-A5` Lithotype takes résumés by email.
+- `near-R4` Village of Lemont: a résumé is **not** required, and the form says not to send a résumé in place of completing the application.
+- `near-R3` Village of Oak Park: besides the UKG form (with a CAPTCHA), applications and résumés are accepted by mail, email or fax; first review was November 16.
+- `near-R13` Village of South Holland: a five-page paper application to print, sign and email, including consent to a TransUnion credit check.
+- `near-R9` and `near-R10` Thornton Township D205: both close **December 31, 2026** and require the typing and clerical tests above.
+- `near-R18` Joliet Township D204: there are two Registrar postings, job 4988 (Central Campus, anticipated, posted November 13) and job 4960 (West Campus, posted September 22).
+
+## Strong fit
+
+#### Apply first
+
+<a id="strong-n1"></a>
+
+### H.B. Fuller — Customer Service Agent – Bilingual
+
+Frankfort · $21.63–$26.44/hr · hybrid · S1 · Card `strong-N1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on jobs.hbfuller.com opens H.B. Fuller's Workday. An 'Apply Later' email-yourself link is also offered.
+- **Account**  Account required before the application: email, password and consent to the applicant privacy notice.
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (8+ characters with upper, lower, number and special character, entered twice); Consent to the Global Applicant Privacy Notice.
+- **Self-identification**  Separate 'Voluntary Disclosures' and 'Self Identify' steps.
+- **Agreements you make**  Consent to collection and processing of personal information, including transfer across borders.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created and nothing was accepted.
+
+**Application page**  [Open](<https://hbfuller.wd1.myworkdayjobs.com/Careers/job/Frankfort-Illinois-USA/Customer-Service-Agent_R26_0000002652/apply>)
+
+<a id="strong-r1"></a>
+
+### Panduit — Order Management Associate
+
+Tinley Park · $20–$24/hr · full-time, day shift · S2 · Card `strong-R1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  Panduit's Workday site ('Careers at Panduit'). Apply → Apply Manually shows a 6-step application that starts with creating an account.
+- **Account**  Account required: email and a password (8+ characters with upper, lower, number and special character), plus a Panduit privacy-policy acknowledgement on the same page.
+- **Résumé**  Not visible before the account step (Workday's My Experience step normally takes the résumé).
+- **Cover letter**  Not visible before the account step.
+- **Steps**  Create Account/Sign In (stopped here) → My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Account (email, password); Privacy-policy acknowledgement.
+- **Self-identification**  Step 5 is Voluntary Disclosures (not opened).
+- **Agreements you make**  Panduit privacy policy ('I have read and understand').
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Create Account page; no account was created.
+- **Audit notes**  Order Management Associate, Tinley Park world headquarters (R-30219). Questions: talent.acquisition@panduit.com.
+
+**Application page**  [Open](<https://panduit.wd1.myworkdayjobs.com/en-US/International/job/USA-IL-Tinley-Park-WHQ/Order-Management-Associate_R-30219>)
+
+<a id="strong-a1"></a>
+
+### Atkore — Accounts Payable Specialist
+
+Harvey · $45,120–$62,040/year · full-time, on-site · S3 · Card `strong-A1`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  UKG Pro Recruiting (UltiPro)
+- **How it works**  'Quick apply' on Atkore's job page: one consent screen (text messages, optional) then a single-page form. 'Apply With LinkedIn' is also offered.
+- **Account**  No account needed ('Sign In' available).
+- **Résumé**  Upload slot for PDF or Word; the form says you can skip it and just leave contact details.
+- **Cover letter**  No cover-letter field.
+- **Steps**  Text-message consent choice → One page: résumé/contact, self-identification, veteran status, application questions, human check, 'Submit'
+- **Questions they ask (5)**
+  1. Are you at least 18? (Yes/No, required)
+  2. Have you worked for Atkore or a subsidiary before? Say when and where (free text, required)
+  3. Legally authorized to work in the U.S.? (Yes/No, required)
+  4. Will you now or later need visa sponsorship? (Yes/No, required)
+  5. Have you signed a non-compete or other agreement that could restrict this job? (Yes/No)
+- **Required to apply**  First name, last name, phone; Answers to every application question.
+- **Optional**  Résumé; Email (not marked required); Text-message consent.
+- **Self-identification**  Voluntary gender, ethnic origin and protected-veteran questions, each with 'I decline to say'.
+- **Agreements you make**  Optional text-message consent, fixed once you continue.
+- **Checks along the way**  Cloudflare human-verification box above 'Submit' (it cleared on its own); The posting says applicants must be able to work in the U.S. without sponsorship.
+- **Where the walk-through stopped**  Whole form read. Whole form viewed; nothing was typed, ticked or uploaded and 'Submit' was not pressed.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/ATK1000ATKOR/JobBoard/0d42c44b-c2a5-406d-8f0e-8e8bcef36f35/QuickApply?opportunityId=4c4b1717-4431-4412-b66c-913c477ab7ba>)
+
+<a id="strong-n19"></a>
+
+### Chicago & Vicinity Laborers’ District Council Benefit Funds — Customer Service Representative – Bilingual
+
+Westchester · $32.92–$42.51/hr · full-time, on-site · S4 · Card `strong-N19`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (1)**
+  1. Speaks Spanish _(screening item Indeed lists in the posting, required)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Customer Service Representative (Bilingual). $32.92–42.51/hr plus overtime. 11465 W Cermak Rd, Westchester, IL, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=b49f0efff5e6a22e>)
+
+<a id="strong-n7"></a>
+
+### Temperature Equipment Corporation — Sales Order Coordinator
+
+Tinley Park · $20–$24/hr · full-time, on-site · S5 · Card `strong-N7`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (2)**
+  1. Able to commute to Tinley Park, IL 60477 _(screening item Indeed lists in the posting, required)_
+  2. Able to relocate to Tinley Park, IL 60477 before starting work _(screening item Indeed lists in the posting, required)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Temperature Equipment Corporation's careers link (tecmungo.com/careers) redirects to its ADP MyJobs site, which needs an ADP sign-in before applying, as with the other ADP MyJobs employers in this audit. The page notes E-Verify participation.
+- **Audit notes**  Sales Order Coordinator. $20–24/hr. Tinley Park, IL 60477, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=9e2d7f0cdaccf2f8>)
+
+<a id="strong-s2"></a>
+
+### Revere Electric Supply — Accounts Payable Associate
+
+Mokena · $21–24/hr; full-time · S6 · Card `strong-S2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  ZipRecruiter Quick Apply
+- **How it works**  'Quick Apply' on the ZipRecruiter listing. No employer-site posting was found to apply on directly.
+- **Account**  A ZipRecruiter account is needed: the first screen asks for an email (or 'Continue with Google'), and continuing accepts ZipRecruiter's terms and email job alerts.
+- **Résumé**  Not reached.
+- **Cover letter**  Not reached.
+- **Steps**  Email (creates or signs in to a ZipRecruiter account) → Further screens (not visible)
+- **Questions they ask**  Not visible before the email step.
+- **Required to apply**  Email address, or Google sign-in.
+- **Agreements you make**  Continuing accepts ZipRecruiter's Global Terms of Use and email job alerts.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Quick Apply while signed out of ZipRecruiter, so nothing could be sent; stopped at the email screen and closed it. No email was entered.
+- **Audit notes**  ZipRecruiter shows $21–$24/hr, posted 12 days before December 5. Revere's own careers page has an 'Open Positions' heading but listed no jobs on December 5; it gives reverehumanresources@revereelectric.com for general interest.
+
+**Application page**  [Open](<https://www.ziprecruiter.com/c/Revere-Electric-Supply/Job/Accounts-Payable-Associate/-in-Mokena%2CIL?jid=01d767b40e891fa0>)
+
+<a id="strong-n2"></a>
+
+### Reliable Safety & Flow — Customer Care Representative – International
+
+Romeoville · $20–$34/hr · Mon–Fri 8 a.m.–5 p.m. · S7 · Card `strong-N2`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Pinpoint (employer careers site)
+- **How it works**  'Apply Now' on the posting opens a one-page form on Reliable's own careers site.
+- **Account**  No account or sign-in needed. 'Apply With LinkedIn' is offered as a shortcut; 'Save application for later' is available.
+- **Résumé**  Required. Upload a .pdf or .docx (the file picker also takes .doc).
+- **Cover letter**  No cover-letter upload. An optional 'Personal Summary' text box is offered.
+- **Steps**  Personal details → Profile (résumé) → Questions → Submit (privacy consent)
+- **Questions they ask (7)**
+  1. Can you provide proof of your legal right to work in the U.S. if hired? (Yes/No, required)
+  2. Will you now or in the future need visa sponsorship? (Yes/No, required)
+  3. Are you at least 18? (Yes/No, required)
+  4. Have you ever worked for ASC Engineered Solutions or Reliable Automatic Sprinkler Co. in any capacity? (Yes/No, required)
+  5. Were you referred by a current employee? (Yes/No, required)
+  6. Preferred name, if different from legal first name (optional)
+  7. Desired pay for this role as an hourly rate (required, free text)
+- **Required to apply**  First and last name; Email; Phone; Street address, city, state, ZIP; Résumé file.
+- **Optional**  Preferred name; LinkedIn URL; Personal summary.
+- **Self-identification**  Optional, anonymous diversity survey (not tied to the application): gender, gender identity, ethnicity, sexual orientation, religion, marital status, age bracket, disability, veteran status, pronouns.
+- **Agreements you make**  Required checkbox allowing the company to process your personal information (privacy notice linked).
+- **Where the walk-through stopped**  Whole form read. The whole form is on one page. Nothing was typed, uploaded or ticked; 'Submit Application' was not pressed.
+
+**Application page**  [Open](<https://reliablesfc.pinpointhq.com/en/postings/c6ddc2c6-719e-410c-b9b3-9493ff4d092c/applications/new>)
+
+<a id="strong-s3"></a>
+
+### Ace Hardware — Accounts Payable Associate (REQ-33649)
+
+Oak Brook · $19.86–24.86/hr · S8 · Card `strong-S3`
+
+**Résumé step not seen · No account needed · Part of the form read**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on careers.acehardware.com opens Ace's Workday, then 'Apply Manually' (or autofill from a résumé).
+- **Account**  'Apply Manually' opened the first step without creating an account.
+- **Résumé**  Collected in 'My Experience' (screen not opened).
+- **Cover letter**  Not visible on step 1.
+- **Steps**  My Information → My Experience → Application Questions 1 of 2 → Application Questions 2 of 2 → Voluntary Disclosures → Review
+- **Questions they ask**  Two pages of application questions exist but cannot be seen until step 1 is filled in.
+- **Required to apply**  How did you hear about us?; Country; First and last name; Address line 1, city, state, postal code; Email; Phone device type, country code and number.
+- **Optional**  Phone extension.
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Where the walk-through stopped**  Part of the form read. Step 1 of 6 viewed with nothing typed; 'Next' was not pressed.
+
+**Application page**  [Open](<https://acehardware.wd1.myworkdayjobs.com/External/job/IL---Oak-Brook/Accounts-Payable-Specialist_REQ-33649/apply>)
+
+<a id="strong-s4"></a>
+
+### Levata — Fraud Review Specialist
+
+Chicago; verify office address · Pay / hours not shown in retrieved posting · S9 · Card `strong-S4`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Jobvite (via Levata's careers site)
+- **How it works**  'Apply Now' on Levata's careers site redirects to a Jobvite form (listed under Barcodes Inc.).
+- **Account**  No account needed to start. The page says an email follows with how to check your application status.
+- **Résumé**  Required: upload a file, type or paste it, or import from Dropbox or LinkedIn.
+- **Cover letter**  Optional: add a file or type/paste one.
+- **Steps**  Résumé and personal information → 'Next' to further screens (not opened)
+- **Questions they ask**  None on the first screen besides the two pay-expectation boxes.
+- **Required to apply**  Résumé; First and last name; Address, city, state, ZIP; Email; Cell phone.
+- **Optional**  Minimum base pay expectation; Minimum on-target earnings expectation; LinkedIn profile; Cover letter.
+- **Agreements you make**  Disability accommodation contact: careers@barcodesinc.com.
+- **Where the walk-through stopped**  Part of the form read. First screen viewed (résumé source menu opened); nothing entered and 'Next' not pressed.
+
+**Application page**  [Open](<https://levatacareers.ttcportals.com/jobs/18485150-fraud-review-specialist/apply>)
+
+<a id="strong-s5"></a>
+
+### G&W Electric — Order Entry Representative
+
+Romeoville · $46,945–$57,503/year · hybrid · S10 · Card `strong-S5`
+
+**Résumé step not seen · Account or sign-in needed · Part of the form read**
+
+- **Applies through**  ClearCompany (employer site) (reached from: G&W Electric careers page (req 350376) → ClearCompany)
+- **How it works**  G&W's own careers page lists the same Order Entry Representative job; its APPLY NOW button opens ClearCompany. The job page also has a ClearCompany 'Virtual Recruiter' chat that offers to walk you through applying.
+- **Account**  ClearCompany creates an applicant account from the first page (there is an 'I already have an account' link).
+- **Résumé**  Not on the first page; asked after it.
+- **Cover letter**  Not shown on the first page.
+- **Steps**  Job page (APPLY) → Start page: name, email twice, mobile, text-message consent, other positions (stopped here) → Later pages not opened
+- **Questions they ask (2)**
+  1. Would you like to be considered for other positions now or in the future? _(yes/no, required)_
+  2. May we use this number to send you text messages from G&W Electric Co that pertain to your job application? _(yes/no, optional)_
+- **Required to apply**  First name; Last name; Email; Re-enter email; Would you like to be considered for other positions now or in the future? (yes/no).
+- **Optional**  Mobile phone; May we use this number to send you text messages about your job application? (yes/no).
+- **Self-identification**  Expected later: G&W is a VEVRAA federal contractor (veteran and disability forms).
+- **Agreements you make**  Text-message consent (optional).
+- **Checks along the way**  E-Verify after hire.
+- **Where the walk-through stopped**  Part of the form read. Continue on the start page creates the applicant record with your name and email, so the audit stopped there.
+- **Other way to apply**  Indeed Apply: The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). Account: Indeed account required, plus a phone number verified by text code. Résumé: Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=fbc70208c85b40ed>)
+- **Audit notes**  Order Entry Representative, Romeoville, hybrid, $46,945–57,503 a year (Indeed listing). Same job is also on Indeed with Apply with Indeed (sign-in and phone verification).
+
+**Application page**  [Open](<https://gwelec.clearcompany.com/careers/jobs/6ad3cce0-000d-5de0-395f-34a3653f8af6/apply>)
+
+<a id="strong-n8"></a>
+
+### Fitzsimmons Hospital Services — Collections & Accounts Receivable Specialist
+
+Oak Forest · $20–$23/hr · 40 hours, on-site · S11 · Card `strong-N8`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Collections & Accounts Receivable Specialist. $20–23/hr, 40 hours a week. In person. The posting lists no screening questions. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=365727931e83409f>)
+
+<a id="strong-s6"></a>
+
+### Securitas Technology — Accounts Receivable Coordinator
+
+Burr Ridge · $17–27/hr; full-time indexed · S12 · Card `strong-S6`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Securitas Technology's careers page links to its ADP Workforce Now job board ('See Open Positions - US'); the board stayed on a loading spinner for about 20 seconds during this check, so the employer-site form was not seen. ADP Workforce Now boards ask you to accept a privacy consent before the form (see Parksite).
+- **Audit notes**  Accounts Receivable Coordinator. $17–27/hr. 221 Shore Ct, Burr Ridge, IL 60527. The posting lists no screening questions. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=689f100ac61afc29>)
+
+#### Strong alternatives
+
+<a id="strong-n9"></a>
+
+### Henricksen — Accounts Payable Specialist
+
+Oak Brook · $30–$41/hr · full-time, on-site · A1 · Card `strong-N9`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Paylocity
+- **How it works**  'Apply' opens a Paylocity application on the employer's job page; you can upload a résumé first so it fills the form for you.
+- **Account**  No account or sign-in needed to start.
+- **Résumé**  Required (.doc, .docx or .pdf).
+- **Cover letter**  Upload slot offered (.pdf or .doc, 10 MB); not marked required.
+- **Steps**  Step 1 of 4: résumé, personal information, cover letter, work and education history → Steps 2–4: screening questions, certification and submit (screens not opened)
+- **Questions they ask (6)**
+  1. Legally authorized to work in the U.S.? (Yes/No, required)
+  2. Comfortable commuting to and working at this job's location? (Yes/No, required)
+  3. Years of accounts payable, billing and cash application experience? (&lt;1 / 1–3 / 3+, required)
+  4. Proficient with PDFs, spreadsheets and Word, Excel, PowerPoint? (Yes/No, required)
+  5. Strong customer service, communication and interpersonal skills? (Yes/No, required)
+  6. Experience with AS400/P8? (Yes/No, required)
+- **Required to apply**  First and last name; Email and mobile number; Address (line 1, city, county, state, ZIP); Yes/no: may the company text you? (declining does not remove you).
+- **Optional**  Middle and preferred name; Address line 2; LinkedIn URL; How you heard about the job and who referred you; Applied or worked there before; Work history entries; Education entries.
+- **Self-identification**  The form's settings have EEO and federal-contractor self-identification turned off.
+- **Agreements you make**  Certification on submit that the facts in the application are true and complete; Optional recruiting-text consent with SMS terms; Employer states it participates in E-Verify.
+- **Where the walk-through stopped**  Part of the form read. Step 1 viewed. Nothing was typed or uploaded and 'Next Step' was not pressed, so later step screens were not opened; screening questions were read from the form data the page itself loads.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4661318>)
+
+<a id="strong-b4"></a>
+
+### Reliable Safety & Flow — Credit & Collections Specialist
+
+Oak Brook · $50,000–$65,000/year base · A2 · Card `strong-B4`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Pinpoint (employer careers site)
+- **How it works**  'Apply Now' on the posting opens a one-page form on Reliable's own careers site.
+- **Account**  No account or sign-in needed. 'Apply With LinkedIn' is offered as a shortcut; 'Save application for later' is available.
+- **Résumé**  Required. Upload a .pdf or .docx (the file picker also takes .doc).
+- **Cover letter**  No cover-letter upload. An optional 'Personal Summary' text box is offered.
+- **Steps**  Personal details → Profile (résumé) → Questions → Submit (privacy consent)
+- **Questions they ask (7)**
+  1. Can you provide proof of your legal right to work in the U.S. if hired? (Yes/No, required)
+  2. Will you now or in the future need visa sponsorship? (Yes/No, required)
+  3. Are you at least 18? (Yes/No, required)
+  4. Have you ever worked for ASC Engineered Solutions or Reliable Automatic Sprinkler Co. in any capacity? (Yes/No, required)
+  5. Were you referred by a current employee? (Yes/No, required)
+  6. Preferred name, if different from legal first name (optional)
+  7. Desired pay for this role as an hourly rate (required, free text)
+- **Required to apply**  First and last name; Email; Phone; Street address, city, state, ZIP; Résumé file.
+- **Optional**  Preferred name; LinkedIn URL; Personal summary.
+- **Self-identification**  Optional, anonymous diversity survey (not tied to the application): gender, gender identity, ethnicity, sexual orientation, religion, marital status, age bracket, disability, veteran status, pronouns.
+- **Agreements you make**  Required checkbox allowing the company to process your personal information (privacy notice linked).
+- **Where the walk-through stopped**  Whole form read. The whole form is on one page. Nothing was typed, uploaded or ticked; 'Submit Application' was not pressed.
+
+**Application page**  [Open](<https://reliablesfc.pinpointhq.com/en/postings/61151e7b-daf5-4469-8a6c-d23cc4171d33/applications/new>)
+
+<a id="strong-r3"></a>
+
+### Will County Health Department — Customer Service Specialist – Bilingual Spanish (CHC/047)
+
+Joliet · $45,115–$63,746/year · weekday hours · A3 · Card `strong-R3`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Will County Health Department online form
+- **How it works**  The job page itself carries the full application (a one-page web form under 'Job Application'), with a 'DOWNLOAD APPLICATION' PDF as the paper alternative.
+- **Account**  No account needed.
+- **Résumé**  Optional: 'Attach Resume' (up to 512 MB). The form itself asks for full work history and references.
+- **Cover letter**  No cover-letter field.
+- **Steps**  Job page → One-page form: personal information, employment desired, education, up to three employers, three references, signature, résumé, consent, CAPTCHA → Submit (not clicked)
+- **Questions they ask (14)**
+  1. Call in confidence? _(yes/no, required)_
+  2. Are you 18 years of age or older? _(yes/no, required)_
+  3. Are you authorized to work in the United States? _(yes/no, required)_
+  4. US Armed Forces service? _(yes/no, required)_
+  5. If the job you are applying for requires driving a vehicle, do you possess a valid Illinois driver's license? _(yes/no, required)_
+  6. Is your license currently or has it ever been revoked, suspended or restricted? _(yes/no, required)_
+  7. What kind of work schedule are you available for? (full time, part time, temporary, on-call, seasonal) _(checkboxes, required)_
+  8. Salary desired _(text, required)_
+  9. Are you available to work weekends when required by the position you have applied for? _(yes/no, required)_
+  10. Have you ever been employed with Will County? _(yes/no, required)_
+  11. Did you graduate (high school)? _(yes / no / GED, required)_
+  12. Please list any license, registration, certificates, etc. related to the job you are applying for _(text, required)_
+  13. Have you ever had a license, registration, certificate, etc. related to the position suspended or revoked? _(yes/no, required)_
+  14. May we contact this employer for a reference prior to a job offer? _(yes/no (per employer), required)_
+- **Required to apply**  Name; Current address; Email; Telephone; Work phone; Call in confidence? (yes/no); 18 or older? (yes/no); Authorized to work in the U.S.? (yes/no); U.S. Armed Forces service? (yes/no); Valid Illinois driver's license if the job needs driving? (yes/no); License ever revoked, suspended or restricted? (yes/no); Position applied for and department; Schedule available (full time, part time, temporary, on-call, seasonal); Start date; Salary desired; Available to work weekends when required? (yes/no); Ever employed with Will County? (yes/no); High school name, city and state, graduated (yes/no/GED), other education; Licenses, registrations or certificates related to the job; Any such license ever suspended? (yes/no); Most recent employer: name, address, dates, pay at start and on leaving (hour/week/year), duties, full or part time, title, may we contact before an offer, supervisor name and title, phone, reason for leaving (voluntary/involuntary); Three references: name, business or home address, phone; Typed signature, date and signature verification; Certification and consent; CAPTCHA.
+- **Optional**  Shift; Military duties, active-duty and reserve dates and branch; Driver's license number; Relatives employed in the department; Skills, abilities, hobbies, training; Second and third employers; Résumé file (up to 512 MB).
+- **Self-identification**  No EEO section; the form asks about U.S. Armed Forces service.
+- **Agreements you make**  Typed signature with 'Verification of Signature' (applications without signatures are not considered); Certification that answers are true, with authorization to investigate.
+- **Checks along the way**  CAPTCHA on the form; Driver's license questions.
+- **Where the walk-through stopped**  Whole form read. At Submit; nothing typed.
+- **Audit notes**  Customer Service Specialist – Bilingual Spanish (CHC/047). The same 111-field form (51 required) is on every Will County Health Department job page checked.
+
+**Application page**  [Open](<https://willcountyhealth.org/customer-service-specialist-chc-047/>)
+
+<a id="strong-a5"></a>
+
+### Lithotype — Accounts Payable Clerk
+
+Bolingbrook · $22–26/hr; full-time indexed · A4 · Card `strong-A5`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Lithotype's own careers page has no online form: it says to submit a résumé to employment@lithotype.com, and lists Accounting and Customer Service among the corporate positions it accepts résumés for.
+- **Audit notes**  Accounts Payable. $22–26/hr. Bolingbrook, IL 60440, office, in person. Asks for 2–4 years of accounts payable or general accounting experience (printing industry preferred). Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened. Lithotype's site mentions an employee stock ownership plan, 401(k) and flexible schedules.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=dd1a8bffd567c006>)
+
+<a id="strong-r2"></a>
+
+### Metra — Office Services Clerk Lead
+
+Chicago · $29.87–$37.34/hr · full-time, union, non-exempt · A5 · Card `strong-R2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Cadient Talent
+- **How it works**  Metra's Cadient job site. 'Apply Now' goes to 'Sign In to Apply'.
+- **Account**  Sign in or register: legal first and last name, email, password twice, a password hint, and a picture CAPTCHA; or sign in with Google, LinkedIn or a verification code. Registering creates an applicant profile that pre-fills later applications.
+- **Résumé**  Not visible before sign-in.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Job details (Apply Now) → Sign In to Apply / Register (stopped here) → Application pages (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Registered applicant profile.
+- **Checks along the way**  Picture CAPTCHA at sign-in.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in/registration page; no account was created.
+- **Audit notes**  Office Services Clerk Lead, Metra (commuter rail agency, about 2,600 employees).
+
+**Application page**  [Open](<https://cta.cadienttalent.com/index.jsp?POSTING_ID=107752658563&locale=en_US&SEQ=jobDetails&applicationName=MetraKTMDReqExt>)
+
+<a id="strong-n3"></a>
+
+### Molex — Collections Analyst – Mexico or Data Centers portfolio
+
+Lisle · $60,000–$70,000/year · variable pay eligible · A6 · Card `strong-N3`
+
+**Résumé optional · Account or sign-in needed · Part of the form read**
+
+- **Applies through**  Avature (Koch)
+- **How it works**  'Apply now' leads to a Koch sign-in; 'Create an account' offers: upload a résumé file, paste one, apply without a résumé, or import from LinkedIn, Indeed, Google or XING.
+- **Account**  An account is created as part of the form (you set a password on the same page). Signing in with Indeed, Google or XING is offered.
+- **Résumé**  Optional: you can upload or paste one, or skip it (Koch then builds one from your profile).
+- **Cover letter**  No cover-letter field on this page.
+- **Steps**  Choose how to apply → 'Your Information' form → 'Continue' to further screens (not opened)
+- **Questions they ask**  Nothing role-specific on this page; later screens were not opened.
+- **Required to apply**  Password (entered twice); First and last name; Country, street address, city, state, postal code; Email and phone; Yes/no: receive text messages about your application?; Yes/no: receive career-opportunity emails?; At least one job: title, company, start date, current or not (volunteer work counts); Education entry (degree, certification or training) and whether it is in progress; 'I Agree' privacy acknowledgement.
+- **Optional**  Middle and preferred first name; Willing to relocate?; Salary requirement (amount, currency, hourly/monthly/annual); Résumé attachment; Preferred language.
+- **Agreements you make**  Privacy acknowledgement is required; The page says clicking 'Continue' adds you to Koch's talent community; The form refers to a signature box for your legal name; Disability accommodation can be requested from a link at the top.
+- **Where the walk-through stopped**  Part of the form read. The first full form was viewed with nothing typed; 'Continue' was not pressed, so no account or profile was created.
+
+**Application page**  [Open](<https://koch.avature.net/en_US/careers/ApplicationMethods?jobId=197431>)
+
+<a id="strong-a3"></a>
+
+### Sourcebooks — Accounts Receivable Specialist
+
+Naperville · $26–27/hr · full-time, non-exempt · A7 · Card `strong-A3`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  JazzHR (ApplyToJob)
+- **How it works**  One-page form on Sourcebooks' ApplyToJob careers page.
+- **Account**  No account or sign-in needed.
+- **Résumé**  Required: attach a file or paste the text.
+- **Cover letter**  Required (text box).
+- **Steps**  One page ending in a human check and 'Submit Application'
+- **Questions they ask (6)**
+  1. Work eligibility (required)
+  2. Highest education completed (required)
+  3. College or university (required)
+  4. Desired salary (required)
+  5. Employed before by Penguin Random House or Bertelsmann? (yes/no)
+  6. In 200 words or fewer, describe a Power BI solution you designed and built: the problem, your part in the data model, DAX and user experience, a technical challenge and how you judged usefulness (not marked required)
+- **Required to apply**  First and last name; Email and phone; Address; Résumé; Cover letter; Citizenship / work eligibility (drop-down); Highest education completed (includes 'High School', 'Some College', 'Associates'); College or university (text); Desired salary.
+- **Optional**  City, state, postal code (not marked required); Website or portfolio; Ever employed by Penguin Random House or Bertelsmann?.
+- **Self-identification**  Optional gender and race/ethnicity, each with 'Decline to answer'.
+- **Checks along the way**  Human check (reCAPTCHA) is required before submitting.
+- **Where the walk-through stopped**  Whole form read. Whole form viewed; nothing was typed or uploaded, the CAPTCHA was not touched and 'Submit Application' was not pressed.
+- **Audit notes**  The required college field and the Power BI essay prompt are worth planning for before starting.
+
+**Application page**  [Open](<https://sourcebooks.applytojob.com/apply/bS0vcewpTc/Accounts-Receivable-Specialist>)
+
+<a id="strong-a6"></a>
+
+### ENTACT — Accounts Payable Clerk
+
+Naperville · $24–26/hr; full-time indexed · A8 · Card `strong-A6`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Paycor Recruiting (employer site) (reached from: entact.com/careers → Paycor job list (embedded) → Accounts Payable Clerk → Apply for this Position)
+- **How it works**  ENTACT's careers page embeds its Paycor job list, which shows two Accounts Payable Clerk openings (Naperville and Westmont). The job page offers 'Apply for this Position' (Paycor's one-page form) or 'Apply with Indeed'.
+- **Account**  No account needed.
+- **Résumé**  Optional upload at the top ('Apply with a Resume': text, Word or PDF, from a file, Google Drive or Dropbox) to pre-fill the form.
+- **Cover letter**  Optional upload under Attachments.
+- **Steps**  Job list on entact.com → Job description → One-page Paycor application → Submit (not clicked)
+- **Questions they ask (6)**
+  1. Have you ever applied or worked for the company before? (If yes, when and where) _(yes/no + text, required)_
+  2. How did you hear about this opportunity? (Specify if employee referral or other) _(list + text, required)_
+  3. Only U.S. citizens or aliens who have a legal right to work in the U.S. are eligible for employment. Can you, upon employment, provide genuine documentation establishing your identity and eligibility to be legally employed in the U.S.? _(yes/no)_
+  4. What is your highest level of education completed? _(list, optional)_
+  5. Is there anything which would interfere with your regular attendance and punctuality if you are offered a job with the company? (If yes, explain) _(yes/no + text)_
+  6. Would you like to receive SMS messages from ENTACT regarding your job application and interview process? _(yes/no, required)_
+- **Required to apply**  First name; Last name; Email; Mobile phone; Address; City; State; Postal code; Have you ever applied or worked for the company before?; How did you hear about this opportunity?; Applicant's statement checkbox; Typed signature; Text-message opt-in answer (yes or no); Paycor privacy policy checkbox.
+- **Optional**  Alternate phone; Available start date; Desired compensation; Up to three past employers (title, employer, city, state, dates, duties, reason for leaving, supervisor, company phone, OK to contact, gaps between jobs); Highest education completed, schools, graduated, majors, degrees or certifications; Professional licenses; Comments.
+- **Self-identification**  No EEO, veteran or disability section on this form.
+- **Agreements you make**  Applicant's statement: certifies the answers, authorizes reference checks and releases liability, at-will employment (checkbox and typed signature); Paycor privacy policy acknowledgement (checkbox); Text-message opt-in (yes or no).
+- **Checks along the way**  Reference and background investigation authorized in the applicant's statement.
+- **Where the walk-through stopped**  Whole form read. At Submit; nothing typed or ticked.
+- **Other way to apply**  Indeed Apply: The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). The posting also says to email a résumé to careers@entact.com or apply at entact.com/careers. Account: Indeed account required, plus a phone number verified by text code. Résumé: Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=c42e5a5ac95f0a18>)
+- **Audit notes**  Accounts Payable Clerk, $24–26/hr plus overtime (Indeed listing). The Paycor job page is labelled Naperville, but its description says the Westmont office: in the office 5 days a week during training, then 2–3 days a week once trained. The Indeed posting also says you can email a résumé to careers@entact.com.
+
+**Application page**  [Open](<https://www.entact.com/careers/>)
+
+<a id="strong-n15"></a>
+
+### Lakeshore Recycling Systems — Collections Specialist
+
+Rosemont · $23–$29/hr · confirm hours · A9 · Card `strong-N15`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Employer site checked: the LRS website showed no careers or applicant-system link, so Indeed is the only route found.
+- **Audit notes**  Specialist Collections. $23–29/hr. 5500 Pearl St Ste 300, Rosemont, IL 60018. Lakeshore Recycling Systems says it is an affirmative-action employer, so expect voluntary EEO, veteran and disability questions. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=1e78351a625117b3>)
+
+<a id="strong-n16"></a>
+
+### Solina Group — Accounting Assistant – Accounts Receivable
+
+Bolingbrook · Full-time · pay not shown · A10 · Card `strong-N16`
+
+**Résumé step not seen · No account needed · Part of the form read**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on Solina's Workday posting, then 'Apply Manually' (or autofill from a résumé).
+- **Account**  'Apply Manually' opened the first step without creating an account.
+- **Résumé**  Collected in step 2, 'My Experience' (screen not opened).
+- **Cover letter**  Not visible on step 1.
+- **Steps**  My Information → My Experience → Application Questions → Review
+- **Questions they ask (1)**
+  1. Step 1: have you previously worked for Solina?
+  - Step 3 'Application Questions' exists but cannot be seen until step 1 is filled in.
+- **Required to apply**  How did you hear about us?; Have you previously worked for Solina? (Yes/No); Country; Legal first and last name; Email; Phone device type, country code and number.
+- **Optional**  Preferred name; Region, city, postal code, address line 1; Phone extension.
+- **Self-identification**  No separate self-identification step is listed in the step bar.
+- **Where the walk-through stopped**  Part of the form read. Step 1 of 4 viewed with nothing typed; 'Next' was not pressed.
+
+**Application page**  [Open](<https://solina.wd502.myworkdayjobs.com/en-US/Sol_ext_car/job/Accounting-Assistant_R-950/apply>)
+
+<a id="strong-n11"></a>
+
+### Shamrock Labels — Accounting Clerk
+
+Oak Brook · $20–$26/hr · 35–40 hours, on-site · A11 · Card `strong-N11`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting Clerk. $20–26/hr, 35–40 hours a week. Oak Brook, IL 60523, in person. The posting lists no screening questions. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=4c129a2f9d70c1e8>)
+
+<a id="strong-n13"></a>
+
+### The Raymond Corporation — Accounts Receivable Specialist
+
+Warrenville · From $24/hr · full-time, on-site · A12 · Card `strong-N13`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  ADP Recruiting (MyJobs) (reached from: HiringCafe listing points to the ADP careers site of Associated, a Raymond company (job AMH-19965))
+- **How it works**  'Apply' on the ADP job page (Accounts Receivable Specialist, Warrenville; employer shown as Associated, a Raymond company).
+- **Account**  Sign-in or profile required: 'Apply' opens an ADP sign-in asking for an email or phone number; ADP creates a profile if it doesn't recognize you. Social sign-in is offered.
+- **Résumé**  Not visible without signing in.
+- **Cover letter**  Not visible without signing in.
+- **Steps**  ADP sign-in (email or phone) → Profile and application screens (not visible without signing in)
+- **Questions they ask**  Not visible without signing in.
+- **Required to apply**  Email address or phone number to start a profile.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the ADP sign-in page. No email or phone was entered.
+- **Audit notes**  The employer site lists the job under Associated (a Raymond company) at 4101 Winfield Rd, Warrenville.
+
+**Application page**  [Open](<https://myjobs.adp.com/associated/cx/job-details?reqId=5001237300700>)
+
+<a id="strong-n14"></a>
+
+### Levata — Accounts Receivable Specialist
+
+Chicago · $22.50–$24/hr · hourly · A13 · Card `strong-N14`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Jobvite (employer site) (reached from: Levata careers site (levatacareers.ttcportals.com, job 18547804) → Jobvite (listed under Barcodes Inc.))
+- **How it works**  Levata's own careers site lists the same Accounts Receivable Specialist job (Accounting/Finance, Chicago). Its apply link opens a Jobvite form with no account step.
+- **Account**  No account needed; Jobvite emails a status link after you apply.
+- **Résumé**  Required ('Add Resume\*': upload a file, paste text, or import from LinkedIn).
+- **Cover letter**  Optional ('Add Cover Letter': file or pasted text).
+- **Steps**  Job page → Page 1: résumé, contact details, pay expectations, LinkedIn, cover letter (stopped here) → Next → (later page not opened) → Send Application
+- **Questions they ask (2)**
+  1. Minimum Base Compensation Expectations _(number, optional)_
+  2. Minimum On Target Earning Expectations _(number, optional)_
+- **Required to apply**  Résumé; First name; Last name; Address; City; State; Zip; Email; Cell phone.
+- **Optional**  Minimum base compensation expectations; Minimum on-target earnings expectations; LinkedIn profile; Cover letter / additional files.
+- **Self-identification**  Not on page 1; Jobvite usually puts voluntary EEO questions on the next page (not opened).
+- **Agreements you make**  AI notice: Levata may use AI tools to review applications and résumés; humans make final decisions.
+- **Where the walk-through stopped**  Part of the form read. Page 1, before Next; nothing typed.
+- **Other way to apply**  Indeed Apply: The posting's button reads "Update resume to apply": this employer requires a résumé, so Indeed sends you to build or upload one first, then opens its own application. Account: Indeed account required, plus a phone number verified by text code. Résumé: Required (Indeed shows "Update resume to apply"). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=ff266c21a26af65d>)
+- **Audit notes**  Accounts Receivable Specialist, Chicago, $22.50–24.00/hr (Indeed listing). On Indeed the button reads 'Update resume to apply'. Same Jobvite layout as Levata's Fraud Review Specialist (strong-S4).
+
+**Application page**  [Open](<https://levatacareers.ttcportals.com/jobs/18547804-accounts-receivable-specialist>)
+
+<a id="strong-n12"></a>
+
+### AIT Worldwide Logistics — Accounts Receivable Agent
+
+Itasca · $24.10–$34/hr · full-time, on-site · A14 · Card `strong-N12`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  iCIMS
+- **How it works**  'Apply for this job online' on AIT's careers page opens an iCIMS sign-in step.
+- **Account**  Email address required first (it starts or reopens an iCIMS candidate profile). The step is protected by hCaptcha.
+- **Résumé**  Not visible before the email step.
+- **Cover letter**  Not visible before the email step.
+- **Steps**  Enter your email → Application screens (not visible without an email)
+- **Questions they ask**  Not visible before the email step.
+- **Required to apply**  Email address.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Enter your email'. No email was entered and the CAPTCHA was not touched.
+
+**Application page**  [Open](<https://careers-aitworldwide.icims.com/jobs/7280/accounts-receivable-agent/job>)
+
+<a id="strong-n18"></a>
+
+### Viking Electric — Credit Analyst – Addison
+
+Addison · $26–$34.50/hr · full-time, weekdays · A15 · Card `strong-N18`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  SAP SuccessFactors (reached from: HiringCafe listing points to the Sonepar careers site (Viking Electric is a Sonepar company; job 1459451133))
+- **How it works**  'Apply now' on Sonepar's job page leads to Sonepar's SuccessFactors sign-in.
+- **Account**  Account required: 'Apply now' opens a SuccessFactors sign-in (email and password) with 'Create an account to apply'.
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  Sign in or create an account → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  Account: email address and password.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the sign-in page. No account was created.
+
+**Application page**  [Open](<https://career.sonepar.com/job/Addison-Credit-Analyst-Addison-%28Western-Chicago-Suburbs%29-IL-60101/1459451133/>)
+
+<a id="strong-a2"></a>
+
+### NOW Health Group — Credit & Admin Specialist I
+
+Bloomingdale · $21.39–27.24/hr; full-time · A16 · Card `strong-A2`
+
+**Résumé optional · No account needed · Part of the form read**
+
+- **Applies through**  Paylocity (employer site) (reached from: nowfoods.com careers → Paylocity job 4611327)
+- **How it works**  NOW Foods' careers page sends applicants to Paylocity, where the same Credit and Admin Specialist I – 1st Shift job is posted (job 4611327). Paylocity shows the full first page without an account.
+- **Account**  No account needed.
+- **Résumé**  Optional (requireResume is off); a résumé can pre-fill the form ('Fill out application with my resume').
+- **Cover letter**  No cover-letter field; 'Upload Additional Files' accepts extra files up to 10 MB.
+- **Steps**  Page 1: contact details, address, start date, pay, source, skills, work and education history → Next Step: six screening questions (read from the page's data) → Submit (not clicked)
+- **Questions they ask (6)**
+  1. Are you over 18 years of age? _(yes/no, required)_
+  2. If referred by current employee enter name (N/A if not applicable) _(text, required)_
+  3. Relationship to referral? (N/A if not applicable) _(text, required)_
+  4. Have you interviewed with Now Foods or Fruitful Yield in the past and if so what month/year? (N/A if not applicable) _(text, required)_
+  5. Do you have the ability to read and comprehend instructions, correspondence, and memos such as safety rules, operating and maintenance instructions, and procedure manuals (S.O.P.)? _(yes/no, required)_
+  6. Will you now or in the future require visa sponsorship or petition to continue working in the United States? _(yes/no, required)_
+- **Required to apply**  First name; Last name; Email; Mobile number; Available to start; Desired salary type; Salary range; Have you worked with us before?.
+- **Optional**  Middle name; Preferred first name; Have you applied for a job with us before?; Text-message consent; Address; How did you hear about us?; Referred by; Skills; Additional files; Work history; Education history; Certifications and awards.
+- **Self-identification**  No EEO section on this posting.
+- **Agreements you make**  Text-message consent (optional); Certification that the application is true (shown with submit).
+- **Checks along the way**  E-Verify.
+- **Where the walk-through stopped**  Part of the form read. Before Next Step; nothing was typed.
+- **Other way to apply**  Indeed Apply: The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). Account: Indeed account required, plus a phone number verified by text code. Résumé: Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=3d7117f9d6ec0785>)
+- **Audit notes**  Credit and Admin Specialist I, 1st shift, Bloomingdale, $21.39–27.24/hr (Indeed listing). The same job on Indeed uses Apply with Indeed (sign-in and phone verification).
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611327>)
+
+<a id="strong-a4"></a>
+
+### Sonova — Accounts Receivable Specialist
+
+Aurora · $54–77k/year · A17 · Card `strong-A4`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The posting's button reads "Update resume to apply": this employer requires a résumé, so Indeed sends you to build or upload one first, then opens its own application.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Required (Indeed shows "Update resume to apply").
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Résumé.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounts Receivable Specialist. $54,000–77,000 a year. Aurora, IL. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=381ddf12a643e9bc>)
+
+<a id="strong-n4"></a>
+
+### Parksite — Credit & Collections Administrator
+
+Batavia · $50,000–$60,000/year · full-time, onsite · A18 · Card `strong-N4`
+
+**Résumé step not seen · Stopped at a sign-in or verification step**
+
+- **Applies through**  ADP Workforce Now recruiting (reached from: HiringCafe listing points to Parksite's ADP Workforce Now page (requisition 2793))
+- **How it works**  'Apply' on Parksite's ADP career center page (salary range shown: $50,000–$60,000 a year; posted 12 days before December 5).
+- **Account**  Not reached: the first screen after 'Apply' is a privacy-policy consent ('Consent & Continue' or 'Decline & Close').
+- **Résumé**  Not reached.
+- **Cover letter**  Not reached.
+- **Steps**  Privacy-policy consent → Application screens (not opened)
+- **Questions they ask**  Not visible before the consent step.
+- **Required to apply**  Consent to ADP's privacy notice before the application opens.
+- **Agreements you make**  Privacy-policy consent required to continue; Disability accommodation notice at the top of the job page.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Chose 'Decline & Close' at the privacy consent; consent is yours to give, so the form was not opened.
+
+**Application page**  [Open](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb5cdbf3-39a6-4ae1-bf8c-130fa8d3a192&ccId=9203448186182_3&jobId=575948&lang=en_US>)
+
+<a id="strong-n6"></a>
+
+### Express Employment · client undisclosed — Bilingual Customer Service & Account Manager
+
+Mokena · $19–$20/hr · full-time · A19 · Card `strong-N6`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). The posting gives its own three steps instead: apply online at ExpressPros.com/MattesonIL, email an updated résumé to jobs.mattesonil@expresspros.com, then call the office (press 3) or text to set up an interview.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Résumé.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Bilingual (Spanish or Arabic) Customer Service Representative for a Mokena manufacturer-wholesaler, through Express Employment. $19–20/hr. Mokena, IL 60448. "Resume and interview required", and the role needs English and Spanish. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=863fdf695108693e>)
+
+<a id="strong-n10"></a>
+
+### Milton Industries — Accounts Payable Clerk
+
+Chicago · Full-time, on-site · pay unverified · A20 · Card `strong-N10`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Paylocity (reached from: HiringCafe listing points to Milton's Paylocity job 4711882)
+- **How it works**  Apply directly on Milton Industries' Paylocity page (HiringCafe's 'Apply directly on employer's site' leads here).
+- **Account**  No account or sign-in needed.
+- **Résumé**  Optional by this form's settings (upload offered: .doc, .docx, .pdf; it can fill the form for you).
+- **Cover letter**  Upload slot offered (.pdf or .doc), not required.
+- **Steps**  One page: résumé, personal information, cover letter, work and education history, acknowledgement, 'Submit'
+- **Questions they ask**  No employer screening questions are set up on this form.
+- **Required to apply**  First and last name; Email; Address (line 1, city, county, state, ZIP); Yes/no: may the company text you?; Tick: 'I have read and accept the above acknowledgement'.
+- **Optional**  Mobile number (not marked required); Middle and preferred name; Address line 2; LinkedIn URL; How you heard about the job; Work and education history entries.
+- **Self-identification**  The form's settings have EEO and federal-contractor self-identification turned off.
+- **Agreements you make**  Required acknowledgement certifying the application facts are true and complete; Recruiting-text consent question (Yes/No).
+- **Where the walk-through stopped**  Whole form read. Whole page viewed; nothing typed or uploaded and 'Submit' was not pressed.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4711882>)
+
+#### Worth a look
+
+<a id="strong-n27"></a>
+
+### Reliable Safety & Flow — Accounts Payable Specialist
+
+Oak Brook · $50,000–$60,000/year base · B1 · Card `strong-N27`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Pinpoint (employer careers site)
+- **How it works**  'Apply Now' on the posting opens a one-page form on Reliable's own careers site.
+- **Account**  No account or sign-in needed. 'Apply With LinkedIn' is offered as a shortcut; 'Save application for later' is available.
+- **Résumé**  Required. Upload a .pdf or .docx (the file picker also takes .doc).
+- **Cover letter**  No cover-letter upload. An optional 'Personal Summary' text box is offered.
+- **Steps**  Personal details → Profile (résumé) → Questions → Submit (privacy consent)
+- **Questions they ask (8)**
+  1. Can you provide proof of your legal right to work in the U.S. if hired? (Yes/No, required)
+  2. Will you now or in the future need visa sponsorship? (Yes/No, required)
+  3. Are you at least 18? (Yes/No, required)
+  4. Have you ever worked for ASC Engineered Solutions or Reliable Automatic Sprinkler Co. in any capacity? (Yes/No, required)
+  5. Were you referred by a current employee? (Yes/No, required)
+  6. Preferred name, if different from legal first name (optional)
+  7. Desired pay for this role as an annual base salary (required, free text)
+  8. Describe any other compensation you want, such as commission or bonus (required, free text)
+- **Required to apply**  First and last name; Email; Phone; Street address, city, state, ZIP; Résumé file.
+- **Optional**  Preferred name; LinkedIn URL; Personal summary.
+- **Self-identification**  Optional, anonymous diversity survey (not tied to the application): gender, gender identity, ethnicity, sexual orientation, religion, marital status, age bracket, disability, veteran status, pronouns.
+- **Agreements you make**  Required checkbox allowing the company to process your personal information (privacy notice linked).
+- **Where the walk-through stopped**  Whole form read. The whole form is on one page. Nothing was typed, uploaded or ticked; 'Submit Application' was not pressed.
+
+**Application page**  [Open](<https://reliablesfc.pinpointhq.com/en/postings/d54f735e-21c8-4a71-b468-8a93a6412783/applications/new>)
+
+<a id="strong-b6"></a>
+
+### Smurfit Westrock — Customer Service Representative – Assigned Accounts
+
+New Lenox · $44,661–73,410/year; full-time indexed · B2 · Card `strong-B6`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The posting's button reads "Update resume to apply": this employer requires a résumé, so Indeed sends you to build or upload one first, then opens its own application.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Required (Indeed shows "Update resume to apply").
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Résumé.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Employer site checked: Smurfit Westrock's own job search (smurfitwestrock.com/careers/jobs) was searched for New Lenox and this posting did not come up, so Indeed is the only route found.
+- **Audit notes**  Customer Service Rep. (Assigned Accounts). Pay not listed. 2251 Berens Dr, New Lenox, IL 60451. Requires a high school diploma or GED; associate or bachelor's degree preferred. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=4939c241daf4fc54>)
+
+<a id="strong-n31"></a>
+
+### Gurtler Industries — B2B Customer Service & Order Management Coordinator
+
+South Holland · From $20/hr · Mon–Fri 8 a.m.–4:30 p.m., on-site · B3 · Card `strong-N31`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (4)**
+  1. How many years have you worked in B2B customer service, directly supporting business customers with product sales orders and account questions? _(employer question shown in the posting)_
+  2. How many years have you personally entered and managed customer product sales orders in an ERP or order management system? (Do not include picking, packing or shipping orders entered by someone else.) _(employer question shown in the posting)_
+  3. Have you personally prepared, reviewed or corrected invoices billed to customers (not solely processed payments or vendor invoices)? _(employer question shown in the posting)_
+  4. Have you regularly coordinated with multiple departments, such as Sales, Accounting, Production, Warehouse or Logistics, to resolve customer product order issues through completion? _(employer question shown in the posting)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  B2B Customer Service & Order Management Coordinator. From $20/hr. In person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=29ca99ea3d746d58>)
+
+<a id="strong-n29"></a>
+
+### Saddle Creek Logistics Services — Accounting Clerk
+
+Joliet · $21.50/hr · Mon–Fri 7 a.m.–3:30 p.m. · B4 · Card `strong-N29`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (2)**
+  1. The pay for the position is $21.50, are you comfortable with this? _(employer question shown in the posting)_
+  2. Accounting experience: 2 years _(screening item Indeed lists in the posting, required)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Saddle Creek's own Workday site has the same job (Accounting Clerk (Mon.-Fri. 7A-3:30P), Joliet, req R29168-1). Its application has 6 steps: Create Account/Sign In, My Information, My Experience, Application Questions, Voluntary Disclosures, Review; step 1 asks you to create an account with a password, so the audit stopped there.
+- **Audit notes**  Accounting Clerk (Mon.–Fri. 7 AM–3:30 PM). $21.50/hr. Joliet, IL 60436, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=98fe34842c6b6a11>)
+
+<a id="strong-b5"></a>
+
+### Chervon North America — AP Specialist
+
+Naperville · $55–65k/year; full-time indexed · B5 · Card `strong-B5`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The posting's button reads "Update resume to apply": this employer requires a résumé, so Indeed sends you to build or upload one first, then opens its own application.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Required (Indeed shows "Update resume to apply").
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Résumé.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  AP Specialist. $55,000–65,000 a year. Naperville, IL 60563, hybrid. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=93d3686566b63e5e>)
+
+<a id="strong-n30"></a>
+
+### Castle Automotive Group — Accounting Clerk
+
+Oakbrook Terrace · $22–$26/hr · full-time, on-site · B6 · Card `strong-N30`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Hireology (reached from: LinkedIn's 'Apply' button is 'Apply on company website', which opens Castle Automotive Group's Hireology page)
+- **How it works**  'Apply Now' on the Hireology job page jumps to a one-page form; 'Apply with Indeed' is also offered.
+- **Account**  No account needed.
+- **Résumé**  Upload slot (.pdf, .doc, .docx; 10 MB); not marked required.
+- **Cover letter**  No cover-letter field.
+- **Steps**  One page ending in a typed signature and 'Submit Your Application'
+- **Questions they ask (8)**
+  1. Were you referred by anyone? (Yes/No)
+  2. Desired compensation, amount and type (required)
+  3. How soon could you start? (Immediately / two weeks / 3–4 weeks / more than 4 weeks)
+  4. Earliest available start date
+  5. Did you serve in the U.S. Armed Forces? (Yes/No)
+  6. Initial to show you understand a background check may be part of hiring (text box)
+  7. Do you have a valid driver's license? (text box)
+  8. Legal right to work for any employer in the U.S.? (Yes/No, required)
+- **Required to apply**  First and last name; Email and phone; Address, city, state, ZIP; Desired pay amount and type (base, commission, bonus, hourly or other); Legal right to work for any employer in the U.S.? (Yes/No); Typed signature certifying the answers.
+- **Optional**  Text-message updates (checkbox); Referred by anyone? (Yes/No); Résumé; Timeframe to start and earliest start date; Served in the U.S. Armed Forces? (Yes/No).
+- **Agreements you make**  Signature certifying answers are true and authorizing investigation of statements; AI-usage notice: the employer may use AI to help evaluate candidates; applying counts as consent; Submitting consents to processing of personal data.
+- **Checks along the way**  Background check may be part of hiring.
+- **Where the walk-through stopped**  Whole form read. Whole form viewed; nothing typed or uploaded and 'Submit Your Application' was not pressed.
+- **Audit notes**  LinkedIn showed $22–$26/hr, posted 3 days before December 5, with 23 people having clicked apply.
+
+**Application page**  [Open](<https://careers.hireology.com/castleautomotivegroup/2946256/description>)
+
+<a id="strong-n28"></a>
+
+### Edward Don & Company (Sysco) — Contract Billing Coordinator
+
+Woodridge · $22/hr · full-time · B7 · Card `strong-N28`
+
+**Résumé step not seen · No account needed · Part of the form read**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on Sysco's careers site opens Sysco's Workday. Choose 'Autofill with Resume', 'Apply Manually' or 'Use My Last Application'.
+- **Account**  'Apply Manually' opened the first step without signing in ('Sign In' is available).
+- **Résumé**  Collected in step 2, 'My Experience' (screen not opened); 'Autofill with Resume' is offered at the start.
+- **Cover letter**  Not visible on step 1.
+- **Steps**  My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review
+- **Questions they ask (1)**
+  1. Step 1: have you previously worked for this organization?
+  - Step 3 'Application Questions' exists but cannot be seen until step 1 is filled in.
+- **Required to apply**  How did you hear about us?; Have you previously worked for this organization? (Yes/No); Country; First and last name; Address line 1, city, state, postal code; Email; Phone device type, country code and number.
+- **Optional**  Address line 2; County; Phone extension.
+- **Self-identification**  Separate 'Voluntary Disclosures' and 'Self Identify' steps (screens not opened).
+- **Where the walk-through stopped**  Part of the form read. Step 1 of 6 viewed with nothing typed; 'Next' was not pressed.
+
+**Application page**  [Open](<https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Edward-Don--Company---Woodridge---IL/Contract-Billing-Coordinator_R275208/apply>)
+
+<a id="strong-b1"></a>
+
+### Fortune Fish & Gourmet — AR Collections Specialist
+
+Bensenville · $27–33/hr; full-time indexed · B8 · Card `strong-B1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Employer site checked: Fortune Fish & Gourmet's careers page (fortunefishco.net/careers) returned a 404 error page on December 5, 2026, so Indeed is the only route found.
+- **Audit notes**  Accounts Receivable Collections Specialist. $27–33/hr. 1068 Thorndale Ave, Bensenville, IL 60106. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=7138444275eecd9a>)
+
+<a id="strong-n24"></a>
+
+### BEAR Construction — Accounts Payable Specialist
+
+Rolling Meadows · $55,000–$68,000/year · full-time, on-site · B9 · Card `strong-N24`
+
+**Résumé step not seen · No account needed · Part of the form read**
+
+- **Applies through**  Viewpoint (Trimble) HR careers
+- **How it works**  BEAR's careers page links to the Viewpoint posting; 'Apply Now' opens a pop-up form. The careers page also says you can email a résumé and the desired position to HR@bearcc.com.
+- **Account**  No account needed to start ('Have a PIN?' resumes an earlier application).
+- **Résumé**  Not on the first screen; if asked, it comes after 'Continue' (not opened).
+- **Cover letter**  Not on the first screen.
+- **Steps**  Basic information pop-up → 'Continue' to further steps (not opened)
+- **Questions they ask**  None on the first screen.
+- **Required to apply**  First and last name; Email; Cell phone; Best way to contact you; How did you hear about us?.
+- **Optional**  Middle name and suffix; Other phone; Address, city, state, ZIP, country.
+- **Where the walk-through stopped**  Part of the form read. First screen viewed with nothing typed; 'Continue' was not pressed.
+- **Audit notes**  The Viewpoint posting shows pay $55,000–$68,000 and a post date of November 24, 2026.
+
+**Application page**  [Open](<https://bearconstructioncompany-hff.viewpointforcloud.com/careers/jobdetails/0effb9bb-d9ca-4ccb-8bbd-87c42d8ea835>)
+
+<a id="strong-n25"></a>
+
+### Dentons US LLP — Accounts Payable Clerk
+
+Chicago · $62,000–$70,000/year · full-time, hybrid · B10 · Card `strong-N25`
+
+**Résumé step not seen · No account needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  UKG Pro Recruiting (UltiPro) (reached from: HiringCafe listing points to the Dentons careers page, whose 'Apply Now' opens Dentons' UKG job board)
+- **How it works**  'Quick apply' on Dentons' UKG job page (posted November 13, 2026; hybrid, Chicago 60606).
+- **Account**  No account needed for Quick apply, but a consent screen comes first.
+- **Résumé**  Not reached (on other UKG Quick apply forms the résumé is optional).
+- **Cover letter**  Not reached.
+- **Steps**  Consent screen → Quick apply form (not opened)
+- **Questions they ask**  Not visible before the consent screen.
+- **Required to apply**  Tick: 'I have read and agree to the Consent and Privacy Policy'.
+- **Optional**  'Allow AI to score my qualifications against the job requirements' (comes pre-ticked; can be unticked).
+- **Agreements you make**  Required privacy consent; choices can't be changed after 'Continue'; AI-scoring consent box is ticked by default.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the consent screen. Nothing was ticked and 'Continue' was not pressed.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/DEN1009DULLP/JobBoard/0b858a6d-9fde-413d-803d-338c5597d09f/OpportunityDetail?opportunityId=917e34d5-e96f-4eb6-a6e6-10630e6dde31>)
+
+<a id="strong-n5"></a>
+
+### Heritage Crystal Clean — Credit & Collections Specialist
+
+Hoffman Estates · $25–$28/hr · full-time, onsite · B11 · Card `strong-N5`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  ADP Recruiting (MyJobs) (reached from: HiringCafe listing points to Heritage Crystal Clean's ADP careers site (job 5998))
+- **How it works**  'Apply' on Heritage Crystal Clean's ADP job page (posted about 23 days before December 5).
+- **Account**  Sign-in or profile required: 'Apply' opens an ADP sign-in asking for an email or phone number; ADP creates a profile if it doesn't recognize you. Social sign-in is offered.
+- **Résumé**  Not visible without signing in.
+- **Cover letter**  Not visible without signing in.
+- **Steps**  ADP sign-in (email or phone) → Profile and application screens (not visible without signing in)
+- **Questions they ask**  Not visible without signing in.
+- **Required to apply**  Email address or phone number to start a profile.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the ADP sign-in page. No email or phone was entered.
+
+**Application page**  [Open](<https://myjobs.adp.com/hccexternal/cx/job-details?reqId=5001237783806>)
+
+<a id="strong-n26"></a>
+
+### Independence Pet Group — Accounts Payable Specialist
+
+Remote · US-based · $42,259–$50,710/year base · remote · B12 · Card `strong-N26`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on Independence Pet Group's Workday posting, then 'Apply Manually'.
+- **Account**  Account required before the application: email, password (8+ characters with upper, lower, number and special character) and a consent checkbox.
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Voluntary Disclosures → Self Identify → Review
+- **Questions they ask**  Not visible without an account. The step bar lists no separate 'Application Questions' step.
+- **Required to apply**  Email; Password (entered twice); Consent to terms for collecting and using your information.
+- **Self-identification**  Separate 'Voluntary Disclosures' and 'Self Identify' steps.
+- **Agreements you make**  Terms and consent checkbox when creating the account.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created and nothing was accepted.
+
+**Application page**  [Open](<https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/Chicago-IL/Accounts-Payable-Specialist_JR103210/apply>)
+
+<a id="strong-b2"></a>
+
+### Odyssey Logistics — Credit & Collections Coordinator II
+
+Lombard · $21–27/hr; full-time indexed · B13 · Card `strong-B2`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Dayforce (employer site) (reached from: odysseylogistics.com/careers → Dayforce candidate portal, req #3443)
+- **How it works**  Odyssey Logistics posts the same Credit & Collections Coordinator II job on its Dayforce board (req #3443, posted November 23, 2026; on-site in Lombard, IL or Charlotte, NC). Apply offers 'Apply without an Account', sign-in or account creation.
+- **Account**  Not required: 'Apply without an Account' opens the manual application.
+- **Résumé**  Required (Résumé Upload); 'Import Resume' can pre-fill the form.
+- **Cover letter**  Optional ('Add Cover Letter'), plus optional additional documents.
+- **Steps**  Apply → 'Apply without an Account' → Candidate Info: contact details, résumé, cover letter, employment history, education history (stopped here) → Questionnaire (not opened) → Submit
+- **Questions they ask (1)**
+  1. How did you hear about this job? _(list, required)_
+- **Required to apply**  Email (twice); First name; Last name; Mobile phone; Preferred contact method; Country, state, address, city, ZIP; How did you hear about this job?; Résumé; At least one job: title, employer, start date; At least one education entry: degree (a 'Not Completed' box exists), school, start date.
+- **Optional**  Middle name, prefix, suffix; LinkedIn profile; Home phone, fax, pager; County; Cover letter; Additional documents; Job end date, location, division, supervisor, reason for leaving, duties; Major, minor, school location, GPA; Text-message consent (consent / do not consent).
+- **Self-identification**  Not on the first step; the questionnaire step was not opened.
+- **Agreements you make**  SMS consent choice (consent / do not consent).
+- **Checks along the way**  reCAPTCHA on the form; Must be authorized to work in the U.S. at time of hire.
+- **Where the walk-through stopped**  Part of the form read. Candidate Info step, before Next; nothing typed.
+- **Other way to apply**  Indeed Apply: The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). Account: Indeed account required, plus a phone number verified by text code. Résumé: Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=e07569bda09ff1d2>)
+- **Audit notes**  Credit & Collections Coordinator II, Lombard, $21–27/hr (Indeed listing). Education history is a required section, but it has a 'Not Completed' checkbox for unfinished degrees. Same job on Indeed uses Apply with Indeed (sign-in and phone verification).
+
+**Application page**  [Open](<https://jobs.dayforcehcm.com/en-US/olt/CANDIDATEPORTAL/jobs/19103>)
+
+<a id="strong-b3"></a>
+
+### Amperage Electrical Supply — Credit & Collections Specialist
+
+Roselle · $55–60k/year; full-time indexed · B14 · Card `strong-B3`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Credit and Collections Specialist. $55,000–60,000 a year. Roselle, IL, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=12a649a1afd176c1>)
+
+<a id="strong-n20"></a>
+
+### Alpha Baking Company — Accounts Receivable Clerk
+
+Chicago · $21/hr · full-time, on-site · B15 · Card `strong-N20`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  UKG Pro Recruiting (UltiPro) (reached from: HiringCafe listing points to Alpha Baking's UKG job board)
+- **How it works**  'Apply now' on Alpha Baking's UKG job page (posted October 20, 2026).
+- **Account**  Account required: 'Apply now' goes straight to a UKG sign-in page (email and password, 'Sign up', or continue with Google).
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  UKG sign-in or sign-up → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  UKG account (email and password) or Google sign-in.
+- **Agreements you make**  The job page links an accessibility accommodation page for applicants with a disability.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the UKG sign-in page. No account was created.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/alp1014abak/JobBoard/312284e0-28e0-4142-96d4-8776b8174b11/OpportunityDetail?opportunityId=bf40cedf-e58a-4e6a-b0ab-ed8902412651>)
+
+<a id="strong-n21"></a>
+
+### Sonova — Order Entry Representative
+
+Aurora · $20–$23/hr · full-time, on-site · B16 · Card `strong-N21`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  SAP SuccessFactors (reached from: HiringCafe listing points to Sonova's careers site (job 1457805133))
+- **How it works**  'Apply now' on Sonova's job page leads to Sonova's SuccessFactors sign-in.
+- **Account**  Account required: 'Apply now' opens a SuccessFactors sign-in (email and password) with 'Create an account to apply'.
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  Sign in or create an account → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  Account: email address and password.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the sign-in page. No account was created.
+
+**Application page**  [Open](<https://jobs.sonova.com/job/Aurora-%28IL%29-Order-Entry-Representative/1457805133/>)
+
+<a id="strong-n17"></a>
+
+### Traffic Tech — Accounts Receivable Representative
+
+Chicago · Full-time, on-site · pay unverified · B17 · Card `strong-N17`
+
+**Résumé step not seen · Account or sign-in needed · Part of the form read**
+
+- **Applies through**  LinkedIn Easy Apply
+- **How it works**  'Easy Apply' on LinkedIn opens a 4-page application inside LinkedIn, pre-filled from the signed-in LinkedIn profile.
+- **Account**  LinkedIn sign-in required (the Chrome profile is signed in).
+- **Résumé**  Not reached; on Easy Apply the résumé normally comes after contact info.
+- **Cover letter**  Not reached.
+- **Steps**  Page 1 of 4: contact info (email, phone country code, mobile number) → Pages 2–4 (not visible until page 1 is complete)
+- **Questions they ask**  Pages 2–4 were not reachable, so any employer questions are not known.
+- **Required to apply**  Email (pre-filled from the LinkedIn profile); Phone country code; Mobile phone number (empty on the profile).
+- **Where the walk-through stopped**  Part of the form read. Stopped on page 1 of 4: the required mobile number is blank on the signed-in profile and was not typed. The window was closed with 'Discard', so no draft was saved and nothing was submitted.
+- **Audit notes**  LinkedIn showed 20 applicants, posted 2 weeks before December 5, 'actively reviewing applicants'.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4491175635/>)
+
+<a id="strong-n22"></a>
+
+### MedGyn Products — Accounts Receivable Clerk
+
+Westmont · $19–$20/hr · full-time, on-site · B18 · Card `strong-N22`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Salary expectation (asked in the posting).
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounts Receivable Clerk. $19–20/hr. 800 Pasquinelli Dr, Westmont, IL 60559, in person. The posting asks applicants to "provide your salary expectation when submitting your resume". Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=01f345fd08cb934d>)
+
+#### Long shots
+
+<a id="strong-n32"></a>
+
+### CBC Specialty Beverage — Accounts Receivable Clerk
+
+Chicago · $22–$25/hr · 35–42 hours, on-site · C1 · Card `strong-N32`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (3)**
+  1. Accounting experience: 1 year _(screening item Indeed lists in the posting, required)_
+  2. Microsoft Excel experience: 1 year _(screening item Indeed lists in the posting, required)_
+  3. Able to commute to Chicago, IL 60612 _(screening item Indeed lists in the posting, required)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounts Receivable Clerk. $22–25/hr, 35–42 hours a week. Chicago, IL 60612, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=26309aed5d7915f7>)
+
+#### Closed or unconfirmed
+
+<a id="strong-s1"></a>
+
+### Worldpac — B2B Collections Representative – Bilingual (Spanish)
+
+Oak Brook · $28–30/hr; full-time · Tier S · Card `strong-S1`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Indeed marks the posting expired (re-check earlier on December 5).
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=48e3f3e1f001fe02>)
+
+<a id="strong-n23"></a>
+
+### Pepper Construction — Accounts Payable Analyst
+
+Des Plaines · $32/hr · full-time, hybrid · Tier B · Card `strong-N23`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. HiringCafe marks it expired and Pepper Construction's board no longer lists it (re-check earlier on December 5).
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-payable-analyst-pepper-construction-des-plaines-illinois-76bp8tghn2jct97k>)
+
+<a id="strong-r4"></a>
+
+### Performance Equity Partners — Collections Specialist (Collector II)
+
+Tinley Park · Full-time · pay not posted · Tier B · Card `strong-R4`
+
+**No live application found**
+
+- **Applies through**  Chamber job board (GrowthZone)
+- **How it works**  Tinley Park Chamber of Commerce job board post by Performance Equity Partners Inc. (posted September 22, 2026). The post has no apply button, application form, email address or phone number.
+- **Account**  n/a.
+- **Résumé**  No upload on the post; you would send one to the employer directly.
+- **Cover letter**  n/a.
+- **Steps**  Chamber job post (no apply route)
+- **Questions they ask**  None seen on the screens reached.
+- **Where the walk-through stopped**  No live application found. No online application exists on the post; contact the employer directly (Performance Equity Partners, Tinley Park).
+- **Audit notes**  Desired skills listed: bilingual English and Spanish, five years of consumer or mortgage debt collection, fast-paced detail work, strong communication, mortgage product knowledge. Board tags: full-time, high school, entry level, customer service. Outbound calls on first-party manufactured-home loan accounts in Tinley Park.
+
+**Application page**  [Open](<https://tools.tinleychamber.org/jobs/Details/experienced-collections-specialist-collector-ii-for-lending-company-357323>)
+
+## Stretch jobs
+
+#### Apply first
+
+<a id="stretch-r1"></a>
+
+### Illinois Department of Human Services — Office Associate – Spanish Speaking
+
+Chicago · 3920 W Ogden Ave · $49,728–$65,148/year plus bilingual pay · Mon–Fri · S1 · Card `stretch-R1`
+
+**Résumé optional · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  State of Illinois careers (SAP SuccessFactors, illinois.jobs2web.com)
+- **How it works**  Apply on the posting sends non-State applicants to sign in or Sign Up on illinois.jobs2web.com first; the posting says applications must be made electronically through this site.
+- **Account**  Account required (Sign Up with email; State employees use Employee Login).
+- **Résumé**  Recommended but not required ('While not required, a Resume/Curriculum Vitae (CV) is recommended'). Titles that need coursework, a license or certification ask for those uploads under Additional Documents.
+- **Cover letter**  Not mentioned.
+- **Steps**  Posting (Apply) → Sign in or Sign Up (stopped here) → Electronic application (the State's External Applicant Guide describes it)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  State of Illinois careers account.
+- **Optional**  Résumé/CV (recommended).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in/Sign Up page; no account was created.
+- **Audit notes**  Office Associate (class 30015), keyboarding option, Chicago 60623. Department of Human Services. Closing date December 14, 2026. Anticipated salary $4,144–$5,429 a month ($49,728–$65,148 a year) plus bilingual pay. Bilingual option: Spanish. DHS verifies proof of any degree earned before an offer. Union position (collective bargaining agreement applies). Agency contact: DHS.HiringUnit@Illinois.gov. Application help: 'Application Resources' in the site footer.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Chicago-OFFICE-ASSOCIATE-IL-60623/1453549900/>)
+
+<a id="stretch-r2"></a>
+
+### Village of Riverside — Resident Services Representative
+
+Riverside · $25.12–$36.52/hr · full-time · S2 · Card `stretch-R2`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Village website (CivicEngage Jobs and Form Center)
+- **How it works**  The posting says: email a cover letter, résumé, application and three work-related references to Ian Splitt (Village of Riverside). The 'Download Application' link opens the Village's online Form Center job application (6 steps), which can be filled in on the site instead of a paper copy.
+- **Account**  None. 'Sign in to Save Progress' is optional.
+- **Résumé**  By email: required (with cover letter, application and three references). On the web form: optional 'Upload Your Resume' field on step 1.
+- **Cover letter**  Required in the email packet.
+- **Steps**  1 Personal Information → 2 Position Information → 3 Education → 4 Employment History (up to 3 jobs, most recent first) → 5 References (three professional references) → 6 Disclaimer & Signature (typed name, reCAPTCHA, submit)
+- **Questions they ask (7)**
+  1. Are you eligible to work in the United States? _(yes/no, required)_
+  2. Which position are you applying for? _(text, required)_
+  3. Type of employment desired (Full Time / Part Time / Internship) _(choice, required)_
+  4. Salary desired _(text, required)_
+  5. Hours of work (per week) desired _(text, required)_
+  6. How did you hear about the position? _(text, required)_
+  7. May we contact your previous supervisor for a reference? (asked for each job listed) _(yes/no, optional)_
+- **Required to apply**  First and last name; Address, city, state, ZIP; Phone number; Email address; Work eligibility (yes/no); Position applied for; Type of employment desired (full time, part time or internship); Salary desired; Hours of work per week desired; How you heard about the position; Three professional references: full name, relationship, company, phone; Typed applicant signature.
+- **Optional**  Résumé upload; Address line 2; High school, college and other education (address, degree); Employment history: company, position, supervisor, phone, may we contact your supervisor (yes/no), address, responsibilities, dates from–to; Email copy of the form.
+- **Agreements you make**  Certify answers are true; misrepresentation can lead to rejection or release; Acknowledge a possible pre-employment drug and alcohol test and background check; Electronic signature by typing your name.
+- **Checks along the way**  Google reCAPTCHA on the form.
+- **Where the walk-through stopped**  Whole form read. Read every step of the form without typing anything; did not email anyone.
+- **Audit notes**  Resident Services Representative (full time), reports to the Directors of Community Development and Finance: cash receipts, main phone line, front counter, building-permit intake, inspection scheduling and reports. $25.12–36.52/hr; HS diploma; municipal experience and bilingual skills preferred. IMRF pension; 10 vacation days, 2 personal, 12 sick, 12 holidays. Posted November 30, 2026; open until filled. A part-time Resident Services Specialist was posted December 4, 2026. The Village notes applicants should not give past salaries (Illinois bans the question), yet the form still asks for desired salary.
+
+**Application page**  [Open](<https://www.riverside.il.us/Jobs.aspx>)
+
+<a id="stretch-s3"></a>
+
+### Wintrust — Fraud Analyst
+
+Rosemont · $52,000–$67,000/year · hybrid, bonus eligible · S3 · Card `stretch-S3`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on Wintrust's Workday posting, then 'Apply Manually' (or autofill from a résumé).
+- **Account**  Account required before the application: email, password and consent to terms.
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions 1 of 2 → Application Questions 2 of 2 → Voluntary Disclosures → Take Assessment → Review
+- **Questions they ask**  Two pages of application questions exist; they are not visible without an account.
+- **Required to apply**  Email; Password (8+ characters with upper, lower, number and special character, entered twice); Consent to terms and conditions.
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Agreements you make**  Terms and consent checkbox when creating the account.
+- **Checks along the way**  The step list includes an assessment ('Take Assessment') before review.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created and nothing was accepted.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Fraud-Analyst_262190/apply>)
+
+<a id="stretch-n5"></a>
+
+### Huntington Bank — Customer Experience Banker – Bilingual Spanish
+
+Bolingbrook · $23–$26/hr · full-time, office · S4 · Card `stretch-N5`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on huntington-careers.com opens Huntington's Workday (job R0078345).
+- **Account**  Account required before the application: email and password (8+ characters with upper, lower, number and special character).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (entered twice).
+- **Self-identification**  Separate disclosure / self-identification steps (see step list).
+- **Agreements you make**  Privacy notice shown on the account page.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created.
+
+**Application page**  [Open](<https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Bolingbrook-IL/Customer-Experience-Banker--Bilingual-Spanish---Bolingbrook--IL_R0078345/apply>)
+
+<a id="stretch-s1"></a>
+
+### Huntington Bank — Customer Experience Banker – Spanish preferred
+
+Romeoville · $23–26/hr indexed; full-time · S5 · Card `stretch-S1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on huntington-careers.com opens Huntington's Workday (job R0077521).
+- **Account**  Account required before the application: email and password (8+ characters with upper, lower, number and special character).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Self Identify → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (entered twice).
+- **Self-identification**  Separate disclosure / self-identification steps (see step list).
+- **Agreements you make**  Privacy notice shown on the account page.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created.
+
+**Application page**  [Open](<https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Romeoville-IL/Customer-Experience-Banker--Romeoville--IL_R0077521/apply>)
+
+<a id="stretch-s5"></a>
+
+### Oncourse Home Solutions — Contact Center Customer & Sales Representative
+
+Naperville · $19.25/hr bilingual from day one; commission may apply · S6 · Card `stretch-S5`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Sales & Customer Service Representative, Contact Center. $17.25–19.25/hr. Contact center. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=bd83c2868daac9a3>)
+
+#### Strong alternatives
+
+<a id="stretch-n18"></a>
+
+### ITW Automotive (SCNA) — Accounts Receivable Specialist
+
+Richton Park · $23–$25/hr indicated · full-time · A1 · Card `stretch-N18`
+
+**Résumé optional · No account needed · Part of the form read**
+
+- **Applies through**  ITW careers site (Phenom apply flow, job JR11565) (reached from: LinkedIn's 'Apply' button is 'Apply on company website', which opens ITW's careers site)
+- **How it works**  'Apply Now' on careers.itw.com opens a 5-step application on ITW's own site.
+- **Account**  No account needed to view step 1.
+- **Résumé**  Upload offered at the top of step 1 ('Upload Resume'); not marked required.
+- **Cover letter**  Not visible on step 1.
+- **Steps**  My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask (1)**
+  1. Step 1: have you ever worked for ITW or its subsidiaries, directly or through an agency?
+  - Step 3 'Application Questions' exists but cannot be seen until step 1 is filled in.
+- **Required to apply**  How did you hear about us?; Have you ever worked for ITW or a subsidiary, as an employee or through an agency? (Yes/No); Country; First and last name; Email; Phone device type, country code and number; Tick: acknowledge ITW's privacy policy.
+- **Optional**  Preferred name; Address, city, state, postal code; Text-message consent (transactional and marketing).
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Agreements you make**  Required privacy-policy acknowledgement on step 1; Optional text-message consent.
+- **Where the walk-through stopped**  Part of the form read. Step 1 of 5 viewed with nothing typed or ticked; 'Next' was not pressed.
+- **Audit notes**  LinkedIn showed the listing as posted 11 hours before the check (refreshed), with 0 apply clicks.
+
+**Application page**  [Open](<https://careers.itw.com/us/en/job/ITWITWUSJR11565EXTERNALENUS/Accounts-Receivable-Specialist>)
+
+<a id="stretch-n15"></a>
+
+### Damotech — Bilingual Logistics Coordinator
+
+Lockport and Naperville · $25–$28/hr · full-time, on-site · A2 · Card `stretch-N15`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Bilingual Logistics Coordinator. $25–28/hr. Naperville, IL. The posting asks for English and Spanish and eligibility to work in the United States. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=3df4934812ac9ce1>)
+
+<a id="stretch-r3"></a>
+
+### Madden Mental Health Center (Illinois Department of Human Services) — Office Coordinator
+
+Hines · $51,264–$67,692/year · Mon–Fri 8–4 · A3 · Card `stretch-R3`
+
+**Résumé optional · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  State of Illinois careers (SAP SuccessFactors, illinois.jobs2web.com)
+- **How it works**  Apply on the posting sends non-State applicants to sign in or Sign Up on illinois.jobs2web.com first; the posting says applications must be made electronically through this site.
+- **Account**  Account required (Sign Up with email; State employees use Employee Login).
+- **Résumé**  Recommended but not required ('While not required, a Resume/Curriculum Vitae (CV) is recommended'). Titles that need coursework, a license or certification ask for those uploads under Additional Documents.
+- **Cover letter**  Not mentioned.
+- **Steps**  Posting (Apply) → Sign in or Sign Up (stopped here) → Electronic application (the State's External Applicant Guide describes it)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  State of Illinois careers account.
+- **Optional**  Résumé/CV (recommended).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in/Sign Up page; no account was created.
+- **Audit notes**  Office Coordinator (class 30025), keyboarding option, Madden Mental Health Center, Hines 60141. Department of Human Services. Closing date December 14, 2026. Anticipated salary $4,272–$5,641 a month ($51,264–$67,692 a year). Union position (collective bargaining agreement applies). Agency contact: DHS.HiringUnit@Illinois.gov. Application help: 'Application Resources' in the site footer.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Hines-OFFICE-COORDINATOR-IL-60141/1453459300/>)
+
+<a id="stretch-r5"></a>
+
+### Magid Glove & Safety — Distributor Sales Representative
+
+Romeoville · $26.56–$34.06/hr · Mon–Thu office, Friday remote · A4 · Card `stretch-R5`
+
+**Résumé optional · No account needed · Part of the form read**
+
+- **Applies through**  UKG Ready (saashr.com career portal, company 6083223)
+- **How it works**  Magid's UKG Ready career search lists the job (25 openings when checked). 'Apply' opens 'Hello, let's start your application', which offers 'Use my resume' (upload a résumé to fill the form) or 'Type it in myself'. Typing it in starts with name and personal email, then a picture CAPTCHA ('Quick security check') before Continue.
+- **Account**  No account needed to start; 'Applied here before? Log in' is offered for returning applicants.
+- **Résumé**  Optional at the start: 'Use my resume' fills the form from an uploaded résumé. Later pages were not reached.
+- **Cover letter**  Not seen.
+- **Steps**  Job page (Apply) → Choose: Use my resume or Type it in myself → Name, personal email and CAPTCHA (stopped here) → Further application pages (not reached)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  First and last name; Personal email; CAPTCHA ('Enter Captcha').
+- **Optional**  Résumé upload to fill the form.
+- **Checks along the way**  Picture CAPTCHA.
+- **Where the walk-through stopped**  Part of the form read. Stopped at the CAPTCHA on the first page; nothing typed. CAPTCHAs are yours to complete.
+- **Audit notes**  Distributor Sales Representative, Romeoville (in the office Monday–Thursday, Friday from home, 8:00–4:30 CT), $26.56–34.06/hr, hourly, reports to the Regional VP of Business Development. Requires a high school diploma (bachelor's preferred), 3+ years of phone or inside-sales order handling, Microsoft Office and systems such as AS400, and CRM familiarity. Sells a 30,000-item catalog to distributors, processes purchase orders and writes quotes. Benefits: bonus plan, 401(k) match, profit sharing, PTO, 9 holidays.
+
+**Application page**  [Open](<https://secure4.saashr.com/ta/6083223.careers?CareersSearch>)
+
+<a id="stretch-r4"></a>
+
+### First Chicago Insurance — Auto Claims Adjuster Trainee
+
+Bedford Park · $20–$30/hr · full-time, Mon–Fri · A5 · Card `stretch-R4`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  ApplicantPro (isolved Talent Acquisition)
+- **How it works**  The 'Apply now' box on First Chicago Insurance's ApplicantPro job page.
+- **Account**  Identity check first: 'Continue with phone number' (one-time text code) or 'Continue with email' (one-time code).
+- **Résumé**  Not visible before verification.
+- **Cover letter**  Not visible before verification.
+- **Steps**  Apply now: verify identity by phone or email code (stopped here) → Application screens (not visible before verification)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Phone number or email, plus the one-time code sent to it.
+- **Checks along the way**  One-time code.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'How would you like to verify your identity?'; nothing entered. One-time codes are yours to handle.
+- **Audit notes**  Auto Claims Adjuster Trainee, Bedford Park, IL. Same ApplicantPro site as First Chicago's other postings in this audit.
+
+**Application page**  [Open](<https://firstchicagoinsurance.applicantpro.com/jobs/4292230>)
+
+<a id="stretch-n13"></a>
+
+### Elevate — Bilingual Program Support Associate
+
+Remote · Chicago listed · $55,000–$65,000/year · full-time · A6 · Card `stretch-N13`
+
+**Résumé step not seen · Account or sign-in needed · Part of the form read**
+
+- **Applies through**  LinkedIn Easy Apply
+- **How it works**  'Easy Apply' on LinkedIn opens a 4-page application inside LinkedIn, pre-filled from the signed-in LinkedIn profile.
+- **Account**  LinkedIn sign-in required (the Chrome profile is signed in).
+- **Résumé**  Not reached; on Easy Apply the résumé normally comes after contact info.
+- **Cover letter**  Not reached.
+- **Steps**  Page 1 of 4: contact info (email, phone country code, mobile number) → Pages 2–4 (not visible until page 1 is complete)
+- **Questions they ask**  Pages 2–4 were not reachable, so any employer questions are not known.
+- **Required to apply**  Email (pre-filled from the LinkedIn profile); Phone country code; Mobile phone number (empty on the profile).
+- **Where the walk-through stopped**  Part of the form read. Stopped on page 1 of 4: the required mobile number is blank on the signed-in profile and was not typed. The window was closed with 'Discard', so no draft was saved and nothing was submitted.
+- **Audit notes**  LinkedIn now shows this role as Remote, $55K–$65K a year, 55 applicants, posted 2 weeks before December 5.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4491404769/>)
+
+<a id="stretch-a3"></a>
+
+### Advocate Health — Accounts Payable Analyst
+
+Oak Brook · $26.55–39.85/hr; full-time · A7 · Card `stretch-A3`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on careers.advocatehealth.org opens Advocate Health's Workday (job R275981, Oak Brook, 2025 Windsor Dr). Current employees use a separate 'Apply here' link.
+- **Account**  Account required before the application: email and password (8+ characters with upper, lower, number and special character).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (entered twice).
+- **Self-identification**  Separate disclosure / self-identification steps (see step list).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created.
+
+**Application page**  [Open](<https://aah.wd115.myworkdayjobs.com/External/job/AAO-Oak-Brook---2025-Windsor-Dr/Accounts-Payable-Analyst_R275981/apply>)
+
+<a id="stretch-n2"></a>
+
+### Savista — Eligibility Specialist I – Bilingual Spanish
+
+Olympia Fields · $20–$22/hr · full-time, 40 hours · A8 · Card `stretch-N2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Eligibility Specialist 1 (Bilingual Spanish required). $20–22/hr. 20201 Crawford Avenue, Olympia Fields, IL 60461. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=211209c778fbd986>)
+
+<a id="stretch-n10"></a>
+
+### United Airlines — Analyst – Fraud Operations
+
+Remote · Chicago listed · Full-time · pay unverified · A9 · Card `stretch-N10`
+
+**No live application found**
+
+- **Applies through**  United Airlines careers site (Taleo link from HiringCafe) (reached from: HiringCafe listing points to United's Taleo job WHQ00027058)
+- **How it works**  Apply through United's careers site.
+- **Account**  Not reached.
+- **Résumé**  Not reached.
+- **Cover letter**  Not reached.
+- **Steps**  Not reachable on December 5
+- **Questions they ask**  Not visible: the application system is offline.
+- **Where the walk-through stopped**  No live application found. The Taleo link says 'Career Section Unavailable', and United's careers site says its career site and recruiting processes are unavailable December 4–12, 2026 while systems are upgraded. Re-check after December 12.
+- **Audit notes**  United warns the outage may affect hiring timelines.
+
+**Application page**  [Open](<https://careers.united.com/us/en/job/WHQ00027058>)
+
+<a id="stretch-n8"></a>
+
+### AppFolio — Customer Care Specialist II – Payment Support
+
+Remote · Chicago listed · $23.50–$28.80/hr or OTE · full-time · A10 · Card `stretch-N8`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Ashby
+- **How it works**  AppFolio's careers page embeds an Ashby application; one page.
+- **Account**  No account needed. The form says an email follows with how to check your status.
+- **Résumé**  Required (upload); you can also upload it first to autofill.
+- **Cover letter**  Optional upload.
+- **Steps**  One page ending in 'Submit Application'
+- **Questions they ask (8)**
+  1. Legally authorized to work in the U.S.? (Yes/No)
+  2. Will you ever need sponsorship? (Yes/No)
+  3. Over 18? (Yes/No)
+  4. Ever worked for AppFolio or its companies? (Yes/No)
+  5. Applied to AppFolio before? (Yes/No)
+  6. How did you hear about this job?
+  7. Hourly or salary expectations (they note they are not asking for past pay)
+  8. Current employment status (employed full-time, part-time, self-employed, unemployed, student)
+- **Required to apply**  Résumé; Preferred name and pronouns (both marked required; pronouns include 'Prefer not to share'); Legal name; Email and phone; Street address, city/state/country, ZIP; Work authorization, sponsorship, over 18, worked for AppFolio before, applied before (Yes/No each); Hourly or salary expectation; Agree to the application conditions (Yes/No); Applicant initials.
+- **Optional**  Cover letter; LinkedIn and website links; How did you hear about this job?; Employment status.
+- **Self-identification**  Voluntary gender, race/ethnicity and protected-veteran status, each with a decline option.
+- **Agreements you make**  'Employment Understanding' block: certify facts are true, authorize verification and reference checks, release liability, at-will employment; answer Yes/No and type initials.
+- **Where the walk-through stopped**  Whole form read. Whole page viewed; nothing typed or uploaded and 'Submit Application' was not pressed.
+- **Audit notes**  Remote role; Chicago is listed as a remote hub.
+
+**Application page**  [Open](<https://jobs.ashbyhq.com/appfolio/3aec1d25-97fc-4abf-bc31-b7e1186d1180/application>)
+
+<a id="stretch-a1"></a>
+
+### Wintrust — Default Loan Servicing Specialist
+
+Rosemont · $25.00–$32.21/hr · hybrid, bonus eligible · A11 · Card `stretch-A1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on Wintrust's Workday posting, then 'Apply Manually' (or autofill from a résumé).
+- **Account**  Account required before the application: email, password and consent to terms.
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions 1 of 2 → Application Questions 2 of 2 → Voluntary Disclosures → Take Assessment → Review
+- **Questions they ask**  Two pages of application questions exist; they are not visible without an account.
+- **Required to apply**  Email; Password (8+ characters with upper, lower, number and special character, entered twice); Consent to terms and conditions.
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Agreements you make**  Terms and consent checkbox when creating the account.
+- **Checks along the way**  The step list includes an assessment ('Take Assessment') before review.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created and nothing was accepted.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Default-Loan-Servicing-Specialist_262046/apply>)
+
+<a id="stretch-n3"></a>
+
+### Oak Street Health · CVS Health — Welcome Coordinator – Bilingual Spanish Required
+
+Blue Island · $17–$31.30 posted grade range · 40 hours · A12 · Card `stretch-N3`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday (CVS Health) (reached from: LinkedIn's 'Apply' button is 'Apply on company website', which opens CVS Health's careers site, then CVS's Workday)
+- **How it works**  'Apply Now' on jobs.cvshealth.com redirects to CVS Health's Workday; choose 'Autofill with Resume', 'Apply Manually' or 'Use My Last Application'. Referred applicants are asked to use their referral link.
+- **Account**  Account required: step 1 is 'Create Account / Sign In' (Google, LinkedIn or email).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions 1 of 2 → Application Questions 2 of 2 → Voluntary Disclosures → Review
+- **Questions they ask**  Two pages of application questions exist; they are not visible without an account.
+- **Required to apply**  CVS Health Workday account (email, or Google/LinkedIn sign-in).
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the sign-in step. No account was created and no social sign-in was used.
+
+**Application page**  [Open](<https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Blue-Island/Welcome-Coordinator---Bilingual-Spanish-Required_R1111347-1/apply>)
+
+<a id="stretch-n14"></a>
+
+### Wintrust Wealth Management — Trust Associate I
+
+Rosemont · $21.16–$27.40/hr · full-time, on-site · A13 · Card `stretch-N14`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply' on Wintrust's Workday posting, then 'Apply Manually' (or autofill from a résumé).
+- **Account**  Account required before the application: email, password and consent to terms.
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions 1 of 2 → Application Questions 2 of 2 → Voluntary Disclosures → Take Assessment → Review
+- **Questions they ask**  Two pages of application questions exist; they are not visible without an account.
+- **Required to apply**  Email; Password (8+ characters with upper, lower, number and special character, entered twice); Consent to terms and conditions.
+- **Self-identification**  A 'Voluntary Disclosures' step.
+- **Agreements you make**  Terms and consent checkbox when creating the account.
+- **Checks along the way**  The step list includes an assessment ('Take Assessment') before review.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created and nothing was accepted.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Rosemont-IL/Trust-Associate-I_262066-1/apply>)
+
+<a id="stretch-n1"></a>
+
+### Old Second National Bank — NSL Collections Specialist I, II or III – Early Stage
+
+Oakbrook Terrace · $19.85–$25/hr I–II · $20.95–$26.50/hr III · A14 · Card `stretch-N1`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Greenhouse (employer site) (reached from: oldsecond.com Current Opportunities → embedded Greenhouse board, job 8225762003)
+- **How it works**  Old Second's own careers page embeds its Greenhouse board, which lists the same NSL – Collections Specialist I, II, III (Early Stage) job in Oakbrook Terrace (updated December 4, 2026). Greenhouse uses a one-page form with no account; the question list was read from Greenhouse's public job data for this posting.
+- **Account**  No account needed.
+- **Résumé**  Required (Resume/CV: upload or paste).
+- **Cover letter**  Optional (upload or paste).
+- **Steps**  Job list on oldsecond.com → Job description → One-page Greenhouse application → Submit
+- **Questions they ask (11)**
+  1. Old Second National Bank is a United States based employer. In order to work at Old Second, you must reside within a commutable distance to work at our onsite location; do you reside within a commutable distance to work at our onsite location? _(yes/no, required)_
+  2. Are you eligible to work in the United States without sponsorship? _(yes/no, required)_
+  3. Do you have any close relatives employed at Old Second National Bank? (spouse, parent, child, grandparent, grandchild, sibling, aunt, uncle, cousin, or anyone in the same household) _(yes/no, required)_
+  4. If you have a close relative employed at Old Second, please list their first name, last name and title. _(text, optional)_
+  5. Have you previously worked for Old Second National Bank, or a bank acquired by Old Second (ex. Evergreen Bank Group, West Suburban, ABC Bank, etc.), or worked at Old Second as a contract worker through an employment firm, or in any other capacity? _(yes/no, required)_
+  6. Are you registered with the NMLS? _(yes/no, required)_
+  7. If you are registered with the NMLS, what is your NMLS number? _(text, optional)_
+  8. Should you be hired at Old Second, will your job at Old Second be your only job, or do you plan to have a second job at another employer? _(choice: only Old Second / another job too / not decided, required)_
+  9. If you plan to retain another job while working at Old Second, please provide details (industry, title, hours, etc.) _(text, optional)_
+  10. What is the highest level of education you have completed? _(choice: did not graduate high school or GED / high school diploma or GED / some undergraduate college coursework / associate's / bachelor's / master's, required)_
+  11. What are your expectations for total compensation? _(text, required)_
+- **Required to apply**  First name; Last name; Email; Phone; Résumé.
+- **Optional**  Preferred first name; Cover letter; LinkedIn profile; Website.
+- **Self-identification**  Voluntary EEO questions (gender, race) and veteran status.
+- **Where the walk-through stopped**  Part of the form read. Questions read from Greenhouse's public data for this job; the form itself was not filled in.
+- **Other way to apply**  Indeed Apply: The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). Account: Indeed account required, plus a phone number verified by text code. Résumé: Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file). Stopped: Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there. [Open](<https://www.indeed.com/viewjob?jk=6b2ea16648bd8717>)
+- **Audit notes**  NSL Collections Specialist I–III (Early Stage), Oakbrook Terrace, $19.85–26.50/hr plus overtime and a collections incentive plan (Indeed listing). On Indeed it uses Apply with Indeed (sign-in and phone verification).
+
+**Application page**  [Open](<https://www.oldsecond.com/resources-services/current-opportunities/>)
+
+<a id="stretch-n6"></a>
+
+### AdventHealth — Registration Specialist
+
+Bolingbrook · $18.17–$29.06 posted range · full-time · A15 · Card `stretch-N6`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on jobs.adventhealth.com opens AdventHealth's Workday (job R-0415365).
+- **Account**  Account required before the application: email and password (8+ characters with upper, lower, number and special character).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (entered twice).
+- **Self-identification**  Separate disclosure / self-identification steps (see step list).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created.
+
+**Application page**  [Open](<https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-BOLINGBROOK/Registration-Specialist_R-0415365/apply>)
+
+<a id="stretch-a5"></a>
+
+### CorVel — Workers’ Compensation Claims Specialist
+
+Downers Grove · $52,999–$85,473/year · remote or hybrid · A16 · Card `stretch-A5`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  UKG Pro Recruiting
+- **How it works**  'Apply now' on CorVel's UKG job page (WC Claims Specialist, Downers Grove; posted November 16, 2026; remote or hybrid).
+- **Account**  Account required: 'Apply now' goes straight to a UKG sign-in page (email and password, 'Sign up', or continue with Google). 'Apply With LinkedIn' is also offered on the job page.
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  UKG sign-in or sign-up → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  UKG account (email and password) or Google sign-in.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the UKG sign-in page. No account was created.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/COR1025CVEL/JobBoard/661856a2-40b3-49f9-ab1e-9845cfac508d/OpportunityDetail?opportunityId=aa553b89-9090-4376-9b57-58e038ac2640>)
+
+<a id="stretch-n7"></a>
+
+### Athletico — Spanish Speaking Front Office Coordinator
+
+Melrose Park · $16.60–$23.50/hr · full-time, on-site · A17 · Card `stretch-N7`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  iCIMS
+- **How it works**  'Apply for this job online' on Athletico's iCIMS page opens an email step.
+- **Account**  Email required first (personal email preferred over .edu); it starts or reopens an iCIMS candidate profile. Protected by hCaptcha.
+- **Résumé**  Not visible before the email step.
+- **Cover letter**  Not visible before the email step.
+- **Steps**  Enter your email → Application screens (not visible without an email)
+- **Questions they ask**  Not visible before the email step.
+- **Required to apply**  Email address.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the email step. No email was entered and the CAPTCHA was not touched.
+
+**Application page**  [Open](<https://careers-athletico.icims.com/jobs/68820/front-office-coordinator/job>)
+
+<a id="stretch-a4"></a>
+
+### First Chicago Insurance — Entry-level Claims Call Center Specialist
+
+Bedford Park · $16–$17/hr · full-time (below target) · A18 · Card `stretch-A4`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  ApplicantPro (isolved Talent Acquisition)
+- **How it works**  The 'Apply now' box on First Chicago Insurance's ApplicantPro job page.
+- **Account**  Identity check first: continue with a phone number (one-time text code) or an email (one-time code).
+- **Résumé**  Not visible before verification.
+- **Cover letter**  Not visible before verification.
+- **Steps**  Verify identity by phone or email code → Application screens (not visible before verification)
+- **Questions they ask**  Not visible before verification.
+- **Required to apply**  Phone number or email, plus the one-time code sent to it.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'How would you like to verify your identity?'. No phone or email was entered; one-time codes are yours to handle.
+- **Audit notes**  Posting shows $16–$17/hr (estimate), hourly, full time, posted November 11, 2026.
+
+**Application page**  [Open](<https://firstchicagoinsurance.applicantpro.com/jobs/4272969.html>)
+
+#### Worth a look
+
+<a id="stretch-r8"></a>
+
+### Cook County Health — Third Party Billing and Follow Up Representative
+
+Matteson · 600 Holiday Plaza Dr · $26.40/hr · full-time, 8–4 · B1 · Card `stretch-R8`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Oracle Taleo (Cook County careers section 200)
+- **How it works**  'Apply Online' on Cook County's Taleo job page (job 00139001) opens the Taleo log-in page. Taleo also offers 'Apply with LinkedIn', which it warns overwrites the profile.
+- **Account**  Taleo account required: log in, or 'New user' registration (user name, password, email, security questions).
+- **Résumé**  Not visible before sign-in.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Job page (Apply Online) → Taleo log in or New user registration (stopped here) → Application pages (not visible before sign-in)
+- **Questions they ask (1)**
+  1. Are you a Military Veteran? (answer Yes and attach a DD-214/DD-215/NGB-22 to claim veterans' preference) _(yes/no plus attachment, required)_
+- **Required to apply**  Taleo account; For veterans' preference: answer 'Are you a Military Veteran?' Yes and attach a DD-214, DD-215 or NGB-22 with the application.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Taleo log-in page; no account was created.
+- **Audit notes**  Third Party Billing and Follow Up Representative, Patient Financial Services (Revenue Cycle), Cook County Health, 600 Holiday Plaza Dr, Matteson. $26.404/hr, 8:00 a.m.–4:00 p.m., AFSCME Local 1178. Posted May 18, 2026; closing date 'Ongoing'. Internal applicants are considered first; external applicants who meet the minimums go on a qualified list. Taleo support: 312-864-0430.
+
+**Application page**  [Open](<https://cookcountyil.taleo.net/careersection/200/jobdetail.ftl?job=00139001>)
+
+<a id="stretch-r7"></a>
+
+### Will County Health Department — Reimbursement Specialist (BH/076)
+
+Monee · $45,115–$63,746/year · Mon–Fri 8–4 · B2 · Card `stretch-R7`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Will County Health Department online form
+- **How it works**  The job page itself carries the full application (a one-page web form under 'Job Application'), with a 'DOWNLOAD APPLICATION' PDF as the paper alternative.
+- **Account**  No account needed.
+- **Résumé**  Optional: 'Attach Resume' (up to 512 MB). The form itself asks for full work history and references.
+- **Cover letter**  No cover-letter field.
+- **Steps**  Job page → One-page form: personal information, employment desired, education, up to three employers, three references, signature, résumé, consent, CAPTCHA → Submit (not clicked)
+- **Questions they ask (14)**
+  1. Call in confidence? _(yes/no, required)_
+  2. Are you 18 years of age or older? _(yes/no, required)_
+  3. Are you authorized to work in the United States? _(yes/no, required)_
+  4. US Armed Forces service? _(yes/no, required)_
+  5. If the job you are applying for requires driving a vehicle, do you possess a valid Illinois driver's license? _(yes/no, required)_
+  6. Is your license currently or has it ever been revoked, suspended or restricted? _(yes/no, required)_
+  7. What kind of work schedule are you available for? (full time, part time, temporary, on-call, seasonal) _(checkboxes, required)_
+  8. Salary desired _(text, required)_
+  9. Are you available to work weekends when required by the position you have applied for? _(yes/no, required)_
+  10. Have you ever been employed with Will County? _(yes/no, required)_
+  11. Did you graduate (high school)? _(yes / no / GED, required)_
+  12. Please list any license, registration, certificates, etc. related to the job you are applying for _(text, required)_
+  13. Have you ever had a license, registration, certificate, etc. related to the position suspended or revoked? _(yes/no, required)_
+  14. May we contact this employer for a reference prior to a job offer? _(yes/no (per employer), required)_
+- **Required to apply**  Name; Current address; Email; Telephone; Work phone; Call in confidence? (yes/no); 18 or older? (yes/no); Authorized to work in the U.S.? (yes/no); U.S. Armed Forces service? (yes/no); Valid Illinois driver's license if the job needs driving? (yes/no); License ever revoked, suspended or restricted? (yes/no); Position applied for and department; Schedule available (full time, part time, temporary, on-call, seasonal); Start date; Salary desired; Available to work weekends when required? (yes/no); Ever employed with Will County? (yes/no); High school name, city and state, graduated (yes/no/GED), other education; Licenses, registrations or certificates related to the job; Any such license ever suspended? (yes/no); Most recent employer: name, address, dates, pay at start and on leaving (hour/week/year), duties, full or part time, title, may we contact before an offer, supervisor name and title, phone, reason for leaving (voluntary/involuntary); Three references: name, business or home address, phone; Typed signature, date and signature verification; Certification and consent; CAPTCHA.
+- **Optional**  Shift; Military duties, active-duty and reserve dates and branch; Driver's license number; Relatives employed in the department; Skills, abilities, hobbies, training; Second and third employers; Résumé file (up to 512 MB).
+- **Self-identification**  No EEO section; the form asks about U.S. Armed Forces service.
+- **Agreements you make**  Typed signature with 'Verification of Signature' (applications without signatures are not considered); Certification that answers are true, with authorization to investigate.
+- **Checks along the way**  CAPTCHA on the form; Driver's license questions.
+- **Where the walk-through stopped**  Whole form read. At Submit; nothing typed.
+- **Audit notes**  Reimbursement Specialist, Monee (BH/076). The same 111-field form (51 required) is on every Will County Health Department job page checked.
+
+**Application page**  [Open](<https://willcountyhealth.org/reimbursement-specialist-monee-bh-076/>)
+
+<a id="stretch-r9"></a>
+
+### Illinois Attorney General — Administrative Clerk 26-35
+
+Chicago · $50,952–$64,176/year · in office · B3 · Card `stretch-R9`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  GovernmentJobs (NEOGOV)
+- **How it works**  Illinois Attorney General posting on GovernmentJobs.com. 'Apply' opens the GovernmentJobs sign-in page.
+- **Account**  GovernmentJobs/NEOGOV account required (email and password); signing in or creating an account accepts NEOGOV's Terms of Use and privacy policy.
+- **Résumé**  Not visible before sign-in; the posting itself gives no document instructions.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Posting (Apply) → GovernmentJobs sign-in or account creation (stopped here) → Application (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  GovernmentJobs account.
+- **Agreements you make**  NEOGOV Terms of Use and privacy policy (at sign-in).
+- **Checks along the way**  Cloudflare check on the sign-in page (passed automatically).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in page; nothing entered.
+- **Audit notes**  Administrative Clerk (Support Services), Chicago, job number 26-35, opened October 6, 2026. $50,952–$64,176 a year. The posting has no supplemental-questions tab (only Description and Benefits). Qualifications: associate's-degree-level knowledge plus 2 years of professional administrative clerical experience, or a clerical training program plus 3 years of related experience.
+
+**Application page**  [Open](<https://www.governmentjobs.com/jobs/5506418-0/administrative-clerk-26-35>)
+
+<a id="stretch-n19"></a>
+
+### Affiliated Customer Service — Billing Coordinator
+
+Downers Grove · $26–$30/hr · 40 hours · B4 · Card `stretch-N19`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (2)**
+  1. Microsoft Excel experience: 1 year _(screening item Indeed lists in the posting, required)_
+  2. Accounting experience: 1 year _(screening item Indeed lists in the posting, required)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Billing Coordinator. $26–30/hr, 40 hours a week. Downers Grove, IL 60515, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=9651236e3685ce89>)
+
+<a id="stretch-n4"></a>
+
+### PNC — Bilingual Spanish Teller
+
+Crest Hill · $33,000–$55,000 published base range · B5 · Card `stretch-N4`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  'Apply Now' on careers.pnc.com opens PNC's Workday (job R241615).
+- **Account**  Account required before the application: email and password (8+ characters with upper, lower, number and special character).
+- **Résumé**  Collected in 'My Experience' (not visible without an account).
+- **Cover letter**  Not visible without an account.
+- **Steps**  Create Account / Sign In → My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask**  An 'Application Questions' step exists; its questions are not visible without an account.
+- **Required to apply**  Email; Password (entered twice).
+- **Self-identification**  Separate disclosure / self-identification steps (see step list).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'Create Account'. No account was created.
+
+**Application page**  [Open](<https://pnc.wd5.myworkdayjobs.com/External/job/IL---Crest-Hill/Bilingual-Spanish-Teller_R241615-1/apply>)
+
+<a id="stretch-r6"></a>
+
+### Will County Health Department — Interpreter Clerk – Bilingual Spanish (CHC/052)
+
+Joliet · $35,388–$50,003/year · weekday hours · B6 · Card `stretch-R6`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Will County Health Department online form
+- **How it works**  The job page itself carries the full application (a one-page web form under 'Job Application'), with a 'DOWNLOAD APPLICATION' PDF as the paper alternative.
+- **Account**  No account needed.
+- **Résumé**  Optional: 'Attach Resume' (up to 512 MB). The form itself asks for full work history and references.
+- **Cover letter**  No cover-letter field.
+- **Steps**  Job page → One-page form: personal information, employment desired, education, up to three employers, three references, signature, résumé, consent, CAPTCHA → Submit (not clicked)
+- **Questions they ask (14)**
+  1. Call in confidence? _(yes/no, required)_
+  2. Are you 18 years of age or older? _(yes/no, required)_
+  3. Are you authorized to work in the United States? _(yes/no, required)_
+  4. US Armed Forces service? _(yes/no, required)_
+  5. If the job you are applying for requires driving a vehicle, do you possess a valid Illinois driver's license? _(yes/no, required)_
+  6. Is your license currently or has it ever been revoked, suspended or restricted? _(yes/no, required)_
+  7. What kind of work schedule are you available for? (full time, part time, temporary, on-call, seasonal) _(checkboxes, required)_
+  8. Salary desired _(text, required)_
+  9. Are you available to work weekends when required by the position you have applied for? _(yes/no, required)_
+  10. Have you ever been employed with Will County? _(yes/no, required)_
+  11. Did you graduate (high school)? _(yes / no / GED, required)_
+  12. Please list any license, registration, certificates, etc. related to the job you are applying for _(text, required)_
+  13. Have you ever had a license, registration, certificate, etc. related to the position suspended or revoked? _(yes/no, required)_
+  14. May we contact this employer for a reference prior to a job offer? _(yes/no (per employer), required)_
+- **Required to apply**  Name; Current address; Email; Telephone; Work phone; Call in confidence? (yes/no); 18 or older? (yes/no); Authorized to work in the U.S.? (yes/no); U.S. Armed Forces service? (yes/no); Valid Illinois driver's license if the job needs driving? (yes/no); License ever revoked, suspended or restricted? (yes/no); Position applied for and department; Schedule available (full time, part time, temporary, on-call, seasonal); Start date; Salary desired; Available to work weekends when required? (yes/no); Ever employed with Will County? (yes/no); High school name, city and state, graduated (yes/no/GED), other education; Licenses, registrations or certificates related to the job; Any such license ever suspended? (yes/no); Most recent employer: name, address, dates, pay at start and on leaving (hour/week/year), duties, full or part time, title, may we contact before an offer, supervisor name and title, phone, reason for leaving (voluntary/involuntary); Three references: name, business or home address, phone; Typed signature, date and signature verification; Certification and consent; CAPTCHA.
+- **Optional**  Shift; Military duties, active-duty and reserve dates and branch; Driver's license number; Relatives employed in the department; Skills, abilities, hobbies, training; Second and third employers; Résumé file (up to 512 MB).
+- **Self-identification**  No EEO section; the form asks about U.S. Armed Forces service.
+- **Agreements you make**  Typed signature with 'Verification of Signature' (applications without signatures are not considered); Certification that answers are true, with authorization to investigate.
+- **Checks along the way**  CAPTCHA on the form; Driver's license questions.
+- **Where the walk-through stopped**  Whole form read. At Submit; nothing typed.
+- **Audit notes**  Interpreter Clerk – Bilingual in Spanish (CHC/052). The same 111-field form (51 required) is on every Will County Health Department job page checked.
+
+**Application page**  [Open](<https://willcountyhealth.org/interpreter-clerk-bilingual-in-spanish-chc-052/>)
+
+<a id="stretch-n20"></a>
+
+### Guardian Equipment — Accounting Specialist
+
+Chicago · $23–$25/hr · Mon–Fri 8 a.m.–5 p.m. · B7 · Card `stretch-N20`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The posting's button reads "Update resume to apply": this employer requires a résumé, so Indeed sends you to build or upload one first, then opens its own application.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Required (Indeed shows "Update resume to apply").
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Résumé.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting Specialist. $23–25/hr. Chicago, IL 60642, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=73180d356a30dbf6>)
+
+<a id="stretch-n21"></a>
+
+### The Custom Companies — Collections & Reporting Specialist
+
+Northlake · $50,000–$60,000 · confirm pay basis · B8 · Card `stretch-N21`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  PeopleAse Talent (employer site) (reached from: customco.com/careers → customco.peopleasetalent.com)
+- **How it works**  The Indeed copy has expired, but The Custom Companies' own careers site still lists Collections & Reporting Specialist (Northlake, IL 60164, full-time, Customer Service department, accepting applications until December 31, 2027). 'Apply Now' opens an account page.
+- **Account**  Account required: first name, last name, email twice, password twice, plus a reCAPTCHA check ('Existing User Login Here' for returning applicants).
+- **Résumé**  Not visible before the account step.
+- **Cover letter**  Not visible before the account step.
+- **Steps**  Careers list → Job detail (Apply Now) → Create Your Account (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Account with password; reCAPTCHA.
+- **Checks along the way**  reCAPTCHA on account creation.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Account creation page (password and reCAPTCHA); no account was created.
+- **Audit notes**  Pay shown as $50,000–60,000 (the site labels it 'Hourly'). Daily workload: collections about 6–7 hours a day across divisions, the rest reporting. 100% veteran-owned. The same site also lists an Accounting Specialist and a Customer Service Specialist (Air Freight/Expedited Services). Indeed: 'This job has expired on Indeed' (checked December 5, 2026).
+
+**Application page**  [Open](<https://customco.peopleasetalent.com/careers>)
+
+<a id="stretch-n9"></a>
+
+### Ramp — Fraud Operations Specialist
+
+Remote · confirm Illinois eligibility · $80,000–$135,000 nationwide base · rotating nights and weekends · B9 · Card `stretch-N9`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Ashby
+- **How it works**  'Application' tab on Ramp's Ashby job page: one page.
+- **Account**  No account needed.
+- **Résumé**  Required (upload); you can also upload it first to autofill the form.
+- **Cover letter**  No cover-letter field.
+- **Steps**  One page ending in 'Submit Application'
+- **Questions they ask (2)**
+  1. Where do you plan on working from, for payroll tax purposes? (required)
+  2. Do you have at least 2 years of fraud prevention or investigations experience at a fintech or tech company? (Yes/No, required)
+- **Required to apply**  Legal name; Email; Phone; Where you plan to work from (for payroll tax); Résumé; LinkedIn profile; At least 2 years of fraud prevention or investigations at a fintech or tech company? (Yes/No).
+- **Optional**  Text-message and WhatsApp consent (Yes/No each).
+- **Self-identification**  None on the form.
+- **Agreements you make**  SMS and WhatsApp consent questions with privacy policy and terms links.
+- **Where the walk-through stopped**  Whole form read. Whole page viewed; nothing typed or uploaded and 'Submit Application' was not pressed.
+- **Audit notes**  The posting lists hybrid/remote locations with nationwide base pay $80K–$135K. The 2-year fintech fraud question is a likely screen-out for the candidate, and a LinkedIn profile is mandatory.
+
+**Application page**  [Open](<https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe/application>)
+
+<a id="stretch-n11"></a>
+
+### Reverb — Trust & Safety Intelligence Analyst
+
+Chicago · $69,000–$80,000/year · full-time, hybrid · B10 · Card `stretch-N11`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Rippling ATS (reached from: HiringCafe listing points to Reverb's Rippling careers page)
+- **How it works**  One-page application on Reverb's Rippling careers site.
+- **Account**  No account needed.
+- **Résumé**  Required (.doc, .docx or .pdf); it is parsed to fill the form.
+- **Cover letter**  Optional upload (.doc, .docx or .pdf).
+- **Steps**  One page ending in 'Apply'
+- **Questions they ask (3)**
+  1. Will you now or in the future need visa sponsorship? (Yes/No)
+  2. Legally authorized to work in the job's location? (Yes/No)
+  3. If applicable, willing to relocate with minimal assistance? (Yes/No)
+- **Required to apply**  Résumé; First and last name; Email; Phone; Location.
+- **Optional**  Pronouns; Current company; LinkedIn link; Cover letter.
+- **Self-identification**  Voluntary gender, race, Hispanic/Latino and veteran status.
+- **Agreements you make**  Text-message consent: Yes or No; Submitting accepts Reverb's candidate privacy policy and confidentiality terms, and Rippling's terms and privacy notice; Reverb says it uses AI to analyze applications, with an opt-out link.
+- **Where the walk-through stopped**  Whole form read. Whole page viewed; nothing typed or uploaded and 'Apply' was not pressed.
+
+**Application page**  [Open](<https://ats.rippling.com/reverb-careers/jobs/e1daa46b-be15-48c2-ba44-e63910ff5672/apply>)
+
+<a id="stretch-n12"></a>
+
+### Byram Healthcare — Collections Associate
+
+Downers Grove · $20/hr · full-time · B11 · Card `stretch-N12`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Employer site checked: Byram Healthcare's careers page (byramhealthcare.com/careers) loaded with no job listings or link to an applicant system, so Indeed is the only route found.
+- **Audit notes**  Collections Associate. $20/hr. Downers Grove, IL 60515. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=59e4660ad1c9a564>)
+
+<a id="stretch-n17"></a>
+
+### RB Global · IAA — Buyer Care Specialist I
+
+Westchester · $18/hr · full-time, hybrid · B12 · Card `stretch-N17`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The posting's button reads "Schedule an interview": it opens Indeed's application, which books a slot at the employer's in-person hiring event.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in.
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Other way to apply**  Also on the employer's site: RB Global's careers search (careers.rbglobal.com) lists Buyer Care Specialist I in Westchester, IL: job 11425 (hybrid) and job 9291, both $18/hr full time. 'Apply' opens Oracle Recruiting Cloud: 'You don't need to have an account', an email address and a required 'I agree with the terms and conditions' box, then Next (stopped there; nothing entered). The posting asks for 3+ years of customer service and Outlook, Word and Excel; English/Spanish is a plus; 5 assigned days within Monday–Friday 6 a.m.–7:30 p.m. and Saturday 8–5 CT. Benefits: medical, dental, vision, 401(k) with a 4% match, 15 PTO days.
+- **Audit notes**  Buyer Care Specialist I (IAA). $18/hr, Monday to Friday. Hybrid, Westchester, IL. Indeed lists an in-person interview event: RB Global Head Office, 2 Westbrook Corporate Ctr (Fourth Floor), Westchester, IL 60154, Dec 10, 2026, 9 am–4 pm Central. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=f63e39df9cdd91fb>)
+
+#### Long shots
+
+<a id="stretch-n23"></a>
+
+### HARIBO of America — Senior Specialist, Accounts Receivable
+
+Rosemont · $55,000–$70,000/year · permanent, on-site · C1 · Card `stretch-N23`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  HARIBO careers site (own form)
+- **How it works**  'Apply now' on HARIBO's job page opens a one-page form on haribo.com.
+- **Account**  No account needed.
+- **Résumé**  Required (PDF or Word).
+- **Cover letter**  Optional upload; a 'Certificates' upload is also offered.
+- **Steps**  One page ending in a verification step and 'Submit'
+- **Questions they ask (8)**
+  1. The job is on-site daily at HARIBO's Rosemont headquarters with up to five remote days a month: are you OK with that and within a reasonable commute? (Yes/No)
+  2. At least three years of accounts receivable experience? (Yes/No)
+  3. Experience making business-to-business collections calls? (Yes/No)
+  4. Accounting experience in consumer packaged goods? If yes, where? (text)
+  5. Familiar with A/R 'deductions'? If yes, for how long? (text)
+  6. Will you now or later need sponsorship? (Yes/No)
+  7. 18 or older? (Yes/No)
+  8. Desired compensation (optional)
+- **Required to apply**  First and last name; Email; City, state/region, country; How did you hear about this position?; All screening questions below except desired pay; Résumé; Date and typed name; Tick: agree to the data-protection rules for online applications.
+- **Optional**  Phone; Address and ZIP; Desired compensation; Cover letter and certificates.
+- **Self-identification**  Voluntary gender, race/ethnicity, veteran status and disability, each with a decline option.
+- **Agreements you make**  Required data-protection agreement checkbox; Typed name and date act as a signature.
+- **Checks along the way**  'Click to start verification' human check before submitting.
+- **Where the walk-through stopped**  Whole form read. Whole page viewed (cookie banner set to necessary-only); nothing typed or uploaded, the verification was not started and 'Submit' was not pressed.
+- **Audit notes**  The 3-year A/R and deductions questions suggest this senior role screens hard on A/R depth.
+
+**Application page**  [Open](<https://www.haribo.com/en-us/career/job-application?job=1521>)
+
+<a id="stretch-n22"></a>
+
+### Sequoia General Contracting — Accounting Administrator
+
+Aurora · $59,000–$62,000/year · C2 · Card `stretch-N22`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (3)**
+  1. Construction accounting experience: 1 year _(screening item Indeed lists in the posting, optional)_
+  2. Sage 100 experience: 1 year _(screening item Indeed lists in the posting, optional)_
+  3. Procore experience: 1 year _(screening item Indeed lists in the posting, optional)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting Administrator. $59,000–62,000 a year. 1585 Beverly Court, Aurora, IL 60505, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=564a9dc17eac9814>)
+
+#### Closed or unconfirmed
+
+<a id="stretch-s2"></a>
+
+### Huntington Bank — Customer Experience Banker – Bilingual Spanish
+
+Bedford Park · 32–35 hours/week; pay not checked · Tier S · Card `stretch-S2`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Huntington's page says the Bedford Park posting is no longer available (re-check earlier on December 5). The Bolingbrook and Romeoville banker cards are still open.
+
+**Application page**  [Open](<https://huntington-careers.com/search/jobdetails/customer-experience-banker-bilingual-spanish--bedford-park-il-32-35-hrswk---full-benefits-eligibility/782fe3a8-9c0a-40a5-afb3-a3673c496e72>)
+
+<a id="stretch-s4"></a>
+
+### Solina — Purchasing Coordinator (R-870)
+
+Bolingbrook · Not confirmed · Tier S · Card `stretch-S4`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Solina's R-870 requisition page no longer exists (re-check earlier on December 5). Solina's Accounting Assistant card (strong-N16) uses the same Workday application.
+
+**Application page**  [Open](<https://solina.wd502.myworkdayjobs.com/en-US/Sol_ext_car>)
+
+<a id="stretch-n16"></a>
+
+### Pro Waste — Bilingual Customer Service Representative / Dispatcher
+
+Berkeley · $20–$23/hr · 40 hours, on-site · Tier B · Card `stretch-N16`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Indeed marks the posting expired (re-check earlier on December 5).
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=0221d1de4ea3047b>)
+
+<a id="stretch-a2"></a>
+
+### Itasca Bank & Trust — Deposit Operations Specialist II
+
+Itasca · $22.07–33.13/hr; full-time indexed · Tier A · Card `stretch-A2`
+
+**No live application found**
+
+- **Applies through**  ADP Workforce Now recruiting (Itasca Bank & Trust)
+- **How it works**  'View Available Positions' on Itasca Bank's careers page opens its ADP career center.
+- **Account**  Not reached.
+- **Résumé**  Not reached.
+- **Cover letter**  Not reached.
+- **Steps**  ADP career center (did not load)
+- **Questions they ask**  Not visible: the job board did not load.
+- **Where the walk-through stopped**  No live application found. The ADP job board showed an ADP pop-up, then stayed on a loading spinner with no listings (earlier on December 5 the same link returned 'access denied'). Not retried further.
+- **Audit notes**  Whether the Deposit Operations Specialist II opening still exists remains unconfirmed.
+
+**Application page**  [Open](<https://www.itascabank.com/about/careers>)
+
+<a id="stretch-a6"></a>
+
+### Connect Search — Credit Analyst (client not disclosed)
+
+Oak Brook · $60–70k/year; direct hire indexed · Tier A · Card `stretch-A6`
+
+**No live application found**
+
+- **Applies through**  Recruiter (Connect Search)
+- **How it works**  This card is a recruiter lead with no client name or requisition; the route is to contact Connect Search about the credit analyst search.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable until a live posting is found.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application form to inspect.
+- **Where the walk-through stopped**  No live application found. Connect Search's job search showed no Oak Brook credit analyst opening in the re-check earlier on December 5.
+
+**Application page**  [Open](<https://connectsearchllc.com/search-jobs/>)
+
+## Degree bridge
+
+#### Apply first
+
+<a id="bridge-n2"></a>
+
+### Prairie-Hills Elementary School District 144 — Anticipated Accounts Payable Specialist
+
+Markham · 8 hours/day · 12 months · negotiable pay · closes Dec 11 · S1 · Card `bridge-N2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on the district's AppliTrack posting opens the district's online employment application (START, LOGIN to an existing application, or IMPORT from another Frontline district).
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps were not visible.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Clicked START and read step 1; nothing was typed, no login was created, and 'Save as Draft' / 'Finish and Submit' were not pressed.
+- **Audit notes**  Job 2884, posted December 1, closes December 11, 2026. Requirements listed: 10-key calculator skills, MS Word and Excel; college accounting desirable.
+
+**Application page**  [Open](<https://www.generalasp.com/phsd144/OnlineApp/JobPostings/view.asp?AppliTrackJobId=2884&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="bridge-s1"></a>
+
+### Homewood-Flossmoor HSD 233 — Payroll and Bookkeeping Assistant
+
+Flossmoor · $27.85/hr · 12 months, weekdays · S2 · Card `bridge-S1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Start an application for employment' on District 233's Frontline job board (job 1666). Passcode and log-in options exist for returning applicants.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Clicked START and read step 1; nothing was typed and no login was created.
+- **Audit notes**  Job 1666 posted August 20, 2026; open until filled; available immediately.
+
+**Application page**  [Open](<https://www.applitrack.com/d233/onlineapp/default.aspx?AppliTrackPostingSearch=location%3A%22Homewood-Flossmoor+High+Community+High+School%22>)
+
+<a id="bridge-n3"></a>
+
+### Lauterbach & Amen — Accounts Payable Clerk
+
+Naperville · $50,000–$55,000/year · full-time, on-site · S3 · Card `bridge-N3`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  ApplicantStack
+- **How it works**  'Apply Now' on Lauterbach & Amen's ApplicantStack job page (ID 1133, Naperville, Client Accounting & Advisory Services) opens a one-page form.
+- **Account**  No account needed.
+- **Résumé**  Required (Word, PDF, RTF, text or HTML upload, or import from another source).
+- **Cover letter**  Optional: type or paste into a box.
+- **Steps**  One page ending in 'Submit'
+- **Questions they ask (6)**
+  1. Authorized to work in the U.S. for any employer? (Yes/No)
+  2. Do you have a bachelor's degree? (Yes/No)
+  3. Reliable transportation? (Yes/No)
+  4. Minimum salary you require (text)
+  5. Type of job sought: full-time, part-time, or temporary/seasonal
+  6. Are you a veteran? (Yes/No)
+- **Required to apply**  Résumé; First and last name; Address line 1, city, state, ZIP; Phone and email; Referred by; All general questions below.
+- **Optional**  Address line 2; Cover letter.
+- **Self-identification**  Only the required veteran yes/no question; no separate EEO survey on the page.
+- **Where the walk-through stopped**  Whole form read. Whole page viewed; nothing typed or uploaded and 'Submit' was not pressed.
+- **Audit notes**  The required bachelor's-degree yes/no question is a possible screen for the candidate (no completed degree).
+
+**Application page**  [Open](<https://lauterbachamen.applicantstack.com/x/apply/a292r06xsci3>)
+
+<a id="bridge-s2"></a>
+
+### Le Méridien / Crescent Hotels — Accounting Clerk
+
+Oak Brook · $24–$25/hr · S4 · Card `bridge-S2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  UKG Pro Recruiting (Crescent Hotels & Resorts) (reached from: Hospitality Online's 'Apply Now' offers to log in to Hospitality Online first or 'Continue without member benefits' to Crescent's UKG job board)
+- **How it works**  'Apply now' on Crescent Hotels & Resorts' UKG job page (Accounting Clerk, $24–$25/hour; posted November 6, 2026).
+- **Account**  Account required: 'Apply now' goes straight to a UKG sign-in page (email and password, 'Sign up', or continue with Google).
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  Optional Hospitality Online log-in (skippable) → UKG sign-in or sign-up → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  UKG account (email and password) or Google sign-in.
+- **Agreements you make**  The job page links an accessibility accommodation page for applicants with a disability.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the UKG sign-in page. No account was created.
+- **Audit notes**  The employer's own posting title confirms $24–$25/hour.
+
+**Application page**  [Open](<https://recruiting.ultipro.com/CRE1007CREHR/JobBoard/453ac982-2a83-4723-a69a-3dd3ff799d14/OpportunityDetail?opportunityId=30477b09-e756-4b24-ac48-f31722ea10cc>)
+
+#### Strong alternatives
+
+<a id="bridge-a1"></a>
+
+### Berwyn North SD 98 — Accounts Payable Generalist
+
+Berwyn · $48,622–67,886/year on Indeed · A1 · Card `bridge-A1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Start an Application for Employment' on District 98's Frontline job board (job 1085).
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened the welcome page (same Frontline system as cards bridge-S1 and bridge-N2, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Job 1085 posted August 25, 2026. Bachelor's degree preferred, but the posting says relevant experience may be considered.
+
+**Application page**  [Open](<https://www.applitrack.com/d98/onlineapp/default.aspx?AppliTrackJobId=1085&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="bridge-n1"></a>
+
+### DuPage Overhead Garage Doors — Accounts Payable / Accounts Receivable Specialist
+
+Woodridge · $27.23–$32.79/hr · full-time, onsite · A2 · Card `bridge-N1`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounts Payable/Accounts Receivable Specialist. $27.23–32.79/hr. Woodridge, IL 60517, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=b60ca0fc604fbb6e>)
+
+<a id="bridge-a2"></a>
+
+### Chicagoland Equipment & Supply — AP/AR Specialist
+
+Hodgkins · $22–$25/hr · 40 hours, non-exempt · A3 · Card `bridge-A2`
+
+**Résumé optional · No account needed · Part of the form read**
+
+- **Applies through**  Paylocity
+- **How it works**  'Apply' opens a Paylocity application on the employer's job page; you can upload a résumé first so it fills the form for you.
+- **Account**  No account or sign-in needed to start.
+- **Résumé**  Not required by this form's settings; upload still offered (.doc, .docx or .pdf).
+- **Cover letter**  Upload slot offered (.pdf or .doc, 10 MB); not marked required.
+- **Steps**  Step 1 of 3: résumé, personal information, cover letter, work and education history → Steps 2–3: certification and submit (screens not opened)
+- **Questions they ask**  No employer screening questions are set up on this form.
+- **Required to apply**  First and last name; Email; Address (line 1, city, county, state, ZIP); Yes/no: may the company text you? (declining does not remove you).
+- **Optional**  Mobile number (not marked required); Middle and preferred name; Address line 2; LinkedIn URL; How you heard about the job and who referred you; Applied or worked there before; Work history entries; Education entries.
+- **Self-identification**  The form's settings have EEO and federal-contractor self-identification turned off.
+- **Agreements you make**  Certification on submit that the facts in the application are true and complete; Optional recruiting-text consent with SMS terms.
+- **Where the walk-through stopped**  Part of the form read. Step 1 viewed. Nothing was typed or uploaded and 'Next Step' was not pressed, so later step screens were not opened; screening questions were read from the form data the page itself loads.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4695757>)
+
+<a id="bridge-n9"></a>
+
+### Prairie-Hills Elementary School District 144 — Anticipated Payroll Specialist
+
+Markham · From $55,000/year · pending Board approval · closes Dec 11 · A4 · Card `bridge-N9`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on the district's AppliTrack posting opens the district's online employment application (START, LOGIN to an existing application, or IMPORT from another Frontline district).
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  The posting says to upload a letter of application with résumé.
+- **Cover letter**  Letter of application required by the posting.
+- **Steps**  Welcome page (START / LOGIN / IMPORT) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Clicked START and read step 1; nothing was typed, no login was created, and 'Save as Draft' / 'Finish and Submit' were not pressed.
+- **Audit notes**  Job 2885, posted December 1, closes December 11, 2026; beginning salary $55,000. The posting's application procedure asks for a letter of application with résumé, college transcripts (awarded degree) and three letters of recommendation, uploaded through the online application. Same application system as card bridge-N2 (step 1 read there).
+
+**Application page**  [Open](<https://www.generalasp.com/phsd144/OnlineApp/JobPostings/view.asp?AppliTrackJobId=2885&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="bridge-r1"></a>
+
+### Pace Suburban Bus — Administrative Secretary Payroll
+
+Bridgeview · Expected start $51,754–$73,297/year · full-time · A5 · Card `bridge-R1`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  Oracle Recruiting Cloud (Pace Careers)
+- **How it works**  Pace's Oracle careers site. 'Apply Now' opens Oracle's easy-apply flow, which starts with 'Let's get started – What's your email?'
+- **Account**  Email first; Oracle's flow then normally sends a verification code to that address before showing the application (not triggered here).
+- **Résumé**  Not visible before the email step.
+- **Cover letter**  Not visible before the email step.
+- **Steps**  Job page (Apply Now) → Email address (stopped here) → Application pages (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Email address.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Email step; nothing entered.
+- **Audit notes**  Administrative Secretary Payroll, Pace Suburban Bus, Bridgeview (on-site): processes union and non-union payroll for a division and covers the switchboard and reception.
+
+**Application page**  [Open](<https://iaymqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/323>)
+
+<a id="bridge-r3"></a>
+
+### Village of Bolingbrook — Secretary (Level I), Community Development
+
+Bolingbrook · $50,505/year · Mon–Fri 8:30–5 · A6 · Card `bridge-R3`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Tyler Munis Employee Self Service listing, applied for through OpenGov (Bolingbrook permitting and licensing portal)
+- **How it works**  The Village's Munis 'Employment Opportunities' list links each job to an OpenGov online form. On the Secretary (Level I) form, 'Apply Online' leads to the OpenGov (ViewPoint Cloud) sign-in page: user name or email, password, Log In or Sign Up.
+- **Account**  OpenGov account required (Log In or Sign Up).
+- **Résumé**  Not visible before sign-in.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Munis Employment Opportunities list → OpenGov record type 6708: Secretary (Level I) (Apply Online) → OpenGov sign-in or sign-up (stopped here) → Application form (not visible before sign-in)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  OpenGov account.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. OpenGov sign-in page; no account was created.
+- **Audit notes**  Secretary (Level I), Community Development, Village of Bolingbrook. $50,505.35 a year; posted 11/10/2026. The same OpenGov portal also handles the Village's permits and licenses, so the sign-in page is titled 'Permitting & Licensing Sign In'.
+
+**Application page**  [Open](<https://bolingbrookil.portal.opengov.com/categories/1089/record-types/6708>)
+
+<a id="bridge-r2"></a>
+
+### Moraine Valley Community College — Human Resources Assistant
+
+Palos Hills · $21.05–$22.00/hr · Mon–Fri 8–4:30 · tuition waiver · A7 · Card `bridge-R2`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  PeopleAdmin (Moraine Valley Applicant Portal)
+- **How it works**  'Apply for this Job' on Moraine Valley Community College's applicant portal leads to a log-in page ('Or Create an Account'). The posting itself lists the supplemental questions and required documents.
+- **Account**  Account required (username and password).
+- **Résumé**  Required (Résumé/Curriculum Vitae).
+- **Cover letter**  Required.
+- **Steps**  Posting (Apply for this Job) → Log in or create an account (stopped here) → Application, supplemental questions, documents, references → Sign/certify and submit
+- **Questions they ask (6)**
+  1. How did you hear about this employment opportunity? (Chicago Tribune, HigherEdJobs, InsideHigherEd, Chronicle of Higher Education, MVCC website, MVCC employee, other) _(choice, required)_
+  2. Are you a State Universities Retirement System (SURS) annuitant and currently receiving a monthly annuity? _(yes/no, required)_
+  3. Do you have the minimum of a high school diploma or high school equivalency (GED) AND are 18 years of age or older? _(yes/no, required)_
+  4. Do you have a minimum of three (3+) years of (full-time equivalent) professional experience in human resources, related experience as an administrative assistant, or experience in a customer service environment as required? _(yes (and clearly noted on my résumé) / no, required)_
+  5. Do you have an Associates degree or higher degree? _(yes / no / in progress, required)_
+  6. Please list your related experience (3 years full-time or 6 years part-time) _(open-ended, optional)_
+- **Required to apply**  Applicant portal account; Résumé/CV; Cover letter; References and a complete application (per the special instructions); Supplemental questions.
+- **Optional**  Other document.
+- **Agreements you make**  Sign/certify the application before submission.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Log-in page; no account was created. Questions and documents read from the posting.
+- **Audit notes**  Human Resources Assistant, Palos Hills, $21.05–22.00/hr, Administrative Classified (hourly), open until filled. Special instructions: apply on jobs.morainevalley.edu only (not Indeed); submit a full résumé, cover letter, references and a complete application; apply before the review date. HR: hr@morainevalley.edu, 708-974-5704.
+
+**Application page**  [Open](<https://jobs.morainevalley.edu/postings/7803>)
+
+<a id="bridge-n4"></a>
+
+### FLX Fabrication — Accounting Assistant
+
+Chicago · New City · $25–$28/hr · 40 hours, on-site · A8 · Card `bridge-N4`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask (3)**
+  1. This is a full-time, on-site role in Chicago, IL 60609, primarily Monday through Friday, with 40 hours per week and a pay range of $25–$28 per hour. Does this arrangement work for you? _(employer question shown in the posting)_
+  2. You receive an invoice that may already have been entered, and the approval is missing. What would you check, and what would you do next? _(employer question shown in the posting)_
+  3. Describe your experience entering invoices and supporting accounts payable or receivable. Which accounting systems have you used, and what tasks have you handled in Excel? Relevant training or coursework counts. _(employer question shown in the posting)_
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting Assistant. $25–28/hr, day shift, Monday to Friday. Chicago, IL 60609, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=770174c0fe289a83>)
+
+<a id="bridge-n7"></a>
+
+### Oncourse Home Solutions — Specialist, Accounts Payable Compliance
+
+Naperville · Full-time, hybrid · confirm posted range · A9 · Card `bridge-N7`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  UKG Pro Recruiting
+- **How it works**  'Apply now' on Oncourse Home Solutions' UKG job page (Naperville, hybrid; posted November 25, 2026).
+- **Account**  Account required: 'Apply now' goes straight to a UKG sign-in page (email and password, 'Sign up', or continue with Google). 'Apply With LinkedIn' is also offered on the job page.
+- **Résumé**  Not visible without an account.
+- **Cover letter**  Not visible without an account.
+- **Steps**  UKG sign-in or sign-up → Application screens (not visible without an account)
+- **Questions they ask**  Not visible without an account.
+- **Required to apply**  UKG account (email and password) or Google sign-in.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at the UKG sign-in page. No account was created.
+
+**Application page**  [Open](<https://oncoursehome.rec.pro.ukg.net/AME1507ARCW/JobBoard/91a0afbb-1e7d-4b17-8f53-b261bff79276/OpportunityDetail?opportunityId=e7666cdc-1173-4e07-8764-e7ae367d4d2e>)
+
+<a id="bridge-n5"></a>
+
+### Henricksen — Purchasing Coordinator
+
+Oak Brook · $28–$35/hr · full-time, hybrid · A10 · Card `bridge-N5`
+
+**Résumé required · No account needed · Part of the form read**
+
+- **Applies through**  Paylocity
+- **How it works**  'Apply' opens a Paylocity application on the employer's job page; you can upload a résumé first so it fills the form for you.
+- **Account**  No account or sign-in needed to start.
+- **Résumé**  Required (.doc, .docx or .pdf).
+- **Cover letter**  Upload slot offered (.pdf or .doc, 10 MB); not marked required.
+- **Steps**  Step 1 of 4: résumé, personal information, cover letter, work and education history → Steps 2–4: screening questions, certification and submit (screens not opened)
+- **Questions they ask (6)**
+  1. Legally authorized to work in the U.S.? (Yes/No, required)
+  2. Comfortable commuting to this job's location? (Yes/No, required)
+  3. Years in a professional administrative, purchasing or coordination role? (&lt;1 / 1–3 / 3+, required)
+  4. Years of customer service experience? (&lt;1 / 1–3 / 3–5 / 5+, required)
+  5. Experience with PDF files and digital-signature software? (Yes/No, required)
+  6. Experience with AS400/P8? (Yes/No, required)
+- **Required to apply**  First and last name; Email and mobile number; Address (line 1, city, county, state, ZIP); Yes/no: may the company text you? (declining does not remove you).
+- **Optional**  Middle and preferred name; Address line 2; LinkedIn URL; How you heard about the job and who referred you; Applied or worked there before; Work history entries; Education entries.
+- **Self-identification**  The form's settings have EEO and federal-contractor self-identification turned off.
+- **Agreements you make**  Certification on submit that the facts in the application are true and complete; Optional recruiting-text consent with SMS terms; Employer states it participates in E-Verify.
+- **Where the walk-through stopped**  Part of the form read. Step 1 viewed. Nothing was typed or uploaded and 'Next Step' was not pressed, so later step screens were not opened; screening questions were read from the form data the page itself loads.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4677075>)
+
+<a id="bridge-a3"></a>
+
+### 41 North Contractors — Accounting Clerk
+
+Lisle · $60,000–$70,000/year · A11 · Card `bridge-A3`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Paylocity (reached from: Employer site (Paylocity))
+- **How it works**  41 North's website links 'Join Our Team' to its Paylocity job board, which lists Accounting Clerk (Lisle, IL; job 4666430). 'Apply' opens the Paylocity application; you can upload a résumé first so it fills the form.
+- **Account**  No account or sign-in needed.
+- **Résumé**  Required.
+- **Cover letter**  Upload slot offered; not required.
+- **Steps**  Information (contact details, address, availability, desired salary) → Work history → Education history → References (2 required) → Screening questions (17) → Work authorization and certification → Optional identity questions → Submit (not pressed)
+- **Questions they ask (17)**
+  1. What prompted your job search and what are you hoping to find in your next role? _(text, required)_
+  2. Why do you think you are the best candidate for this position? _(text, required)_
+  3. Do you have any accounting certifications outside of a college degree? _(yes/no, required)_
+  4. Certifications _(text, optional)_
+  5. List all the accounting software products you are proficient in. _(text, required)_
+  6. Do you have experience with construction financial software (e.g. Procore, Vista, Spectrum)? _(yes/no, required)_
+  7. How many years of relevant work experience do you have in a similar role? _(text, required)_
+  8. List the industries you have experience in (construction, retail, industrial, etc.). _(text, required)_
+  9. Have you ever been employed by this company before? _(yes/no, required)_
+  10. What is your highest level of education? _(text, required)_
+  11. Can you reliably commute to Lisle, IL without relocation? _(yes/no, required)_
+  12. Do you have a valid driver's license? _(yes/no, required)_
+  13. Are you at least 18 years old? _(yes/no, required)_
+  14. Are you legally able to work in the United States? _(yes/no, required)_
+  15. Can you provide valid and unexpired employment authorization documents for the Form I-9? _(yes/no, required)_
+  16. A background check will be required, going back 7 years. Are you willing to undergo the background check? _(yes/no, required)_
+  17. What are your salary expectations for this position? _(text, required)_
+- **Required to apply**  Résumé; Name, email, cell phone, street address; Yes/no: may 41 North text you?; Date available; Desired salary; Worked here before (yes/no); Work history: company, position, phone, responsibilities, location, dates, reason for leaving, may we contact; Education: school, area of study, graduated, school type, location; Two references: name, email, phone, personal or work, years known; Authorized to work in the U.S.; Required screening answers (below).
+- **Optional**  Home phone; Address line 2, city, state, ZIP; How you heard and who referred you; Skills; Cover letter; Currently working here; supervisor's name, title, phone and email; Certificates or awards; degree obtained; graduation date; Identity questions (gender identity, pronouns, sexual orientation, ethnicity; all optional).
+- **Self-identification**  EEO and federal-contractor self-identification are turned off for this job; an optional identity-questions section is included.
+- **Agreements you make**  Certification on submit that the facts in the application are true and complete; Optional recruiting-text consent (SMS is enabled).
+- **Where the walk-through stopped**  Whole form read. Read the full form setup and screening questions the page loads; nothing typed or uploaded, nothing submitted.
+- **Other way to apply**  ZipRecruiter Quick Apply: 'Quick Apply' on the ZipRecruiter listing. Account: A ZipRecruiter account is needed: the first screen asks for an email (or 'Continue with Google'), and continuing accepts ZipRecruiter's terms and email job alerts. Résumé: Not reached. Stopped: Opened Quick Apply while signed out of ZipRecruiter, so nothing could be sent; stopped at the email screen and closed it. No email was entered. [Open](<https://www.ziprecruiter.com/c/41-north-contractors/Job/Accounting-Clerk/-in-Lisle,IL?jid=7f6e07d128e1283d>)
+- **Audit notes**  Accounting Clerk, 41 North Contractors (Lisle, IL; in person). Reports to the CFO: AP and AR entry, job-cost files in Google Sheets, credit-card, gas-card and expense reconciliations, work-in-progress reports, insurance-renewal and audit data. Requires 3–7 years of accounting work, a HS diploma, Excel, Word, Google, QuickBooks; Spectrum a plus. $60,000–70,000 a year (starting at $60,000) plus a cell stipend; medical 70/30 and life, dental and vision fully paid after 60 days; 5 sick days, 10 vacation days, 8 holidays, 401(k) match. The same job is on ZipRecruiter (below), LinkedIn, Indeed and Handshake.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4666430>)
+
+#### Worth a look
+
+<a id="bridge-n8"></a>
+
+### Lumity — Accounting and Operations Assistant
+
+Chicago and Maywood · $45,000–$46,800/year · 37.5 hours, hybrid · B1 · Card `bridge-N8`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). The posting's own instructions: email a résumé and a cover letter with salary expectations to info@lumity.org with "Accounting & Operations Assistant" in the subject line; no phone calls.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number; Cover letter with salary expectations (email route).
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting and Operations Assistant. $45,000–46,800 a year. Hybrid, Chicago, IL 60605. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=f31d0bc492a382e9>)
+
+<a id="bridge-n6"></a>
+
+### City of East Chicago — HR/Payroll Coordinator
+
+East Chicago, Indiana · From $18/hr · 40 hours · B2 · Card `bridge-N6`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com).
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  HR/Payroll Coordinator. From $18/hr, 40 hours a week. East Chicago, IN 46312, in person. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=d905f658cb5fb054>)
+
+#### Long shots
+
+<a id="bridge-n10"></a>
+
+### First Chicago Insurance — Direct Bill Assistant
+
+Bedford Park · $16–$20/hr · full-time (starts below target) · C1 · Card `bridge-N10`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  ApplicantPro (isolved Talent Acquisition)
+- **How it works**  The 'Apply now' box on First Chicago Insurance's ApplicantPro job page.
+- **Account**  Identity check first: continue with a phone number (one-time text code) or an email (one-time code).
+- **Résumé**  Not visible before verification.
+- **Cover letter**  Not visible before verification.
+- **Steps**  Verify identity by phone or email code → Application screens (not visible before verification)
+- **Questions they ask**  Not visible before verification.
+- **Required to apply**  Phone number or email, plus the one-time code sent to it.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'How would you like to verify your identity?'. No phone or email was entered; one-time codes are yours to handle.
+- **Audit notes**  Posting shows $16–$20/hr (estimate), posted November 11, 2026.
+
+**Application page**  [Open](<https://firstchicagoinsurance.applicantpro.com/jobs/4272987.html>)
+
+<a id="bridge-a4"></a>
+
+### Apex — Accounting Intern
+
+Oak Brook · $20/hr · part-time, 3 months · C2 · Card `bridge-A4`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Indeed Apply
+- **How it works**  The only apply button is "Apply with Indeed", which opens Indeed's own application (smartapply.indeed.com). The posting also says to submit a résumé through apexmhc.com/apex-careers/.
+- **Account**  Indeed account required, plus a phone number verified by text code.
+- **Résumé**  Not shown before sign-in (Indeed lets you attach an Indeed résumé or upload a file).
+- **Cover letter**  Not shown before sign-in.
+- **Steps**  Open the Indeed posting → Sign in to Indeed → Add and verify a phone number (stopped here)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Indeed account; Verified phone number.
+- **Checks along the way**  Indeed phone verification.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Indeed account sign-in, then Indeed asks to add and verify a phone number with a one-time text code before the application opens. Stopped there.
+- **Audit notes**  Accounting Intern (three-month assignment). $20/hr, part-time, 15–25 hours a week. Oak Brook, IL 60523. Indeed's own form (contact details, résumé, the employer's questions, review page) sits behind that step and was not opened.
+
+**Application page**  [Open](<https://www.indeed.com/viewjob?jk=6bb54eb22a7a7471>)
+
+#### Closed or unconfirmed
+
+<a id="bridge-s5"></a>
+
+### Park District of Oak Park — Accounting Assistant
+
+Oak Park · From $18.52/hr · Tier S · Card `bridge-S5`
+
+**No live application found**
+
+- **Applies through**  Paycom (Park District of Oak Park)
+- **How it works**  The association PDF says to apply online through the Park District's Paycom careers page.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. The PDF posting's 'apply online' link goes to the Park District's Paycom job 96024, which now says 'We Couldn't Find This Job'. A keyword search of the district's Paycom career page for 'account' returned only a part-time Guest Services Representative job.
+- **Audit notes**  Application link is dead as of December 5, 2026; treat this card as closed unless the district reposts it.
+
+**Application page**  [Open](<https://jobs.ilipra.org/jobs/11189-accounting-assistant.pdf>)
+
+<a id="bridge-s3"></a>
+
+### AMS Industries — Accounting Clerk
+
+Woodridge · Not confirmed · Tier S · Card `bridge-S3`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Not on AMS Industries' careers page or Indeed (re-check earlier on December 5).
+
+**Application page**  [Open](<https://amsindustries.com/careers/>)
+
+<a id="bridge-s4"></a>
+
+### John Burns Construction — Accounts Payable Assistant
+
+Westmont · Not confirmed · Tier S · Card `bridge-S4`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. Not on John Burns Construction's Illinois careers page or Indeed (re-check earlier on December 5).
+
+**Application page**  [Open](<https://jbcco.com/illinois/careers>)
+
+<a id="bridge-a5"></a>
+
+### Advocate Health — Financial Analyst Associate
+
+Oak Brook / Downers Grove · Not confirmed · Tier A · Card `bridge-A5`
+
+**No live application found**
+
+- **Applies through**  Not available
+- **How it works**  No live application on December 5.
+- **Account**  Not applicable.
+- **Résumé**  Not applicable.
+- **Cover letter**  Not applicable.
+- **Questions they ask**  No application to inspect.
+- **Where the walk-through stopped**  No live application found. The Advocate Health requisition redirects to a job-not-found page (re-check earlier on December 5). Advocate's open AP Analyst card (stretch-A3) shows the Workday steps Advocate uses.
+
+**Application page**  [Open](<https://careers.advocatehealth.org/job/24104533/financial-analyst-associate-downers-grove-il/>)
+
+## Near misses
+
+#### Details still to read
+
+<a id="near-r16"></a>
+
+### Bremen HSD 228 — Dean’s Secretary
+
+Tinley Park · Tinley Park High School · Pay set by the board · 12 months · Tier B · Card `near-R16`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Bremen High School District 228's Frontline (AppliTrack) posting, job 1489, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Required by the posting (complete résumé), attached to the online application.
+- **Cover letter**  Letter of interest required by the posting.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer; Per the posting: attach a letter of interest and supporting documents (complete résumé, copy of certificate, college credentials and transcripts, and references) to the online application.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Bremen High School District 228's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Dean's Secretary, Tinley Park High School, 12-month; reports to the Assistant Principal for Student Services. Posted 11/19/2026; start date TBD; open until filled. Salary and benefits set by the Board of Education. HS diploma required; clerical training and school experience preferred. The job description says candidates must be able to pass a computer test given for the position. Duties: discipline paperwork for the deans, lockers, fee waivers, free-lunch cards, tardy passes, bus assignments, parking decals, nurse's clerical work, monthly and year-end discipline reports; covers attendance when the Attendance Secretary is out.
+
+**Application page**  [Open](<https://www.applitrack.com/d228/onlineapp/jobpostings/view.asp?AppliTrackJobId=1489&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r21"></a>
+
+### Village of Thornton — Police Clerk
+
+Thornton · Pay not read · Tier B · Card `near-R21`
+
+**Résumé required · No account needed · No live application found**
+
+- **Applies through**  Email (résumé and cover letter)
+- **How it works**  SSMMA's post links the Village's job description (a scanned 2-page PDF, also at thorntonil.us/media/6066). How to apply: submit a résumé and cover letter to Katherine Parise at Kparise@thorntonil.us by October 9, 2026.
+- **Account**  None.
+- **Résumé**  Required (by email).
+- **Cover letter**  Required (by email).
+- **Steps**  Email a résumé and cover letter to Katherine Parise by October 9, 2026
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Résumé; Cover letter.
+- **Where the walk-through stopped**  No live application found. The October 9, 2026 deadline has passed, and the Village's Employment page (checked December 5, 2026) no longer lists the job; it lists lateral police officers and part-time crossing guards. Nothing sent.
+- **Audit notes**  Police Clerk, Thornton Police Department, reports to the Police Chief. Part-time, Monday, Wednesday and Friday 8:00 a.m.–4:30 p.m., $20/hour (the card said 'pay not read'). HS diploma or equivalent required; administrative, municipal or law-enforcement office experience preferred; LEADS certification or the ability to be certified. The Village also posts a general Employment Application PDF and a separate police application.
+
+**Application page**  [Open](<https://www.ssmma.org/post/village-of-thorton-hiring-police-clerk>)
+
+<a id="near-r14"></a>
+
+### Rich Township HSD 227 — Secretary / Food Service Bookkeeper
+
+District office · Pay not posted · 8 hours a day, 11 months · Tier B · Card `near-R14`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Rich Township High School District 227's Frontline (AppliTrack) posting, job 4701, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Rich Township High School District 227's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Secretary/Food Service Bookkeeper, District Office; reports to the Supervisor of Food Service. Group III, non-exempt; 8 hours a day, 11 months (including 2 weeks in June and 2 in August); hourly pay set by the agreement (not posted). Posted 10/28/2026; available 11/19/2026; open until filled. Questions: Betsy Williams, 708-679-5728. Duties from the job description: post monthly receipts and meal counts, verify invoices, prepare vouchers, enter accounts payable and post to the ledger, reconcile accounts, bill catering, enter requisitions, keep food-service staff attendance, switchboard relief. Needs advanced budgeting and bookkeeping knowledge.
+
+**Application page**  [Open](<https://www.applitrack.com/rich227/onlineapp/jobpostings/view.asp?AppliTrackJobId=4701&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r15"></a>
+
+### Rich Township HSD 227 — Administrative Assistant to the Assistant Superintendent of Business and Operations
+
+District office · Salaried · pay not posted · Tier B · Card `near-R15`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Rich Township High School District 227's Frontline (AppliTrack) posting, job 4700, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Rich Township High School District 227's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Administrative Assistant to the Assistant Superintendent of Business and Operations, District Office. Exempt, non-supervisory; 12-month full time with benefits; salary set by the Board (not posted). Posted 10/28/2026; available 11/19/2026; open until filled. Questions: Dennis Forst, 708-264-3785. HS diploma or GED and executive secretarial skills. Duties include timesheets and payroll help, invoices, purchase orders, district deposits, procurement-card reconciliation, bidder lists, records retention, audit support, and Board of Education agendas and notices as back-up.
+
+**Application page**  [Open](<https://www.applitrack.com/rich227/onlineapp/jobpostings/view.asp?AppliTrackJobId=4700&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r18"></a>
+
+### Joliet Township HSD 204 — Office Professional I – Registrar, Spanish Speaking Preferred
+
+Joliet · West and Central campuses · Clerical union scale · not posted · Tier B · Card `near-R18`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Joliet Township High School District 204's Frontline (AppliTrack) posting, job 4988 (and 4960), opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Joliet Township High School District 204's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Two postings: job 4988, Office Professional I: Principal's Office Registrar, Spanish Speaking Preferred (Anticipated), Central Campus, posted 11/13/2026; and job 4960, the same role at West Campus, posted 9/22/2026. Both 12-month, start TBD, open until filled; pay per the clerical union contract (on jths.org). Job description: HS diploma, Microsoft Office, student information systems (Infinite Campus), registration and withdrawals, transcripts and records, attendance, McKinney-Vento and English-learner family rights, SharePoint site upkeep.
+
+**Application page**  [Open](<https://www.applitrack.com/jths/onlineapp/jobpostings/view.asp?AppliTrackJobId=4988&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r19"></a>
+
+### Diocese of Joliet — Bilingual Office Administrator to the Bishop
+
+Crest Hill · Pay not posted · Tier B · Card `near-R19`
+
+**Résumé required · No account needed · Whole form read**
+
+- **Applies through**  Email (résumé and cover letter)
+- **How it works**  The Diocese's Diocesan Opportunities page links a PDF job description for 'Diocese of Joliet-Crest Hill-Bilingual Office Administrator' (posted November 5, 2026). The PDF ends: send a résumé and cover letter to humanresources@dioceseofjoliet.org; no phone calls.
+- **Account**  None.
+- **Résumé**  Required (by email).
+- **Cover letter**  Required (by email).
+- **Steps**  Read the PDF job description → Email a résumé and cover letter to humanresources@dioceseofjoliet.org
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Résumé; Cover letter; Professional fluency in English and Spanish (spoken and written), per the posting.
+- **Where the walk-through stopped**  Whole form read. Read the PDF job description in the browser without saving it; no email sent.
+- **Audit notes**  Bilingual Office Administrator to the Bishop, Chancery Administration, Blanchette Catholic Center, Crest Hill; reports to the Bishop of Joliet. Pay: $26.00–32.00/hr DOE (the PDF lists pay; the card said 'not posted'). FLSA non-exempt. Office hours Monday–Thursday 8:00–4:30 and Friday 8:00–1:00; occasional evenings, weekends and travel. Manages the Bishop's calendar, correspondence, travel and meetings. Requires professional English and Spanish fluency, including drafting and proofreading Spanish correspondence. Bachelor's preferred (an equivalent mix of education and experience may be considered) and at least 5 years of executive-level administrative support; Catholic or mission-driven experience strongly preferred. Benefits include medical, dental, vision, a diocese-funded defined pension and a 403(b).
+
+**Application page**  [Open](<https://www.diojoliet.org/offices/careers/diocesan-opportunities>)
+
+<a id="near-r17"></a>
+
+### Bremen HSD 228 — Attendance Secretary
+
+Tinley Park · Tinley Park High School · Pay set by the board · 10 months · Tier C · Card `near-R17`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Bremen High School District 228's Frontline (AppliTrack) posting, job 1484, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Required by the posting (complete résumé), attached to the online application.
+- **Cover letter**  Letter of interest required by the posting.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer; Per the posting: attach a letter of interest and supporting documents (complete résumé, copy of certificate, college credentials and transcripts, and references) to the online application.
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Bremen High School District 228's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Attendance Secretary, Tinley Park High School, 10-month; reports to the Assistant Principal for Student Services and the Dean of Students. Posted 11/10/2026; start date TBD; open until filled. Salary and benefits set by the Board of Education. HS diploma required; technology and school experience preferred. Uses Google Apps, Apple products, PowerSchool and Microsoft Office; codes attendance, takes absence calls, compiles state report data and runs tardy procedures.
+
+**Application page**  [Open](<https://www.applitrack.com/d228/onlineapp/jobpostings/view.asp?AppliTrackJobId=1484&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r20"></a>
+
+### Central Credit Union of Illinois — Member Care Representative
+
+Location not stated · Pay not posted · varying schedule · Tier C · Card `near-R20`
+
+**No live application found**
+
+- **Applies through**  Chamber job board (GrowthZone)
+- **How it works**  Orland Park Area Chamber of Commerce job board post by Central Credit Union of Illinois (posted November 6, 2026). It says 'apply today' but gives no link, email or phone.
+- **Account**  n/a.
+- **Résumé**  No upload on the post.
+- **Cover letter**  n/a.
+- **Steps**  Chamber job post (no apply route)
+- **Questions they ask (9)**
+  1. Inbound/outbound call experience: 1 year _(screening item listed in the post, required)_
+  2. Customer service experience: 2 years _(screening item listed in the post, required)_
+  3. Cash handling experience: 2 years _(screening item listed in the post, required)_
+  4. Banking experience: 1 year _(screening item listed in the post, optional)_
+  5. Account management experience: 1 year _(screening item listed in the post, optional)_
+  6. Sales experience: 1 year _(screening item listed in the post, optional)_
+  7. Speaks Spanish and English _(screening item listed in the post, required)_
+  8. Available for day shift _(screening item listed in the post, required)_
+  9. Able to commute to Bellwood, IL 60104 _(screening item listed in the post, required)_
+- **Where the walk-through stopped**  No live application found. No online application on the post; apply through the credit union or wherever it posts the job.
+- **Audit notes**  The required/preferred lines are in Indeed's format, so the credit union probably also posts this job on Indeed with these as screening questions. Work location: in person, Bellwood, IL 60104; Monday–Friday 8:30–5:00, 30–40 hours a week.
+
+**Application page**  [Open](<https://business.orlandparkchamber.org/jobs/Details/member-care-representative-366306>)
+
+#### Part time or temporary
+
+<a id="near-r1"></a>
+
+### U.S. Bureau of Labor Statistics — Economic Assistant (Spanish)
+
+Chicago area · field work · $24.32–$31.62/hr · part-time, 16–32 hours · Tier B · Card `near-R1`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  USAJOBS + USA Staffing
+- **How it works**  Federal posting (Bureau of Labor Statistics, announcement DE-27-CHI-BLS-13121877-SAS, open November 20 – December 11, 2026). Apply starts on USAJOBS, then continues on the agency's USA Staffing site for the questionnaire and documents. USA Staffing publishes a read-only preview of the questionnaire, which is where these questions come from.
+- **Account**  USAJOBS account required (login.gov sign-in).
+- **Résumé**  Required, two pages at most (longer résumés make the application ineligible); list start and end month/year and hours per week for every job. Only the file saved as 'Resume' in USAJOBS is reviewed.
+- **Cover letter**  Not required.
+- **Steps**  USAJOBS posting (Apply) → USAJOBS sign-in and account with saved résumé and documents (stopped here) → USAJOBS steps: choose résumé and documents, certify → Continue to agency site: USA Staffing questionnaire, documents, submit → Online USA Hire assessments (per the card)
+- **Questions they ask (18)**
+  1. Do you claim Veterans' Preference? (none, or 0/5/10-point types) _(choice, required)_
+  2. Are you a current or former DOL employee who is surplus or displaced (CTAP)? _(choice, required)_
+  3. Are you a current or former federal employee displaced from another agency (ICTAP)? _(choice, required)_
+  4. Reasonable accommodation for the online assessments: do you have a disability needing one? _(choice, required)_
+  5. I understand my questionnaire responses must be supported by my résumé. (yes/no) _(choice, required)_
+  6. I understand supporting documentation (transcripts, DD-214, SF-50, recent appraisal) may be required. (yes/no) _(choice, required)_
+  7. Where did you first learn about this Department of Labor job opportunity? _(choice, required)_
+  8. Name of the institution, organization or network where you first heard about it _(text, required)_
+  9. How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience. _(essay, required)_
+  10. In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes. _(essay, required)_
+  11. In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation. _(essay, required)_
+  12. How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position. _(essay, required)_
+  13. I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)). _(yes/no, required)_
+  14. Core questions: current federal employee? highest pay plan, grade and dates held; full performance level; family employed by DOL (names if yes); federal annuitant; buyout within 5 years; bargaining unit (DOL only); political appointment; most recent performance rating _(choice, required)_
+  15. To meet the qualifications for Economics Assistant GS-06, select the option that best describes your experience (at least one year of specialized experience, or not) _(choice, required)_
+  16. Valid driver's license and able to drive on local streets and highways (have it / can obtain it / neither) _(choice, required)_
+  17. Are you fluent in reading, writing, and interpreting Spanish and English? (yes/no) _(choice, required)_
+  18. Certification that the questionnaire answers are true _(choice, required)_
+- **Required to apply**  USAJOBS account; Résumé (2 pages max); Questionnaire answers; Supporting documents when they apply (e.g., DD-214, SF-50, transcripts).
+- **Self-identification**  Veterans' preference and disability-accommodation questions are in the questionnaire.
+- **Agreements you make**  Questionnaire certification; Certify the essays are your own words with no consultant or AI tool.
+- **Checks along the way**  Background investigation before starting; U.S. citizens only.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Did not sign in to USAJOBS; questions read from the public USA Staffing preview.
+- **Audit notes**  Economic Assistant (Spanish), part-time, GS-6, Chicago area field work; bargaining-unit position. Applications and all documents must arrive by 11:59 pm Eastern on December 11, 2026.
+
+**Application page**  [Open](<https://www.usajobs.gov/job/893680400>)
+
+<a id="near-r2"></a>
+
+### Panduit — Payroll Associate 2
+
+Tinley Park · $26–$30/hr · part-time, 25 hours/week · Tier B · Card `near-R2`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Workday
+- **How it works**  Panduit's Workday site ('Careers at Panduit'). Apply → Apply Manually shows a 6-step application that starts with creating an account.
+- **Account**  Account required: email and a password (8+ characters with upper, lower, number and special character), plus a Panduit privacy-policy acknowledgement on the same page.
+- **Résumé**  Not visible before the account step (Workday's My Experience step normally takes the résumé).
+- **Cover letter**  Not visible before the account step.
+- **Steps**  Create Account/Sign In (stopped here) → My Information → My Experience → Application Questions → Voluntary Disclosures → Review
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Account (email, password); Privacy-policy acknowledgement.
+- **Self-identification**  Step 5 is Voluntary Disclosures (not opened).
+- **Agreements you make**  Panduit privacy policy ('I have read and understand').
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Create Account page; no account was created.
+- **Audit notes**  Payroll Associate 2, Tinley Park world headquarters (R-30522). Step list read on Panduit's Order Management Associate posting (same Workday site). Questions: talent.acquisition@panduit.com.
+
+**Application page**  [Open](<https://panduit.wd1.myworkdayjobs.com/en-US/International/job/USA-IL-Tinley-Park-WHQ/Payroll-Associate-2_R-30522>)
+
+<a id="near-r3"></a>
+
+### Village of Oak Park — Account Clerk II
+
+Oak Park · $22/hr to start · part-time, Mon–Fri 10–3 · Tier B · Card `near-R3`
+
+**Résumé optional · No account needed · Part of the form read**
+
+- **Applies through**  UKG Ready (entertimeonline.com career portal, company 6141780); paper or email also accepted
+- **How it works**  The ILCMA posting's 'Link to Apply' opens the Village of Oak Park's UKG Ready application for 'Part-Time Account Clerk II'. It offers 'Use my resume' or 'Type it in myself'; typing it in starts with name and personal email, then a picture CAPTCHA before Continue. The posting also accepts applications and résumés by mail (Human Resources, 123 Madison Street, Oak Park, IL 60302), by email (jobs@oak-park.us) or by fax (708-358-5107).
+- **Account**  No account needed to start; 'Applied here before? Log in' for returning applicants.
+- **Résumé**  Optional at the start ('Use my resume' fills the form). By mail, email or fax: an application and résumé.
+- **Cover letter**  Not seen.
+- **Steps**  ILCMA posting (Link to Apply) → UKG: Use my resume or Type it in myself → Name, personal email and CAPTCHA (stopped here) → Further application pages (not reached)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  First and last name; Personal email; CAPTCHA ('Enter Captcha').
+- **Optional**  Résumé upload to fill the form.
+- **Checks along the way**  Picture CAPTCHA.
+- **Where the walk-through stopped**  Part of the form read. Stopped at the CAPTCHA on the first page; nothing typed. CAPTCHAs are yours to complete.
+- **Audit notes**  Account Clerk II, Adjudication division, part-time, Monday–Friday 10:00 a.m.–3:00 p.m. $22.00–33.00/hr (Grade A), hiring at $22.00. SEIU Local 73, non-exempt. Full journey level: payroll, accounts payable and receivable, budgets. Needs 2 years of general accounting experience; PeopleSoft-type web financial systems and MS Access desirable. Posted on ILCMA November 10, 2026; expires December 11, 2026; posted until filled, first review November 16, 2026.
+
+**Application page**  [Open](<https://www.ilcma.org/jobs/village-of-oak-park-account-clerk-ii-4/>)
+
+<a id="near-r4"></a>
+
+### Village of Lemont — Finance Customer Service Representative
+
+Lemont · $23/hr and up · part-time · Tier B · Card `near-R4`
+
+**Résumé optional · No account needed · Whole form read**
+
+- **Applies through**  Paylocity
+- **How it works**  The 'Part Time Finance Customer Service Representative Application' link on the Village of Lemont's Employment Opportunities page opens this Paylocity job; 'Apply' opens the application. You can upload a résumé first ('Apply with resume') so it fills the form.
+- **Account**  No account or sign-in needed.
+- **Résumé**  Not required (the form's setting is off). The instructions say: do not submit a résumé in place of completing any part of the application.
+- **Cover letter**  Upload slot offered; not required.
+- **Steps**  Information (contact details, availability, desired salary, how you heard) → Work history → Education history → References (3 required) → Screening questions → EEO, OFCCP, E-Verify and acknowledgement (work authorization, release and certification) → Optional identity questions → Submit (not pressed)
+- **Questions they ask (7)**
+  1. Are you at least 18 years of age? _(yes/no, required)_
+  2. Have you ever been terminated from employment or asked to resign by an employer? _(yes/no, required)_
+  3. Can you work any shift? _(yes/no, required)_
+  4. Can you work overtime, including weekends? _(yes/no, required)_
+  5. Are you able to perform the essential functions of the job for which you are applying, with or without a reasonable accommodation? _(yes/no, required)_
+  6. If you are not a high school graduate, have you passed the GED test? _(yes/no, optional)_
+  7. List any other licenses or certificates, skills/experience, correspondence courses, special courses, seminars, workshops, etc., that might relate to this position _(text, optional)_
+- **Required to apply**  Name; Email address; Yes/no: may Lemont text you?; Work history: company name for each entry; Education: school name for each entry; Three references (name required; email, phone, years known optional); Authorized to work in the U.S.; Required screening answers (below).
+- **Optional**  Cell and home phone; Applied before / worked here before; Address, city, state, ZIP, country; Date available; Desired salary; How you heard and who referred you; Skills; Cover letter upload; Work history details: position, website, phone, location, dates, responsibilities, reason for leaving, may we contact, supervisor's name, title, phone and email; Education details: area of study, graduated, degree, graduation date, school type, GPA, location, certificates or awards; Identity questions: gender identity, pronouns, sexual orientation, ethnicity (all optional, with 'decline').
+- **Self-identification**  The form's EEO and OFCCP self-identification settings are off; an optional 'Sensitive Data – Optional Identity Questions' section is included.
+- **Agreements you make**  Applicant Agreement: Release and Certification: answers are true; false statements can lead to rejection or termination; post-offer physical exam, drug screen and background check; authorizes investigation and releases the Village and sources from liability; at-will employment, not a contract.
+- **Where the walk-through stopped**  Whole form read. Read the full form setup and screening questions the page loads; nothing typed, nothing submitted.
+- **Audit notes**  Part-Time Finance Customer Service Representative, Village of Lemont Finance Department: front desk, phone and email service; utility payments, permits and licenses; utility billing and account updates; data entry and scanning. $23.00+/hr DOQ, 27.5 hours a week, shift TBD, PTO, paid holidays, IMRF pension. Needs a high school diploma or equivalent and 1–3 years of customer service, finance or administrative work. Posted 11/10/2026, open until filled. Accommodation help: Lemont HR, (630) 257-1590.
+
+**Application page**  [Open](<https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4657111>)
+
+<a id="near-r5"></a>
+
+### U.S. Census Bureau — Clerk (Office Automation)
+
+DuPage, Kane, Kendall and Will counties · $22.50/hr · temporary, up to 180 days · Tier C · Card `near-R5`
+
+**Résumé required · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  USAJOBS + USA Staffing
+- **How it works**  Federal posting (U.S. Census Bureau, Clerk (Office Automation), announcement FLD-2026-0027-CKCG-SC-DE). Apply starts on USAJOBS, then the USA Staffing questionnaire. Questions below are from USA Staffing's read-only preview.
+- **Account**  USAJOBS account required (login.gov sign-in).
+- **Résumé**  Required, two pages at most (experience past page 2 is not reviewed); show dates (mm/dd/yy) and hours per week for each job, education, citizenship and, for men born after 12/31/59, Selective Service registration.
+- **Cover letter**  Optional.
+- **Steps**  USAJOBS posting (Apply) → USAJOBS sign-in and account (stopped here) → USA Staffing questionnaire and documents → Submit by 11:59 pm Eastern, December 30, 2026
+- **Questions they ask (27)**
+  1. This position has an age requirement. Enter or select your date of birth. _(date, required)_
+  2. Do you claim Veterans' Preference? _(choice, required)_
+  3. Current Department of Commerce employee who is surplus or displaced (CTAP)? _(choice, required)_
+  4. Current or former federal employee displaced from another agency (ICTAP)? _(choice, required)_
+  5. Select the location(s) you want to be considered for (portions of DuPage, Kane and other counties) _(checkboxes, required)_
+  6. Would you accept a temporary appointment? (yes/no) _(choice, required)_
+  7. How has your commitment to the Constitution and the founding principles of the United States inspired you to pursue this role within the Federal government? Provide a concrete example from professional, academic, or personal experience. _(essay, required)_
+  8. In this role, how would you use your skills and experience to improve government efficiency and effectiveness? Provide specific examples where you improved processes, reduced costs, or improved outcomes. _(essay, required)_
+  9. In this role, you will be expected to professionally and efficiently implement executive direction. Provide an example where you implemented leadership direction on a strategy or policy decision that differed from your own recommendation. _(essay, required)_
+  10. How has a strong work ethic contributed to your professional, academic or personal achievements? Provide one or two specific examples, and explain how those qualities would enable you to serve effectively in this position. _(essay, required)_
+  11. I certify that the above responses are in my own words and I did not use a consultant or Super Intelligence (such as a large language model (LLM)). _(yes/no, required)_
+  12. Up to 40 hours a week at any time of day based on your availability; most work may need to be done in the evenings and weekends (yes/no) _(choice, required)_
+  13. Currently employed by another federal agency? (yes/no) _(choice, required)_
+  14. Retired federal employee receiving an annuity? (yes/no) _(choice, required)_
+  15. Accepted a buyout (VSIP) within the past 5 years? (yes/no) _(choice, required)_
+  16. Do any relatives currently work for the Census Bureau? (yes/no) _(choice, required)_
+  17. Conflicts of interest: elected official, government employee and similar roles (choose any) _(choice, required)_
+  18. Do you have one year of general experience? (yes/no) _(choice, required)_
+  19. Can you type a minimum of 40 words per minute with 3 or fewer errors in a five-minute sample? (yes/no) _(choice, required)_
+  20. Experience with clerical activities (choose all that apply) _(checkboxes, required)_
+  21. Experience presenting non-technical information in person and by phone? (yes/no) _(choice, required)_
+  22. Experience using an automated payroll processing database? (yes/no) _(choice, required)_
+  23. Experience reviewing timesheets for accurate project codes and time worked? (yes/no) _(choice, required)_
+  24. Experience responding to multiple customer demands? (yes/no) _(choice, required)_
+  25. Proficient with which computer packages? (choose all) _(checkboxes, required)_
+  26. Proficient with which office machines? (choose all) _(checkboxes, required)_
+  27. Experience with written communication (choose all) _(checkboxes, required)_
+- **Required to apply**  USAJOBS account; Résumé (2 pages max); Questionnaire answers; Veterans' preference documents if claimed (DD-214, VA letter, SF-15).
+- **Optional**  Cover letter.
+- **Self-identification**  Veterans' preference question; age requirement asks for date of birth.
+- **Agreements you make**  Certify the essays are your own words with no consultant or AI tool.
+- **Checks along the way**  Typing claim: 40 words per minute.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Did not sign in to USAJOBS; questions read from the public USA Staffing preview.
+- **Audit notes**  Clerk (Office Automation), U.S. Census Bureau, $22.50/hr (AD-00), mixed tour. Closes December 30, 2026. Schools count only if accredited by an agency the U.S. Department of Education recognizes.
+
+**Application page**  [Open](<https://www.usajobs.gov/job/894347800>)
+
+#### Farther away
+
+<a id="near-r6"></a>
+
+### Illinois Veterans’ Home at Manteno — Office Associate
+
+Manteno · $49,728–$65,148/year · 8–4 on site · Tier B · Card `near-R6`
+
+**Résumé optional · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  State of Illinois careers (SAP SuccessFactors, illinois.jobs2web.com)
+- **How it works**  Apply on the posting sends non-State applicants to sign in or Sign Up on illinois.jobs2web.com first; the posting says applications must be made electronically through this site.
+- **Account**  Account required (Sign Up with email; State employees use Employee Login).
+- **Résumé**  Recommended but not required ('While not required, a Resume/Curriculum Vitae (CV) is recommended'). Titles that need coursework, a license or certification ask for those uploads under Additional Documents.
+- **Cover letter**  Not mentioned.
+- **Steps**  Posting (Apply) → Sign in or Sign Up (stopped here) → Electronic application (the State's External Applicant Guide describes it)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  State of Illinois careers account.
+- **Optional**  Résumé/CV (recommended).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in/Sign Up page; no account was created.
+- **Audit notes**  Office Associate (class 30015), keyboarding option, Illinois Veterans' Home at Manteno. Department of Veterans' Affairs. Closing date December 21, 2026. Starting salary $4,144 a month; full range $4,144–$5,429 a month. Union position (collective bargaining agreement applies). Agency contact: IDVA.HR.APPLICANTS@ILLINOIS.GOV. Application help: 'Application Resources' in the site footer.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Manteno-IVH-M-OFFICE-ASSOCIATE-IL-60950/1456100200/>)
+
+<a id="near-r7"></a>
+
+### Illinois Veterans’ Home at Manteno — Ward Clerk Office Assistant
+
+Manteno · $47,220–$60,612/year · Tier B · Card `near-R7`
+
+**Résumé optional · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  State of Illinois careers (SAP SuccessFactors, illinois.jobs2web.com)
+- **How it works**  Apply on the posting sends non-State applicants to sign in or Sign Up on illinois.jobs2web.com first; the posting says applications must be made electronically through this site.
+- **Account**  Account required (Sign Up with email; State employees use Employee Login).
+- **Résumé**  Recommended but not required ('While not required, a Resume/Curriculum Vitae (CV) is recommended'). Titles that need coursework, a license or certification ask for those uploads under Additional Documents.
+- **Cover letter**  Not mentioned.
+- **Steps**  Posting (Apply) → Sign in or Sign Up (stopped here) → Electronic application (the State's External Applicant Guide describes it)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  State of Illinois careers account.
+- **Optional**  Résumé/CV (recommended).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in/Sign Up page; no account was created.
+- **Audit notes**  Ward Clerk Office Assistant (class 30010), keyboarding option, Illinois Veterans' Home at Manteno. Department of Veterans' Affairs. Closing date December 21, 2026. Starting salary $3,935 a month; full range $3,935–$5,051 a month. Union position (collective bargaining agreement applies). Agency contact: IDVA.HR.APPLICANTS@ILLINOIS.GOV. Application help: 'Application Resources' in the site footer.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Manteno-IVH-M-WARD-CLERK-OFFICE-ASSISTANT-IL-60950/1456097900/>)
+
+<a id="near-r8"></a>
+
+### NuMark Credit Union — Universal Service Representative
+
+Warrenville and Plainfield · $23–$24/hr · Tier C · Card `near-R8`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  ApplicantPro (isolved Talent Acquisition)
+- **How it works**  The 'Apply now' box on NuMark Credit Union's ApplicantPro job page.
+- **Account**  Identity check first: 'Continue with phone number' (one-time text code) or 'Continue with email' (one-time code).
+- **Résumé**  Not visible before verification.
+- **Cover letter**  Not visible before verification.
+- **Steps**  Apply now: verify identity by phone or email code (stopped here) → Application screens (not visible before verification)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Phone number or email, plus the one-time code sent to it.
+- **Checks along the way**  One-time code.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'How would you like to verify your identity?'; nothing entered. One-time codes are yours to handle.
+- **Audit notes**  Universal Service Representative, NuMark Credit Union, Warrenville, IL (the branch is closed Sundays).
+
+**Application page**  [Open](<https://numarkcu.applicantpro.com/jobs/4252727>)
+
+#### Pay below target
+
+<a id="near-r9"></a>
+
+### Thornton Township HSD 205 — Financial Assistant
+
+South Holland · Thornwood High School · $40,250/year · Tier B · Card `near-R9`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Thornton Township High School District 205's Frontline (AppliTrack) posting, job 8983, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer; Per the job description: typing at 55 wpm minimum with 75% on a clerical entry exam (Word, Excel, PowerPoint).
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Thornton Township High School District 205's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Administrative Assistant – Financial Assistant, Thornwood High School, 12-month. $40,250 per the clerical contract. Posted 11/19/2026; closes 12/31/2026. Wants strong math, Word, Excel and PowerPoint, and 55 wpm typing. Duties: building purchase orders, invoices and accruals, activity-account balances, department budgets, Infinite Visions and AS/400, travel requests, SRO timesheets, front-office phones and visitors.
+
+**Application page**  [Open](<https://www.applitrack.com/tthsd205/onlineapp/jobpostings/view.asp?AppliTrackJobId=8983&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r10"></a>
+
+### Thornton Township HSD 205 — Administrative Assistant, Bursar’s Office
+
+Harvey · Thornton Township High School · Prorated from $40,250/year · Tier B · Card `near-R10`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Frontline Applicant Tracking (AppliTrack)
+- **How it works**  'Apply' on Thornton Township High School District 205's Frontline (AppliTrack) posting, job 8960, opens the district's online employment application in a new window: START, LOGIN to an existing application, or IMPORT from another Frontline district.
+- **Account**  Step 1 creates an application login: email (entered twice), a password and a secret question with answer. The application can be saved and finished within 25 days; the district can see it while it is in progress.
+- **Résumé**  Not on step 1; later steps appear after the login is created.
+- **Cover letter**  Not on step 1.
+- **Steps**  Welcome page (START / LOGIN / IMPORT from another Frontline district) → 1. Personal Info: name, other names on transcripts or certificates, email, password, secret question → Further steps appear in the left menu after step 1 (not visible yet)
+- **Questions they ask**  Later steps are not visible until step 1 creates the login.
+- **Required to apply**  First and last name; Email (twice); Password; Secret question and answer; Per the job description: typing at 55 wpm minimum with 75% on a clerical entry exam (Word, Excel, PowerPoint).
+- **Optional**  Middle initial and suffix; Other names used on transcripts or certificates.
+- **Checks along the way**  The welcome page says the full application takes at least 30–60 minutes, can be finished within 25 days, and asks you not to type in all capital letters.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Opened Thornton Township High School District 205's welcome page (the same Frontline system as cards bridge-N2 and bridge-S1, where step 1 was read); nothing was typed and no login was created.
+- **Audit notes**  Administrative Assistant – Bursar's Office, Thornton Township High School. Pay is a proration of the $40,250 clerical-contract base. Posted 10/27/2026; closes 12/31/2026. Same 55 wpm and 75% clerical-exam requirement. Duties: fee statements and prepayments, fines and refunds, daily register balancing and deposits, purchase orders and bills for Thornton and Thornridge, NSF check collection, summer-school registration money.
+
+**Application page**  [Open](<https://www.applitrack.com/tthsd205/onlineapp/jobpostings/view.asp?AppliTrackJobId=8960&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-r11"></a>
+
+### Consolidated HSD 230 — Deans’ Specialist
+
+Palos Hills · Stagg High School · $21.49/hr · 8 hours a day · Tier C · Card `near-R11`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  Skyward Applicant Tracking (Consolidated HSD 230)
+- **How it works**  'Apply' on District 230's Skyward job board (posting 666) opens the Skyward sign-in page: username and password, 'New User? Sign Up', or 'Sign In with Google'.
+- **Account**  Skyward applicant account required (sign up, or sign in with Google).
+- **Résumé**  Not visible before sign-in.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Job posting (Apply) → Skyward sign in or sign up (stopped here) → Application tabs, starting with 'General' (not visible before sign-in)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Skyward account.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Skyward sign-in page; no account was created and Google sign-in was not used.
+- **Audit notes**  Deans' Specialist, Amos Alonzo Stagg High School (Palos Hills). Full time, hourly, $21.49, 8 hours a day. Posted 11/25/2026; deadline until filled. The posting's job description says only 'Dean's Specialist'; benefits listed: medical, dental, vision, life.
+
+**Application page**  [Open](<https://skyward.iscorp.com/ConsolidatedHSILSky/ApplicantTracking/JobBoard/ViewAll/666>)
+
+<a id="near-r12"></a>
+
+### Orland SD 135 — Office Assistant
+
+Orland Park · $19/hr · full-time · Tier C · Card `near-R12`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  Red Rover (K-12 hiring)
+- **How it works**  'Apply Now' on Orland School District 135's Red Rover posting opens 'Apply Now – You can save your progress at any time and come back later. To begin, please enter your email below', then Next.
+- **Account**  Email first; Red Rover keeps a saved application under that email ('Sign In' for returning applicants).
+- **Résumé**  Not visible before the email step. The posting says to upload all supplementary materials electronically; hard copies are not accepted.
+- **Cover letter**  Not visible before the email step.
+- **Steps**  Job posting (Apply Now) → Email address (stopped here) → Application pages (not visible yet)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Email address.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Email step; nothing entered.
+- **Audit notes**  Office Assistant 2026-27 (job RR-162680), High Point School, Orland Park (grades 3–5); reports to the Principal/Assistant Principal. Full time, school year, 7 hours a day; Category B of the support contract, starting $19.00/hr plus benefits. Posted 11/16/2026. HS diploma or equivalent and/or 6 months of similar experience; keyboarding, basic math, Google Workspace; MS Office and Skyward preferred. Duties: front office, visitor check-in and Raptor background checks, attendance, dismissals, phones, registration and residency checks, lunch counts, bus lists, student records, covers for the school secretary.
+
+**Application page**  [Open](<https://jobs.redroverk12.com/org/osd135/opening/162680>)
+
+#### Evening hours
+
+<a id="near-r13"></a>
+
+### Village of South Holland — Police Records Clerk
+
+South Holland · Up to $23.50/hr · 3–11 p.m. · Tier C · Card `near-R13`
+
+**No résumé asked · No account needed · Whole form read**
+
+- **Applies through**  Paper application (PDF) returned by email
+- **How it works**  The posting links the Village's general 'Application for Employment' (a 5-page print-and-fill PDF) and says to email the completed application to Employment@SouthHolland.org. The PDF has no fillable fields: print it in ink or type it, sign it, then scan or photograph it to email.
+- **Account**  None.
+- **Résumé**  Not requested. The certification mentions an 'accompanying resume, if any', so one can be attached.
+- **Cover letter**  Not requested.
+- **Steps**  Open the application PDF from the posting → Page 1: personal information and general questions → Page 2: employment record (4 employers) → Page 3: education, training, licences and 5 references → Pages 4–5: certification, background and credit-history consent, signature and date → Email the completed application to Employment@SouthHolland.org
+- **Questions they ask (12)**
+  1. Do you have any commitments to another employer that might affect your employment with us? (if yes, give details) _(yes/no + text, required)_
+  2. How were you referred to us? (newspaper, agency, school, other; name of referral source) _(choice + text, required)_
+  3. Were you previously employed by us? If yes, when? _(yes/no + text, required)_
+  4. List any friends or relatives working for us _(text, optional)_
+  5. Are you below the age of 18? _(yes/no, required)_
+  6. Are you legally authorized to work in the United States? _(yes/no, required)_
+  7. Please list any experiences, skills, or qualifications which you feel would especially qualify you to work with the Village _(text, optional)_
+  8. Are you able to perform the essential functions, with or without accommodation, of the position for which you are applying? _(yes/no, required)_
+  9. Are you willing to undergo a pre-employment physical exam and substance abuse screening test? _(yes/no, required)_
+  10. Criminal offense question (yes/no; if yes: date, location, nature). The form says an affirmative answer will not automatically disqualify you. _(yes/no + details, required)_
+  11. Have you ever served in any military organization in the United States? (branch, start and end dates, rank at separation, duties) _(yes/no + details, required)_
+  12. May we contact these employers? _(yes/no, required)_
+- **Required to apply**  Application date, full name, street address, city, state, ZIP; Home and cell phone, email address; Date available for work; type of employment desired (full time, part time, temporary); Answers to the general questions (below); Employment record: up to 4 employers, most recent first: employer, dates of hire and separation, address, phone, email, job title, duties, reason for leaving; Education: high school, college, graduate school, trade or business school (graduated yes/no, degree, major or course of study); Five references: name, address, occupation, phone, email; Signature and date.
+- **Optional**  Military branch, service dates, rank at separation and duties (if you served); Other formal training; Professional licences or certificates.
+- **Agreements you make**  Affirm the information (and any accompanying résumé) is true and complete; falsification or omissions can disqualify or justify dismissal; At-will employment acknowledgement; Offer conditioned on proof of work eligibility and passing a substance-abuse screen; Authorize schools and current and past employers to release information; Acknowledgment and consent for a background check (work, education, criminal record) and a credit-history report through TransUnion, with your rights under federal law.
+- **Where the walk-through stopped**  Whole form read. Read all 5 pages of the PDF in the browser without saving it; nothing filled in or emailed.
+- **Audit notes**  SHPD Full-Time Records Clerk, South Holland Police Department, 3 p.m.–11 p.m. shift; weekends, holidays, overtime and emergency call-outs possible. Up to $23.50/hr DOQ, IMRF. Needs 18+, HS diploma or GED, strong writing, confidentiality and customer service. Works in 20+ police databases and LEADS, court clerk duties, tow and impound paperwork, state profiling reports. The application form says it is not used for police officer or firefighter/paramedic jobs.
+
+**Application page**  [Open](<https://www.southholland.org/departments/employment-opportunities/shpd-records-clerk>)
+
+#### Experience or work type
+
+<a id="near-r22"></a>
+
+### Illinois Attorney General — Legal Secretary 26-44
+
+Chicago · $48,384–$61,608/year · Tier C · Card `near-R22`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  GovernmentJobs (NEOGOV)
+- **How it works**  Illinois Attorney General posting on GovernmentJobs.com. 'Apply' opens the GovernmentJobs sign-in page.
+- **Account**  GovernmentJobs/NEOGOV account required (email and password); signing in or creating an account accepts NEOGOV's Terms of Use and privacy policy.
+- **Résumé**  Not visible before sign-in; the posting itself gives no document instructions.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Posting (Apply) → GovernmentJobs sign-in or account creation (stopped here) → Application (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  GovernmentJobs account.
+- **Agreements you make**  NEOGOV Terms of Use and privacy policy (at sign-in).
+- **Checks along the way**  Cloudflare check on the sign-in page (passed automatically).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in page; nothing entered.
+- **Audit notes**  Legal Secretary (General Law Bureau), Chicago, job number 26-44, opened October 30, 2026. $48,384–$61,608 a year. The posting has no supplemental-questions tab (only Description and Benefits). Qualifications: 2 years of legal secretarial or business college plus 1 year of secretarial experience, or high school/GED plus 3 years of secretarial or related experience, preferably legal.
+
+**Application page**  [Open](<https://www.governmentjobs.com/jobs/5535854-0/legal-secretary-26-44>)
+
+<a id="near-r23"></a>
+
+### Illinois Attorney General — Accountant, Charitable Trust 26-26
+
+Chicago · $64,125–$75,672/year · Tier C · Card `near-R23`
+
+**Résumé step not seen · Account or sign-in needed · Stopped at a sign-in or verification step**
+
+- **Applies through**  GovernmentJobs (NEOGOV)
+- **How it works**  Illinois Attorney General posting on GovernmentJobs.com. 'Apply' opens the GovernmentJobs sign-in page.
+- **Account**  GovernmentJobs/NEOGOV account required (email and password); signing in or creating an account accepts NEOGOV's Terms of Use and privacy policy.
+- **Résumé**  Not visible before sign-in; the posting itself gives no document instructions.
+- **Cover letter**  Not visible before sign-in.
+- **Steps**  Posting (Apply) → GovernmentJobs sign-in or account creation (stopped here) → Application (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  GovernmentJobs account.
+- **Agreements you make**  NEOGOV Terms of Use and privacy policy (at sign-in).
+- **Checks along the way**  Cloudflare check on the sign-in page (passed automatically).
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Sign-in page; nothing entered.
+- **Audit notes**  Accountant, Charitable Trust Bureau, Chicago, job number 26-26, opened July 15, 2026. $64,125–$75,672 a year. The posting has no supplemental-questions tab (only Description and Benefits). Qualifications: bachelor's in accounting, business administration or related field preferred, plus 1 year of accounting or auditing experience; an equivalent mix of education and experience may substitute.
+
+**Application page**  [Open](<https://www.governmentjobs.com/jobs/5412224-0/accountant-charitable-trust-chicago-26-26>)
+
+<a id="near-r24"></a>
+
+### First Chicago Insurance — Total Loss Claims Specialist
+
+Bedford Park · $40,000–$58,000/year · Tier C · Card `near-R24`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  ApplicantPro (isolved Talent Acquisition)
+- **How it works**  The 'Apply now' box on First Chicago Insurance's ApplicantPro job page.
+- **Account**  Identity check first: 'Continue with phone number' (one-time text code) or 'Continue with email' (one-time code).
+- **Résumé**  Not visible before verification.
+- **Cover letter**  Not visible before verification.
+- **Steps**  Apply now: verify identity by phone or email code (stopped here) → Application screens (not visible before verification)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Phone number or email, plus the one-time code sent to it.
+- **Checks along the way**  One-time code.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Stopped at 'How would you like to verify your identity?'; nothing entered. One-time codes are yours to handle.
+- **Audit notes**  Total Loss Claims Specialist, Bedford Park, IL. Same ApplicantPro site as First Chicago's other postings in this audit.
+
+**Application page**  [Open](<https://firstchicagoinsurance.applicantpro.com/jobs/4293427>)
+
+<a id="near-r25"></a>
+
+### Performance Equity Partners — Loan Processor or Assistant
+
+Tinley Park · Pay not posted · Tier C · Card `near-R25`
+
+**No live application found**
+
+- **Applies through**  Chamber job board (GrowthZone)
+- **How it works**  Tinley Park Chamber of Commerce job board post by Performance Equity Partners Inc. (posted September 22, 2026). No apply button, form, email or phone on the post.
+- **Account**  n/a.
+- **Résumé**  No upload on the post.
+- **Cover letter**  n/a.
+- **Steps**  Chamber job post (no apply route)
+- **Questions they ask**  None seen on the screens reached.
+- **Where the walk-through stopped**  No live application found. No online application exists on the post; contact the employer directly.
+- **Audit notes**  Loan processor or loan department clerk for a manufactured-home mortgage lender in Tinley Park: file management, checklists and pipeline tracking from application through closing.
+
+**Application page**  [Open](<https://tools.tinleychamber.org/jobs/Details/loan-processor-or-assistant-357326>)
+
+<a id="near-r26"></a>
+
+### Pace Suburban Bus — Inventory Controller
+
+Markham · Expected start $44,784–$54,105/year · Tier C · Card `near-R26`
+
+**Résumé step not seen · Email or code first · Stopped at a sign-in or verification step**
+
+- **Applies through**  Oracle Recruiting Cloud (Pace Careers)
+- **How it works**  Pace's Oracle careers site. 'Apply Now' opens Oracle's easy-apply flow, which starts with 'Let's get started – What's your email?'
+- **Account**  Email first; Oracle's flow then normally sends a verification code to that address before showing the application (not triggered here).
+- **Résumé**  Not visible before the email step.
+- **Cover letter**  Not visible before the email step.
+- **Steps**  Job page (Apply Now) → Email address (stopped here) → Application pages (not opened)
+- **Questions they ask**  None seen on the screens reached.
+- **Required to apply**  Email address.
+- **Where the walk-through stopped**  Stopped at a sign-in or verification step. Email step; nothing entered.
+- **Audit notes**  Inventory Controller, Pace Suburban Bus. Same Oracle apply flow as Pace job 323 (checked there).
+
+**Application page**  [Open](<https://iaymqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/328>)
+
