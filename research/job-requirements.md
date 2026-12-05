@@ -1,6 +1,6 @@
 # Job requirements and résumé research
 
-Reviewed December 4, 2026. This archive covers 39 original leads and 11 additions from Indeed, HiringCafe and LinkedIn. The <a href="https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/">site</a> has the cards, source status and personal tracker.
+Reviewed December 4, 2026. This archive covers 39 original leads and 52 additions from Indeed, HiringCafe and LinkedIn. The candidate has confirmed fluent Spanish. The <a href="https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/">site</a> has the cards, source status and personal tracker. The [screening notes](second-pass-screening.md) capture other relevant leads and their requirements.
 
 - **Open on employer site** indicates that the exact role appeared on an employer’s listing or application route at review.
 - **Listed on job board** indicates that a board or indexed posting was readable. The employer can close it before the board updates.
@@ -12,6 +12,266 @@ Use the résumé prompts to find examples from your own work. Add software, lang
 [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge)
 
 ## Strong fit
+
+### Temperature Equipment Corporation — Sales Order Coordinator
+
+Tinley Park · **Listed on job board** · Card `strong-N7`
+
+- **Qualifications**  The posting gives a high school diploma and/or two years of administrative, coordination or order-processing experience. Strong customer service and Excel, Word and Outlook.
+- **Preferred or worth confirming**  Associate degree or five years of relevant coordination or order work.
+- **Work and responsibilities**  Enter e-commerce and customer orders, coordinate updates across departments, and keep the customer informed through fulfillment.
+- **Pay, schedule and availability**  Weekdays 8–5 or 9–6, with a rotating Saturday 8–noon about every six weeks. Lists health coverage, PTO and 401(k) matching.
+- **Résumé evidence to use if applicable**  Describe an order you corrected or tracked across sales and shipping, including the records you checked.
+- **Advertised pay and source**  $20–$24/hr · full-time, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=9e2d7f0cdaccf2f8>) · [Additional source](<https://hiringcafe.com/job/sales-order-coordinator-temperature-equipment-corporation-tinley-park-haf4b7en901g14ie>)
+
+### Fitzsimmons Hospital Services — Collections & Accounts Receivable Specialist
+
+Oak Forest · **Listed on job board** · Card `strong-N8`
+
+- **Qualifications**  High school diploma or GED, two years in collections, AR, billing or related finance/customer service, high-volume phone/email work, and Excel, Word and Outlook.
+- **Preferred or worth confirming**  Durable medical equipment, healthcare billing or equipment rental experience.
+- **Work and responsibilities**  Contact customers about overdue invoices, explain equipment charges and balances, process payments, and maintain billing and reporting records.
+- **Pay, schedule and availability**  Full-time, 40 hours, in-person office work. The posting lists medical options, dental/vision, life insurance, PTO and a 401(k) match.
+- **Résumé evidence to use if applicable**  Show a customer balance you researched and resolved. Use documented call or account volume if available.
+- **Advertised pay and source**  $20–$23/hr · 40 hours, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=365727931e83409f>)
+
+### Henricksen — Accounts Payable Specialist
+
+Oak Brook · **Open on employer site** · Card `strong-N9`
+
+- **Qualifications**  Three years of AP, spreadsheet and PDF skills, familiarity with digital signatures and paperless workflows, and strong communication.
+- **Preferred or worth confirming**  AS/400 P8 and advanced Excel.
+- **Work and responsibilities**  Match vendor invoices to customer orders, code expenses, monitor discrepancies, review postings and answer vendor payment questions.
+- **Pay, schedule and availability**  Employer showed an application route for requisition 4661318 and describes comprehensive benefits. Confirm plan and hours.
+- **Résumé evidence to use if applicable**  Use an invoice exception with the PO, receiving or customer-order record you used to resolve it.
+- **Advertised pay and source**  $30–$41/hr · full-time, on-site. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4661318>) · [Additional source](<https://www.linkedin.com/jobs/view/4490536676/>)
+
+### Milton Industries — Accounts Payable Clerk
+
+Chicago · **Listed on job board** · Card `strong-N10`
+
+- **Qualifications**  One to three years of AP or general accounting, ERP invoice processing, Excel, three-way matching, GL coding and basic accounting.
+- **Preferred or worth confirming**  Associate or bachelor degree preferred with equivalent experience considered. Plex, manufacturing, freight or tariff invoices and 1099 work are pluses.
+- **Work and responsibilities**  Enter invoices, perform three-way match, run payments, reconcile vendor statements and support month-end.
+- **Pay, schedule and availability**  HiringCafe shows full-time on-site. Confirm reporting address, pay, schedule and medical plan before comparing offers.
+- **Résumé evidence to use if applicable**  Show one AP example spanning approval, posting and follow-up. Mention manufacturing or distribution records if applicable.
+- **Advertised pay and source**  Full-time, on-site · pay unverified. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-clerk-milton-industries-chicago-illinois-ef3kewk32sp5gsyl>)
+
+### Shamrock Labels — Accounting Clerk
+
+Oak Brook · **Listed on job board** · Card `strong-N11`
+
+- **Qualifications**  Accounting associate degree or equivalent applicable experience. Accurate invoice matching and documentation.
+- **Preferred or worth confirming**  Experience reconciling vendor statements and handling distribution documents is directly relevant.
+- **Work and responsibilities**  Code and enter payables, match packing slips and POs, reconcile vendor statements monthly and invoice drop shipments.
+- **Pay, schedule and availability**  The listing gives full-time 35–40 hours, on-site status, 401(k) and medical, vision and dental coverage.
+- **Résumé evidence to use if applicable**  Describe catching a mismatch between a packing slip and invoice before payment.
+- **Advertised pay and source**  $20–$26/hr · 35–40 hours, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=4c129a2f9d70c1e8>)
+
+### AIT Worldwide Logistics — Accounts Receivable Agent
+
+Itasca · **Open on employer site** · Card `strong-N12`
+
+- **Qualifications**  High school degree, accurate account follow-up and clear customer communication.
+- **Preferred or worth confirming**  One year of AR and familiarity with Microsoft Office, CargoWise, AS/400 and GetPaid.
+- **Work and responsibilities**  Follow balances, investigate payment and billing issues, and coordinate payment activity in a freight-forwarding portfolio.
+- **Pay, schedule and availability**  Employer requisition 7280 shows an application route, tuition reimbursement and health and retirement benefits.
+- **Résumé evidence to use if applicable**  Connect a real billing discrepancy to the shipment, payment or invoice documents you used to resolve it.
+- **Advertised pay and source**  $24.10–$34/hr · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://careers-aitworldwide.icims.com/jobs/7280/accounts-receivable-collector/job>) · [Additional source](<https://hiringcafe.com/job/accounts-receivable-agent-ait-worldwide-logistics-itasca-illinois-hs19nw3o98a1eaed>)
+
+### The Raymond Corporation — Accounts Receivable Specialist
+
+Warrenville · **Listed on job board** · Card `strong-N13`
+
+- **Qualifications**  High school diploma or GED, one year of accounting or related experience, and proficiency with Outlook, Word and Excel.
+- **Preferred or worth confirming**  Work documenting receivable correspondence, investigating accounts and maintaining accurate payment records.
+- **Work and responsibilities**  Support AR operations and customer account follow-up in a warehouse-equipment business.
+- **Pay, schedule and availability**  The description gives an hourly starting rate. Verify the exact employer entity, worksite, hours and benefits.
+- **Résumé evidence to use if applicable**  Show how you tracked an invoice or customer payment from the initial question through reconciliation.
+- **Advertised pay and source**  From $24/hr · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-the-raymond-corporation-warrenville-jyc24ydri81etrit>)
+
+### Levata — Accounts Receivable Specialist
+
+Chicago · **Listed on job board** · Card `strong-N14`
+
+- **Qualifications**  Two or more years in accounting and strong computer and Excel skills.
+- **Preferred or worth confirming**  Associate or bachelor degree preferred.
+- **Work and responsibilities**  Manage and reconcile receivables, provide invoices and help clients complete ACH, W-9 and other payment documentation.
+- **Pay, schedule and availability**  The board lists medical, dental, vision, life, paid leave and 401(k). Confirm exact office and work pattern.
+- **Résumé evidence to use if applicable**  Highlight accurate customer account follow-up and how you resolved a missing or mismatched document.
+- **Advertised pay and source**  $22.50–$24/hr · hourly. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=ff266c21a26af65d>) · [Additional source](<https://hiringcafe.com/job/accounts-receivable-specialist-levata-chicago-illinois-c3m6iirhbh88kayu>)
+
+### Lakeshore Recycling Systems — Collections Specialist
+
+Rosemont · **Listed on job board** · Card `strong-N15`
+
+- **Qualifications**  High school diploma or equivalent, two years of B2B collections, and Excel, Word and Outlook.
+- **Preferred or worth confirming**  Fluent Spanish, consumer collections, construction or waste industry experience, and NACM or similar training. Finance degree preferred.
+- **Work and responsibilities**  Contact commercial accounts, reconcile balances, help with card chargebacks and returned payments, and process lien-waiver requests.
+- **Pay, schedule and availability**  Board gives hourly pay and notes some regional travel. Confirm full-time schedule and benefits.
+- **Résumé evidence to use if applicable**  Show a real B2B dispute or returned payment and how you used Spanish to clarify the next step if applicable.
+- **Advertised pay and source**  $23–$29/hr · confirm hours. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1e78351a625117b3>)
+
+### Solina Group — Accounting Assistant – Accounts Receivable
+
+Bolingbrook · **Listed on job board** · Card `strong-N16`
+
+- **Qualifications**  High school or GED, three to five years in accounting, AR or administrative/clerical work, and Excel and Word.
+- **Preferred or worth confirming**  Customer portal work, receivables follow-up and accurate documentation are relevant.
+- **Work and responsibilities**  Support the receivable process and invoice uploads to customer portals. The board title says Accounting Assistant and the description calls the role AR Clerk.
+- **Pay, schedule and availability**  Board lists full-time in Bolingbrook. Confirm exact title, compensation and benefits.
+- **Résumé evidence to use if applicable**  Use an example of finding a missing invoice or supporting a routine payment reconciliation.
+- **Advertised pay and source**  Full-time · pay unverified. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=d941b9f4d674b6d9>)
+
+### Traffic Tech — Accounts Receivable Representative
+
+Chicago · **Listed on job board** · Card `strong-N17`
+
+- **Qualifications**  Two years of high-volume AR or collections, accurate account follow-up and clear customer communication.
+- **Preferred or worth confirming**  Sage 300, GetPaid or a comparable ERP or collections system.
+- **Work and responsibilities**  Follow outstanding invoices, confirm payments and work with customers and internal teams on receivable discrepancies.
+- **Pay, schedule and availability**  LinkedIn lists on-site work and medical, vision, dental and 401(k) benefits. Confirm office and pay.
+- **Résumé evidence to use if applicable**  Show how you prioritized a high-volume queue and resolved an invoice dispute with supporting information.
+- **Advertised pay and source**  Full-time, on-site · pay unverified. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491175635/>) · [Additional source](<https://hiringcafe.com/job/accounts-receivable-representative-traffic-tech-chicago-illinois-9qh79bkb14qujyya>)
+
+### Viking Electric — Credit Analyst – Addison
+
+Addison · **Listed on job board** · Card `strong-N18`
+
+- **Qualifications**  Two to three years of commercial credit or AR collections and a four-year business degree or equivalent experience.
+- **Preferred or worth confirming**  Distributor credit work, sales-tax documentation and sound customer-account judgment.
+- **Work and responsibilities**  Manage commercial receivables, assess account exposure and maintain sales-tax records for assigned customers.
+- **Pay, schedule and availability**  The reviewed description gives $26–$34.50/hr, weekday daytime office hours, possible incentive pay, health plans, retirement match and tuition support.
+- **Résumé evidence to use if applicable**  Show how you evaluated a credit or payment exception, what you documented and when you escalated.
+- **Advertised pay and source**  $26–$34.50/hr · full-time, weekdays. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/credit-analyst-addison-western-chicago-suburbs-viking-electric-606b9qkcpqhwkqlj>)
+
+### Chicago & Vicinity Laborers’ District Council Benefit Funds — Customer Service Representative – Bilingual
+
+Westchester · **Listed on job board** · Card `strong-N19`
+
+- **Qualifications**  Spanish, clear verbal and written communication, basic Word skills and ability to document benefit interactions.
+- **Preferred or worth confirming**  Knowledge of welfare benefits and eligibility requirements.
+- **Work and responsibilities**  Explain benefit status and coverage, record communications in MACESS and support transition to another case-tracking system.
+- **Pay, schedule and availability**  Board lists on-site full-time work, overtime, health, dental and vision insurance. Confirm starting placement within the range.
+- **Résumé evidence to use if applicable**  Describe a bilingual interaction where you explained complex account or coverage information and left accurate notes.
+- **Advertised pay and source**  $32.92–$42.51/hr · full-time, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=b49f0efff5e6a22e>)
+
+### Alpha Baking Company — Accounts Receivable Clerk
+
+Chicago · **Listed on job board** · Card `strong-N20`
+
+- **Qualifications**  High school diploma or equivalent, prior AR experience, computer, organization and communication skills.
+- **Preferred or worth confirming**  Experience reviewing quantity, damage and price claims in distribution is relevant.
+- **Work and responsibilities**  Reconcile customer deductions for shortages, damage and pricing and maintain account records.
+- **Pay, schedule and availability**  HiringCafe shows full-time on-site and $21/hr. Confirm assigned Chicago address, schedule and benefits.
+- **Résumé evidence to use if applicable**  Show how you compared a claim with order or delivery records and documented the credit decision.
+- **Advertised pay and source**  $21/hr · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-clerk-alpha-baking-company-chicago-illinois-w11z37tw934hxjhf>)
+
+### Sonova — Order Entry Representative
+
+Aurora · **Listed on job board** · Card `strong-N21`
+
+- **Qualifications**  High school diploma, GED or equivalent, one year in manufacturing and Microsoft Office comfort.
+- **Preferred or worth confirming**  Some college, two years of manufacturing data entry and SAP or other ERP experience.
+- **Work and responsibilities**  Enter and verify orders and account information for hearing-care products and coordinate corrections.
+- **Pay, schedule and availability**  HiringCafe shows full-time on-site and hourly pay. Confirm exact schedule and benefits.
+- **Résumé evidence to use if applicable**  Use an example of accurately entering a high-volume order and correcting data before it moved downstream.
+- **Advertised pay and source**  $20–$23/hr · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/order-entry-representative-sonova-aurora-illinois-7xojvbpeogqcbg7o>)
+
+### MedGyn Products — Accounts Receivable Clerk
+
+Westmont · **Listed on job board** · Card `strong-N22`
+
+- **Qualifications**  Two years in similar work and an associate degree or equivalent education and experience.
+- **Preferred or worth confirming**  Two consecutive years of college coursework preferred.
+- **Work and responsibilities**  Support receivables and customer accounts in medical-device distribution.
+- **Pay, schedule and availability**  Board shows full-time in-person work, health, dental and vision coverage, PTO and 401(k) match.
+- **Résumé evidence to use if applicable**  Show reliable financial record entry, customer communication and how you handled outstanding items.
+- **Advertised pay and source**  $19–$20/hr · full-time, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=01f345fd08cb934d>)
+
+### Pepper Construction — Accounts Payable Analyst
+
+Des Plaines · **Listed on job board** · Card `strong-N23`
+
+- **Qualifications**  Three to five years in AP or related finance, Microsoft 365, accounting system proficiency and accurate invoice and reconciliation work.
+- **Preferred or worth confirming**  Associate or bachelor degree in accounting, finance or business.
+- **Work and responsibilities**  Handle invoices, coding, approvals, vendor records, reconciliations and payment-run support.
+- **Pay, schedule and availability**  The posting gives $32/hr, full-time hybrid work and Des Plaines. Verify office days and benefits.
+- **Résumé evidence to use if applicable**  Describe an AP exception you researched and corrected and how you managed approvals to keep payments on time.
+- **Advertised pay and source**  $32/hr · full-time, hybrid. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-analyst-pepper-construction-des-plaines-illinois-76bp8tghn2jct97k>)
+
+### BEAR Construction — Accounts Payable Specialist
+
+Rolling Meadows · **Open on employer site** · Card `strong-N24`
+
+- **Qualifications**  High school or equivalent, two years in AP or related work, Outlook, Word and Excel, organization and attention to detail.
+- **Preferred or worth confirming**  Construction-vendor documentation and purchase-order controls are relevant.
+- **Work and responsibilities**  Review and process vendor AP records for a general contractor and help resolve invoice questions.
+- **Pay, schedule and availability**  The employer’s current careers page lists the exact role. The board gives salary and on-site status. Confirm overtime classification and benefits.
+- **Résumé evidence to use if applicable**  Give an invoice approval and follow-up example and explain which vendor or job records mattered.
+- **Advertised pay and source**  $55,000–$68,000/year · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://bearcc.com/careers/>) · [Additional source](<https://hiringcafe.com/job/accounts-payable-specialist-bear-construction-company-rolling-meadows-s2f23uvup38yfteh>)
+
+### Dentons US LLP — Accounts Payable Clerk
+
+Chicago · **Listed on job board** · Card `strong-N25`
+
+- **Qualifications**  Strong organization, communication and Microsoft Office skills, and ability to work accurately in a high-volume setting.
+- **Preferred or worth confirming**  Law-firm AP, 3E and Chrome River.
+- **Work and responsibilities**  Process vendor payments, reimbursement or invoice records and answer questions from internal clients and vendors.
+- **Pay, schedule and availability**  HiringCafe lists full-time hybrid work and the salary range. Confirm the employer route, office days and exact terms.
+- **Résumé evidence to use if applicable**  Show a high-volume AP example with accuracy and the deadline you met. Name your real ERP and expense tools.
+- **Advertised pay and source**  $62,000–$70,000/year · full-time, hybrid. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-clerk-chicago-dentons-us-llp-chicago-illinois-kivmnligli2xd2cr>) · [Additional source](<https://www.dentons.com/en/careers/careers-in-the-united-states/business-services-in-the-united-states/2026/november/accounts-payable-clerk>)
+
+### Independence Pet Group — Accounts Payable Specialist
+
+Remote · Chicago listed · **Listed on job board** · Card `strong-N26`
+
+- **Qualifications**  High school or equivalent and three years of high-volume AP with strong accuracy, documentation and vendor follow-up.
+- **Preferred or worth confirming**  Experience matching POs and receipts, identifying duplicate payments and supporting accruals.
+- **Work and responsibilities**  Review invoices and approvals, follow up on blocked or incorrect payments and research invoices for month-end accruals.
+- **Pay, schedule and availability**  LinkedIn describes medical and other benefits. The exact Workday page did not render during the first check. Confirm remote state eligibility, compensation and work hours.
+- **Résumé evidence to use if applicable**  Show a duplicate or unauthorized payment you prevented and explain the documents and approval controls you checked.
+- **Advertised pay and source**  Full-time · compensation unverified. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4494556248/>) · [Additional source](<https://independencepetgroup.wd12.myworkdayjobs.com/Careers/job/Chicago-IL/Accounts-Payable-Specialist_JR103210>)
 
 ### H.B. Fuller — Customer Service Agent – Bilingual
 
@@ -41,16 +301,16 @@ Romeoville · **Open on employer site** · Card `strong-N2`
 
 ### Molex — Collections Analyst – Mexico or Data Centers portfolio
 
-Lisle · **Listed on job board** · Card `strong-N3`
+Lisle · **Open on employer site** · Card `strong-N3`
 
-- **Qualifications**  open
+- **Qualifications**  Relevant collections, AR, AP or finance experience and Excel pivots, lookups and data manipulation. Professional English and Spanish fluency required for the Mexico portfolio.
 - **Preferred or worth confirming**  Business-related bachelor’s or HS/GED with relevant experience, global customers, electronic invoicing, customer portals, SAP, GetPaid and analytics or automation.
 - **Work and responsibilities**  Own collections for assigned accounts, resolve balances with customers and internal partners, and identify workflow improvements. The data-center portfolio has no Spanish screen.
 - **Pay, schedule and availability**  LinkedIn shows on-site Lisle work. The description lists health, retirement, paid leave and educational assistance subject to eligibility. Confirm the specific portfolio and hourly classification.
 - **Résumé evidence to use if applicable**  Show an account balance you reconciled, how you followed up, and the actual Excel methods you used. Specify Spanish proficiency accurately.
 - **Advertised pay and source**  $60,000–$70,000/year · variable pay eligible. Discovered via LinkedIn.
 
-**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4488276102/>) · [Additional source](<https://koch.avature.net/en_US/careers/JobDetail/United-States-AR-Collections-Analyst/197431>)
+**Sources**  [Job description](<https://koch.avature.net/en_US/careers/JobDetail/United-States-AR-Collections-Analyst/197431>) · [Additional source](<https://www.linkedin.com/jobs/view/4488276102/>)
 
 ### Parksite — Credit & Collections Administrator
 
@@ -76,7 +336,7 @@ Hoffman Estates · **Listed on job board** · Card `strong-N5`
 - **Résumé evidence to use if applicable**  Highlight an example of resolving a disputed balance or follow-up queue while keeping accurate notes and a positive client relationship.
 - **Advertised pay and source**  $25–$28/hr · full-time, onsite. Discovered via HiringCafe.
 
-**Sources**  [Job description](<https://hiringcafe.com/job/credit-and-collections-specialist-heritage-crystal-clean-hoffman-a2u1hyo2eouzpud0>)
+**Sources**  [Job description](<https://hiringcafe.com/job/credit-and-collections-specialist-heritage-crystal-clean-hoffman-a2u1hyo2eouzpud0>) · [Additional source](<https://www.crystal-clean.com/careers/>)
 
 ### Express Employment · client undisclosed — Bilingual Customer Service & Account Manager
 
@@ -206,7 +466,7 @@ Naperville · **Employer link inactive** · Card `strong-A3`
 - **Résumé evidence to use if applicable**  Quantify the account portfolio or transaction volume if known. Name the specific SAP or equivalent workflows you used.
 - **Original research snapshot**  $26–27/hr indexed; full-time Associate or equivalent AR experience Employer lists health, retirement, PTO; hybrid with at least one half-day onsite weekly.
 
-**Sources**  [View job description](<https://sourcebooks.applytojob.com/apply/bS0vcewpTc/Accounts-Receivable-Specialist>) · [Company / careers](<https://sourcebooks.applytojob.com/>) · [Sourcebooks careers](<https://www.sourcebooks.com/careers.html>) · [Built In role description](<https://www.builtinchicago.org/job/accounts-receivable-specialist/12154089>)
+**Sources**  [View job description](<https://sourcebooks.applytojob.com/apply/bS0vcewpTc/Accounts-Receivable-Specialist>) · [Company / careers](<https://sourcebooks.applytojob.com/>) · [Sourcebooks careers](<https://www.sourcebooks.com/careers.html>) · [Built In role description](<https://www.builtinchicago.org/job/accounts-receivable-specialist/12154089>) · [LinkedIn description, same inactive employer route](<https://www.linkedin.com/jobs/view/4488305096/>)
 
 ### Sonova — Accounts Receivable Specialist
 
@@ -327,6 +587,175 @@ New Lenox · **Listed on job board** · Card `strong-B6`
 
 ## Stretch jobs
 
+### Huntington Bank — Customer Experience Banker – Bilingual Spanish
+
+Bolingbrook · **Open on employer site** · Card `stretch-N5`
+
+- **Qualifications**  High school diploma or GED and one year of customer service or qualifying military experience, or bachelor’s degree. Confirm the branch’s Spanish assessment.
+- **Preferred or worth confirming**  Banking, goal-driven customer service, cash handling and digital banking are useful.
+- **Work and responsibilities**  Assist walk-in customers, resolve account issues and make appropriate referrals.
+- **Pay, schedule and availability**  The employer showed an Apply link and advertised hourly pay. Confirm rotating Saturdays, referral goals and benefits eligibility.
+- **Résumé evidence to use if applicable**  Describe a banking-adjacent customer issue and a real example of explaining account procedures in fluent Spanish.
+- **Advertised pay and source**  $23–$26/hr · full-time, office. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://huntington-careers.com/search/jobdetails/customer-experience-banker-bilingual-spanish--bolingbrook-il/fb79d8a8-afe5-4eb1-a6f0-907a2c5f8da7>) · [Additional source](<https://www.linkedin.com/jobs/view/4498252853/>)
+
+### AdventHealth — Registration Specialist
+
+Bolingbrook · **Open on employer site** · Card `stretch-N6`
+
+- **Qualifications**  High school graduate or equivalent, precise customer communications and ability to work across registration and insurance processes.
+- **Preferred or worth confirming**  Associate degree, one year of customer service, and insurance benefits knowledge preferred.
+- **Work and responsibilities**  Collect registration data, verify coverage and pre-authorizations, explain payment or document steps and coordinate with clinical teams.
+- **Pay, schedule and availability**  Employer showed Apply Now, Monday–Friday 8 a.m.–4:30 p.m. with no weekends or holidays, and day-one health benefits.
+- **Résumé evidence to use if applicable**  Show how you checked sensitive information against multiple records and explained a complicated next step to a customer.
+- **Advertised pay and source**  $18.17–$29.06 posted range · full-time. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://jobs.adventhealth.com/job/24260021>) · [Additional source](<https://www.linkedin.com/jobs/view/4495841316/>)
+
+### Athletico — Spanish Speaking Front Office Coordinator
+
+Melrose Park · **Open on employer site** · Card `stretch-N7`
+
+- **Qualifications**  High school diploma or GED and one to two years of customer service. This listing targets Spanish-speaking support.
+- **Preferred or worth confirming**  Healthcare administration, insurance knowledge and experience requesting or processing payments.
+- **Work and responsibilities**  Check patients in, support intake and financial clearance, resolve scheduling issues and escalate insurance questions to Billing.
+- **Pay, schedule and availability**  Employer showed an application route and full-time benefits. Compare offer placement within the posted hourly range.
+- **Résumé evidence to use if applicable**  Use examples of fluent Spanish service, maintaining customer records and handling payment questions.
+- **Advertised pay and source**  $16.60–$23.50/hr · full-time, on-site. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://careers-athletico.icims.com/jobs/68820/front-office-coordinator/job>) · [Additional source](<https://www.linkedin.com/jobs/view/4494012635/>)
+
+### AppFolio — Customer Care Specialist II – Payment Support
+
+Remote · Chicago listed · **Open on employer site** · Card `stretch-N8`
+
+- **Qualifications**  Two years in customer support, experience researching payment discrepancies, and one year of remote or hybrid work with assigned-shift adherence.
+- **Preferred or worth confirming**  Payments, billing or financial product support.
+- **Work and responsibilities**  Trace transactions and reconcile against ledgers or statements, explain resolutions, and escalate issues requiring another team.
+- **Pay, schedule and availability**  Employer showed an application route. Confirm Illinois remote eligibility, base pay versus OTE, benefits and assigned schedule.
+- **Résumé evidence to use if applicable**  Describe the steps you used to trace a payment and confirm a correction before responding to the customer.
+- **Advertised pay and source**  $23.50–$28.80/hr or OTE · full-time. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://www.appfolio.com/open-roles?ashby_jid=3aec1d25-97fc-4abf-bc31-b7e1186d1180>) · [Additional source](<https://www.linkedin.com/jobs/view/4492795313/>)
+
+### Ramp — Fraud Operations Specialist
+
+Remote · confirm Illinois eligibility · **Open on employer site** · Card `stretch-N9`
+
+- **Qualifications**  At least two years of fraud prevention or investigations and relevant card, payment, invoice, lending or comparable experience. Shift flexibility required.
+- **Preferred or worth confirming**  NACHA rules, card network disputes, chargebacks, ACH recovery and startup or process-improvement experience.
+- **Work and responsibilities**  Review suspicious payments, investigate cases and communicate decisions while following recovery and escalation procedures.
+- **Pay, schedule and availability**  Employer showed an application route and location-specific salary bands. Confirm the Illinois band, shift rotation and benefits.
+- **Résumé evidence to use if applicable**  Show anonymized fraud cases with evidence, outcome and escalation. Name the card or payment processes you actually used.
+- **Advertised pay and source**  Full-time · rotating nights, weekends and holidays. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe>) · [Additional source](<https://www.linkedin.com/jobs/view/4487563278/>)
+
+### United Airlines — Analyst – Fraud Operations
+
+Remote · Chicago listed · **Listed on job board** · Card `stretch-N10`
+
+- **Qualifications**  A bachelor’s degree or equivalent experience and at least two years reviewing alerts, transactions or customer activity in fraud, customer service or operations.
+- **Preferred or worth confirming**  Case-management, fraud, identity, payment, contact center or visualization tools.
+- **Work and responsibilities**  Investigate transaction or account alerts, document findings, and move cases through established reporting or escalation processes.
+- **Pay, schedule and availability**  HiringCafe provides the employer text, while the exact employer application route was unconfirmed. Verify current posting, remote eligibility and hours.
+- **Résumé evidence to use if applicable**  Describe how you worked a high-volume review queue, checked inconsistencies and documented a decision.
+- **Advertised pay and source**  Full-time · pay unverified. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/analyst-fraud-operations-remote-united-airlines-chicago-illinois-sjio5n3sieh9qlss>)
+
+### Reverb — Trust & Safety Intelligence Analyst
+
+Chicago · **Listed on job board** · Card `stretch-N11`
+
+- **Qualifications**  Experience in fraud, trust and safety, payments risk, investigations, analytics or a related field, plus experience using data to evaluate risk and maintaining structured documentation.
+- **Preferred or worth confirming**  SQL, business intelligence tools, fraud systems, control testing or change management.
+- **Work and responsibilities**  Identify risk trends in marketplace payments and behavior, investigate emerging issues, improve reporting and support control governance.
+- **Pay, schedule and availability**  The reviewed posting describes a full-time hybrid role, a salary range and benefits. Verify office frequency and the current employer listing.
+- **Résumé evidence to use if applicable**  Show a pattern you identified across transactions and explain how your documentation helped prevent repeat issues.
+- **Advertised pay and source**  $69,000–$80,000/year · full-time, hybrid. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://hiringcafe.com/job/trust-and-safety-intelligence-analyst-reverb-chicago-illinois-ht93ddd1v3qmwgu9>)
+
+### Byram Healthcare — Collections Associate
+
+Downers Grove · **Listed on job board** · Card `stretch-N12`
+
+- **Qualifications**  High school diploma or equivalent, one year of customer service or related experience, Microsoft Office and familiarity with medical terminology and insurance codes.
+- **Preferred or worth confirming**  Medical equipment, insurer communication and claims documentation experience.
+- **Work and responsibilities**  Answer questions from patients and insurers, review claims for clean submission, and follow up on payment and coverage issues.
+- **Pay, schedule and availability**  The posting shows full-time hourly pay and an employee benefits program. Confirm medical eligibility, hours and required healthcare terminology knowledge.
+- **Résumé evidence to use if applicable**  Show accurate case documentation and a customer payment or account discrepancy you resolved.
+- **Advertised pay and source**  $20/hr · full-time. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=59e4660ad1c9a564>)
+
+### Elevate — Bilingual Program Support Associate
+
+Remote · Chicago listed · **Listed on job board** · Card `stretch-N13`
+
+- **Qualifications**  Bilingual English and Spanish, advanced CRM such as Salesforce, two to four years of relevant experience or capacity to support several comparable programs, and multitasking.
+- **Preferred or worth confirming**  Bachelor’s degree preferred.
+- **Work and responsibilities**  Support several programs, maintain accurate client and program records, respond to inquiries and coordinate updates with project teams.
+- **Pay, schedule and availability**  LinkedIn lists remote Chicago work and medical, dental, vision and 401(k) benefits. Confirm Illinois work eligibility and any office or events requirement.
+- **Résumé evidence to use if applicable**  Show a bilingual case that moved through several steps in a CRM. Explain how you kept deadlines and records accurate.
+- **Advertised pay and source**  $55,000–$65,000/year · full-time. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491404769/>)
+
+### Wintrust Wealth Management — Trust Associate I
+
+Rosemont · **Open on employer site** · Card `stretch-N14`
+
+- **Qualifications**  One to three years in a supporting role, careful record handling and clear client communication.
+- **Preferred or worth confirming**  Associate or bachelor degree preferred.
+- **Work and responsibilities**  Support trust administrators, maintain account and client records and coordinate administrative follow-up.
+- **Pay, schedule and availability**  Workday requisition 262066-1 showed an Apply button. The posting gives an hourly band and annual bonus eligibility.
+- **Résumé evidence to use if applicable**  Describe a confidential account process that required records, approvals and communication across teams.
+- **Advertised pay and source**  $21.16–$27.40/hr · full-time, on-site. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://wintrust.wd1.myworkdayjobs.com/Search/job/Rosemont-IL/Trust-Associate-I_262066-1>) · [Additional source](<https://www.linkedin.com/jobs/view/4487836480/>)
+
+### Damotech — Bilingual Logistics Coordinator
+
+Lockport and Naperville · **Listed on job board** · Card `stretch-N15`
+
+- **Qualifications**  English and Spanish, one to three years of project coordination, and experience with installation scheduling, field service, warehouse operations or logistics.
+- **Preferred or worth confirming**  Experience coordinating installers, project managers, operations and customers.
+- **Work and responsibilities**  Schedule installations, align people and resources, update project records and coordinate with internal and external teams.
+- **Pay, schedule and availability**  Board lists 401(k) and health insurance. The posting requires five days of on-site work across both Lockport and Naperville. Confirm location split and travel.
+- **Résumé evidence to use if applicable**  Describe a schedule or order problem you resolved using bilingual communications and accurate tracking.
+- **Advertised pay and source**  $25–$28/hr · full-time, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=3df4934812ac9ce1>)
+
+### Pro Waste — Bilingual Customer Service Representative / Dispatcher
+
+Berkeley · **Listed on job board** · Card `stretch-N16`
+
+- **Qualifications**  English and Spanish, Excel, attention to detail, organization and ability to juggle priorities.
+- **Preferred or worth confirming**  Customer service, dispatch or administrative work. Waste management or logistics exposure helps.
+- **Work and responsibilities**  Book deliveries, pickups, exchanges and other service requests and follow them through to completion.
+- **Pay, schedule and availability**  Board lists 40 hours, 401(k) and PTO. Confirm health coverage and any after-hours or weekend work.
+- **Résumé evidence to use if applicable**  Show how you prioritized a backlog while keeping customers informed in English and Spanish.
+- **Advertised pay and source**  $20–$23/hr · 40 hours, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=0221d1de4ea3047b>)
+
+### RB Global · IAA — Buyer Care Specialist I
+
+Westchester · **Listed on job board** · Card `stretch-N17`
+
+- **Qualifications**  Three years of customer service and proficiency with Outlook, Word and Excel.
+- **Preferred or worth confirming**  Automotive, insurance or car-rental background.
+- **Work and responsibilities**  Register buyers, check documentation against program and state requirements, set up bidding access and help buyers resolve account issues.
+- **Pay, schedule and availability**  Board lists full-time weekday hybrid work, medical, dental, vision and 401(k) matching. Confirm pay and commuting days.
+- **Résumé evidence to use if applicable**  Use a real example of checking an account document or raising an exception without slowing legitimate orders unnecessarily.
+- **Advertised pay and source**  $18/hr · full-time, hybrid. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=f63e39df9cdd91fb>)
+
 ### Old Second National Bank — NSL Collections Specialist I, II or III – Early Stage
 
 Oakbrook Terrace · **Listed on job board** · Card `stretch-N1`
@@ -368,16 +797,16 @@ Blue Island · **Listed on job board** · Card `stretch-N3`
 
 ### PNC — Bilingual Spanish Teller
 
-Crest Hill · **Verify availability** · Card `stretch-N4`
+Crest Hill · **Open on employer site** · Card `stretch-N4`
 
-- **Qualifications**  open
+- **Qualifications**  Spanish speaking assessment required. The posting says this level typically requires no specific degree, experience, certification or license.
 - **Preferred or worth confirming**  Customer-facing service, referrals, technology education and risk awareness are relevant skills.
 - **Work and responsibilities**  Process teller transactions, help customers with digital options and referrals, and follow branch controls and risk procedures.
 - **Pay, schedule and availability**  PNC displayed R241615 with an Apply Now button. The description gives an expected two-business-day window from November 23 with possible extension. Recheck its Workday listing before applying and ask about base-pay method and branch schedule.
 - **Résumé evidence to use if applicable**  Show a customer transaction you checked for accuracy and a real example of explaining a process in Spanish.
 - **Advertised pay and source**  $33,000–$55,000 published base range. Discovered via LinkedIn.
 
-**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4494174102/>) · [Additional source](<https://careers.pnc.com/global/en/job/PNC1GLOBALR241615/Bilingual-Spanish-Teller>)
+**Sources**  [Job description](<https://careers.pnc.com/global/en/job/PNC1GLOBALR241615/Bilingual-Spanish-Teller>) · [Additional source](<https://www.linkedin.com/jobs/view/4494174102/>)
 
 ### Huntington Bank — Customer Experience Banker – Spanish preferred
 
@@ -416,7 +845,7 @@ Rosemont · **Listed on job board** · Card `stretch-S3`
 - **Résumé evidence to use if applicable**  Show an investigation from initial flag to documented disposition, stating the specific instrument or signals you actually worked with.
 - **Original research snapshot**  $52–67k/year indexed HS/equivalent; 2+ years qualifying fraud, disputes, banking or risk experience Confirm exact current requisition, benefits and hourly status.
 
-**Sources**  [View job description](<https://www.builtinchicago.org/job/fraud-analyst/12797368>) · [Company / careers](<https://www.wintrust.com/careers.html>)
+**Sources**  [View job description](<https://www.builtinchicago.org/job/fraud-analyst/12797368>) · [Company / careers](<https://www.wintrust.com/careers.html>) · [Matching HiringCafe description](<https://hiringcafe.com/job/fraud-analyst-wintrust-financial-corporation-rosemont-illinois-f32c2ti189apd1mw>)
 
 ### Solina — Purchasing Coordinator (R-870)
 
@@ -523,6 +952,110 @@ Oak Brook · **Verify availability** · Card `stretch-A6`
 **Sources**  [Employer / recruiter source](<https://connectsearchllc.com/>) · [Find company careers](<https://www.google.com/search?q=Connect+Search+official+careers+Oak+Brook>) · [Connect Search job listings](<https://connectsearchllc.com/search-jobs/>)
 
 ## Degree bridge
+
+### Prairie-Hills Elementary School District 144 — Anticipated Accounts Payable Specialist
+
+Markham · **Open on employer site** · Card `bridge-N2`
+
+- **Qualifications**  Computer and ten-key skills, Word, Excel and strong communication. District requests references and documentation including a valid Illinois license and transcripts for awarded degrees.
+- **Preferred or worth confirming**  Accounts payable or school business office experience and college accounting coursework.
+- **Work and responsibilities**  Prepare payment runs, track POs, maintain vendor and grant records, support Board reports and prepare 1099s.
+- **Pay, schedule and availability**  District JobID 2884 is anticipated pending Board approval, with a posted closing date of December 11, 2026. Confirm benefits and salary.
+- **Résumé evidence to use if applicable**  Show a payment control or PO-tracking example and exact spreadsheet skills. Ask which application documents apply to candidates without an awarded degree.
+- **Advertised pay and source**  8 hours/day · 12 months · negotiable pay. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://www.generalasp.com/phsd144/OnlineApp/JobPostings/view.asp?AppliTrackJobId=2884&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1&all=1%3D&category=Secretarial%2FClerical%3D>) · [Additional source](<https://hiringcafe.com/job/anticipated-accounts-payable-prairie-hills-elementary-school-district-6qknshtxevpxf7y6>)
+
+### Lauterbach & Amen — Accounts Payable Clerk
+
+Naperville · **Open on employer site** · Card `bridge-N3`
+
+- **Qualifications**  Zero to two years of AP, general accounting knowledge, intermediate Microsoft Office and strong communication and organization.
+- **Preferred or worth confirming**  Setting up new vendors.
+- **Work and responsibilities**  Support client AP, process invoices and maintain vendor and payment records across client accounting work.
+- **Pay, schedule and availability**  The role appears on the firm’s current openings list. The posting lists medical, dental, vision, life and disability coverage.
+- **Résumé evidence to use if applicable**  Use a detailed invoice-entry or vendor setup example to show accuracy and how you handled approvals.
+- **Advertised pay and source**  $50,000–$55,000/year · full-time, on-site. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://lauterbachamen.applicantstack.com/x/detail/a292r06xsci3>) · [Additional source](<https://hiringcafe.com/job/accounts-payable-clerk-lauterbach-and-amen-llp-naperville-illinois-9axkejfq9an3w3sv>)
+
+### FLX Fabrication — Accounting Assistant
+
+Chicago · New City · **Listed on job board** · Card `bridge-N4`
+
+- **Qualifications**  Familiarity with QuickBooks or similar software, basic Excel and understanding of invoices, POs, credits and expense coding.
+- **Preferred or worth confirming**  One to three years AP, bookkeeping or accounting support, or relevant skills and training. Accounting coursework, bookkeeping certificate and multi-company work help.
+- **Work and responsibilities**  Enter invoices, credits and card transactions, flag duplicates, match POs and receipts, review vendor statements and support month-end.
+- **Pay, schedule and availability**  Board lists 40 hours, weekdays in person, health, dental and vision coverage, PTO and 401(k). Confirm exact office and start date.
+- **Résumé evidence to use if applicable**  Prepare an example of checking a possibly duplicated invoice missing approval. State which source records and approvals you would verify.
+- **Advertised pay and source**  $25–$28/hr · 40 hours, on-site. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=770174c0fe289a83>)
+
+### Henricksen — Purchasing Coordinator
+
+Oak Brook · **Open on employer site** · Card `bridge-N5`
+
+- **Qualifications**  High school diploma or equivalent and three years in professional administration.
+- **Preferred or worth confirming**  AS/400 P8, Microsoft 365, digital signatures and PDF workflows.
+- **Work and responsibilities**  Verify and release vendor POs tied to customer orders, help with cash application, maintain audit files and track status with customers and vendors.
+- **Pay, schedule and availability**  Employer displayed an application route for 4677075. LinkedIn lists hybrid work. Confirm on-site days and benefits eligibility.
+- **Résumé evidence to use if applicable**  Show how you coordinated accurate order or purchase documentation with a supplier and internal team.
+- **Advertised pay and source**  $28–$35/hr · full-time, hybrid. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677075>) · [Additional source](<https://www.linkedin.com/jobs/view/4492477756/>)
+
+### City of East Chicago — HR/Payroll Coordinator
+
+East Chicago, Indiana · **Listed on job board** · Card `bridge-N6`
+
+- **Qualifications**  High school diploma or equivalent and working knowledge of payroll, timekeeping and personnel documentation.
+- **Preferred or worth confirming**  Associate degree, two years in payroll, accounting, HR or related administration, municipal work and HR or payroll systems.
+- **Work and responsibilities**  Verify biweekly payroll, resolve timekeeping discrepancies, process authorized personnel changes in MUNIS and prepare payroll audit reports.
+- **Pay, schedule and availability**  Indeed lists 40 hours and starts at $18/hr. Confirm entry rate, worksite, benefits and any residency expectations directly with the city.
+- **Résumé evidence to use if applicable**  Explain a recurring reconciliation involving records, approval and correction. Name any payroll or timekeeping tools you have used.
+- **Advertised pay and source**  From $18/hr · 40 hours. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=d905f658cb5fb054>) · [Additional source](<https://hiringcafe.com/job/hr-payroll-coordinator-city-of-east-chicago-east-chicago-indiana-8ftdz8rr1xb226vy>)
+
+### Oncourse Home Solutions — Specialist, Accounts Payable Compliance
+
+Naperville · **Open on employer site** · Card `bridge-N7`
+
+- **Qualifications**  High school, GED or equivalent experience, two years in AP, accounting operations or finance compliance, vendor-master and tax documentation, and AP payment controls.
+- **Preferred or worth confirming**  Associate degree and experience supporting 1099s, tax reporting and audit work.
+- **Work and responsibilities**  Maintain vendor records, assist unclaimed-property reporting and 1099s, audit invoice batches and back up ACH and payment runs.
+- **Pay, schedule and availability**  Employer showed Apply Now. The listing describes hybrid Naperville work, health, retirement, PTO and education reimbursement.
+- **Résumé evidence to use if applicable**  Show a controlled vendor setup, discrepancy investigation or approval check. Explain the records and safeguards you used.
+- **Advertised pay and source**  Full-time, hybrid · confirm posted range. Discovered via LinkedIn.
+
+**Sources**  [Job description](<https://oncoursehome.rec.pro.ukg.net/AME1507ARCW/JobBoard/91a0afbb-1e7d-4b17-8f53-b261bff79276/OpportunityDetail?opportunityId=e7666cdc-1173-4e07-8764-e7ae367d4d2e>) · [Additional source](<https://www.linkedin.com/jobs/view/4489106449/>)
+
+### Lumity — Accounting and Operations Assistant
+
+Chicago and Maywood · **Listed on job board** · Card `bridge-N8`
+
+- **Qualifications**  At least one year of organizational bookkeeping in QuickBooks Online and strong Microsoft 365 skills including Excel and SharePoint.
+- **Preferred or worth confirming**  Nonprofit experience is preferred.
+- **Work and responsibilities**  Maintain books for two locations, process invoices and expense reports, reconcile banking activity, prepare reports and support facilities operations.
+- **Pay, schedule and availability**  Board describes 37.5 hours, occasional evening events and health, retirement and paid leave benefits. Confirm Chicago and Maywood office days.
+- **Résumé evidence to use if applicable**  Describe an accounting workflow you managed in QuickBooks and how you balanced accuracy with multiple internal requests.
+- **Advertised pay and source**  $45,000–$46,800/year · 37.5 hours, hybrid. Discovered via Indeed.
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=f31d0bc492a382e9>)
+
+### Prairie-Hills Elementary School District 144 — Anticipated Payroll Specialist
+
+Markham · **Open on employer site** · Card `bridge-N9`
+
+- **Qualifications**  High school diploma and at least two years of related payroll-system experience or training, plus Excel and precise documentation.
+- **Preferred or worth confirming**  Associate degree, basic bookkeeping and familiarity with school payroll or pension processes.
+- **Work and responsibilities**  Compute biweekly payroll, process deductions, update personnel and pension records, reconcile payroll reports and answer staff questions.
+- **Pay, schedule and availability**  District JobID 2885 shows a December 11, 2026 closing date and start pending approval. It lists life, health, dental and vision benefits.
+- **Résumé evidence to use if applicable**  Highlight payroll, timekeeping or deduction work you have performed. Document training and tools accurately.
+- **Advertised pay and source**  From $55,000/year · pending Board approval. Discovered via HiringCafe.
+
+**Sources**  [Job description](<https://www.generalasp.com/phsd144/OnlineApp/JobPostings/view.asp?AppliTrackJobId=2885&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1&all=1%3D&category=Secretarial%2FClerical%3D>)
 
 ### DuPage Overhead Garage Doors — Accounts Payable / Accounts Receivable Specialist
 
