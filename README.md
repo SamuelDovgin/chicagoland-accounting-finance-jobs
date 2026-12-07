@@ -2,24 +2,78 @@
 
 [Open the career search site](https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/)
 
-A Tinley Park–centered research archive for accounting support, credit and collections, fraud review, bilingual customer operations and roles that build toward a degree. The site keeps the 120 original employer cards and 39 original job cards, with 52 additions reviewed on December 4, 2026, 13 added on December 5 and 42 more from a December 5 search of employer career pages and public-sector job boards. On December 5 every job card’s availability was re-checked and every online application was walked through up to submission, and the job lists were reranked into tiers with what those checks found.
+A Tinley Park–centered job search site built around one candidate’s résumé: about two and a half years of B2B credit and accounts receivable work at a wholesale distributor, bilingual in English and Spanish, now enrolled at a community college. It holds 185 job cards and a 120-employer watchlist. Every open job card has a version of the résumé rewritten for that listing, with a PDF preview, and all but 23 of the cards have a recorded walk-through of the online application.
 
-Besides the Strong fit, Stretch and Degree bridge lists, the site has three more tabs:
+Nothing in this repository identifies the candidate. The name, contact details, employer, schools and exact dates stay on the owner’s computer and are filled in by the browser of the person using the site ([Privacy](#privacy)).
 
-- **Bilingual**: every job where Spanish is required, preferred or a plus.
-- **Public sector**: government, school district, college and transit jobs.
-- **Near misses**: 26 jobs that each miss one criterion, grouped by the catch.
+## What is on the site
 
-The Bilingual and Public sector tabs show the same cards as the main lists, so a status or note saved in one place appears in both. Every card carries one or two tags for the kind of employer, such as Manufacturing, Banking, Government or Small business. Jobs and employers that are schools (school districts and colleges) carry a purple graduation-cap badge, so they are easy to spot; every tier still has options that are not schools.
+- **Profile & résumé**: what the résumé shows and does not show, what employers call that experience, the target roles, the checklist of “add if true” statements, a box for personal details kept on the device, and a tool that tailors the résumé to any listing pasted in.
+- **Strong fit** (58): the candidate’s own line of work. Credit, collections, receivables, order-to-cash and customer account support, whatever years, degree or software a listing asks for.
+- **Stretch** (65): a step sideways or a level up. Senior credit and receivables jobs, experienced payables, fraud and risk, banking and lending, claims, healthcare billing and public-sector office work. It reaches on purpose.
+- **Degree bridge** (34): entry accounting, payables, payroll and purchasing jobs, and employers with tuition help, for someone studying toward a business or accounting degree.
+- **Near misses** (28): jobs with a catch in the terms, not the experience: pay not posted, part time, a long drive, pay under target or evening hours.
+- **Bilingual** (40) and **Public sector** (38): the same cards again, filtered. A status or note saved in one place shows in both.
+- **Employer watchlist** (120) and **Search guide**: where to look next, the search terms that match the résumé, and interview questions.
+
+A stated minimum is never a reason to hide a job. If a listing asks for more years, a degree or software the résumé does not show, the card says so in a note and stays where the work puts it. Each open card shows a **résumé match** (Direct, Close, Adjacent or Reach), tags for the kind of employer, and a purple graduation-cap badge when the employer is a school district or college. 13 cards that were closed or unconfirmed when last checked stay at the bottom of their lists so saved notes are not lost.
+
+## Tailored résumés
+
+Every job card has a **Tailored résumé** button. It opens a preview of the résumé rewritten for that listing: the same facts, the listing’s own vocabulary, the most relevant lines first. From there you can download a PDF, copy plain text for a form that wants the résumé pasted in, and see:
+
+- which stated requirements the résumé already covers, and which words from the listing now appear in it;
+- what the listing asks for that the résumé does not show, with an honest way to handle each;
+- “add if true” lines, for things that are probably true but not written on the résumé (collections follow-up, phone work, the system used, Spanish with customers). They stay out until the candidate ticks the statement;
+- what in the application can screen someone out: tests, required questions and closing dates;
+- where every line comes from on the original résumé.
+
+Nothing is invented. Every line rests on a line of the original résumé, and a checker enforces it. 172 of the 185 cards have their own version; the rest (closed postings) and any listing pasted into the Profile & résumé tab get one built from the closest of six base versions. The PDF is written in the browser as plain, selectable, one-column text, the layout applicant tracking systems read most reliably. [How the tailored résumés are built](research/resume-tailoring-method.md) has the rules in full.
+
+## Privacy
+
+- `private/` holds the original résumé, the personal details and the generated PDFs. `.gitignore` excludes it, so it is never committed or published.
+- Opened from the owner’s computer (`python3 -m http.server 8765` in this folder, then `http://localhost:8765`), the page reads `private/candidate.private.json` and every résumé fills in. Add `?public` to the address to see the page as everyone else does.
+- Anywhere else the page shows placeholders until details are typed in or imported on the Profile & résumé tab. They are kept in that browser’s storage only; nothing is sent to a server.
+- `sh tools/check-private.sh --all` scans every file git would publish for the strings in `private/identifiers.txt`. `sh tools/install-hooks.sh` makes git run that check before each commit on this computer.
+
+## Rebuilding
+
+```bash
+python3 tools/validate_tailoring.py
+```
+
+checks every tailored version against the honesty rules.
+
+```bash
+python3 tools/build_site.py
+```
+
+rebuilds `index.html` from `tools/site-layout.json` (which card sits in which list and tier), `tools/site-parts/` (the Profile and Search guide tabs, the styles and the cards added on December 6) and `research/tailored-resumes.json`. Card ids never change, so statuses and notes saved in a browser stay attached.
+
+```bash
+node tools/make-resumes.mjs
+```
+
+writes one PDF per job into `private/tailored-resumes/`, using the private details.
+
+## History
+
+The site keeps the 120 original employer cards and 39 original job cards, with 52 additions reviewed on December 4, 2026, 13 added on December 5 and 42 more from a December 5 search of employer career pages and public-sector job boards. On December 5 every job card’s availability was re-checked and every online application was walked through up to submission. On December 6 the active cards were opened again (none had closed), eight more cards were added and Solina’s purchasing coordinator card was rebuilt for its new Bolingbrook requisition, which made 154 job cards.
+
+Later on December 6 the candidate’s résumé was read for the first time. It showed credit and receivables experience where the site had assumed accounts payable, fraud prevention and customer service, so every card was placed again (32 changed list and 28 changed tier), 31 cards were added from a new search for credit, collections and receivables jobs, and a tailored résumé was written for each open card. That makes 185 job cards. The applications for 8 of the new cards were walked through the same day; the other 23 are marked “not walked through yet” on the card.
 
 ## Research archive
 
-- [Online application audit](research/application-audit.md) walks through the online application for all 146 job cards, up to but never including submission: the system used, account and sign-in steps, résumé and cover-letter rules, every screening question that could be seen, required fields, agreements, CAPTCHAs and where each walk-through had to stop. The same records are in [application-audit.json](research/application-audit.json) and [application-audit.csv](research/application-audit.csv), and every job card on the site has an **Online application: questions and résumé** section.
-- [Job requirements and résumé research](research/job-requirements.md) covers all 146 job cards, including the 26 near misses. Each entry records qualifications, preferred skills, responsibilities, pay and schedule evidence, sources and résumé prompts.
+- [How the lists changed when the résumé was read](research/retier-2026-12-06.md) lists every card’s old and new place and the reason, and the cards added that day.
+- [How the tailored résumés are built](research/resume-tailoring-method.md) gives the rules, the allowed and banned wording, the “add if true” statements and the PDF format. The wording itself is in [tailored-resumes.json](research/tailored-resumes.json).
+- [Online application audit](research/application-audit.md) walks through the online application for each job card, up to but never including submission: the system used, account and sign-in steps, résumé and cover-letter rules, every screening question that could be seen, required fields, agreements, CAPTCHAs and where each walk-through had to stop. The same records are in [application-audit.json](research/application-audit.json) and [application-audit.csv](research/application-audit.csv), and every job card on the site has an **Online application: questions and résumé** section.
+- [Job requirements and résumé research](research/job-requirements.md) covers all 185 job cards. Each entry records qualifications, preferred skills, responsibilities, pay and schedule evidence, sources, the résumé match and the résumé evidence to use.
 - [December 5 re-check log](research/availability-recheck-2026-12-05.md) records closed, unconfirmed, reopened and new postings, what was covered, which pages would not load, and the card changes and rank moves that followed the application walk-through.
-- [Openings archive](research/openings-archive.csv) is a spreadsheet of listings captured on December 5, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
+- [December 6 re-check log](research/availability-recheck-2026-12-06.md) records a second pass over every active card (none newly closed), the Solina Purchasing Coordinator posting that now lists Bolingbrook, the new leads from that day’s searches, and the later search made after the résumé was read.
+- [Openings archive](research/openings-archive.csv) is a spreadsheet of the 1030 listings captured on December 5 and 6, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
 - [Second-pass job screening](research/second-pass-screening.md) records the searches and relevant leads held for eligibility, availability, commute or work terms, from December 4 and 5.
 - [Employer watchlist research](research/employer-watchlist.md) records 120 employer-specific search paths and careers sources.
 - [Original link review](research/original-link-review.csv) records all 335 original link instances as of December 4. The 310 distinct destinations were opened in one Chrome tab. The final pass found 272 readable landings, 9 closed, inactive or missing pages, 26 verification or access screens, and three pages with no browser-readable text. Search results and company homepages count as readable landings, with posting availability tracked on the job cards. The association PDF was read separately.
 
-The original HTML is preserved in the first commit. Candidate tracker notes and statuses are stored in your browser.
+The original HTML is preserved in the first commit. Tracker notes and statuses are stored in your browser.

@@ -1,0 +1,5 @@
+# Local-only candidate details (full résumé, contact details, tailored résumé PDFs).
+# Nothing in private/ is ever committed or published.
+private/
+
+.DS_Store

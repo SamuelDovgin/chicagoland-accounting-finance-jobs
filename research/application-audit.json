@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-05",
- "note": "Application walk-throughs for every job card. Nothing was submitted.",
+ "checked": "2026-12-06",
+ "note": "Application walk-throughs for every job card. Nothing was submitted. Walked through on December 5, 2026, except the nine cards added or rebuilt on December 6: stretch-S4, strong-N33, stretch-N24, stretch-N26, stretch-N25, stretch-N27, near-R27, near-R28 and near-R29. The lists were ranked again on December 6 after the candidate’s résumé was read; the walk-throughs themselves did not change. 31 cards were added that day from a search for credit, collections and receivables work: 8 were walked through (stretch-P2, stretch-P1, strong-P2, strong-P3, strong-P1, stretch-P3, strong-P4, strong-P8); 23 have not been opened yet and are marked \"not walked\" (strong-P5, stretch-P6, near-P1, stretch-P4, stretch-P5, strong-P6, strong-P7, near-P2, strong-P9, strong-P10, strong-P11, strong-P12, strong-P13, stretch-P7, stretch-P8, stretch-P9, stretch-P12, stretch-P13, stretch-P10, stretch-P11, near-P3, near-P4, near-P5).",
  "cards": {
   "strong-N27": {
    "system": "Pinpoint (employer careers site)",
@@ -2012,20 +2012,41 @@
    "account_flag": "n/a"
   },
   "stretch-S4": {
-   "system": "Not available",
-   "url": "https://solina.wd502.myworkdayjobs.com/en-US/Sol_ext_car",
-   "how": "No live application on December 5.",
-   "account": "Not applicable.",
-   "resume": "Not applicable.",
-   "cover_letter": "Not applicable.",
-   "steps": [],
-   "required": [],
-   "questions": [],
-   "depth": "unavailable",
-   "stopped": "Solina's R-870 requisition page no longer exists (re-check earlier on December 5). Solina's Accounting Assistant card (strong-N16) uses the same Workday application.",
-   "questions_note": "No application to inspect.",
-   "resume_flag": "n/a",
-   "account_flag": "n/a"
+   "system": "Workday",
+   "url": "https://solina.wd502.myworkdayjobs.com/en-US/Sol_ext_car/details/Purchasing-Coordinator---onsite_R-1007",
+   "how": "'Apply' on Solina's Workday posting opens 'Start Your Application' with 'Apply Manually' and 'Use My Last Application'; 'Apply Manually' opens step 1.",
+   "account": "'Apply Manually' opened the first step without creating an account.",
+   "resume": "Collected in step 2, 'My Experience' (screen not opened).",
+   "cover_letter": "Not visible on step 1.",
+   "steps": [
+    "My Information",
+    "My Experience",
+    "Application Questions",
+    "Review"
+   ],
+   "required": [
+    "How did you hear about us?",
+    "Have you previously worked for Solina? (Yes/No)",
+    "Country",
+    "Legal first and last name",
+    "Email",
+    "Phone device type, country code and number"
+   ],
+   "optional": [
+    "Preferred name",
+    "Region, city, postal code, address line 1",
+    "Phone extension"
+   ],
+   "questions": [
+    "Step 1: have you previously worked for Solina?"
+   ],
+   "self_id": "No separate self-identification step is listed in the step bar.",
+   "depth": "partial",
+   "stopped": "Step 1 of 4 viewed with nothing typed; 'Next' was not pressed.",
+   "notes": "R-1007, posted about November 30 on the same Workday site and form as the Accounting Assistant card (strong-N16). It replaces R-870, whose page no longer exists. Primary location reads Eastvale, California; Bolingbrook is the second location.",
+   "questions_note": "Step 3 'Application Questions' exists but cannot be seen until step 1 is filled in.",
+   "resume_flag": "not seen",
+   "account_flag": "none"
   },
   "bridge-A5": {
    "system": "Not available",
@@ -5735,6 +5756,840 @@
    "notes": "Office Assistant 2026-27 (job RR-162680), High Point School, Orland Park (grades 3–5); reports to the Principal/Assistant Principal. Full time, school year, 7 hours a day; Category B of the support contract, starting $19.00/hr plus benefits. Posted 11/16/2026. HS diploma or equivalent and/or 6 months of similar experience; keyboarding, basic math, Google Workspace; MS Office and Skyward preferred. Duties: front office, visitor check-in and Raptor background checks, attendance, dismissals, phones, registration and residency checks, lunch counts, bus lists, student records, covers for the school secretary.",
    "resume_flag": "not seen",
    "account_flag": "email or code first"
+  },
+  "strong-N33": {
+   "system": "Jobvite (on Matson's careers page)",
+   "url": "https://www.matson.com/corporate/careers/job-postings.html?p=job%2FoHlYAfwk%2Fapply",
+   "how": "The Jobvite posting (jobs.jobvite.com/matson) opens inside matson.com's careers page; 'Apply' opens the application form on the same page. If 'Apply' seems to do nothing, load the page address ending in '/apply' directly.",
+   "account": "No account needed to start; the form says an email follows with how to check the application's status.",
+   "resume": "Required: an 'Add Resume*' selector is the first item on page 1.",
+   "cover_letter": "Optional: an 'Add Cover Letter' button sits under 'Additional Files (optional)'.",
+   "steps": [
+    "Page 1: résumé, personal information and questions",
+    "Next → (later pages not opened)"
+   ],
+   "required": [
+    "Résumé",
+    "First and last name",
+    "Email",
+    "Cell phone",
+    "Address: street, city, state, zip and country",
+    "How did you hear about us? ('Other' and 'Employee Referral' ask for details)",
+    "Do you have any relatives employed by Matson now or before? (Yes/No)"
+   ],
+   "optional": [
+    "Preferred first name, middle initial, suffix",
+    "Address line 2",
+    "Relative name(s)",
+    "LinkedIn profile",
+    "Cover letter and other files"
+   ],
+   "questions": [
+    "Do you have any relatives that are (or have been) employed by Matson? If so, list their name(s) below. (yes/no, required)"
+   ],
+   "self_id": "Not seen on page 1.",
+   "depth": "partial",
+   "stopped": "Page 1 scrolled through with nothing typed; 'Next' was not pressed.",
+   "notes": "Credit & Collections Representative, Matson Logistics, Downers Grove. Salary line on the form page: USD 45,000–52,000 annually.",
+   "questions_note": "Pages after 'Next' were not opened, so any further questions are not recorded.",
+   "resume_flag": "required",
+   "account_flag": "none"
+  },
+  "stretch-N24": {
+   "system": "Workday",
+   "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Orland-Park-IL/CSR-Teller---Orland-Park---FT_R74560",
+   "how": "'Apply' on Fifth Third's Workday posting (R74560) opens 'Start Your Application' with 'Autofill with Resume', 'Apply Manually', 'Use My Last Application' and 'Apply With LinkedIn', and asks that employment and military service for the last 20 years be filled in. 'Apply Manually' opens 'Create Account'.",
+   "account": "Account required: 'Create Account' asks for an email address and a password entered twice (8+ characters with upper, lower, number and special character). 'Already have an account? Sign In' is offered.",
+   "resume": "Not visible before an account exists.",
+   "cover_letter": "Not visible before an account exists.",
+   "steps": [
+    "Create Account/Sign In (stopped here)",
+    "My Information",
+    "My Experience",
+    "Application Questions 1 of 2",
+    "Application Questions 2 of 2",
+    "Voluntary Disclosures",
+    "Take Assessment",
+    "Review"
+   ],
+   "required": [
+    "Email address",
+    "Password (entered twice)",
+    "Tick the box 'Yes, I have read and consent to the terms and conditions'"
+   ],
+   "questions": [],
+   "self_id": "A separate 'Voluntary Disclosures' step is listed.",
+   "consents": [
+    "Creating the account agrees to the Data Protection and Privacy Policy and the California Consumer Privacy Act for Applicants, and the consent box covers the terms and conditions."
+   ],
+   "checks": [
+    "The step list includes an assessment ('Take Assessment') before review."
+   ],
+   "depth": "gate",
+   "stopped": "Stopped at 'Create Account'. No account was created and nothing was accepted.",
+   "notes": "Workday end date December 18, 2026. Requisition R74560; Orland Park, IL 60462.",
+   "questions_note": "Two 'Application Questions' steps and a 'Take Assessment' step exist; none can be seen until an account is created.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "near-R27": {
+   "system": "AppOne (Paychex)",
+   "url": "https://apply.appone.com/job/6b0dde336b5e9941b1922b15",
+   "how": "'Apply' on the AppOne job page opens a three-step application: 'Resume and cover letter', 'Personal information' and 'Education and experience'.",
+   "account": "No account needed; the form opens straight from 'Apply'.",
+   "resume": "Optional on step 1: attach a .txt, .doc, .docx, .pdf or .rtf file (under 5 MB) or enter it manually. A 'Resume auto-import' notice says a third-party service scans an uploaded résumé to fill the form, with a 'Skip the scan' choice.",
+   "cover_letter": "Optional on step 1: attach a file or enter it manually.",
+   "steps": [
+    "Resume and cover letter",
+    "Personal information",
+    "Education and experience (not opened)"
+   ],
+   "required": [
+    "First name",
+    "Last name",
+    "Phone number",
+    "Email",
+    "City",
+    "State"
+   ],
+   "optional": [
+    "Website",
+    "LinkedIn",
+    "Tick boxes to receive texts and emails from Paychex about status updates",
+    "Résumé and cover letter"
+   ],
+   "questions": [],
+   "consents": [
+    "A 'Terms of use' acknowledgement appears at submit: the information is shared with the employer and Paychex, its service provider."
+   ],
+   "depth": "partial",
+   "stopped": "Steps 1 and 2 viewed with nothing typed; 'Continue' on step 2 was not pressed and the terms-of-use acknowledgement was not accepted.",
+   "notes": "Home Health Medical Biller, Best Home Healthcare Network, Inc., Tinley Park. The AppOne page lists Part Time and Hybrid.",
+   "questions_note": "Steps 1 and 2 ask no screening questions; step 3 was not opened.",
+   "resume_flag": "optional",
+   "account_flag": "none"
+  },
+  "near-R28": {
+   "system": "ADP Recruiting (MyJobs)",
+   "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001232524406",
+   "how": "'Apply' on Hendrickson's ADP job page (requisition #26-1381) opens an ADP 'Welcome' sign-in that asks for an email address or a phone number.",
+   "account": "Sign-in or profile required: ADP asks for an email or phone number first and says it will prompt you to create a profile if it doesn't recognize you.",
+   "resume": "Not visible without signing in.",
+   "cover_letter": "Not visible without signing in.",
+   "steps": [
+    "ADP sign-in (email or phone)",
+    "Profile and application screens (not visible without signing in)"
+   ],
+   "required": [
+    "Email address or phone number to start a profile"
+   ],
+   "questions": [],
+   "depth": "gate",
+   "stopped": "Stopped at the ADP 'Welcome' sign-in page. No email or phone was entered.",
+   "notes": "Requisition #26-1381, Woodridge Technical Center, 800 South Frontage Road, Woodridge.",
+   "questions_note": "Not visible without signing in.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "near-R29": {
+   "system": "iCIMS",
+   "url": "https://careers-oldnational.icims.com/jobs/20956/digital-consumer-lending-spec/job",
+   "how": "'Apply for this job online' on Old National's iCIMS posting (requisition 2026-20956) opens a 'Welcome page' that asks for an email address before anything else.",
+   "account": "Email address required first (it starts or reopens an iCIMS candidate profile), plus a tick box accepting the Fair Credit Reporting Act policy. The step is protected by hCaptcha.",
+   "resume": "Not visible before the email step.",
+   "cover_letter": "Not visible before the email step.",
+   "steps": [
+    "Job page ('Apply for this job online')",
+    "Welcome page: enter your email and accept the Fair Credit Reporting Act policy (stopped here)",
+    "Application screens (not visible without an email)"
+   ],
+   "required": [
+    "Email address",
+    "Tick 'I accept the Fair Credit Reporting Act Policy'"
+   ],
+   "questions": [],
+   "consents": [
+    "The page will not continue until the Fair Credit Reporting Act policy box is ticked."
+   ],
+   "depth": "gate",
+   "stopped": "Stopped at the email 'Welcome page'. No email was entered, the box was not ticked and the CAPTCHA was not touched.",
+   "notes": "Old National says it uses E-Verify for all jobs in all locations.",
+   "questions_note": "Not visible before the email step.",
+   "resume_flag": "not seen",
+   "account_flag": "email or code first"
+  },
+  "stretch-N26": {
+   "system": "Workday",
+   "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/South-Holland-IL/Float-CSR-Teller---South-Holland---Full-TIme_R74706",
+   "how": "'Apply' on Fifth Third's Workday posting (R74706) opens 'Start Your Application' with 'Autofill with Resume', 'Apply Manually', 'Use My Last Application' and 'Apply With LinkedIn', and asks that employment and military service for the last 20 years be filled in. 'Apply Manually' opens 'Create Account'.",
+   "account": "Account required: 'Create Account' asks for an email address and a password entered twice (8+ characters with upper, lower, number and special character). 'Already have an account? Sign In' is offered.",
+   "resume": "Not visible before an account exists.",
+   "cover_letter": "Not visible before an account exists.",
+   "steps": [
+    "Create Account/Sign In (stopped here)",
+    "My Information",
+    "My Experience",
+    "Application Questions 1 of 2",
+    "Application Questions 2 of 2",
+    "Voluntary Disclosures",
+    "Take Assessment",
+    "Review"
+   ],
+   "required": [
+    "Email address",
+    "Password (entered twice)",
+    "Tick the box 'Yes, I have read and consent to the terms and conditions'"
+   ],
+   "questions": [],
+   "self_id": "A separate 'Voluntary Disclosures' step is listed.",
+   "consents": [
+    "Creating the account agrees to the Data Protection and Privacy Policy and the California Consumer Privacy Act for Applicants, and the consent box covers the terms and conditions."
+   ],
+   "checks": [
+    "The step list includes an assessment ('Take Assessment') before review."
+   ],
+   "depth": "gate",
+   "stopped": "Stopped at 'Create Account'. No account was created and nothing was accepted.",
+   "notes": "Workday end date December 31, 2026. Requisition R74706; South Holland, IL 60473.",
+   "questions_note": "Two 'Application Questions' steps and a 'Take Assessment' step exist; none can be seen until an account is created.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "stretch-N25": {
+   "system": "iCIMS",
+   "url": "https://careers-oldnational.icims.com/jobs/20352/client-service-representative/job",
+   "how": "'Apply for this job online' on Old National's iCIMS posting (requisition 2026-20352) opens a 'Welcome page' that asks for an email address before anything else.",
+   "account": "Email address required first (it starts or reopens an iCIMS candidate profile), plus a tick box accepting the Fair Credit Reporting Act policy. The step is protected by hCaptcha.",
+   "resume": "Not visible before the email step.",
+   "cover_letter": "Not visible before the email step.",
+   "steps": [
+    "Job page ('Apply for this job online')",
+    "Welcome page: enter your email and accept the Fair Credit Reporting Act policy (stopped here)",
+    "Application screens (not visible without an email)"
+   ],
+   "required": [
+    "Email address",
+    "Tick 'I accept the Fair Credit Reporting Act Policy'"
+   ],
+   "questions": [],
+   "consents": [
+    "The page will not continue until the Fair Credit Reporting Act policy box is ticked."
+   ],
+   "depth": "gate",
+   "stopped": "Stopped at the email 'Welcome page'. No email was entered, the box was not ticked and the CAPTCHA was not touched.",
+   "notes": "Requisition 2026-20352, Tinley Park. The same posting exists for Bolingbrook as requisition 2026-21864.",
+   "questions_note": "Not visible before the email step.",
+   "resume_flag": "not seen",
+   "account_flag": "email or code first"
+  },
+  "stretch-N27": {
+   "system": "Workday",
+   "url": "https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers/job/Chicago-IL/Customer-Experience-Banker--Bilingual-Spanish---Chicago--IL--53rd-Pulaski-_R0078050/apply",
+   "how": "'Apply' on Huntington's Workday posting (R0078050) opens 'Start Your Application' with 'Autofill with Resume', 'Apply Manually' and 'Use My Last Application'. 'Apply Manually' opens 'Create Account'.",
+   "account": "Account required before the application: email address and a password entered twice (8+ characters with upper, lower, number and special character), plus a consent tick box. 'Already have an account? Sign In' is offered.",
+   "resume": "Collected in 'My Experience' (not visible without an account).",
+   "cover_letter": "Not visible without an account.",
+   "steps": [
+    "Create Account / Sign In (stopped here)",
+    "My Information",
+    "My Experience",
+    "Application Questions",
+    "Voluntary Disclosures",
+    "Self Identify",
+    "Review"
+   ],
+   "required": [
+    "Email address",
+    "Password (entered twice)",
+    "Tick the box 'Yes, I have read and consent to the terms and conditions'"
+   ],
+   "questions": [],
+   "self_id": "Separate 'Voluntary Disclosures' and 'Self Identify' steps are listed.",
+   "consents": [
+    "A 'Your Privacy' notice says applicants outside the United States consent to the transfer of their personal information to the United States when they click 'Create Account'; the consent box covers the terms and conditions."
+   ],
+   "depth": "gate",
+   "stopped": "Stopped at 'Create Account'. No account was created and nothing was accepted.",
+   "notes": "Requisitions R0078050 and R0078051 are the same job and branch.",
+   "questions_note": "An 'Application Questions' step exists; its questions are not visible without an account.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "strong-P5": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=d773f56bd98b41be",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P2": {
+   "system": "Indeed Apply",
+   "url": "https://www.indeed.com/viewjob?jk=067411a1d7833e8a",
+   "how": "The only apply button is on Indeed. On the signed-in profile it read \"Update resume to apply\": the employer requires a résumé, so Indeed sends you to build or upload one before its own application (smartapply.indeed.com) opens.",
+   "account": "Indeed account required; Indeed normally also asks for a phone number verified by text code.",
+   "resume": "Required by the employer before the application opens (an Indeed résumé or an uploaded file).",
+   "cover_letter": "Not shown before the résumé step.",
+   "steps": [
+    "Open the Indeed posting",
+    "Add or update a résumé on Indeed (stopped here)",
+    "Indeed’s application screens (not opened)"
+   ],
+   "required": [
+    "Indeed account",
+    "Résumé on the Indeed profile"
+   ],
+   "optional": [],
+   "questions": [],
+   "self_id": "",
+   "consents": [],
+   "checks": [],
+   "depth": "gate",
+   "stopped": "The button read \"Update resume to apply\" and was not pressed. Nothing was uploaded or typed.",
+   "questions_note": "Not visible before the résumé step.",
+   "via": "Indeed",
+   "resume_flag": "required",
+   "account_flag": "account or sign-in"
+  },
+  "stretch-P6": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=4ebe3d838af9a972",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "near-P1": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=1310d9e390db564a",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P1": {
+   "system": "iCIMS",
+   "url": "https://careers-gatx.icims.com/jobs/4710/sr-collection-specialist/job",
+   "how": "'Apply now' on GATX’s careers page (gatx.com) opens an iCIMS sign-in step.",
+   "account": "Email address required first (it starts or reopens an iCIMS candidate profile). The step is protected by hCaptcha.",
+   "resume": "Not visible before the email step.",
+   "cover_letter": "Not visible before the email step.",
+   "steps": [
+    "Enter your email (stopped here)",
+    "Application screens (not visible without an email)"
+   ],
+   "required": [
+    "Email address"
+   ],
+   "questions": [],
+   "depth": "gate",
+   "stopped": "Stopped at 'Enter Your Information: Email'. No email was entered and the CAPTCHA was not touched.",
+   "questions_note": "Not visible before the email step.",
+   "resume_flag": "not seen",
+   "account_flag": "email or code first"
+  },
+  "strong-P2": {
+   "system": "Workday",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/A-R-Specialist_34835",
+   "how": "'Apply' on CME Group’s Workday posting opens 'Start Your Application' (Autofill with Resume, Apply Manually or Use My Last Application).",
+   "account": "'Apply Manually' leads to step 1 of 6, Create Account/Sign In: an email address and a password of at least 15 characters with upper-case, lower-case, numeric and special characters.",
+   "resume": "Collected in step 3, 'My Experience' (not reached).",
+   "cover_letter": "Not visible before the account step.",
+   "steps": [
+    "Create Account/Sign In (stopped here)",
+    "My Information",
+    "My Experience",
+    "Application Questions",
+    "Voluntary Disclosures",
+    "Review"
+   ],
+   "required": [
+    "Email address",
+    "Password (15+ characters)",
+    "Verify new password"
+   ],
+   "questions": [],
+   "self_id": "A 'Voluntary Disclosures' step is listed in the step bar.",
+   "depth": "gate",
+   "stopped": "Stopped at step 1 of 6, Create Account/Sign In. No account was created and nothing was typed.",
+   "questions_note": "Step 4 'Application Questions' exists but cannot be seen without an account.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "strong-P3": {
+   "system": "LinkedIn Easy Apply",
+   "url": "https://www.linkedin.com/jobs/view/4488246033/",
+   "how": "'Easy Apply' on LinkedIn opens a 7-page application inside LinkedIn, pre-filled from the signed-in LinkedIn profile.",
+   "account": "LinkedIn sign-in required (the Chrome profile is signed in).",
+   "resume": "Not reached; on Easy Apply the résumé normally comes after contact info.",
+   "cover_letter": "Not reached.",
+   "steps": [
+    "Page 1 of 7: contact info (first and last name, phone country code, mobile number, email, optional photo)",
+    "Pages 2–7 (not visible until page 1 is complete)"
+   ],
+   "required": [
+    "First name and last name (pre-filled from the LinkedIn profile)",
+    "Phone country code",
+    "Mobile phone number (empty on the profile)",
+    "Email address (pre-filled from the LinkedIn profile)"
+   ],
+   "questions": [],
+   "depth": "partial",
+   "stopped": "Stopped on page 1 of 7: the required mobile number is blank on the signed-in profile and was not typed. The window was closed with 'Discard', so no draft was saved and nothing was submitted.",
+   "questions_note": "Pages 2–7 were not reachable, so any employer questions are not known.",
+   "notes": "Easy Apply sends whichever LinkedIn profile is signed in, so that profile should match the résumé before this route is used.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in",
+   "optional": [
+    "Photo"
+   ]
+  },
+  "stretch-P4": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://careers.sysco.com/en/job/woodridge/credit-supervisor/1105/103492668608",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P5": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=c54942ea1c5d94a1",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P1": {
+   "system": "Jobvite (listed under Barcodes Inc.)",
+   "url": "https://jobs.jobvite.com/barcodesinc/job/oooZAfw5/apply",
+   "how": "The apply button on the Jobvite posting (listed under Barcodes Inc.) opens a form with no account step.",
+   "account": "No account needed to start.",
+   "resume": "Required ('Add Resume*': upload a file, paste text, or import from LinkedIn).",
+   "cover_letter": "Optional ('Add Cover Letter').",
+   "steps": [
+    "Job page",
+    "Page 1: résumé, contact details, pay expectations, LinkedIn, cover letter (stopped here)",
+    "Next → (later page not opened)",
+    "Send Application"
+   ],
+   "required": [
+    "Résumé",
+    "First name",
+    "Last name",
+    "Address",
+    "City",
+    "State",
+    "Zip",
+    "Email",
+    "Cell phone"
+   ],
+   "optional": [
+    "Minimum base compensation expectations",
+    "Minimum on-target earnings expectations",
+    "Social profile (LinkedIn)",
+    "Additional files",
+    "Cover letter"
+   ],
+   "questions": [
+    {
+     "q": "Minimum Base Compensation Expectations",
+     "type": "number",
+     "required": false
+    },
+    {
+     "q": "Minimum On Target Earning Expectations",
+     "type": "number",
+     "required": false
+    }
+   ],
+   "self_id": "Not on page 1; the next page was not opened.",
+   "consents": [
+    "AI notice: AI tools may be used to review applications and résumés; people make the final decisions."
+   ],
+   "checks": [],
+   "depth": "partial",
+   "stopped": "Page 1, before Next; nothing typed.",
+   "notes": "No CAPTCHA was seen on page 1. Same Jobvite layout as the two existing Levata cards.",
+   "via": "Jobvite posting found from the LinkedIn listing",
+   "questions_note": "None on page 1 besides the two optional pay-expectation boxes.",
+   "resume_flag": "required",
+   "account_flag": "none"
+  },
+  "stretch-P3": {
+   "system": "Taleo",
+   "url": "https://aarcorp.taleo.net/careersection/2/jobdetail.ftl?job=324946",
+   "how": "'Apply Online' on AAR’s Taleo posting, Credit Analyst (18710), opens a login page.",
+   "account": "Taleo account required: sign in with a user name and password, or choose 'New User' to create one.",
+   "resume": "Not visible before sign-in.",
+   "cover_letter": "Not visible before sign-in.",
+   "steps": [
+    "Open the posting",
+    "Sign in or create a Taleo account (stopped here)",
+    "Application screens (not visible without an account)"
+   ],
+   "required": [
+    "Taleo user name and password"
+   ],
+   "questions": [],
+   "depth": "gate",
+   "stopped": "Stopped at the Taleo login page. No account was created and nothing was typed.",
+   "questions_note": "Not visible before sign-in.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "strong-P6": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4492732030/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P4": {
+   "system": "LinkedIn Easy Apply",
+   "url": "https://www.linkedin.com/jobs/view/4484134348/",
+   "how": "'Easy Apply' on LinkedIn opens a 4-page application inside LinkedIn, pre-filled from the signed-in LinkedIn profile.",
+   "account": "LinkedIn sign-in required (the Chrome profile is signed in).",
+   "resume": "Not reached; on Easy Apply the résumé normally comes after contact info.",
+   "cover_letter": "Not reached.",
+   "steps": [
+    "Page 1 of 4: contact info (email, phone country code, mobile number)",
+    "Pages 2–4 (not visible until page 1 is complete)"
+   ],
+   "required": [
+    "Email address (pre-filled from the LinkedIn profile)",
+    "Phone country code",
+    "Mobile phone number (empty on the profile)"
+   ],
+   "questions": [],
+   "depth": "partial",
+   "stopped": "Stopped on page 1 of 4: the required mobile number is blank on the signed-in profile and was not typed. The window was closed with 'Discard', so no draft was saved and nothing was submitted.",
+   "questions_note": "Pages 2–4 were not reachable, so any employer questions are not known.",
+   "notes": "Easy Apply sends whichever LinkedIn profile is signed in, so that profile should match the résumé before this route is used.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "strong-P7": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=ff44688e09ca2712",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "near-P2": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.indeed.com/viewjob?jk=c7d9beff4695fec8",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P9": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4474617431/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P10": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4478070941/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P11": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://hdat.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/13011",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P12": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4496505843/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P13": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4479163671/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P7": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4483217864/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P8": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://careers.ozinga.com/jobs/2591",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P9": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4460103723/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P12": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4481632573/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P13": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=248f672a-65a6-457f-81dd-fcba206df9cf&ccId=19000101_000001&lang=en_US&jobId=578233",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P10": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4481146302/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "stretch-P11": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4492638909/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "near-P3": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4483692923/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "strong-P8": {
+   "system": "LinkedIn Easy Apply",
+   "url": "https://www.linkedin.com/jobs/view/4494385923/",
+   "how": "'Easy Apply' on LinkedIn opens a 4-page application inside LinkedIn, pre-filled from the signed-in LinkedIn profile.",
+   "account": "LinkedIn sign-in required (the Chrome profile is signed in).",
+   "resume": "Not reached; on Easy Apply the résumé normally comes after contact info. The posting asks for a résumé.",
+   "cover_letter": "Not reached. The posting asks for a brief cover letter with the résumé.",
+   "steps": [
+    "Page 1 of 4: contact info (email, phone country code, mobile number)",
+    "Pages 2–4 (not visible until page 1 is complete)"
+   ],
+   "required": [
+    "Email address (pre-filled from the LinkedIn profile)",
+    "Phone country code",
+    "Mobile phone number (empty on the profile)"
+   ],
+   "questions": [],
+   "depth": "partial",
+   "stopped": "Stopped on page 1 of 4: the required mobile number is blank on the signed-in profile and was not typed. The window was closed with 'Discard', so no draft was saved and nothing was submitted.",
+   "questions_note": "Pages 2–4 were not reachable, so any employer questions are not known.",
+   "notes": "The page count comes from the progress bar, which read 25% on page 1. LinkedIn showed over 100 applicants and 'actively reviewing applicants', and the poster added a requirement of 3+ years of work experience with account management. Easy Apply sends whichever LinkedIn profile is signed in, so that profile should match the résumé before this route is used.",
+   "resume_flag": "not seen",
+   "account_flag": "account or sign-in"
+  },
+  "near-P4": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4493603675/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
+  },
+  "near-P5": {
+   "system": "Not checked yet",
+   "how": "",
+   "account": "",
+   "resume": "",
+   "cover_letter": "",
+   "steps": [],
+   "required": [],
+   "depth": "not walked",
+   "stopped": "This card was added on December 6, 2026 and its application has not been opened. Read the form before starting.",
+   "url": "https://www.linkedin.com/jobs/view/4375641065/",
+   "questions": [],
+   "resume_flag": "not seen",
+   "account_flag": "not seen"
   }
  }
 }

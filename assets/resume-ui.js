@@ -1,0 +1,484 @@
+/* Résumé tools for the career search site.
+   - The "Tailored résumé" window on each job card: preview, PDF download, match notes, "add if true" lines.
+   - Personal details kept on this device only (never part of the published page).
+   - The checklist of likely-true additions, and a tool that tailors the résumé to any pasted listing.
+   Needs assets/resume-engine.js. The tailoring text for each job loads from assets/tailored-data.js on first use. */
+(function () {
+  'use strict';
+  var E = window.ResumeEngine;
+  if (!E || !document.querySelector) return;
+
+  // The site builder puts a content stamp on this script's address; the data file is fetched with the same stamp.
+  var VERSION = (function () { var s = document.currentScript, m = s && s.src ? /[?&]v=([^&#]+)/.exec(s.src) : null; return m ? m[1] : '1'; })();
+  var PRIV_KEY = 'chicagoland-career-private-v1', CF_KEY = 'chicagoland-career-confirm-v1';
+  // On the computer that holds the project the private file can be read; add ?public to the address to see the page as everyone else does.
+  var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) && !/[?&]public\b/.test(location.search);
+  var priv = null, privFrom = '', cf = {}, data = null, dataPromise = null, storageOK = true;
+  var cur = null, dlg = null, detailsDlg = null, lastDoc = null, lastLayout = null, timer = 0;
+  var view = { noAim: false, hl: true };
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function add(e, c) {
+    if (c == null || c === false) return;
+    if (Array.isArray(c)) c.forEach(function (x) { add(e, x); });
+    else e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+  }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), k, i;
+    if (attrs) for (k in attrs) {
+      var v = attrs[k];
+      if (v == null || v === false) continue;
+      if (k === 'class') e.className = v;
+      else if (k === 'text') e.textContent = v;
+      else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), v);
+      else if (k === 'checked' || k === 'value' || k === 'hidden' || k === 'disabled' || k === 'open') e[k] = v;
+      else e.setAttribute(k, v === true ? '' : v);
+    }
+    for (i = 2; i < arguments.length; i++) add(e, arguments[i]);
+    return e;
+  }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function read(key) { try { return JSON.parse(localStorage.getItem(key) || 'null'); } catch (e) { storageOK = false; return null; } }
+  function write(key, v) { try { if (v == null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(v)); } catch (e) { storageOK = false; } }
+
+  var LEVEL = {
+    direct: ['Direct match', 'the same line of work', 4],
+    close: ['Close match', 'heavy day-to-day overlap', 3],
+    adjacent: ['Adjacent', 'the same skills in a different function', 2],
+    reach: ['Reach', 'a level up or a new field; still worth applying', 1]
+  };
+  var CONFIRM = {};
+  E.CONFIRM.forEach(function (c) { CONFIRM[c.k] = c; });
+  var GROUPS = [
+    ['Education', ['hs_diploma', 'program']],
+    ['Work done in the credit jobs', ['phone', 'collections', 'aging', 'reports', 'cashapp', 'invoices', 'disputes', 'creditapps', 'fraud', 'sales_cs', 'trained', 'spanish_work']],
+    ['Skills and tools', ['spanish_written', 'cash', 'tenkey', 'license', 'erp', 'excel', 'office_more', 'typing', 'extraSkills']],
+    ['Lines in your own words', ['extraRep', 'extraAsst']]
+  ];
+
+  /* ---------- details and checklist storage ---------- */
+  function start() {
+    cf = read(CF_KEY) || {};
+    priv = read(PRIV_KEY); privFrom = priv ? 'browser' : '';
+    if (priv || !LOCAL || !window.fetch) return Promise.resolve();
+    // On the computer that holds the project, read the private file straight from the folder that is never uploaded.
+    return fetch('private/candidate.private.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.name) return;
+      priv = j; privFrom = 'file';
+      if (j.confirm && !Object.keys(cf).length) cf = clone(j.confirm);
+    }).catch(function () {});
+  }
+  function saveCf() { write(CF_KEY, cf); }
+  function setPriv(obj) { priv = obj; privFrom = obj ? 'browser' : ''; write(PRIV_KEY, obj); }
+  function confirmedCount() { var n = 0; E.CONFIRM.forEach(function (c) { if (c.type === 'bool' ? cf[c.k] === true : String(cf[c.k] || '').trim()) n++; }); return n; }
+
+  function loadData() {
+    if (data) return Promise.resolve(data);
+    if (!dataPromise) dataPromise = new Promise(function (res) {
+      var done = function () { data = window.RZ_DATA || { jobs: {}, families: {} }; res(data); };
+      if (window.RZ_DATA) return done();
+      var s = h('script', { src: 'assets/tailored-data.js?v=' + VERSION });
+      s.onload = done; s.onerror = done;
+      document.head.appendChild(s);
+    });
+    return dataPromise;
+  }
+
+  /* ---------- reading a job card ---------- */
+  function cardInfo(card) {
+    var info = { title: '', company: '', req: '', pref: '', work: '', link: '' };
+    if (!card) return info;
+    var t = $('h3', card), c = $('.company', card), a = $('.actions a.primary', card);
+    info.title = t ? t.textContent.trim() : '';
+    info.company = c ? c.textContent.trim() : '';
+    info.link = a ? a.href : '';
+    $$('.card-research dt', card).forEach(function (dt) {
+      var dd = dt.nextElementSibling, k = dt.textContent.trim().toLowerCase();
+      if (!dd) return;
+      if (k.indexOf('what they look for') === 0) info.req = dd.textContent.trim();
+      else if (k.indexOf('preferred') === 0) info.pref = dd.textContent.trim();
+      else if (k.indexOf('what the work') === 0) info.work = dd.textContent.trim();
+    });
+    return info;
+  }
+
+  /* ---------- the résumé window ---------- */
+  function buildDialog() {
+    if (dlg) return dlg;
+    var btn = function (cls, label, fn) { return h('button', { type: 'button', class: cls, onclick: fn }, label); };
+    dlg = h('dialog', { class: 'rz', 'aria-labelledby': 'rz-title' },
+      h('div', { class: 'rz-frame' },
+        h('div', { class: 'rz-head' },
+          h('div', null, h('div', { class: 'rz-eyebrow', text: 'Tailored résumé' }), h('h2', { id: 'rz-title' }), h('p', { class: 'rz-sub' })),
+          h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: function () { closeDialog(dlg); } }, '×')),
+        h('div', { class: 'rz-body' },
+          h('div', { class: 'rz-main' },
+            h('div', { class: 'rz-bar' },
+              btn('rz-btn rz-primary', '↓ Download PDF', download),
+              btn('rz-btn', 'Open PDF', openPdf),
+              btn('rz-btn', 'Copy as text', copyText),
+              btn('rz-btn', 'My details', openDetails),
+              h('span', { class: 'rz-fitline', role: 'status' })),
+            h('div', { class: 'rz-warn', hidden: true }),
+            h('div', { class: 'rz-pages' }),
+            h('p', { class: 'rz-fine', text: 'The PDF uses one column, standard fonts and real text, so applicant tracking systems can read it. Yellow marks in this preview show words taken from the listing; they are not in the PDF.' })),
+          h('div', { class: 'rz-side' }))));
+    document.body.appendChild(dlg);
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) closeDialog(dlg); });
+    dlg.addEventListener('close', function () { cur = null; if (/^#resume=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); });
+    if (window.ResizeObserver) new ResizeObserver(function () { schedule(60); }).observe($('.rz-pages', dlg));
+    else window.addEventListener('resize', function () { schedule(120); });
+    return dlg;
+  }
+  function openDialog(d) { if (d.open) return; if (d.showModal) d.showModal(); else { d.setAttribute('open', ''); d.classList.add('rz-fallback'); } }
+  function closeDialog(d) { if (d.close) d.close(); else d.removeAttribute('open'); }
+  function schedule(ms) { clearTimeout(timer); timer = setTimeout(draw, ms || 0); }
+
+  function show(t, info) {
+    buildDialog();
+    cur = { t: t, info: info || {} };
+    view.noAim = false;
+    $('#rz-title', dlg).textContent = t.title || 'General résumé';
+    $('.rz-sub', dlg).textContent = t.company || (t.title ? '' : 'Not aimed at one listing. Open a job card for a version tailored to it.');
+    buildSide();
+    openDialog(dlg);
+    $('.rz-body', dlg).scrollTop = 0; $('.rz-side', dlg).scrollTop = 0;
+    draw();
+  }
+
+  function hlTerms(t) { return view.hl ? (t.kw || []).map(function (k) { return String(k).toLowerCase(); }).filter(function (k) { return k.length > 2; }) : null; }
+
+  function draw() {
+    if (!cur || !dlg || !dlg.open) return;
+    var doc = E.compose(cur.t, priv, cf, { noAim: view.noAim }), L = E.layout(doc);
+    lastDoc = doc; lastLayout = L;
+    var box = $('.rz-pages', dlg), w = Math.max(280, Math.min(box.clientWidth || 600, 860));
+    var old = $$('canvas', box);
+    L.pages.forEach(function (pg, i) {
+      var c = old[i] || box.appendChild(h('canvas', { class: 'rz-page', role: 'img' }));
+      c.setAttribute('aria-label', 'Résumé preview, page ' + (i + 1) + ' of ' + L.pages.length);
+      E.draw(c, pg, w, hlTerms(cur.t));
+    });
+    old.slice(L.pages.length).forEach(function (c) { c.remove(); });
+    $('.rz-fitline', dlg).textContent = L.pages.length === 1 ? 'Fits on one page' : 'Runs to ' + L.pages.length + ' pages. Untick a line or two to bring it back to one.';
+    var warn = $('.rz-warn', dlg);
+    warn.hidden = !doc.placeholder;
+    if (doc.placeholder && !warn.firstChild) add(warn, [
+      h('strong', { text: 'Placeholder name, employer and dates. ' }),
+      'Personal details are never part of the published page. Add them on this device (they stay in this browser) and every résumé here fills in. ',
+      h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Add my details')]);
+  }
+
+  function section(title, body, cls) { return h('section', { class: 'rz-sec' + (cls ? ' ' + cls : '') }, title ? h('h3', { text: title }) : null, body); }
+  function dots(n) { var o = h('span', { class: 'rz-dots', 'aria-hidden': 'true' }); for (var i = 0; i < 4; i++) o.appendChild(h('i', { class: i < n ? 'on' : '' })); return o; }
+  function control(k, labelOverride) {
+    var c = CONFIRM[k]; if (!c) return null;
+    if (c.type === 'bool') return h('label', { class: 'rz-check' }, h('input', { type: 'checkbox', 'data-cf': k, checked: cf[k] === true }), h('span', null, labelOverride || c.q));
+    var input = c.type === 'area' ? h('textarea', { 'data-cf': k, rows: '2', placeholder: c.ph || '' }) : h('input', { type: 'text', 'data-cf': k, placeholder: c.ph || '', autocomplete: 'off' });
+    input.value = cf[k] || '';
+    return h('label', { class: 'rz-field' }, h('span', null, labelOverride || c.q), input);
+  }
+  function marked(text, terms) {
+    var out = document.createDocumentFragment(), low = text.toLowerCase(), i = 0;
+    terms = (terms || []).slice().sort(function (a, b) { return b.length - a.length; });
+    while (i < text.length) {
+      var best = -1, len = 0;
+      terms.forEach(function (k) { var at = low.indexOf(k, i); if (at !== -1 && (best === -1 || at < best)) { best = at; len = k.length; } });
+      if (best === -1) { out.appendChild(document.createTextNode(text.slice(i))); break; }
+      if (best > i) out.appendChild(document.createTextNode(text.slice(i, best)));
+      out.appendChild(h('mark', { text: text.slice(best, best + len) }));
+      i = best + len;
+    }
+    return out;
+  }
+
+  function buildSide() {
+    var t = cur.t, info = cur.info, side = $('.rz-side', dlg), lv = LEVEL[t.level];
+    side.textContent = '';
+    if (lv) add(side, h('div', { class: 'rz-level' }, dots(lv[2]), h('b', { text: lv[0] }), h('span', { text: lv[1] })));
+    if (t.generic) add(side, h('p', { class: 'rz-note', text: 'Built from the closest base version (' + ((data.families[t.family] || {}).label || 'credit and accounts receivable') + ') with the lines reordered to match this listing. Nothing was added that the résumé does not show.' }));
+
+    if (cf.hs_diploma !== true) add(side, section('Quick win', [
+      h('p', { text: 'Most listings ask for a high school diploma. The original résumé lists the school and years only.' }),
+      control('hs_diploma', 'I graduated and have my diploma. Print “High School Diploma” on every résumé.')], 'rz-tip'));
+
+    // the original résumé names the high school without the word "diploma", so say how to make the résumé show it
+    var diplomaNote = cf.hs_diploma === true ? '' : ' (tick the box above so the résumé says it)';
+    if (t.met && t.met.length) add(side, section('What the résumé already covers', h('ul', { class: 'rz-met' }, t.met.map(function (m) {
+      return h('li', { text: /high school (diploma|graduate)|\bGED\b/i.test(m) ? m + diplomaNote : m });
+    }))));
+    if (t.kw && t.kw.length) add(side, section('Words from the listing used in this version', [
+      h('div', { class: 'rz-kw' }, t.kw.map(function (k) { return h('span', { text: k }); })),
+      h('label', { class: 'rz-check rz-small' }, h('input', { type: 'checkbox', checked: view.hl, onchange: function (e) { view.hl = e.target.checked; draw(); } }), h('span', { text: 'Mark them in the preview' }))]));
+
+    var optAll = E.optList(t);
+    if (optAll.length) add(side, section('Add if true', [
+      h('p', { text: 'Likely true, but not on the original résumé. Tick only what really happened; the line is then added to this and every other résumé where it helps.' }),
+      optAll.map(function (o) {
+        var c = CONFIRM[o.k] || { q: o.k };
+        return h('label', { class: 'rz-check rz-opt' }, h('input', { type: 'checkbox', 'data-cf': o.k, checked: cf[o.k] === true }),
+          h('span', null, c.q, h('em', null, (o.to === 'skills' ? 'Adds to Skills: ' : 'Adds under ' + (o.to === 'asst' ? 'Credit Assistant' : 'Credit Representative') + ': ') + '“' + o.t + '”')));
+      })]));
+
+    if (t.gaps && t.gaps.length) add(side, section('What the listing asks for that the résumé does not show', [
+      h('p', { text: 'None of these is a reason not to apply. Employers often hire people who miss a stated minimum.' }),
+      t.gaps.map(function (g) {
+        var c = g.k && CONFIRM[g.k], extra = null;
+        if (g.k === 'earlier') extra = h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Add an earlier job to my details');
+        else if (c && c.type !== 'bool') extra = control(g.k);
+        return h('div', { class: 'rz-gap' }, h('b', { text: g.g }), h('p', { text: g.how }), extra);
+      })]));
+
+    if (t.screen && t.screen.length) add(side, section('Before you apply', h('ul', { class: 'rz-screen' }, t.screen.map(function (s) { return h('li', { text: s }); }))));
+
+    var extras = [];
+    if (t.aim) extras.push(h('label', { class: 'rz-check' }, h('input', { type: 'checkbox', checked: !view.noAim, onchange: function (e) { view.noAim = !e.target.checked; draw(); } }), h('span', { text: 'Name this job in the summary (“' + t.aim + '”)' })));
+    if (info.req || info.work) {
+      var terms = (t.kw || []).map(function (k) { return String(k).toLowerCase(); });
+      extras.push(h('details', { class: 'rz-more' }, h('summary', { text: 'What the listing asks for (as archived)' }),
+        info.req ? [h('h4', { text: 'They look for' }), h('p', null, marked(info.req, terms))] : null,
+        info.pref ? [h('h4', { text: 'Preferred' }), h('p', null, marked(info.pref, terms))] : null,
+        info.work ? [h('h4', { text: 'The work' }), h('p', null, marked(info.work, terms))] : null,
+        info.link ? h('p', null, h('a', { href: info.link, target: '_blank', rel: 'noopener noreferrer' }, 'Open the listing ↗')) : null));
+    }
+    var prov = function (title, list) {
+      return [h('h4', { text: title }), h('ul', { class: 'rz-prov' }, (list || []).map(function (b) {
+        return h('li', null, h('span', { text: b.t }), (b.s || []).map(function (id) { return h('em', { text: 'Original line: ' + (E.SOURCE[id] || id) }); }));
+      }))];
+    };
+    extras.push(h('details', { class: 'rz-more' }, h('summary', { text: 'Where each line comes from' }),
+      h('p', { text: 'Every line rests on a line of the original résumé. Only the wording and the order change.' }),
+      prov('Credit Representative', t.rep), prov('Credit Assistant', t.asst)));
+    add(side, section('Options and sources', extras));
+  }
+
+  /* ---------- actions ---------- */
+  function pdfBlob() {
+    if (!lastDoc) return null;
+    var bytes = E.toPDF(lastLayout, { title: lastDoc.name + ' - Resume', author: lastDoc.name, subject: lastDoc.job.title || 'Resume' });
+    return new Blob([bytes], { type: 'application/pdf' });
+  }
+  function saveBlob(blob, name) {
+    var url = URL.createObjectURL(blob), a = h('a', { href: url, download: name });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  }
+  function flash(msg) { var f = $('.rz-fitline', dlg); if (!f) return; f.textContent = msg; clearTimeout(flash.t); flash.t = setTimeout(draw, 2600); }
+  function download() { var b = pdfBlob(); if (b) { saveBlob(b, E.fileName(lastDoc)); flash('Saved ' + E.fileName(lastDoc)); } }
+  function openPdf() {
+    var b = pdfBlob(); if (!b) return;
+    var url = URL.createObjectURL(b), w = window.open(url, '_blank');
+    if (!w) saveBlob(b, E.fileName(lastDoc));
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+  }
+  function copyText() {
+    if (!lastDoc) return;
+    var text = E.toText(lastDoc), ok = function () { flash('Copied. Paste it into a form that asks for the résumé as text.'); };
+    var manual = function () {
+      var ta = h('textarea', { class: 'rz-copybox' }); ta.value = text; dlg.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } catch (e) { flash('Copy is blocked here. Use Download PDF instead.'); }
+      ta.remove();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, manual); else manual();
+  }
+
+  /* ---------- opening ---------- */
+  function openJob(id, card) {
+    loadData().then(function (d) {
+      var info = cardInfo(card), t = d.jobs[id];
+      if (t) { t = clone(t); t.title = t.title || info.title; t.company = t.company || info.company; }
+      else t = E.generic([info.req, info.pref, info.work].join(' '), info.title, info.company, d.families);
+      show(t, info);
+    });
+  }
+  function openGeneral() {
+    loadData().then(function (d) {
+      var t = clone(d.families.credit || {}); t.title = ''; t.company = ''; t.aim = '';
+      show(t, {});
+    });
+  }
+  function openPasted(title, company, listing) {
+    loadData().then(function (d) { show(E.generic(listing, title, company, d.families), { req: listing }); });
+  }
+
+  /* ---------- personal details editor ---------- */
+  var FIELDS = [
+    ['Contact line', [['name', 'Full name'], ['phone', 'Phone'], ['email', 'Email'], ['city', 'City and state'], ['linkedin', 'LinkedIn or website (optional)']]],
+    ['Most recent job', [['jobs.rep.title', 'Title'], ['jobs.rep.employer', 'Employer'], ['jobs.rep.location', 'Location'], ['jobs.rep.start', 'Start (month and year)'], ['jobs.rep.end', 'End (month and year)']]],
+    ['Job before that', [['jobs.asst.title', 'Title'], ['jobs.asst.employer', 'Employer'], ['jobs.asst.location', 'Location'], ['jobs.asst.start', 'Start'], ['jobs.asst.end', 'End']]],
+    ['Education, most recent', [['education.0.school', 'School'], ['education.0.location', 'Location'], ['education.0.dates', 'Dates'], ['education.0.detail', 'Program or note (optional)']]],
+    ['Education, earlier', [['education.1.school', 'School'], ['education.1.location', 'Location'], ['education.1.dates', 'Dates'], ['education.1.detail', 'Note (optional)']]]
+  ];
+  function getPath(o, p) { return p.split('.').reduce(function (a, k) { return a == null ? a : a[k]; }, o); }
+  function setPath(o, p, v) {
+    var ks = p.split('.'), a = o;
+    ks.slice(0, -1).forEach(function (k, i) { if (a[k] == null) a[k] = /^\d+$/.test(ks[i + 1]) ? [] : {}; a = a[k]; });
+    a[ks[ks.length - 1]] = v;
+  }
+  function earlierRow(e) {
+    e = e || {};
+    var f = function (k, label, wide) { var i = h('input', { type: 'text', 'data-e': k, autocomplete: 'off' }); i.value = e[k] || ''; return h('label', { class: 'rz-field' + (wide ? ' wide' : '') }, h('span', { text: label }), i); };
+    var ta = h('textarea', { 'data-e': 'bullets', rows: '3', placeholder: 'One line per duty, in your own words' });
+    ta.value = Array.isArray(e.bullets) ? e.bullets.join('\n') : (e.bullets || '');
+    var row = h('div', { class: 'rz-earlier' }, f('title', 'Title'), f('employer', 'Employer'), f('location', 'Location'), f('start', 'Start'), f('end', 'End'),
+      h('label', { class: 'rz-field wide' }, h('span', { text: 'What you did' }), ta),
+      h('button', { type: 'button', class: 'rz-link', onclick: function () { row.remove(); } }, 'Remove this job'));
+    return row;
+  }
+  function openDetails() {
+    if (detailsDlg) detailsDlg.remove();
+    var src = priv || {}, form = h('form', { class: 'rz-form', method: 'dialog' });
+    FIELDS.forEach(function (g) {
+      add(form, h('fieldset', null, h('legend', { text: g[0] }), g[1].map(function (f) {
+        var i = h('input', { type: f[0] === 'email' ? 'email' : 'text', name: f[0], autocomplete: 'off' });
+        i.value = getPath(src, f[0]) || (/\.title$/.test(f[0]) ? getPath(E.PLACEHOLDER, f[0]) : '') || '';
+        return h('label', { class: 'rz-field' }, h('span', { text: f[1] }), i);
+      })));
+    });
+    var earlier = h('div', { class: 'rz-earlier-list' }, (src.earlier || []).map(earlierRow));
+    add(form, h('fieldset', null, h('legend', { text: 'Earlier jobs (optional)' }),
+      h('p', { class: 'rz-note', text: 'The original résumé starts in 2024. A job before that, such as retail, food service or a call center, shows a longer work history and can cover cash handling or customer service.' }),
+      earlier, h('button', { type: 'button', class: 'rz-btn', onclick: function () { earlier.appendChild(earlierRow()); } }, '+ Add an earlier job')));
+    var msg = h('p', { class: 'rz-note', role: 'status' });
+    add(form, h('div', { class: 'rz-formbar' }, h('button', { type: 'submit', class: 'rz-btn rz-primary' }, 'Save on this device'),
+      h('button', { type: 'button', class: 'rz-btn', onclick: function () { closeDialog(detailsDlg); } }, 'Cancel'), msg));
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var o = { version: 1, jobs: { rep: {}, asst: {} }, education: [], earlier: [] };
+      $$('input[name]', form).forEach(function (i) { setPath(o, i.name, i.value.trim()); });
+      o.education = (o.education || []).filter(function (e) { return e && e.school; });
+      $$('.rz-earlier', form).forEach(function (row) {
+        var e = {}; $$('[data-e]', row).forEach(function (i) { e[i.getAttribute('data-e')] = i.value.trim(); });
+        if (e.title) { e.bullets = e.bullets ? e.bullets.split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean) : []; o.earlier.push(e); }
+      });
+      if (!o.name) { msg.textContent = 'Add at least the name.'; return; }
+      setPriv(o);
+      closeDialog(detailsDlg);
+      refresh();
+    });
+    detailsDlg = h('dialog', { class: 'rz rz-details', 'aria-labelledby': 'rz-details-title' }, h('div', { class: 'rz-frame' },
+      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Kept in this browser only' }), h('h2', { id: 'rz-details-title', text: 'My details' }),
+        h('p', { class: 'rz-sub', text: 'These fill in the name, contact line, employer, schools and dates on every résumé. They are stored on this device and are never uploaded or published.' })),
+        h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: function () { closeDialog(detailsDlg); } }, '×')),
+      h('div', { class: 'rz-body rz-single' }, form)));
+    document.body.appendChild(detailsDlg);
+    openDialog(detailsDlg);
+  }
+  function exportDetails() {
+    var o = clone(priv || {}); delete o._about; o.version = 1; o.confirm = clone(cf);
+    saveBlob(new Blob([JSON.stringify(o, null, 2)], { type: 'application/json' }), 'candidate.private.json');
+  }
+  function importDetails(file, status) {
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var o = JSON.parse(r.result);
+        if (!o || typeof o !== 'object' || !(o.name || o.jobs)) throw new Error('shape');
+        if (o.confirm && typeof o.confirm === 'object') { cf = o.confirm; saveCf(); }
+        delete o.confirm; delete o._about;
+        setPriv(o); refresh(); buildChecklist();
+      } catch (e) { if (status) status.textContent = 'That file could not be read. Choose the candidate.private.json file.'; }
+    };
+    r.readAsText(file);
+  }
+
+  /* ---------- the Profile & résumé tab ---------- */
+  function buildPrivateBox() {
+    var box = $('#rz-private'); if (!box) return;
+    box.textContent = '';
+    var status = h('p', { class: 'rz-note', role: 'status' });
+    var file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: function (e) { if (e.target.files[0]) importDetails(e.target.files[0], status); e.target.value = ''; } });
+    var forget = h('button', { type: 'button', class: 'rz-btn rz-danger', onclick: function () {
+      if (forget.getAttribute('data-armed')) { setPriv(null); cf = {}; saveCf(); start().then(function () { refresh(); buildChecklist(); }); }
+      else { forget.setAttribute('data-armed', '1'); forget.textContent = 'Press again to erase details and checklist from this device'; }
+    } }, 'Forget on this device');
+    var has = !!(priv && priv.name);
+    add(box, [
+      h('h3', { text: 'Personal details on this device' }),
+      h('p', { text: has ? (privFrom === 'file'
+        ? 'Loaded from the private folder on this computer (private/candidate.private.json). That folder is never uploaded, so this block appears only here.'
+        : 'Saved in this browser only. They are not part of the published page and are never uploaded.')
+        : 'None stored. The published page holds no name, phone number, email, employer name, school or exact date. Résumé previews use placeholders until details are added here; they then stay in this browser only.' + (storageOK ? '' : ' This browser is blocking storage, so details will last only until the page is closed.') }),
+      has ? h('dl', { class: 'rz-facts' }, [
+        ['Name', priv.name], ['Contact', [priv.phone, priv.email, priv.city].filter(Boolean).join(' · ')],
+        ['Most recent job', jobLine('rep')], ['Job before that', jobLine('asst')],
+        ['Education', (priv.education || []).map(function (e) { return [e.school, e.dates, e.detail].filter(Boolean).join(', '); }).join(' · ')],
+        (priv.earlier || []).length ? ['Earlier jobs', priv.earlier.map(function (e) { return [e.title, e.employer].filter(Boolean).join(', '); }).join(' · ')] : null
+      ].filter(Boolean).map(function (r) { return [h('dt', { text: r[0] }), h('dd', { text: r[1] || 'Not given' })]; })) : null,
+      h('div', { class: 'rz-actions' },
+        h('button', { type: 'button', class: 'rz-btn rz-primary', onclick: openDetails }, has ? 'Edit details' : 'Add my details'),
+        h('button', { type: 'button', class: 'rz-btn', onclick: function () { file.click(); } }, 'Import a details file'),
+        has ? h('button', { type: 'button', class: 'rz-btn', onclick: exportDetails }, 'Export details file') : null,
+        privFrom === 'browser' ? forget : null, file),
+      status]);
+  }
+  function jobLine(k) { var j = (priv.jobs || {})[k] || {}; return [j.title, j.employer, j.location, [j.start, j.end].filter(Boolean).join(' – ')].filter(Boolean).join(', '); }
+
+  function buildChecklist() {
+    var box = $('#rz-checklist'); if (!box) return;
+    box.textContent = '';
+    add(box, [
+      h('h3', { text: 'Add if true: the checklist' }),
+      h('p', { text: 'These are things a credit representative very often does that the original résumé does not spell out. Each one ticked adds a matching line, in the listing’s own words, to every tailored résumé where that listing asks for it. Tick only what really happened: anything on a résumé can come up in an interview or a reference check.' }),
+      h('p', { class: 'rz-count', role: 'status' }),
+      GROUPS.map(function (g) { return h('fieldset', null, h('legend', { text: g[0] }), g[1].map(function (k) { return control(k); })); })]);
+    updateCount();
+  }
+  function updateCount() { var c = $('#rz-checklist .rz-count'); if (c) c.textContent = confirmedCount() + ' of ' + E.CONFIRM.length + ' filled in. Saved in this browser only.'; }
+
+  function buildPaste() {
+    var box = $('#rz-paste'); if (!box) return;
+    box.textContent = '';
+    var title = h('input', { type: 'text', placeholder: 'Job title', autocomplete: 'off' }), company = h('input', { type: 'text', placeholder: 'Company', autocomplete: 'off' });
+    var text = h('textarea', { rows: '7', placeholder: 'Paste the requirements and duties from any job listing' }), status = h('p', { class: 'rz-note', role: 'status' });
+    add(box, [
+      h('h3', { text: 'Tailor the résumé to any other listing' }),
+      h('p', { text: 'For a job that is not on these lists. Paste the listing and the page picks the closest base version, puts the most relevant lines first, and shows which of the listing’s requirements the résumé supports and which it does not. Nothing is sent anywhere; it runs in this browser.' }),
+      h('div', { class: 'rz-grid2' }, h('label', { class: 'rz-field' }, h('span', { text: 'Job title' }), title), h('label', { class: 'rz-field' }, h('span', { text: 'Company' }), company)),
+      h('label', { class: 'rz-field' }, h('span', { text: 'Listing text' }), text),
+      h('div', { class: 'rz-actions' }, h('button', { type: 'button', class: 'rz-btn rz-primary', onclick: function () {
+        if (text.value.trim().length < 80) { status.textContent = 'Paste the requirements and duties first (a few sentences at least).'; return; }
+        status.textContent = ''; openPasted(title.value, company.value, text.value);
+      } }, 'Build the tailored résumé'),
+      h('button', { type: 'button', class: 'rz-btn', onclick: openGeneral }, 'Preview the general résumé')),
+      status]);
+  }
+
+  function refresh() { buildPrivateBox(); updateCount(); if (dlg && dlg.open) draw(); }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-rz],[data-rz-general],[data-rz-details]');
+    if (!b) return;
+    e.preventDefault();
+    if (b.hasAttribute('data-rz-general')) openGeneral();
+    else if (b.hasAttribute('data-rz-details')) openDetails();
+    else openJob(b.getAttribute('data-rz'), b.closest('.item'));
+  });
+  function onCf(e) {
+    var el = e.target, k = el.getAttribute && el.getAttribute('data-cf');
+    if (!k) return;
+    var v = el.type === 'checkbox' ? el.checked : el.value;
+    if (v === false || v === '') delete cf[k]; else cf[k] = v;
+    saveCf();
+    $$('[data-cf="' + k + '"]').forEach(function (o) { if (o === el) return; if (o.type === 'checkbox') o.checked = v === true; else o.value = v || ''; });
+    updateCount();
+    schedule(el.type === 'checkbox' ? 0 : 250);
+  }
+  document.addEventListener('change', onCf);
+  document.addEventListener('input', function (e) { if (e.target.type !== 'checkbox') onCf(e); });
+
+  function fromHash() {
+    var m = /^#resume=([\w-]+)$/.exec(location.hash);
+    if (!m) return;
+    var card = $('[data-panel]:not([data-view]) .item[data-id="' + m[1] + '"]');
+    if (card) openJob(m[1], card);
+  }
+
+  start().then(function () {
+    buildPrivateBox(); buildChecklist(); buildPaste(); fromHash();
+    window.addEventListener('hashchange', fromHash);
+  });
+  window.ResumeTools = { openJob: openJob, openGeneral: openGeneral, openDetails: openDetails };
+})();
