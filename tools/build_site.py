@@ -7,6 +7,7 @@ It reads
   tools/site-parts/new-cards.json   job cards added after the résumé was read (optional)
   research/tailored-resumes.json    résumé wording tailored to each job (no personal details)
   research/commutes.json            miles from Tinley Park and the usual morning drive, one entry per place (optional)
+  research/posted-dates.json        when each open card's posting went up, for the New badge and the days-open note (optional)
 and writes
   index.html                        cards moved, re-ranked and re-labelled, tabs and counts updated
   assets/tailored-data.js           the tailoring text the page loads when a résumé is opened
@@ -15,6 +16,7 @@ The page also loads assets/details-lock.js, the encrypted personal details, whic
 Card ids never change, so statuses and notes saved in a browser stay attached to their cards.
 """
 import hashlib, html, json, re, sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -293,6 +295,66 @@ def add_distances(page):
     return page, found
 
 
+# ---------- how long each posting has been up ----------
+AGE_SPAN = re.compile(r'<span class="age[^"]*"[^>]*>.*?</span>', re.S)
+FLAME_SVG = ('<svg class="flame" viewBox="0 0 16 16" aria-hidden="true" focusable="false">'
+             '<path d="M8.4.5C9.9 2.6 12.6 5 12.6 9.9c0 3.5-2 5.6-4.6 5.6S3.4 13.5 3.4 10.7c0-2.4 1.3-4.1 2.5-5.4.1 1.3.6 2.2 1.4 2.7C7 5.3 7.4 2.6 8.4.5Z"/>'
+             '<path class="core" d="M8.2 7.6c1.1 1.4 2.2 2.8 2.2 4.4 0 1.4-1 2.3-2.4 2.3-1.3 0-2.3-.9-2.3-2.1 0-1.3.9-2.2 1.7-3 .1.9.5 1.4 1 1.6.1-1.1 0-2.1-.2-3.2Z"/></svg>')
+CLOCK_SVG = ('<svg class="clock" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill-rule="evenodd" '
+             'd="M8 1a7 7 0 1 1 0 14A7 7 0 0 1 8 1Zm0 1.6a5.4 5.4 0 1 0 0 10.8A5.4 5.4 0 0 0 8 2.6ZM7.2 4h1.6v3.6l2.6 1.6-.8 1.4-3.4-2.1Z"/></svg>')
+
+
+def long_range(a, b):
+    """November 16 and November 22, 2026; the year once when both dates share it."""
+    return (f'{long_date(a).rsplit(",", 1)[0]} and {long_date(b)}' if a[:4] == b[:4] else f'{long_date(a)} and {long_date(b)}')
+
+
+def age_text(first, last, repost, day, new_days):
+    """What the note says on the given day. The page script works this out again from the visitor's date, the same way."""
+    lo = max(0, (day - date.fromisoformat(last)).days)
+    hi = max(0, (day - date.fromisoformat(first)).days) if first else None
+    n = ('today' if lo == 0 else '1 day' if lo == 1 else f'{lo} days') if lo == hi else (f'{lo}+ days' if hi is None else f'{lo}–{hi} days')
+    if repost:
+        return False, 'Reposted ' + (n if n == 'today' else n + ' ago')
+    if hi is not None and hi <= new_days:
+        return True, f'<b>New</b> · {n}'
+    return False, f'Open {n}'
+
+
+def add_ages(page, closed):
+    """Puts the New badge, or how long the posting has been up, in the top row of each open job card that has a recorded posting date."""
+    page = AGE_SPAN.sub('', page)
+    path = ROOT / 'research' / 'posted-dates.json'
+    if not path.exists():
+        return page, 0, 0
+    data = json.loads(path.read_text(encoding='utf-8'))
+    day, new_days = date.fromisoformat(data['checked']), data['new_days']
+    page, k = re.subn(r'const ageNew=\d+;', f'const ageNew={new_days};', page)
+    assert k == 1, 'the page script has no ageNew setting'
+    count = {'all': 0, 'new': 0}
+
+    def card(m):
+        cid, e = m.group(1), data['cards'].get(m.group(1))
+        if not e or cid in closed:
+            return m.group(0)
+        first, last = (e['on'], e['on']) if 'on' in e else tuple(e['between']) if 'between' in e else ('', e['by'])
+        repost = bool(e.get('repost'))
+        when = ('Posted ' if not repost else 'Reposted ') + (long_date(first) if first == last else f'between {long_range(first, last)}' if first else f'on or before {long_date(last)}')
+        tip = when + ('; the job itself is older' if repost else '') + ' — ' + e['source']
+        is_new, text = age_text(first, last, repost, day, new_days)
+        count['all'] += 1
+        count['new'] += is_new
+        span = (f'<span class="age{" new" if is_new else ""}"' + (f' data-from="{first}"' if first else '') + f' data-to="{last}"'
+                + (' data-repost=""' if repost else '') + f' title="{attr(curly(tip))}">{FLAME_SVG}{CLOCK_SVG}<em>{text}</em></span>')
+        top, k = re.subn(r'(<span class="availability[^>]*>[^<]*</span>)', lambda a: a.group(1) + span, m.group(0), count=1)
+        assert k == 1, cid
+        return top
+    page = re.sub(r'<article class="item"[^>]*?data-id="([^"]+)"[^>]*><div class="cardtop">.*?</div>', card, page, flags=re.S)
+    unknown = set(data['cards']) - set(re.findall(r'<article class="item"[^>]*?data-id="([^"]+)"', page))
+    assert not unknown, f'posted-dates.json names cards that are not on the page: {sorted(unknown)}'
+    return page, count['all'], count['new']
+
+
 def main():
     page = (ROOT / 'index.html').read_text(encoding='utf-8')
     cfg = json.loads((ROOT / 'tools' / 'site-layout.json').read_text(encoding='utf-8'))
@@ -447,11 +509,13 @@ def main():
 
     # every card's location line, the Employers tab included
     page, n_dist = add_distances(page)
+    # how long each open posting has been up
+    page, n_age, n_new = add_ages(page, {i for i, v in info.items() if v['closed']})
 
     (ROOT / 'index.html').write_text(page, encoding='utf-8')
 
     print(f'{n_jobs} job cards ({n_closed} closed or unconfirmed), {tokens["n_tailored"]} with a tailored résumé, {len(new_cards)} new; '
-          + ', '.join(f'{k} {v}' for k, v in counts.items()) + f'; {n_dist} distance notes')
+          + ', '.join(f'{k} {v}' for k, v in counts.items()) + f'; {n_dist} distance notes; {n_age} posting dates, {n_new} of them new on the check date')
 
 
 if __name__ == '__main__':

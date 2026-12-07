@@ -20,6 +20,8 @@ A stated minimum is never a reason to hide a job. If a listing asks for more yea
 
 Each location line, on the job cards and the watchlist, gives the rough straight-line distance from Tinley Park after each place, for example Naperville (~22 mi). Hovering over that note, or tapping it on a phone, shows a small tooltip with the usual weekday morning drive, from Google Maps for a 7:30 AM Wednesday departure; plain “Chicago” is measured to the Loop. Remote jobs and lines that name only a region have no note.
 
+The top row of an open job card also says how long the posting has been up, when the research recorded its date. A posting at most 7 days old gets an orange flame **New** badge; an older one gets a quiet “Open 24 days”, a range such as “Open 8–14 days” when the job board gave only a rough age, and “Reposted 4 days ago” when all that was seen was a repost. The page counts from the visitor’s own date, so the numbers stay current between checks, and hovering over the note shows the posting date and where it came from.
+
 ## Tailored résumés
 
 Every job card has a **Tailored résumé** button. It opens a preview of the résumé rewritten for that listing: the same facts, the listing’s own vocabulary, the most relevant lines first. From there you can download a PDF, copy plain text for a form that wants the résumé pasted in, and see:
@@ -53,7 +55,7 @@ checks every tailored version against the honesty rules.
 python3 tools/build_site.py
 ```
 
-rebuilds `index.html` from `tools/site-layout.json` (which card sits in which list and tier), `tools/site-parts/` (the Profile and Search guide tabs, the styles and the cards added on December 6), `research/tailored-resumes.json` and `research/commutes.json` (the miles and morning drives from Tinley Park). Card ids never change, so statuses and notes saved in a browser stay attached.
+rebuilds `index.html` from `tools/site-layout.json` (which card sits in which list and tier), `tools/site-parts/` (the Profile and Search guide tabs, the styles and the cards added on December 6), `research/tailored-resumes.json`, `research/commutes.json` (the miles and morning drives from Tinley Park) and `research/posted-dates.json` (when each posting went up). Card ids never change, so statuses and notes saved in a browser stay attached.
 
 ```bash
 node tools/make-resumes.mjs
@@ -79,6 +81,8 @@ Later on December 7 every open card’s posting was opened again in Chrome. Thre
 
 Also on December 7 every place named in a location line was looked up once in Google Maps: 78 places, with four Chicago addresses outside downtown counted on their own and Tinley Park itself shown as “in town”. Each card now shows the straight-line miles from Tinley Park after the place name, and the usual drive when leaving at 7:30 AM on a weekday in a tooltip on that note.
 
+Later the same day the posting dates seen during the December 4–7 research were gathered from the requirements notes, the application walk-throughs, the re-check logs and the openings archive. 106 of the 167 open cards have one: 63 to the day, 24 as a range (LinkedIn’s “2 weeks ago” or Indeed’s “within 7 days”), one as “30+ days” and 18 that only showed a repost. Those cards now carry the New badge or the days-open note; the other 61 open cards show nothing until a date is found.
+
 ## Research archive
 
 - [How the lists changed when the résumé was read](research/retier-2026-12-06.md) lists every card’s old and new place and the reason, and the cards added that day.
@@ -90,6 +94,7 @@ Also on December 7 every place named in a location line was looked up once in Go
 - [December 7 re-check log](research/availability-recheck-2026-12-07.md) records a third pass over all 172 open cards, the three closed postings and two passed apply-by dates that moved five cards to the closed groups, and the closing dates seen.
 - [Openings archive](research/openings-archive.csv) is a spreadsheet of the 1034 listings captured on December 5, 6 and 7, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
 - [Commute figures](research/commutes.json) give, for each of the 78 places named on the cards, the straight-line miles from Tinley Park and, as Google Maps showed them on December 7 for a 7:30 AM departure on Wednesday, December 9, 2026, the usual drive time and its range, the driving miles and the main roads.
+- [Posting dates](research/posted-dates.json) give, for 106 open job cards, when the posting went up (to the day, as a range, or as “on or before”), whether it was only a repost, and the page or job board that showed it.
 - [Second-pass job screening](research/second-pass-screening.md) records the searches and relevant leads held for eligibility, availability, commute or work terms, from December 4 and 5.
 - [Employer watchlist research](research/employer-watchlist.md) records 120 employer-specific search paths and careers sources.
 - [Original link review](research/original-link-review.csv) records all 335 original link instances as of December 4. The 310 distinct destinations were opened in one Chrome tab. The final pass found 272 readable landings, 9 closed, inactive or missing pages, 26 verification or access screens, and three pages with no browser-readable text. Search results and company homepages count as readable landings, with posting availability tracked on the job cards. The association PDF was read separately.

@@ -1,0 +1,652 @@
+{
+ "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–7, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
+ "checked": "2026-12-07",
+ "new_days": 7,
+ "method": "on: the posting date, to the day (a date on the posting, or a count such as “14 days ago” or “6 days ago”). between: the earliest and latest possible dates when the source was coarser (LinkedIn’s “1 week ago” means 7 to 13 days and “2 weeks ago” 14 to 20; Indeed’s “within 7 days” filter gives only the earliest date); where two checks gave different coarse ages, the range is where both agree. by: posted on or before this date (Workday’s “30+ days ago”). repost: the date is when the listing was reposted or refreshed, so the job itself is older; reposts never get the New badge. Where an employer’s own page and a job board disagreed, the employer’s page was used.",
+ "cards": {
+  "strong-A5": {
+   "job": "Lithotype — Accounts Payable Clerk",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "bridge-A2": {
+   "job": "Chicagoland Equipment & Supply — AP/AR Specialist",
+   "on": "2026-11-27",
+   "source": "CES careers page on December 5: dated November 27"
+  },
+  "bridge-A1": {
+   "job": "Berwyn North SD 98 — Accounts Payable Generalist",
+   "on": "2026-08-25",
+   "source": "Berwyn North SD 98’s AppliTrack page: job 1085, posted August 25"
+  },
+  "stretch-N20": {
+   "job": "Guardian Equipment — Accounting Specialist",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "strong-N29": {
+   "job": "Saddle Creek Logistics Services — Accounting Clerk",
+   "on": "2026-12-01",
+   "source": "Saddle Creek’s Workday site: posted 6 days ago on December 7 (R29168)"
+  },
+  "bridge-N9": {
+   "job": "Prairie-Hills Elementary School District 144 — Anticipated Payroll Specialist",
+   "on": "2026-12-01",
+   "source": "Prairie-Hills SD 144’s AppliTrack page: job 2885, posted December 1, closes December 11"
+  },
+  "bridge-R1": {
+   "job": "Pace Suburban Bus — Administrative Secretary Payroll",
+   "on": "2026-11-02",
+   "source": "Pace’s Oracle careers site: posted November 2"
+  },
+  "bridge-N5": {
+   "job": "Henricksen — Purchasing Coordinator",
+   "on": "2026-11-19",
+   "source": "Henricksen’s Paylocity board on December 5: posted November 19"
+  },
+  "bridge-N7": {
+   "job": "Oncourse Home Solutions — Specialist, Accounts Payable Compliance",
+   "on": "2026-11-25",
+   "source": "Oncourse Home Solutions’ UKG job page: posted November 25"
+  },
+  "bridge-A3": {
+   "job": "41 North Contractors — Accounting Clerk",
+   "on": "2026-11-14",
+   "source": "ZipRecruiter on December 5: posted 21 days ago"
+  },
+  "near-R28": {
+   "job": "Hendrickson — Purchasing Process Coordinator",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted about December 3 (requisition 26-1381)"
+  },
+  "bridge-N6": {
+   "job": "City of East Chicago — HR/Payroll Coordinator",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "bridge-N10": {
+   "job": "First Chicago Insurance — Direct Bill Assistant",
+   "on": "2026-11-11",
+   "source": "First Chicago Insurance’s ApplicantPro page: posted November 11"
+  },
+  "bridge-N2": {
+   "job": "Prairie-Hills Elementary School District 144 — Anticipated Accounts Payable Specialist",
+   "on": "2026-12-01",
+   "source": "Prairie-Hills SD 144’s AppliTrack page: job 2884, posted December 1, closes December 11"
+  },
+  "strong-S2": {
+   "job": "Revere Electric Supply — Accounts Payable Associate",
+   "on": "2026-11-23",
+   "repost": true,
+   "source": "ZipRecruiter on December 5: re-posted 12 days earlier"
+  },
+  "bridge-S1": {
+   "job": "Homewood-Flossmoor HSD 233 — Payroll and Bookkeeping Assistant",
+   "on": "2026-08-20",
+   "source": "Homewood-Flossmoor HSD 233’s AppliTrack page: job 1666, posted August 20, open until filled"
+  },
+  "strong-N30": {
+   "job": "Castle Automotive Group — Accounting Clerk",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 5: 3 days ago"
+  },
+  "bridge-S2": {
+   "job": "Le Méridien / Crescent Hotels — Accounting Clerk",
+   "on": "2026-11-06",
+   "source": "Crescent Hotels & Resorts’ UKG job page: posted November 6"
+  },
+  "bridge-R2": {
+   "job": "Moraine Valley Community College — Human Resources Assistant",
+   "on": "2026-12-01",
+   "source": "Moraine Valley Community College’s jobs site: posted December 1, open until filled"
+  },
+  "near-R26": {
+   "job": "Pace Suburban Bus — Inventory Controller",
+   "on": "2026-11-16",
+   "source": "Pace’s Oracle careers site: posted November 16"
+  },
+  "near-R13": {
+   "job": "Village of South Holland — Police Records Clerk",
+   "on": "2026-11-03",
+   "source": "Village of South Holland’s posting: posted November 3"
+  },
+  "near-R2": {
+   "job": "Panduit — Payroll Associate 2",
+   "on": "2026-12-02",
+   "source": "Panduit’s Workday site: requisition R-30522, posted December 2"
+  },
+  "near-R3": {
+   "job": "Village of Oak Park — Account Clerk II",
+   "on": "2026-11-10",
+   "source": "ILCMA job board: posted November 10, open until filled"
+  },
+  "near-R4": {
+   "job": "Village of Lemont — Finance Customer Service Representative",
+   "on": "2026-11-10",
+   "source": "Village of Lemont’s posting: posted November 10, open until filled"
+  },
+  "near-P2": {
+   "job": "Van Drunen Farms — Specialist, Collections (Accounts Receivable & Collections)",
+   "between": [
+    "2026-11-22",
+    "2026-12-06"
+   ],
+   "source": "Indeed on December 6: posted within the last 14 days"
+  },
+  "near-P3": {
+   "job": "Mindr (Intoxalock) — Bilingual Collections Associate – Remote",
+   "between": [
+    "2026-11-10",
+    "2026-11-15"
+   ],
+   "repost": true,
+   "source": "LinkedIn: reposted 3 weeks ago on December 6 and 7"
+  },
+  "near-R9": {
+   "job": "Thornton Township HSD 205 — Financial Assistant",
+   "on": "2026-11-19",
+   "source": "Thornton Township HSD 205’s AppliTrack page: job 8983, posted November 19, closes December 31"
+  },
+  "near-R10": {
+   "job": "Thornton Township HSD 205 — Administrative Assistant, Bursar’s Office",
+   "on": "2026-10-27",
+   "source": "Thornton Township HSD 205’s AppliTrack page: job 8960, posted October 27, closes December 31"
+  },
+  "near-R11": {
+   "job": "Consolidated HSD 230 — Deans’ Specialist",
+   "on": "2026-11-25",
+   "source": "Consolidated HSD 230’s Skyward page: posting 666, posted November 25"
+  },
+  "near-R12": {
+   "job": "Orland SD 135 — Office Assistant",
+   "on": "2026-11-16",
+   "source": "Orland SD 135’s Red Rover page: 21 days ago on December 7"
+  },
+  "near-P4": {
+   "job": "Carhartt — Account Service Rep II",
+   "on": "2026-11-23",
+   "source": "LinkedIn: 1 week ago on December 6 and 2 weeks ago on December 7"
+  },
+  "near-P5": {
+   "job": "NSI Group — Customer Operations Specialist",
+   "on": "2026-12-01",
+   "repost": true,
+   "source": "LinkedIn on December 7: reposted 6 days ago"
+  },
+  "near-R14": {
+   "job": "Rich Township HSD 227 — Secretary / Food Service Bookkeeper",
+   "on": "2026-10-28",
+   "source": "Rich Township HSD 227’s AppliTrack page: job 4701, posted October 28, open until filled"
+  },
+  "near-R15": {
+   "job": "Rich Township HSD 227 — Administrative Assistant to the Assistant Superintendent of Business and Operations",
+   "on": "2026-10-28",
+   "source": "Rich Township HSD 227’s AppliTrack page: posted October 28, open until filled"
+  },
+  "near-R16": {
+   "job": "Bremen HSD 228 — Dean’s Secretary",
+   "on": "2026-11-19",
+   "source": "Bremen HSD 228’s AppliTrack page: job 1489, posted November 19"
+  },
+  "near-R18": {
+   "job": "Joliet Township HSD 204 — Office Professional I – Registrar, Spanish Speaking Preferred",
+   "on": "2026-11-13",
+   "source": "Joliet Township HSD 204’s AppliTrack page: Central Campus job 4988, posted November 13 (the West Campus posting, job 4960, dates from September 22)"
+  },
+  "near-R27": {
+   "job": "Best Home Healthcare Network — Home Health Biller",
+   "on": "2026-12-01",
+   "source": "LinkedIn on December 6: posted about December 1"
+  },
+  "near-R17": {
+   "job": "Bremen HSD 228 — Attendance Secretary",
+   "on": "2026-11-10",
+   "source": "Bremen HSD 228’s AppliTrack page: job 1484, posted November 10"
+  },
+  "near-R20": {
+   "job": "Central Credit Union of Illinois — Member Care Representative",
+   "on": "2026-11-06",
+   "source": "Orland Park Area Chamber of Commerce job board: posted November 6"
+  },
+  "stretch-P2": {
+   "job": "Cozzini Bros. — Senior AR Analyst",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "stretch-P3": {
+   "job": "AAR — Credit Analyst",
+   "on": "2026-12-04",
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 2 days ago"
+  },
+  "stretch-P7": {
+   "job": "Express 4X4 Truck Rental (Sasser) — Senior Accounts Receivable Specialist",
+   "between": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 1 week ago"
+  },
+  "stretch-S3": {
+   "job": "Wintrust — Fraud Analyst",
+   "on": "2026-12-03",
+   "source": "Wintrust’s careers site: posted 2 days ago on December 5 (requisition 262190)"
+  },
+  "strong-N9": {
+   "job": "Henricksen — Accounts Payable Specialist",
+   "on": "2026-11-30",
+   "source": "Henricksen’s Paylocity board on December 5: posted November 30"
+  },
+  "strong-R2": {
+   "job": "Metra — Office Services Clerk Lead",
+   "on": "2026-12-03",
+   "source": "Metra’s posting: posted December 3, closing December 17"
+  },
+  "stretch-N15": {
+   "job": "Damotech — Bilingual Logistics Coordinator",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "stretch-R4": {
+   "job": "First Chicago Insurance — Auto Claims Adjuster Trainee",
+   "on": "2026-12-01",
+   "source": "First Chicago Insurance’s ApplicantPro page: posted December 1"
+  },
+  "stretch-N13": {
+   "job": "Elevate — Bilingual Program Support Associate",
+   "between": [
+    "2026-11-15",
+    "2026-11-21"
+   ],
+   "source": "LinkedIn on December 5: 2 weeks ago"
+  },
+  "stretch-N7": {
+   "job": "Athletico — Spanish Speaking Front Office Coordinator",
+   "between": [
+    "2026-11-17",
+    "2026-11-23"
+   ],
+   "source": "Athletico’s iCIMS page on December 7: 2 weeks ago"
+  },
+  "near-R29": {
+   "job": "Old National Bank — Digital Consumer Lending Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 6: posted December 5"
+  },
+  "stretch-P9": {
+   "job": "Republic Bank of Chicago — Loan Operations Team 3",
+   "between": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 1 week ago"
+  },
+  "stretch-R8": {
+   "job": "Cook County Health — Third Party Billing and Follow Up Representative",
+   "on": "2026-05-18",
+   "source": "Cook County’s Taleo posting 00139001: posted May 18, closing date ongoing"
+  },
+  "stretch-P4": {
+   "job": "Edward Don & Company (Sysco) — Credit Supervisor",
+   "on": "2026-11-18",
+   "source": "Sysco’s careers site: posted November 18"
+  },
+  "stretch-P10": {
+   "job": "Randa Apparel & Accessories — Associate Account Executive",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 3 days ago"
+  },
+  "stretch-P11": {
+   "job": "Glanbia — Customer Service Coordinator",
+   "between": [
+    "2026-11-24",
+    "2026-11-29"
+   ],
+   "source": "LinkedIn: 1 week ago on December 6 and 7"
+  },
+  "stretch-N24": {
+   "job": "Fifth Third Bank — CSR/Teller – Orland Park – FT",
+   "on": "2026-11-13",
+   "source": "Fifth Third’s Workday site: posted 24 days ago on December 7, end date December 18 (LinkedIn reposted it December 5)"
+  },
+  "stretch-N25": {
+   "job": "Old National Bank — Client Service Representative",
+   "between": [
+    "2026-11-16",
+    "2026-11-22"
+   ],
+   "source": "LinkedIn on December 6: 2 weeks ago (Old National’s own page shows no date)"
+  },
+  "stretch-N26": {
+   "job": "Fifth Third Bank — Float CSR/Teller – South Holland – Full-Time",
+   "by": "2026-11-06",
+   "source": "Fifth Third’s Workday site on December 6: posted 30+ days ago, end date December 31"
+  },
+  "stretch-R6": {
+   "job": "Will County Health Department — Interpreter Clerk – Bilingual Spanish (CHC/052)",
+   "on": "2026-12-03",
+   "source": "Will County Health Department: CHC/052 posted December 3, apply by December 12"
+  },
+  "stretch-A5": {
+   "job": "CorVel — Workers’ Compensation Claims Specialist",
+   "on": "2026-11-16",
+   "source": "CorVel’s UKG job page: posted November 16"
+  },
+  "near-R19": {
+   "job": "Diocese of Joliet — Bilingual Office Administrator to the Bishop",
+   "on": "2026-11-05",
+   "source": "Diocese of Joliet job description: posted November 5"
+  },
+  "stretch-N12": {
+   "job": "Byram Healthcare — Collections Associate",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "stretch-N17": {
+   "job": "RB Global · IAA — Buyer Care Specialist I",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "stretch-P13": {
+   "job": "Marquette Bank — Loan Documentation Specialist",
+   "on": "2026-12-02",
+   "source": "Marquette Bank’s ADP posting: 5 days ago on December 7 (requisition 2271)"
+  },
+  "stretch-P12": {
+   "job": "Adyen — Collections Analyst",
+   "on": "2026-12-05",
+   "repost": true,
+   "source": "LinkedIn on December 7: reposted 2 days ago"
+  },
+  "stretch-A1": {
+   "job": "Wintrust — Default Loan Servicing Specialist",
+   "on": "2026-11-18",
+   "source": "Wintrust Mortgage’s careers site: posted 17 days ago on December 5 (requisition 262046)"
+  },
+  "near-R24": {
+   "job": "First Chicago Insurance — Total Loss Claims Specialist",
+   "on": "2026-12-02",
+   "source": "First Chicago Insurance’s ApplicantPro page: posted December 2"
+  },
+  "stretch-A4": {
+   "job": "First Chicago Insurance — Entry-level Claims Call Center Specialist",
+   "on": "2026-11-11",
+   "source": "First Chicago Insurance’s ApplicantPro page: requisition 4272969, posted November 11"
+  },
+  "stretch-R1": {
+   "job": "Illinois Department of Human Services — Office Associate – Spanish Speaking",
+   "on": "2026-12-01",
+   "source": "State of Illinois posting: requisition 60386, posted December 1, closing December 14"
+  },
+  "stretch-P1": {
+   "job": "GATX — Senior Collection Specialist",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 6: 4 days ago"
+  },
+  "stretch-R2": {
+   "job": "Village of Riverside — Resident Services Representative",
+   "on": "2026-11-30",
+   "source": "Village of Riverside jobs page: posted November 30, open until filled"
+  },
+  "strong-A1": {
+   "job": "Atkore — Accounts Payable Specialist",
+   "on": "2026-12-04",
+   "source": "Atkore’s UltiPro board: posted December 4"
+  },
+  "stretch-N27": {
+   "job": "Huntington Bank — Customer Experience Banker – Bilingual Spanish",
+   "on": "2026-11-20",
+   "source": "Huntington’s Workday site: posted 16 days ago on December 6 (R0078050)"
+  },
+  "strong-N25": {
+   "job": "Dentons US LLP — Accounts Payable Clerk",
+   "on": "2026-11-13",
+   "source": "Dentons’ UKG job page: posted November 13"
+  },
+  "stretch-S4": {
+   "job": "Solina — Purchasing Coordinator (R-1007)",
+   "on": "2026-11-30",
+   "source": "Solina’s Workday site: posted 7 days ago on December 7 (R-1007)"
+  },
+  "strong-P4": {
+   "job": "The Bolton Group (recruiter for a Bedford Park company) — Credit and Collections Specialist",
+   "on": "2026-11-23",
+   "repost": true,
+   "source": "LinkedIn: reposted 1 week ago on December 6 and 2 weeks ago on December 7"
+  },
+  "strong-N4": {
+   "job": "Parksite — Credit & Collections Administrator",
+   "on": "2026-11-23",
+   "source": "Parksite’s ADP posting: 14 days ago on December 7 (requisition 2793)"
+  },
+  "strong-N33": {
+   "job": "Matson Logistics — Credit & Collections Representative",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted about December 3"
+  },
+  "strong-N5": {
+   "job": "Heritage Crystal Clean — Credit & Collections Specialist",
+   "on": "2026-11-12",
+   "source": "Heritage Crystal Clean’s ADP posting: 23 days ago on December 5 (job 5998)"
+  },
+  "strong-P3": {
+   "job": "O’Hagan Meyer — Accounts Receivable Specialist",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 7: reposted 4 days ago"
+  },
+  "strong-P9": {
+   "job": "Sidley Austin LLP — Accounts Receivable Specialist",
+   "between": [
+    "2026-11-17",
+    "2026-11-22"
+   ],
+   "repost": true,
+   "source": "LinkedIn: reposted 2 weeks ago on December 6 and 7"
+  },
+  "strong-P8": {
+   "job": "BEARPAW (Romeo & Juliette Inc) — Wholesale Account Coordinator",
+   "between": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "source": "LinkedIn on December 6: 1 week ago"
+  },
+  "strong-N16": {
+   "job": "Solina Group — Accounting Assistant – Accounts Receivable",
+   "on": "2026-10-29",
+   "source": "Solina’s Workday site: requisition R-950, posted October 29"
+  },
+  "stretch-N21": {
+   "job": "The Custom Companies — Collections & Reporting Specialist",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "strong-S4": {
+   "job": "Levata — Fraud Review Specialist",
+   "on": "2026-11-16",
+   "source": "Levata’s careers site in the first research (December 4): posted November 16"
+  },
+  "strong-N28": {
+   "job": "Edward Don & Company (Sysco) — Contract Billing Coordinator",
+   "on": "2026-11-10",
+   "source": "Sysco’s careers site: job R275208, dated November 10"
+  },
+  "strong-N14": {
+   "job": "Levata — Accounts Receivable Specialist",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "stretch-N1": {
+   "job": "Old Second National Bank — NSL Collections Specialist I, II or III – Early Stage",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "strong-P2": {
+   "job": "CME Group — A/R Specialist",
+   "on": "2026-12-04",
+   "repost": true,
+   "source": "CME’s Workday site: posted 2 days ago on December 6 (requisition 34835); LinkedIn showed a repost about December 2, so the job is older"
+  },
+  "strong-P6": {
+   "job": "Cintas — Accounts Receivable Collections Representative",
+   "between": [
+    "2026-11-16",
+    "2026-11-22"
+   ],
+   "source": "LinkedIn on December 6: 2 weeks ago"
+  },
+  "strong-P10": {
+   "job": "Reveal — Collections Specialist",
+   "between": [
+    "2026-11-17",
+    "2026-11-22"
+   ],
+   "repost": true,
+   "source": "LinkedIn: reposted 2 weeks ago on December 6 and 7"
+  },
+  "stretch-N19": {
+   "job": "Affiliated Customer Service — Billing Coordinator",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "strong-N17": {
+   "job": "Traffic Tech — Accounts Receivable Representative",
+   "between": [
+    "2026-11-15",
+    "2026-11-21"
+   ],
+   "source": "LinkedIn on December 5: 2 weeks ago"
+  },
+  "strong-P11": {
+   "job": "Hub Group — Account Management Specialist",
+   "on": "2026-12-03",
+   "source": "Hub Group’s careers site: posted December 3 (a second, identical posting is dated November 30)"
+  },
+  "strong-P12": {
+   "job": "Foodservices Brand Group — Customer Service Representative – Retail Accounts",
+   "on": "2026-11-30",
+   "source": "LinkedIn on December 6: 6 days ago"
+  },
+  "strong-N32": {
+   "job": "CBC Specialty Beverage — Accounts Receivable Clerk",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "strong-N20": {
+   "job": "Alpha Baking Company — Accounts Receivable Clerk",
+   "on": "2026-10-20",
+   "source": "Alpha Baking’s UKG job page: posted October 20"
+  },
+  "strong-N31": {
+   "job": "Gurtler Industries — B2B Customer Service & Order Management Coordinator",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "strong-N6": {
+   "job": "Express Employment · client undisclosed — Bilingual Customer Service & Account Manager",
+   "between": [
+    "2026-11-28",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 7 days"
+  },
+  "strong-P13": {
+   "job": "Uber Freight — Collections Specialist II (Intermodal Transportation)",
+   "between": [
+    "2026-11-23",
+    "2026-11-29"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 1 week ago"
+  },
+  "strong-P5": {
+   "job": "Biehl & Biehl — Commercial Collection Representative",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "strong-P1": {
+   "job": "Levata — Junior Credit Analyst",
+   "between": [
+    "2026-11-16",
+    "2026-11-22"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 6: reposted 2 weeks ago"
+  },
+  "stretch-N18": {
+   "job": "ITW Automotive (SCNA) — Accounts Receivable Specialist",
+   "between": [
+    "2026-12-04",
+    "2026-12-05"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 5: posted 11 hours earlier and marked as refreshed"
+  },
+  "strong-B2": {
+   "job": "Odyssey Logistics — Credit & Collections Coordinator II",
+   "on": "2026-11-23",
+   "source": "Odyssey Logistics’ Dayforce board: req #3443, posted November 23"
+  },
+  "strong-N8": {
+   "job": "Fitzsimmons Hospital Services — Collections & Accounts Receivable Specialist",
+   "between": [
+    "2026-11-21",
+    "2026-12-05"
+   ],
+   "source": "Indeed on December 5: posted within the last 14 days"
+  },
+  "strong-R1": {
+   "job": "Panduit — Order Management Associate",
+   "on": "2026-11-13",
+   "source": "Panduit’s Workday site: requisition R-30219, posted November 13"
+  }
+ }
+}
