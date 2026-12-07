@@ -5,23 +5,33 @@ Usage: python3 tools/validate_tailoring.py [FILE.json]
 With no file it checks research/tailored-resumes.json. Exit status 1 if any rule is broken.
 
 What it enforces, for every job:
-  - every bullet names the line(s) of the original résumé it rests on, and enough of the original is used
-  - nothing the original résumé does not show appears in the summary, skills or bullets: no software beyond
-    Excel, Word and Outlook, no payables, billing, collections, cash application, fraud, cash handling, sales,
-    phone work, typing speed, supervising, reporting, Spanish used on the job, degrees or outcome claims
+  - every bullet names the line(s) it rests on: the original résumé (R1–R7, A1–A6) or a fact the candidate confirmed
+    on December 7, 2026 (A7, phone, collections, disputes, cashapp, spanish), and enough of the original is used
+  - a bullet that states a confirmed fact (calls, collections, deductions or disputes, posting payments, Spanish)
+    names that fact's id, and collections, disputes and payment posting stay under Credit Representative
+  - nothing the résumé and the confirmed facts do not show appears in the summary, skills or bullets: no software
+    beyond Excel, Word and Outlook, no payables, invoicing or billing work, aging reports, payment plans,
+    negotiating, chargebacks, credit memos, returns, lockbox or wire processing, fraud, cash handling, sales, typing
+    speed, supervising, training, reporting, written Spanish, translation, degrees or outcome claims
   - no numbers other than those on the original (B2B, Net 30, "2+ years")
   - listed keywords really appear in the résumé text and are terms from the listing, not filler words
-  - "add if true" lines use only the agreed confirmation keys
+  - "add if true" lines and gap keys use only the open confirmation keys (not the confirmed ones)
+  - no side note counts him out of a job ("long shot", "falls short", "a likelier route" and the like)
   - nothing that identifies the candidate (checked against private/identifiers.txt when that file exists)
 """
 import json, re, sys
 from pathlib import Path
 
-BOOL_KEYS = {'phone','collections','aging','reports','cashapp','invoices','disputes','creditapps','fraud','sales_cs','trained','spanish_work','spanish_written','cash','tenkey'}
+# Confirmed December 7, 2026: these are facts now, printed on every version where the listing asks for them.
+CONFIRMED = {'phone','collections','disputes','cashapp','spanish_work'}
+BOOL_KEYS = {'aging','reports','invoices','creditapps','fraud','sales_cs','trained','spanish_written','cash','tenkey'}
 VALUE_KEYS = {'erp','excel','office_more','typing','program','earlier','license'}
 LEVELS = {'direct','close','adjacent','reach'}
 R = {f'R{i}' for i in range(1, 8)}
-A = {f'A{i}' for i in range(1, 7)}
+A = {f'A{i}' for i in range(1, 8)}          # A7: reconciled accounts and researched discrepancies as Credit Assistant too
+C = {'phone', 'collections', 'disputes', 'cashapp', 'spanish'}   # confirmed facts, usable as source ids
+REP_OK = R | C
+ASST_OK = A | {'phone', 'spanish'}
 
 # Terms the source résumé does not support. Checked in sum, skills, rep, asst (not aim, not opt).
 BANNED = [
@@ -32,14 +42,13 @@ BANNED = [
  (r'accounts payable', re.I), (r'\bA/?P\b', 0), (r'vendor', re.I), (r'three[- ]way|3[- ]way', re.I), (r'purchas', re.I),
  (r'payroll', re.I), (r'general ledger', re.I), (r'\bGL\b', 0), (r'journal entr', re.I), (r'month[- ]end', re.I), (r'bookkeep', re.I),
  (r'\bbilling\b|\bbilled\b', re.I), (r'\binvoic', re.I),
- (r'collect', re.I), (r'past[- ]due', re.I), (r'delinquen', re.I), (r'payment plan', re.I), (r'negotiat', re.I), (r'\baging\b', re.I),
- (r'cash application|appl(ied|ying|y) (customer )?payments|post(ed|ing)? (customer )?payments|payment posting', re.I),
- (r'deduction', re.I), (r'chargeback', re.I), (r'credit memo', re.I), (r'\breturns\b', re.I), (r'\brefund', re.I),
+ (r'collection agenc|write[- ]?offs?|bad debt|\bDSO\b|settlement', re.I), (r'payment plan', re.I), (r'negotiat', re.I), (r'\baging\b', re.I),
+ (r'lockbox|\bACH\b|\bwires?\b|deposits?\b', re.I), (r'chargeback', re.I), (r'credit memo', re.I), (r'\breturns\b', re.I), (r'\brefund', re.I),
  (r'credit application', re.I), (r'credit report', re.I), (r'trade reference', re.I), (r'financial statement', re.I),
  (r'fraud', re.I), (r'cash[- ]handling|cash drawer|\bteller', re.I), (r'\bsales\b', re.I), (r'quota', re.I), (r'upsell', re.I), (r'referral', re.I),
- (r'\bcalls?\b|\bcalled\b|\bcalling\b|phone', re.I), (r'\bwpm\b|words per minute|typing', re.I),
+ (r'\bwpm\b|words per minute|typing', re.I),
  (r'supervis', re.I), (r'\btrain(ed|ing)\b', re.I), (r'\breports?\b|\breporting\b', re.I),
- (r'spanish[- ]speaking|in spanish|translat|interpret', re.I),
+ (r'translat|interpret|written spanish|spanish[^.|]{0,40}cowork|cowork[^.|]{0,40}spanish', re.I),
  (r'\bdegree\b|bachelor|associate\'?s?\b(?! )|\bassociate degree|certificat|certified|(?<!high school )\bdiploma\b', re.I),
  (r'\breduc(ed|ing)\b|\bimprov|\bincreas(ed|ing)\b|\bsaved\b|\bachiev|\bexceed', re.I),
  (r'\bexpert\b|extensive|proven track record|seasoned|results[- ]driven|\bdynamic\b|passionate', re.I),
@@ -62,6 +71,10 @@ related information detail details people person professional professionally eff
 address checked check name names form forms
 department departments open confirm confirmed range full representative handle handled handles respond manage""".split())
 OPT_SOFTWARE = BANNED[:23]
+# Phrases that use a banned word but state a confirmed fact; blanked out before the banned-term check.
+ALLOW = [r'billing disputes?', r'(past[- ]due|overdue|open|unpaid|outstanding|disputed) invoices?', r'payments? (applied )?to (open |outstanding |customer )?invoices',
+         r'invoices? disputes?']
+DISCOURAGE = re.compile(r'long ?shot|likelier route|likelier path|unlikely|short of the|falls? short|not a fit|apply elsewhere|consider (other|skipping)|well short|senior role .{0,40} he (does not|doesn.t) have', re.I)
 
 def words(s): return len(re.findall(r"[^\s|]+", s or ''))
 
@@ -76,6 +89,8 @@ def main():
     out = json.load(open(path, encoding='utf-8'))
     if isinstance(out, dict) and 'jobs' in out:
         out = [dict(v, id=k) for k, v in out['jobs'].items()]
+    elif isinstance(out, dict):
+        out = [dict(v, id=k) for k, v in out.items()]
     batch = json.load(open(sys.argv[2], encoding='utf-8')) if len(sys.argv) > 2 else None
     errs, warns = [], []
     E = lambda i, m: errs.append(f'ERROR {i}: {m}')
@@ -107,7 +122,7 @@ def main():
             for s in sk:
                 if words(s) > 7: E(i, f'skill too long: {s!r}')
             if not any('Excel' in s for s in sk): E(i, 'skills must include the Microsoft Office item (Excel, Word, Outlook)')
-        for f, lo, hi, ok in (('rep', 5, 7, R), ('asst', 4, 6, A)):
+        for f, lo, hi, ok in (('rep', 5, 7, REP_OK), ('asst', 4, 6, ASST_OK)):
             bl = o[f]
             if not (isinstance(bl, list) and lo <= len(bl) <= hi): E(i, f'{f} has {len(bl) if isinstance(bl, list) else "?"} bullets ({lo}–{hi})'); continue
             used = set()
@@ -116,15 +131,30 @@ def main():
                 if words(b['t']) > 33: E(i, f'{f} bullet is {words(b["t"])} words (limit 30): {b["t"][:60]}…')
                 if not b['t'].rstrip().endswith('.'): E(i, f'{f} bullet must end with a period: {b["t"][:60]}')
                 if not b['s'] or any(x not in ok for x in b['s']): E(i, f'{f} bullet has bad source ids {b["s"]}')
-                used |= set(b['s'])
+                used |= set(b['s']) & (R | A)
                 if re.match(r'(Responsible for|Manage |Conduct |Handle |Reconcile |Assist |Respond |Research )', b['t']): E(i, f'{f} bullet must be past tense, no "Responsible for": {b["t"][:50]}')
             need = 5 if f == 'rep' else 4
             if len(used) < need: E(i, f'{f} draws on only {len(used)} source bullets (need {need}+)')
             if f == 'rep' and 'R1' not in used: W(i, 'rep does not use R1 (the high-value portfolio)')
         base = ' \n '.join([o['sum']] + list(o['skills']) + [b.get('t', '') for b in o['rep'] if isinstance(b, dict)] + [b.get('t', '') for b in o['asst'] if isinstance(b, dict)])
+        chk = base
+        for a_ in ALLOW: chk = re.sub(a_, ' ', chk, flags=re.I)
         for pat, fl in BANNED:
-            m = re.search(pat, base, fl)
-            if m: E(i, f'unsupported term in sum/skills/bullets: "{m.group(0)}" …{base[max(0, m.start()-40):m.end()+30]!r}')
+            m = re.search(pat, chk, fl)
+            if m: E(i, f'unsupported term in sum/skills/bullets: "{m.group(0)}" …{chk[max(0, m.start()-40):m.end()+30]!r}')
+        for b in o['asst']:
+            if isinstance(b, dict) and re.search(r'collect|past[- ]due|overdue|delinquen|deduction|short[- ]pa|dispute|cash application|(appl|post)(y|ied|ed|ing) (customer )?payments', b.get('t', ''), re.I):
+                E(i, f'asst bullet claims a Credit Representative task (collections, disputes, payments): {b["t"][:70]}')
+        for b in o['rep'] + o['asst']:
+            if not isinstance(b, dict): continue
+            t_, s_ = b.get('t', ''), set(b.get('s', []))
+            for key, pat_ in (('phone', r'\bcall(s|ed|ing)?\b|phone'), ('collections', r'collect|past[- ]due|overdue|delinquen|payment (commitments?|promises?)|promises? to pay'),
+                              ('disputes', r'deduction|short[- ]pa|dispute'), ('cashapp', r'cash application|(appl|post)(y|ied|ed|ing) (customer |incoming )?payments|payment posting'),
+                              ('spanish', r'spanish')):
+                if re.search(pat_, t_, re.I) and key not in s_: E(i, f'bullet states a confirmed fact without its source id {key!r}: {t_[:70]}')
+        notes = ' \n '.join([o['fit'], o['ev']] + list(o['met']) + [g.get('g', '') + ' ' + g.get('how', '') for g in o['gaps'] if isinstance(g, dict)] + list(o['screen']))
+        m = DISCOURAGE.search(notes)
+        if m: E(i, f'side note counts him out: "{m.group(0)}" …{notes[max(0, m.start()-60):m.end()+40]!r}')
         d = check_digits(base)
         if d: E(i, f'numbers not in the source résumé: {d}')
         alltext = json.dumps(o, ensure_ascii=False)
@@ -148,13 +178,15 @@ def main():
                 if not isinstance(x, dict) or 'g' not in x or 'how' not in x: E(i, 'gap must be {"g","how"[,"k"]}'); continue
                 if words(x['g']) > 14: E(i, f'gap name too long: {x["g"]!r}')
                 if words(x['how']) > 34: E(i, f'gap advice is {words(x["how"])} words (limit 30)')
-                if 'k' in x and x['k'] not in BOOL_KEYS | VALUE_KEYS: E(i, f'gap key {x["k"]!r} is not a known key')
+                if 'k' in x and x['k'] in CONFIRMED: E(i, f'gap key {x["k"]!r} is confirmed now; move it to met and the résumé')
+                elif 'k' in x and x['k'] not in BOOL_KEYS | VALUE_KEYS: E(i, f'gap key {x["k"]!r} is not a known key')
         op = o['opt']
         if not (isinstance(op, list) and len(op) <= 5): E(i, 'opt must be a list of at most 5')
         else:
             for x in op:
                 if not isinstance(x, dict) or not {'k', 't', 'to'} <= set(x): E(i, 'opt must be {"k","t","to"}'); continue
-                if x['k'] not in BOOL_KEYS: E(i, f'opt key {x["k"]!r} is not one of the confirm keys')
+                if x['k'] in CONFIRMED: E(i, f'opt key {x["k"]!r} is confirmed now; its line belongs in the résumé, not in opt')
+                elif x['k'] not in BOOL_KEYS: E(i, f'opt key {x["k"]!r} is not one of the confirm keys')
                 if x['to'] not in ('rep', 'asst', 'skills'): E(i, f'opt "to" must be rep, asst or skills')
                 if x['to'] != 'skills' and (words(x['t']) > 33 or not x['t'].rstrip().endswith('.')): E(i, f'opt bullet too long or no period: {x["t"][:60]}')
                 if x['to'] == 'skills' and words(x['t']) > 7: E(i, f'opt skill too long: {x["t"]!r}')

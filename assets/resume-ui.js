@@ -53,7 +53,7 @@
   E.CONFIRM.forEach(function (c) { CONFIRM[c.k] = c; });
   var GROUPS = [
     ['Education', ['program']],
-    ['Work done in the credit jobs', ['phone', 'collections', 'aging', 'reports', 'cashapp', 'invoices', 'disputes', 'creditapps', 'fraud', 'sales_cs', 'trained', 'spanish_work']],
+    ['Work done in the credit jobs', ['aging', 'reports', 'invoices', 'creditapps', 'fraud', 'sales_cs', 'trained']],
     ['Skills and tools', ['spanish_written', 'cash', 'tenkey', 'license', 'erp', 'excel', 'office_more', 'typing', 'extraSkills']],
     ['Lines in your own words', ['extraRep', 'extraAsst']]
   ];
@@ -273,11 +273,11 @@
     }
     var prov = function (title, list) {
       return [h('h4', { text: title }), h('ul', { class: 'rz-prov' }, (list || []).map(function (b) {
-        return h('li', null, h('span', { text: b.t }), (b.s || []).map(function (id) { return h('em', { text: 'Original line: ' + (E.SOURCE[id] || id) }); }));
+        return h('li', null, h('span', { text: b.t }), (b.s || []).map(function (id) { return h('em', { text: (E.ORIGINAL.test(id) ? 'Original line: ' : 'Confirmed fact: ') + (E.SOURCE[id] || id) }); }));
       }))];
     };
     extras.push(h('details', { class: 'rz-more' }, h('summary', { text: 'Where each line comes from' }),
-      h('p', { text: 'Every line rests on a line of the original résumé. Only the wording and the order change.' }),
+      h('p', { text: 'Every line rests on a line of the original résumé or on a fact the candidate confirmed on December 7, 2026. Only the wording and the order change.' }),
       prov('Credit Representative', t.rep), prov('Credit Assistant', t.asst)));
     add(side, section('Options and sources', extras));
   }
@@ -513,6 +513,7 @@
     add(box, [
       h('h3', { text: 'Add if true: the checklist' }),
       h('p', { text: 'These are things a credit representative very often does that the original résumé does not spell out. Each one ticked adds a matching line, in the listing’s own words, to every tailored résumé where that listing asks for it. Tick only what really happened: anything on a résumé can come up in an interview or a reference check.' }),
+      h('p', { text: 'Customer phone calls, collections on past-due balances, disputes and deductions, posting payments and Spanish with customers were confirmed on December 7, 2026. They are already written into every résumé whose listing asks for them, so they are not on this list.' }),
       h('p', { class: 'rz-count', role: 'status' }),
       GROUPS.map(function (g) { return h('fieldset', null, h('legend', { text: g[0] }), g[1].map(function (k) { return control(k); })); })]);
     updateCount();

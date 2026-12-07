@@ -13,9 +13,12 @@ vocabulary, the most relevant lines first.
 
 Two rules sit above everything else:
 
-1. **Nothing is invented.** Every line of every version rests on a line of the original résumé.
+1. **Nothing is invented.** Every line of every version rests on a line of the original résumé, or on a fact the
+   candidate has confirmed (listed below).
 2. **A gap is never a reason not to apply.** Employers routinely hire people who miss a stated minimum. Each
-   version notes what the listing asks for that the résumé does not show and how to handle it honestly.
+   version notes what the listing asks for that the résumé does not show and how to handle it honestly. No side
+   note calls a job a long shot, says he falls short, or points him to "a likelier route"; where a listing
+   accepts experience in place of a degree, his 2+ years count and are listed as met.
 
 ## What the original résumé says
 
@@ -48,7 +51,28 @@ all, with one move up:
 **Skills:** bilingual English and Spanish; B2B credit account management; account reconciliation; Microsoft
 Word, Excel and Outlook. **Education:** a high school diploma and a community college (enrolled since fall 2026).
 The original lists both schools by name and dates, with no program. It shows four completed years of high school
-without using the word "diploma"; the diploma is confirmed, so every version prints "High School Diploma".
+without using the word "diploma"; the diploma is confirmed, so every version prints "High School Diploma". He is
+working toward an associate degree, with business or accounting planned later; the résumés name no program.
+
+## Confirmed on December 7, 2026
+
+The candidate confirmed these points, which the original résumé does not spell out. They are facts now. Each
+version uses the ones its listing asks for, and a bullet that states one names its id:
+
+| id | confirmed fact | where it may appear |
+|---|---|---|
+| phone | Customer phone calls, in and out, about balances, payments and orders. | Credit Representative bullets, the inbound-inquiries line of the Credit Assistant job, summary, skills |
+| collections | Collections on past-due balances: asking customers to pay and getting payment promises. | Credit Representative bullets, summary, skills |
+| disputes | Researching short payments, deductions and billing disputes. | Credit Representative bullets, summary, skills |
+| cashapp | Posting payments: applying customer payments to invoices (cash application). | Credit Representative bullets, summary, skills |
+| spanish | Spanish used with customers at work. | any bullet, summary, skills |
+| A7 | Reconciling accounts and researching discrepancies in the Credit Assistant job too, so "2+ years of reconciliation and discrepancy research" is true. | Credit Assistant bullets, summary |
+
+He has also worked in the company's credit system. Its name is not given, so no version names one; a listing that
+names a system is never a reason to count him out.
+
+"2+ years" belongs to the credit and accounts receivable work as a whole and to reconciliation and discrepancy
+research. It is not attached to collections, phone work, disputes or payment posting.
 
 ## What a tailored version may say
 
@@ -67,20 +91,24 @@ Rewording that stays true to those lines:
 - The department inbox is a shared email inbox, with customers and internal teams.
 - Reviewing balances and credit information before releasing orders is managing credit exposure against limits.
 - "2+ years" may be stated. So may bilingual English and Spanish, and Excel, Word and Outlook.
+- With the confirmed facts: "called customers about past-due balances", "documented payment commitments",
+  "applied customer payments to open invoices", "cash application", "researched short payments, deductions and
+  billing disputes", "in English and Spanish", "assisted Spanish-speaking customers".
 
 ## What it may not say
 
 Unless the candidate confirms it (next section), none of this appears in the summary, the skills or the bullets:
 
-- any software, ERP or tool other than Excel, Word and Outlook
+- any software, ERP or tool other than Excel, Word and Outlook, and no name for the credit system
 - accounts payable, vendor invoices, three-way matching, purchasing, payroll, general ledger, journal entries,
-  month-end close, bookkeeping, billing or invoicing
-- collections, past-due or delinquent accounts, payment plans, negotiating, aging reports, cash application,
-  posting or taking payments, deductions, chargebacks, credit memos, returns
+  month-end close, bookkeeping, billing or invoicing work ("invoices" only as what payments are applied to or
+  collected on, and "billing disputes")
+- payment plans, negotiating, settlements, write-offs, collection agencies, aging reports, lockbox, ACH or wire
+  processing, taking card payments, chargebacks, credit memos, returns, refunds
 - new-customer credit applications, credit reports, trade references, financial statements
 - fraud review, cash handling, teller work, sales, quotas, referrals
-- phone work, typing speed, supervising or training others, reports
-- Spanish used with customers, written Spanish, translation
+- typing speed, supervising or training others, reports
+- written Spanish, Spanish with coworkers, translation
 - a degree, certificate, program of study or course, or any diploma other than the high school diploma
 - any number that is not on the original, and any outcome claim ("reduced", "improved", "increased")
 - "expert", "extensive", "proven track record" and similar padding
@@ -91,17 +119,18 @@ Payable Clerk role at …") because it states an aim and not experience. The win
 
 ## "Add if true"
 
-Some things are very likely true of anyone who held these jobs and are simply not written on the résumé: that
-the outbound contact included collecting past-due balances, that it was done by phone, that an aging report was
-used, that Spanish was used with customers. Listings ask for exactly these.
+Some things are very likely true of anyone who held these jobs and are simply not written on the résumé: that an
+aging report was used, that invoice questions were answered, that newer staff were trained. Listings ask for
+exactly these. (Collections, phone work, disputes, payment posting and Spanish with customers began as items on
+this list; the candidate confirmed them on December 7, 2026, and they are facts now.)
 
 Each tailored version carries ready-made lines for the points its listing rewards. They stay out until the
 candidate ticks the matching statement, once, on the Profile & résumé tab or in any résumé window. The tick is
 stored in that browser only. Statements that take a value work the same way: the name of the order or credit
 system, the Excel functions actually used, a tested typing speed and the college program.
 
-"High School Diploma" is not on that list. It is a fact, printed under Education on every version with nothing
-to tick.
+"High School Diploma" is not on that list either. It is a fact, printed under Education on every version with
+nothing to tick.
 
 Tick only what really happened. Anything on a résumé can come up in an interview or a reference check.
 
@@ -117,7 +146,7 @@ In [`tailored-resumes.json`](tailored-resumes.json), one entry per job card:
 | `head` | the one-line headline under the name, built from what the candidate is |
 | `sum`, `aim` | the summary, and the sentence that names the job |
 | `skills` | eight to eleven true skill phrases, most relevant first |
-| `rep`, `asst` | the bullets for each job, each with `s`, the ids of the original lines it rests on |
+| `rep`, `asst` | the bullets for each job, each with `s`, the ids of the original lines and confirmed facts it rests on |
 | `kw` | words taken from the listing that now appear in the résumé |
 | `met` | stated requirements the résumé supports |
 | `gaps` | what the listing asks for that the résumé does not show, and how to handle each |

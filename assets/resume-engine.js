@@ -46,8 +46,16 @@
     A3: 'Supported Credit Representatives with account reviews, credit inquiries, and daily credit operations.',
     A4: 'Handled inbound credit inquiries regarding account balances, payment information, credit holds, and account status.',
     A5: "Managed the department's credit inbox, responding to customer and internal inquiries.",
-    A6: 'Maintained accurate account information while adhering to credit policies and procedures.'
+    A6: 'Maintained accurate account information while adhering to credit policies and procedures.',
+    /* Not on the original résumé: confirmed by the candidate on December 7, 2026. */
+    A7: 'Reconciled accounts and researched discrepancies as Credit Assistant too (confirmed December 7, 2026).',
+    phone: 'Customer phone calls, in and out, about balances, payments and orders (confirmed December 7, 2026).',
+    collections: 'Collections on past-due balances: asked customers to pay and got payment promises (confirmed December 7, 2026).',
+    disputes: 'Researched short payments, deductions and billing disputes (confirmed December 7, 2026).',
+    cashapp: 'Posted customer payments, applying them to invoices (cash application) (confirmed December 7, 2026).',
+    spanish: 'Used Spanish with customers at work (confirmed December 7, 2026).'
   };
+  var ORIGINAL = /^(R[1-7]|A[1-6])$/;
 
   /* Shown when the private details are not loaded in this browser. */
   var PLACEHOLDER = {
@@ -62,20 +70,17 @@
     ]
   };
 
-  /* The checklist of things that are likely true but not on the résumé. Nothing here is used until ticked. */
+  /* The checklist of things that are likely true but not on the résumé. Nothing here is used until ticked.
+     Phone work, collections, disputes and deductions, posting payments and Spanish with customers were confirmed on
+     December 7, 2026. They are facts now, written into the tailored wording itself, so they are not on this list. */
   var CONFIRM = [
-    { k: 'phone', type: 'bool', q: 'I handled customer contact by phone (calls in and out), not only by email.' },
-    { k: 'collections', type: 'bool', q: 'My outbound contacts included asking customers for payment on past-due balances.' },
     { k: 'aging', type: 'bool', q: 'I worked from an aging report to see which accounts were past due.' },
     { k: 'reports', type: 'bool', q: 'I prepared or ran account or credit reports.' },
-    { k: 'cashapp', type: 'bool', q: 'I posted or applied customer payments, or took payments from customers.' },
     { k: 'invoices', type: 'bool', q: 'I sent invoice copies or answered invoice and billing questions.' },
-    { k: 'disputes', type: 'bool', q: 'I handled short payments, deductions, credits for returns or billing disputes.' },
     { k: 'creditapps', type: 'bool', q: 'I reviewed new-customer credit applications, references or credit reports.' },
     { k: 'fraud', type: 'bool', q: 'I flagged or reviewed orders or accounts that looked suspicious or fraudulent.' },
     { k: 'sales_cs', type: 'bool', q: 'I worked with Sales and Customer Service reps on held orders and account issues.' },
     { k: 'trained', type: 'bool', q: 'I trained or helped onboard newer team members.' },
-    { k: 'spanish_work', type: 'bool', q: 'I used Spanish with customers or coworkers at work.' },
     { k: 'spanish_written', type: 'bool', q: 'I can write professional emails in Spanish.' },
     { k: 'cash', type: 'bool', q: 'I have handled cash or balanced a cash drawer in any job.' },
     { k: 'tenkey', type: 'bool', q: 'I can use a 10-key number pad by touch.' },
@@ -92,18 +97,13 @@
 
   /* Lines used when a key is ticked and the job's own tailoring has no line for it. */
   var OPT_LINES = {
-    phone: { t: 'Handled inbound and outbound customer calls about account balances, payments and credit holds.', to: 'rep' },
-    collections: { t: 'Contacted customers about past-due balances and followed up until payment was arranged.', to: 'rep' },
     aging: { t: 'Reviewed the accounts receivable aging to prioritize follow-up on open balances.', to: 'rep' },
     reports: { t: 'Prepared account and credit reports.', to: 'rep' },
-    cashapp: { t: 'Applied customer payments to open balances and confirmed that accounts reflected them.', to: 'rep' },
     invoices: { t: 'Sent invoice copies and answered customers\u2019 invoice and billing questions.', to: 'rep' },
-    disputes: { t: 'Researched short payments, credits for returns and billing disputes and coordinated the corrections.', to: 'rep' },
     creditapps: { t: 'Reviewed new-customer credit applications, references and credit reports under credit policy.', to: 'rep' },
     fraud: { t: 'Flagged and reviewed orders and accounts that showed signs of possible fraud.', to: 'rep' },
     sales_cs: { t: 'Worked with Sales and Customer Service representatives to resolve held orders and account issues.', to: 'rep' },
     trained: { t: 'Trained newer team members on credit procedures.', to: 'rep' },
-    spanish_work: { t: 'Assisted Spanish-speaking customers and coworkers with account questions.', to: 'rep' },
     spanish_written: { t: 'Written and spoken Spanish', to: 'skills' },
     cash: { t: 'Cash handling', to: 'skills' }
   };
@@ -397,28 +397,31 @@
     ['Time-sensitive work', /deadline|time[- ]sensitive|fast[- ]paced|timely|prioriti/i],
     ['Microsoft Excel, Word and Outlook', /excel|\bword\b|outlook|microsoft office|ms office/i],
     ['Bilingual: English and Spanish', /bilingual|spanish/i],
-    ['High school diploma', /high school|\bGED\b/i]
+    ['High school diploma', /high school|\bGED\b/i],
+    /* confirmed December 7, 2026 */
+    ['Collections on past-due accounts', /collect(ions?|or|ing)|past[- ]due|delinquen|overdue/i],
+    ['Posting customer payments (cash application)', /cash application|payment posting|post(ing)? payments|apply(ing)? (cash|payments)/i],
+    ['Deductions, disputes and short payments', /deduction|dispute|short[- ]pay/i],
+    ['Customer phone calls', /\bphone\b|\bcalls?\b|call center|telephone/i]
   ];
   var UNSUPPORTED = [
-    ['Collections on past-due accounts', /collect(ions?|or|ing)|past[- ]due|delinquen/i, 'collections', 'The résumé shows contact with customers about balances and payments, not collections. Tick it only if those contacts included asking for payment.'],
     ['Aging reports', /\baging\b/i, 'aging', 'Not on the résumé. Tick it if an aging report was part of the day.'],
-    ['Cash application or posting payments', /cash application|payment posting|post(ing)? payments|apply(ing)? (cash|payments)|process(ing)? payments/i, 'cashapp', 'Not on the résumé, which shows monitoring payment activity and reconciling accounts.'],
+    ['Lockbox, ACH, wire or card payment processing', /lockbox|\bACH\b|\bwires?\b|card payments|process(ing)? payments/i, null, 'Not on the résumé. Posting customer payments to invoices is the closest true work; say so and apply.'],
     ['Billing or invoicing', /\bbilling\b|invoicing|customer invoices|invoice customers/i, 'invoices', 'Not on the résumé. Tick it if invoice copies or billing questions were handled.'],
-    ['Deductions, disputes or chargebacks', /deduction|chargeback|dispute|short[- ]pay|credit memo/i, 'disputes', 'The résumé says account discrepancies. Use the listing’s word only if it matches what was done.'],
+    ['Chargebacks or credit memos', /chargeback|credit memo/i, null, 'Not on the résumé. Researching deductions, short payments and billing disputes is the closest true work.'],
     ['Credit applications, credit reports or references', /credit application|credit report|trade reference|D&B|dun\s*&\s*bradstreet|financial statements?/i, 'creditapps', 'Not on the résumé, which covers existing accounts.'],
     ['Fraud review', /fraud/i, 'fraud', 'Not on the résumé. Credit-hold and order-release reviews are the nearest true point.'],
-    ['Phone work', /\bphone\b|\bcalls?\b|call center|telephone/i, 'phone', 'The résumé says communications and inquiries without naming the phone.'],
     ['Cash handling', /cash handling|cash drawer|\bteller\b|balance (a|the|your) drawer/i, 'cash', 'Not on the résumé. Add an earlier job if one involved cash.'],
     ['10-key', /10[- ]key|ten[- ]key/i, 'tenkey', 'Not on the résumé.'],
     ['Typing speed', /\bwpm\b|words (a|per) minute|typing|keyboarding/i, 'typing', 'Take a free online typing test and add the real number.'],
-    ['A named system (ERP, accounting or CRM software)', /\bERP\b|\bSAP\b|oracle|netsuite|dynamics|quickbooks|AS\/?400|jd edwards|epicor|\bsage\b|workday|salesforce|\bCRM\b|accounting software/i, 'erp', 'The résumé names no system. Add the exact name of the one used; do not list one that was not.'],
+    ['A named system (ERP, accounting or CRM software)', /\bERP\b|\bSAP\b|oracle|netsuite|dynamics|quickbooks|AS\/?400|jd edwards|epicor|\bsage\b|workday|salesforce|\bCRM\b|accounting software/i, 'erp', 'He has worked in a company credit system. Name it if the form asks, and say so if it is the system listed; systems are learned on the job.'],
     ['Excel lookups, pivot tables or formulas', /pivot|v-?lookup|x-?lookup|formulas?|advanced excel|intermediate excel/i, 'excel', 'The résumé lists Excel without detail. Name only functions actually used.'],
     ['Other office software', /powerpoint|\bteams\b|google (workspace|sheets|docs)|sharepoint|\baccess\b/i, 'office_more', 'Not on the résumé. Add it if used.'],
     ['Accounts payable or vendor invoices', /accounts? payable|\bA\/?P\b|vendor|three[- ]way|3[- ]way/, null, 'A different function from the résumé. Offer account reconciliation and discrepancy research as the transferable part.'],
     ['Payroll', /payroll/i, null, 'Not on the résumé.'],
     ['General ledger, journal entries or month-end close', /general ledger|\bGL\b|journal entr|month[- ]end/, null, 'Not on the résumé.'],
     ['Sales, quotas or referrals', /\bsales\b|quota|upsell|referrals?/i, null, 'Not on the résumé. The customer contact was account service, not selling.'],
-    ['A college degree', /associate(’|')?s? degree|bachelor|\bdegree\b/i, 'program', 'No degree yet. The résumé shows current community college enrollment; where the listing says "or equivalent experience", the 2+ years count.'],
+    ['A college degree', /associate(’|')?s? degree|bachelor|\bdegree\b/i, 'program', 'In community college now. Where the listing says "or equivalent experience", the 2+ years count; otherwise apply anyway and say the degree is in progress.'],
     ['Written Spanish or translation', /written spanish|read and write spanish|translat|interpret/i, 'spanish_written', 'The résumé lists bilingual English and Spanish. Tick it if written Spanish is solid.'],
     ['A driver’s license', /driver(’|')?s license|valid license/i, 'license', 'Say so on the application if you have one.']
   ];
@@ -431,7 +434,8 @@
     ['office', /office (associate|assistant|coordinator|clerk)|clerical|secretary|administrative|records|registrar|front (desk|office)/i, 2]
   ];
 
-  var VOCAB = [/\bB2B\b/i, /accounts receivable/i, /credit holds?/i, /credit limits?/i, /credit polic(y|ies)/i, /order[- ]releases?/i, /\bcredit\b/i, /reconcil\w+/i, /discrepanc\w+/i, /inquir\w+/i, /payment terms/i, /documentation/i, /policies and procedures/i, /\bExcel\b/i, /\bOutlook\b/i, /\bWord\b/, /bilingual/i, /spanish/i, /portfolio/i, /customer accounts?/i, /balances/i, /payments?/i, /account status/i, /customer service/i, /accurate|accuracy/i, /records?/i, /data entry/i, /detail[- ]oriented/i, /confidential/i, /time[- ]sensitive/i, /statements?/i, /transactions?/i];
+  var VOCAB = [/\bB2B\b/i, /accounts receivable/i, /credit holds?/i, /credit limits?/i, /credit polic(y|ies)/i, /order[- ]releases?/i, /\bcredit\b/i, /reconcil\w+/i, /discrepanc\w+/i, /inquir\w+/i, /payment terms/i, /documentation/i, /policies and procedures/i, /\bExcel\b/i, /\bOutlook\b/i, /\bWord\b/, /bilingual/i, /spanish/i, /portfolio/i, /customer accounts?/i, /balances/i, /payments?/i, /account status/i, /customer service/i, /accurate|accuracy/i, /records?/i, /data entry/i, /detail[- ]oriented/i, /confidential/i, /time[- ]sensitive/i, /statements?/i, /transactions?/i,
+    /collections?/i, /past[- ]due/i, /cash application/i, /deductions?/i, /disputes?/i, /short[- ]pay(s|ments)?/i, /\bphone\b/i];
 
   function generic(listing, title, company, families) {
     var text = clean(title) + ' ' + clean(listing), best = 'credit', bestScore = -1;
@@ -447,6 +451,11 @@
     t.aim = 'Seeking to bring that experience to the ' + role + ' role' + at + '.';
     t.met = SUPPORTED.filter(function (s) { return s[1].test(text); }).map(function (s) { return s[0]; });
     t.gaps = UNSUPPORTED.filter(function (u) { return u[1].test(text); }).map(function (u) { var g = { g: u[0], how: u[3] }; if (u[2]) g.k = u[2]; return g; });
+    /* "Degree or equivalent experience": the 2+ years meet it, so it is not a gap. */
+    if (/or (an? )?equivalent|equivalent (work |combination|experience)/i.test(text) && t.gaps.some(function (g) { return g.g === 'A college degree'; })) {
+      t.gaps = t.gaps.filter(function (g) { return g.g !== 'A college degree'; });
+      t.met.push('Degree or equivalent experience (the 2+ years count)');
+    }
     var yrs = text.match(/(\d+)\s*(\+|or more|to \d+|-\s*\d+|–\s*\d+)?\s*years?/i);
     if (yrs && parseInt(yrs[1], 10) > 2) t.gaps.unshift({ g: 'Asks for ' + yrs[0].replace(/\s+/g, ' '), how: 'The résumé shows about two and a half years. Apply anyway, answer any years question truthfully, and let the promotion and the high-value portfolio carry it.' });
     var stop = /^(with|and|the|for|that|this|from|will|have|must|able|your|their|other|such|into|are|our|you|all|any|not|per|but|who|may|can|job|role|work|team|including|required|preferred|experience|years?|ability|skills?|strong|excellent|good)$/;
@@ -462,7 +471,6 @@
     }
     if (t.asst) t.asst = order(t.asst, function (b) { return b.t; });
     if (t.skills) t.skills = order(t.skills, function (s) { return s; });
-    if (/bilingual|spanish/i.test(text)) t.gaps.push({ g: 'Spanish at work', how: 'The résumé lists bilingual English and Spanish as a skill. Tick the box if Spanish was used with customers or coworkers, and a line says so.', k: 'spanish_work' });
     t.opt = [];
     var body = [t.sum].concat(t.skills || [], (t.rep || []).map(function (b) { return b.t; }), (t.asst || []).map(function (b) { return b.t; })).join(' \n ');
     var seenKw = {};
@@ -517,6 +525,6 @@
     return bad.length ? { bad: bad } : { text: out.join('\n') };
   }
 
-  return { compose: compose, layout: layout, toPDF: toPDF, draw: draw, toText: toText, fileName: fileName, generic: generic, optList: optList, width: width, SOURCE: SOURCE, CONFIRM: CONFIRM, OPT_LINES: OPT_LINES, PLACEHOLDER: PLACEHOLDER, PAGE: PAGE,
+  return { compose: compose, layout: layout, toPDF: toPDF, draw: draw, toText: toText, fileName: fileName, generic: generic, optList: optList, width: width, SOURCE: SOURCE, ORIGINAL: ORIGINAL, CONFIRM: CONFIRM, OPT_LINES: OPT_LINES, PLACEHOLDER: PLACEHOLDER, PAGE: PAGE,
     readDate: readDate, answerKey: answerKey };
 });

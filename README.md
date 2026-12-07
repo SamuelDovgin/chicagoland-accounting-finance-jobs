@@ -24,11 +24,11 @@ Every job card has a **Tailored résumé** button. It opens a preview of the ré
 
 - which stated requirements the résumé already covers, and which words from the listing now appear in it;
 - what the listing asks for that the résumé does not show, with an honest way to handle each;
-- “add if true” lines, for things that are probably true but not written on the résumé (collections follow-up, phone work, the system used, Spanish with customers). They stay out until the candidate ticks the statement;
+- “add if true” lines, for things that are probably true but not written on the résumé (aging reports, the system used, typing speed). They stay out until the candidate ticks the statement. Phone work, collections, disputes and deductions, posting payments and Spanish with customers began on this list; they were confirmed on December 7, 2026 and are now written in wherever a listing asks for them;
 - what in the application can screen someone out: tests, required questions and closing dates;
-- where every line comes from on the original résumé.
+- where every line comes from: the original résumé or a confirmed fact.
 
-Nothing is invented. Every line rests on a line of the original résumé, and a checker enforces it. 172 of the 185 cards have their own version; the rest (closed postings) and any listing pasted into the Profile & résumé tab get one built from the closest of six base versions. The PDF is written in the browser as plain, selectable, one-column text, the layout applicant tracking systems read most reliably. [How the tailored résumés are built](research/resume-tailoring-method.md) has the rules in full.
+Nothing is invented. Every line rests on a line of the original résumé or on a fact the candidate confirmed, and a checker enforces it. 172 of the 185 cards have their own version; the rest (closed postings) and any listing pasted into the Profile & résumé tab get one built from the closest of six base versions. The PDF is written in the browser as plain, selectable, one-column text, the layout applicant tracking systems read most reliably. [How the tailored résumés are built](research/resume-tailoring-method.md) has the rules in full.
 
 ## Privacy
 
@@ -70,6 +70,8 @@ rewrites `assets/details-lock.js`, the encrypted copy of the private details, af
 The site keeps the 120 original employer cards and 39 original job cards, with 52 additions reviewed on December 4, 2026, 13 added on December 5 and 42 more from a December 5 search of employer career pages and public-sector job boards. On December 5 every job card’s availability was re-checked and every online application was walked through up to submission. On December 6 the active cards were opened again (none had closed), eight more cards were added and Solina’s purchasing coordinator card was rebuilt for its new Bolingbrook requisition, which made 154 job cards.
 
 Later on December 6 the candidate’s résumé was read for the first time. It showed credit and receivables experience where the site had assumed accounts payable, fraud prevention and customer service, so every card was placed again (32 changed list and 28 changed tier), 31 cards were added from a new search for credit, collections and receivables jobs, and a tailored résumé was written for each open card. That makes 185 job cards. The applications for 8 of the new cards were walked through the same day; the other 23 are marked “not walked through yet” on the card.
+
+On December 7 all 172 tailored résumés were audited and graded against their listings, and the candidate confirmed work the résumé does not spell out: customer phone calls, collections on past-due balances, disputes and deductions, posting payments, Spanish with customers, and reconciliation in both jobs. Every version was then revised with the audit’s fixes and those facts: the listing requirements the pages show went from 59% to 89%. [The audit](research/resume-audit-2026-12-07/README.md) has the grades and every change, and [the comparison page](https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/research/resume-audit-2026-12-07/compare.html) shows each résumé before and after.
 
 ## Research archive
 
