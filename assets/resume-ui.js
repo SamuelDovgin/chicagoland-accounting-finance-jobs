@@ -1,6 +1,7 @@
 /* Résumé tools for the career search site.
    - The "Tailored résumé" window on each job card: preview, PDF download, match notes, "add if true" lines.
-   - Personal details kept on this device only (never part of the published page).
+   - Personal details: read from the private folder on the owner's computer, typed in or imported on a device, or
+     opened from the encrypted copy in assets/details-lock.js by answering its questions once per browser.
    - The checklist of likely-true additions, and a tool that tailors the résumé to any pasted listing.
    Needs assets/resume-engine.js. The tailoring text for each job loads from assets/tailored-data.js on first use. */
 (function () {
@@ -14,7 +15,7 @@
   // On the computer that holds the project the private file can be read; add ?public to the address to see the page as everyone else does.
   var LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) && !/[?&]public\b/.test(location.search);
   var priv = null, privFrom = '', cf = {}, data = null, dataPromise = null, storageOK = true;
-  var cur = null, dlg = null, detailsDlg = null, lastDoc = null, lastLayout = null, timer = 0;
+  var cur = null, dlg = null, detailsDlg = null, lastDoc = null, lastLayout = null, timer = 0, ready = Promise.resolve();
   var view = { noAim: false, hl: true };
 
   function $(s, r) { return (r || document).querySelector(s); }
@@ -57,17 +58,48 @@
     ['Lines in your own words', ['extraRep', 'extraAsst']]
   ];
 
+  /* ---------- the encrypted copy of the details ----------
+     assets/details-lock.js holds the details sealed with a key made from the answers to its questions. The answers
+     are asked once per browser; the key is then kept in this browser, so later visits open the copy by themselves. */
+  var LOCK = window.RZ_LOCK && window.RZ_LOCK.ct ? window.RZ_LOCK : null;
+  var UNLOCK_KEY = 'chicagoland-career-unlock-v1', SKIP_KEY = 'chicagoland-career-unlock-later';
+  var subtle = window.crypto && window.crypto.subtle, unlockDlg = null;
+  function canUnlock() { return !!(LOCK && subtle && window.TextEncoder && window.TextDecoder); }
+  function fromB64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function toB64(buf) { var u = new Uint8Array(buf), s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function deriveKey(text) {
+    return subtle.importKey('raw', new TextEncoder().encode(text), 'PBKDF2', false, ['deriveBits']).then(function (base) {
+      return subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: fromB64(LOCK.salt), iterations: LOCK.iter }, base, 256);
+    });
+  }
+  function openLock(bits) {
+    return subtle.importKey('raw', bits, { name: 'AES-GCM' }, false, ['decrypt']).then(function (key) {
+      return subtle.decrypt({ name: 'AES-GCM', iv: fromB64(LOCK.iv) }, key, fromB64(LOCK.ct));
+    }).then(function (plain) { return JSON.parse(new TextDecoder().decode(plain)); });
+  }
+  function useUnlocked(j) { priv = j; privFrom = 'unlocked'; if (j.confirm && !Object.keys(cf).length) cf = clone(j.confirm); }
+  function later() { try { return sessionStorage.getItem(SKIP_KEY) === '1'; } catch (e) { return false; } }
+  function setLater(on) { try { if (on) sessionStorage.setItem(SKIP_KEY, '1'); else sessionStorage.removeItem(SKIP_KEY); } catch (e) {} }
+  function lockAgain() { write(UNLOCK_KEY, null); setLater(false); if (privFrom === 'unlocked') { priv = null; privFrom = ''; } }
+
   /* ---------- details and checklist storage ---------- */
   function start() {
     cf = read(CF_KEY) || {};
     priv = read(PRIV_KEY); privFrom = priv ? 'browser' : '';
-    if (priv || !LOCAL || !window.fetch) return Promise.resolve();
+    if (priv) return Promise.resolve();
     // On the computer that holds the project, read the private file straight from the folder that is never uploaded.
-    return fetch('private/candidate.private.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
-      if (!j || !j.name) return;
+    var fromFile = LOCAL && window.fetch ? fetch('private/candidate.private.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.name) return false;
       priv = j; privFrom = 'file';
       if (j.confirm && !Object.keys(cf).length) cf = clone(j.confirm);
-    }).catch(function () {});
+      return true;
+    }).catch(function () { return false; }) : Promise.resolve(false);
+    // Anywhere else, a browser that answered the questions before keeps the key and opens the copy again.
+    return fromFile.then(function (done) {
+      var saved = done || !canUnlock() ? null : read(UNLOCK_KEY);
+      if (typeof saved !== 'string') return;
+      return openLock(fromB64(saved)).then(useUnlocked, function () { write(UNLOCK_KEY, null); });
+    });
   }
   function saveCf() { write(CF_KEY, cf); }
   function setPriv(obj) { priv = obj; privFrom = obj ? 'browser' : ''; write(PRIV_KEY, obj); }
@@ -126,7 +158,8 @@
           h('div', { class: 'rz-side' }))));
     document.body.appendChild(dlg);
     dlg.addEventListener('click', function (e) { if (e.target === dlg) closeDialog(dlg); });
-    dlg.addEventListener('close', function () { cur = null; if (/^#resume=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); });
+    // A close event can arrive late (a hidden page holds it until it is drawn again); ignore it if the window has reopened.
+    dlg.addEventListener('close', function () { if (dlg.open) return; cur = null; if (/^#resume=/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); });
     if (window.ResizeObserver) new ResizeObserver(function () { schedule(60); }).observe($('.rz-pages', dlg));
     else window.addEventListener('resize', function () { schedule(120); });
     return dlg;
@@ -166,8 +199,12 @@
     warn.hidden = !doc.placeholder;
     if (doc.placeholder && !warn.firstChild) add(warn, [
       h('strong', { text: 'Placeholder name, employer and dates. ' }),
-      'Personal details are never part of the published page. Add them on this device (they stay in this browser) and every résumé here fills in. ',
-      h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Add my details')]);
+      canUnlock()
+        ? ['The real details are on this site only in encrypted form. ',
+          h('button', { type: 'button', class: 'rz-link', onclick: function () { openUnlock(null); } }, 'Answer the questions'),
+          ' once in this browser to fill them in, or ', h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'type them in'), '.']
+        : ['Add them on this device (they stay in this browser) and every résumé here fills in. ',
+          h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Add my details')]]);
   }
 
   function section(title, body, cls) { return h('section', { class: 'rz-sec' + (cls ? ' ' + cls : '') }, title ? h('h3', { text: title }) : null, body); }
@@ -276,22 +313,74 @@
   }
 
   /* ---------- opening ---------- */
+  // The first résumé opened in a browser without details asks the questions first. "Not now" shows placeholders
+  // and is not asked again until the browser is next opened.
+  function gate(go) { ready.then(function () { if (priv || !canUnlock() || later()) go(); else openUnlock(go); }); }
   function openJob(id, card) {
     loadData().then(function (d) {
       var info = cardInfo(card), t = d.jobs[id];
       if (t) { t = clone(t); t.title = t.title || info.title; t.company = t.company || info.company; }
       else t = E.generic([info.req, info.pref, info.work].join(' '), info.title, info.company, d.families);
-      show(t, info);
+      gate(function () { show(t, info); });
     });
   }
   function openGeneral() {
     loadData().then(function (d) {
       var t = clone(d.families.credit || {}); t.title = ''; t.company = ''; t.aim = '';
-      show(t, {});
+      gate(function () { show(t, {}); });
     });
   }
   function openPasted(title, company, listing) {
-    loadData().then(function (d) { show(E.generic(listing, title, company, d.families), { req: listing }); });
+    loadData().then(function (d) { var t = E.generic(listing, title, company, d.families); gate(function () { show(t, { req: listing }); }); });
+  }
+
+  /* ---------- the questions that open the encrypted details ---------- */
+  function openUnlock(after) {
+    if (!canUnlock()) { if (after) after(); return; }
+    if (unlockDlg) unlockDlg.remove();
+    var finished = false, msg = h('p', { class: 'rz-note rz-unlock-msg', role: 'status', 'aria-live': 'polite' });
+    var inputs = LOCK.q.map(function (q, i) {
+      return h('input', { type: 'text', name: 'rz-answer-' + i, autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false',
+        placeholder: q.type === 'date' ? 'Month, day and year' : '', oninput: function () { msg.textContent = ''; msg.classList.remove('rz-bad'); } });
+    });
+    var submit = h('button', { type: 'submit', class: 'rz-btn rz-primary' }, 'Open my details');
+    var finish = function () { if (finished) return; finished = true; closeDialog(unlockDlg); if (after) after(); };
+    var notNow = function () { setLater(true); finish(); };
+    var say = function (text, bad) { msg.textContent = text; msg.classList.toggle('rz-bad', !!bad); };
+    var form = h('form', { class: 'rz-form rz-unlock-form', method: 'dialog' },
+      LOCK.q.map(function (q, i) { return h('label', { class: 'rz-field' }, h('span', { text: q.q }), inputs[i]); }),
+      h('p', { class: 'rz-note', text: 'Capital letters don’t matter. Write dates any usual way, with the year.' }),
+      h('div', { class: 'rz-formbar' }, submit, h('button', { type: 'button', class: 'rz-btn', onclick: notNow }, 'Not now'), msg));
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var k = E.answerKey(LOCK.q, inputs.map(function (i) { return i.value; }));
+      if (k.bad) {
+        var q = LOCK.q[k.bad[0]];
+        say(q.type === 'date' && inputs[k.bad[0]].value.trim() ? 'The date for “' + q.q + '” needs the month, day and year.' : 'Answer all ' + LOCK.q.length + ' questions.', true);
+        inputs[k.bad[0]].focus();
+        return;
+      }
+      submit.disabled = true; say('Checking…');
+      var bits = null;
+      deriveKey(k.text).then(function (b) { bits = b; return openLock(b); }).then(function (j) {
+        write(UNLOCK_KEY, toB64(bits)); setLater(false);
+        useUnlocked(j);
+        refresh(); buildChecklist();
+        finish();
+      }, function () {
+        submit.disabled = false;
+        say('Those answers don’t open the details. Check the spelling and the dates.', true);
+      });
+    });
+    unlockDlg = h('dialog', { class: 'rz rz-unlock', 'aria-labelledby': 'rz-unlock-title' }, h('div', { class: 'rz-frame' },
+      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Asked once in each browser' }), h('h2', { id: 'rz-unlock-title', text: 'Fill in the real details' }),
+        h('p', { class: 'rz-sub', text: 'The name, contact line, employer and schools are on this site only in encrypted form. Answer these questions to open them here, and every résumé fills in.' })),
+        h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: notNow }, '×')),
+      h('div', { class: 'rz-body rz-single' }, form)));
+    unlockDlg.addEventListener('cancel', function (e) { e.preventDefault(); notNow(); });
+    document.body.appendChild(unlockDlg);
+    openDialog(unlockDlg);
+    inputs[0].focus();
   }
 
   /* ---------- personal details editor ---------- */
@@ -382,16 +471,21 @@
     var status = h('p', { class: 'rz-note', role: 'status' });
     var file = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: function (e) { if (e.target.files[0]) importDetails(e.target.files[0], status); e.target.value = ''; } });
     var forget = h('button', { type: 'button', class: 'rz-btn rz-danger', onclick: function () {
-      if (forget.getAttribute('data-armed')) { setPriv(null); cf = {}; saveCf(); start().then(function () { refresh(); buildChecklist(); }); }
+      if (forget.getAttribute('data-armed')) { setPriv(null); lockAgain(); cf = {}; saveCf(); start().then(function () { refresh(); buildChecklist(); }); }
       else { forget.setAttribute('data-armed', '1'); forget.textContent = 'Press again to erase details and checklist from this device'; }
     } }, 'Forget on this device');
+    var relock = h('button', { type: 'button', class: 'rz-btn rz-danger', onclick: function () { lockAgain(); cf = read(CF_KEY) || {}; refresh(); buildChecklist(); } }, 'Lock again in this browser');
     var has = !!(priv && priv.name);
     add(box, [
       h('h3', { text: 'Personal details on this device' }),
       h('p', { text: has ? (privFrom === 'file'
         ? 'Loaded from the private folder on this computer (private/candidate.private.json). That folder is never uploaded, so this block appears only here.'
+        : privFrom === 'unlocked'
+        ? 'Opened from the encrypted copy on the site by answering the questions, and kept in this browser until it is locked again. Edits saved here stay in this browser only.'
         : 'Saved in this browser only. They are not part of the published page and are never uploaded.')
-        : 'None stored. The published page holds no name, phone number, email, employer name, school or exact date. Résumé previews use placeholders until details are added here; they then stay in this browser only.' + (storageOK ? '' : ' This browser is blocking storage, so details will last only until the page is closed.') }),
+        : 'None in this browser, so résumé previews use placeholders. ' + (canUnlock()
+          ? 'The real details are on this site only in encrypted form: answer the questions once in this browser to open them, or type them in or import a details file.'
+          : 'Type them in or import a details file; they then stay in this browser only.') + (storageOK ? '' : ' This browser is blocking storage, so details will last only until the page is closed.') }),
       has ? h('dl', { class: 'rz-facts' }, [
         ['Name', priv.name], ['Contact', [priv.phone, priv.email, priv.city].filter(Boolean).join(' · ')],
         ['Most recent job', jobLine('rep')], ['Job before that', jobLine('asst')],
@@ -399,10 +493,11 @@
         (priv.earlier || []).length ? ['Earlier jobs', priv.earlier.map(function (e) { return [e.title, e.employer].filter(Boolean).join(', '); }).join(' · ')] : null
       ].filter(Boolean).map(function (r) { return [h('dt', { text: r[0] }), h('dd', { text: r[1] || 'Not given' })]; })) : null,
       h('div', { class: 'rz-actions' },
-        h('button', { type: 'button', class: 'rz-btn rz-primary', onclick: openDetails }, has ? 'Edit details' : 'Add my details'),
+        !has && canUnlock() ? h('button', { type: 'button', class: 'rz-btn rz-primary', onclick: function () { openUnlock(null); } }, 'Answer the questions') : null,
+        h('button', { type: 'button', class: 'rz-btn' + (has || !canUnlock() ? ' rz-primary' : ''), onclick: openDetails }, has ? 'Edit details' : 'Add my details'),
         h('button', { type: 'button', class: 'rz-btn', onclick: function () { file.click(); } }, 'Import a details file'),
         has ? h('button', { type: 'button', class: 'rz-btn', onclick: exportDetails }, 'Export details file') : null,
-        privFrom === 'browser' ? forget : null, file),
+        privFrom === 'browser' ? forget : null, privFrom === 'unlocked' ? relock : null, file),
       status]);
   }
   function jobLine(k) { var j = (priv.jobs || {})[k] || {}; return [j.title, j.employer, j.location, [j.start, j.end].filter(Boolean).join(' – ')].filter(Boolean).join(', '); }
@@ -468,9 +563,10 @@
     if (card) openJob(m[1], card);
   }
 
-  start().then(function () {
+  ready = start();
+  ready.then(function () {
     buildPrivateBox(); buildChecklist(); buildPaste(); fromHash();
     window.addEventListener('hashchange', fromHash);
   });
-  window.ResumeTools = { openJob: openJob, openGeneral: openGeneral, openDetails: openDetails };
+  window.ResumeTools = { openJob: openJob, openGeneral: openGeneral, openDetails: openDetails, openUnlock: function () { openUnlock(null); } };
 })();

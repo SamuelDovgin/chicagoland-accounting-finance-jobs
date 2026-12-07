@@ -130,12 +130,17 @@ the closest, reorders the lines by the listing's words, and reports which requir
 
 ## Where personal details live
 
-Nowhere in this repository. The name, phone number, email, employer name, schools and exact dates are in a
-`private/` folder on the owner's computer, which `.gitignore` excludes. The page fills them in at view time:
+Nowhere in this repository in readable form. The name, phone number, email, employer name, schools and exact
+dates are in a `private/` folder on the owner's computer, which `.gitignore` excludes. The page fills them in at
+view time:
 
 - opened from that computer (`http://localhost:8765`), it reads `private/candidate.private.json`;
-- anywhere else, it shows placeholders until details are typed in or imported on the Profile & résumé tab, and
-  then keeps them in that browser's storage only. Nothing is sent to a server.
+- anywhere else, the first résumé opened in a browser asks four questions. `assets/details-lock.js` carries the
+  details encrypted with a key made from the answers (written by `tools/lock-details.mjs` from
+  `private/unlock.json`); the right answers open it and the browser keeps the key. "Not now" leaves placeholders.
+  This stops someone who stumbles on the site, not someone who knows or guesses all four answers;
+- details can also be typed in or imported on the Profile & résumé tab, and are then kept in that browser's
+  storage only. Nothing is sent to a server.
 
 `sh tools/check-private.sh --all` scans every file git would publish for the strings listed in
 `private/identifiers.txt` and fails if it finds one. `sh tools/install-hooks.sh` makes git run the same check

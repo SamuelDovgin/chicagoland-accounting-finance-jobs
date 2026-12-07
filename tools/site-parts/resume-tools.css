@@ -10,6 +10,11 @@ dialog.rz{border:0;padding:0;border-radius:14px;width:min(1240px,calc(100vw - 28
 dialog.rz::backdrop{background:#0f2233b3}
 dialog.rz.rz-fallback{position:fixed;inset:14px;z-index:50;margin:auto}
 dialog.rz.rz-details{width:min(760px,calc(100vw - 28px))}
+dialog.rz.rz-unlock{width:min(520px,calc(100vw - 20px));height:fit-content;max-height:calc(100dvh - 20px);border-radius:14px}
+.rz-unlock .rz-frame{max-height:calc(100dvh - 20px)}
+.rz-unlock-form .rz-field{font-size:13px}
+.rz-unlock-form .rz-field input{font-size:16px}
+.rz-unlock-msg.rz-bad{color:#9b2335;font-weight:650}
 .rz-frame{display:flex;flex-direction:column;height:100%}
 .rz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:16px 22px 14px;background:var(--navy);color:#fff}
 .rz-eyebrow{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:750;color:#9ed9d2}

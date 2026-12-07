@@ -475,5 +475,48 @@
     return t;
   }
 
-  return { compose: compose, layout: layout, toPDF: toPDF, draw: draw, toText: toText, fileName: fileName, generic: generic, optList: optList, width: width, SOURCE: SOURCE, CONFIRM: CONFIRM, OPT_LINES: OPT_LINES, PLACEHOLDER: PLACEHOLDER, PAGE: PAGE };
+  /* ---------- answers to the unlock questions ----------
+     The page carries an encrypted copy of the personal details (assets/details-lock.js, written by
+     tools/lock-details.mjs). Its key comes from the answers to a few questions, put into one form first, so the
+     page and the tool must agree on that form: capitals, spaces, accents and punctuation do not count, and a date
+     may be written any common way as long as it has the year. */
+  var MONTH = { jan: 1, ene: 1, feb: 2, mar: 3, apr: 4, abr: 4, may: 5, jun: 6, jul: 7, aug: 8, ago: 8, sep: 9, set: 9, oct: 10, nov: 11, dec: 12, dic: 12 };
+  function bare(s) { return String(s == null ? '' : s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function plainAnswer(s) { return bare(s).replace(/[^a-z0-9]+/g, ''); }
+  function fullYear(digits) { var y = +digits; return digits.length > 2 ? y : y + (y < 50 ? 2000 : 1900); }
+  /* "March 15, 1999", "mar 15th 1999", "15 de marzo de 1999", "3/15/1999", "3-15-99", "1999-03-15" and
+     "03151999" all read as 1999-03-15. Numbers alone are month first, unless the first one cannot be a month. */
+  function readDate(s) {
+    s = bare(s);
+    var nums = s.match(/\d+/g) || [], named = (s.match(/[a-z]+/g) || []).map(function (w) { return MONTH[w.slice(0, 3)]; }).filter(Boolean);
+    var y, m, d, t;
+    if (named.length) {
+      if (named.length !== 1 || nums.length !== 2) return '';
+      m = named[0];
+      if (nums[0].length === 4) { y = +nums[0]; d = +nums[1]; } else { d = +nums[0]; y = fullYear(nums[1]); }
+    } else if (nums.length === 1 && nums[0].length === 8) {
+      t = nums[0];
+      if (/^(19|20)/.test(t) && +t.slice(4, 6) >= 1 && +t.slice(4, 6) <= 12) { y = +t.slice(0, 4); m = +t.slice(4, 6); d = +t.slice(6); }
+      else { m = +t.slice(0, 2); d = +t.slice(2, 4); y = +t.slice(4); }
+    } else if (nums.length === 3) {
+      if (nums[0].length === 4) { y = +nums[0]; m = +nums[1]; d = +nums[2]; }
+      else { m = +nums[0]; d = +nums[1]; y = fullYear(nums[2]); if (m > 12 && d <= 12) { t = m; m = d; d = t; } }
+    } else return '';
+    var dt = new Date(Date.UTC(y, m - 1, d));
+    if (!(y >= 1900 && y <= 2100) || dt.getUTCFullYear() !== y || dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) return '';
+    return y + '-' + (m < 10 ? '0' : '') + m + '-' + (d < 10 ? '0' : '') + d;
+  }
+  /* The text the key is made from, or the positions of answers that are empty or not readable as a date. */
+  function answerKey(questions, answers) {
+    var out = ['rz-lock-1'], bad = [];
+    questions.forEach(function (q, i) {
+      var v = q.type === 'date' ? readDate(answers[i]) : plainAnswer(answers[i]);
+      if (!v) bad.push(i);
+      out.push(v);
+    });
+    return bad.length ? { bad: bad } : { text: out.join('\n') };
+  }
+
+  return { compose: compose, layout: layout, toPDF: toPDF, draw: draw, toText: toText, fileName: fileName, generic: generic, optList: optList, width: width, SOURCE: SOURCE, CONFIRM: CONFIRM, OPT_LINES: OPT_LINES, PLACEHOLDER: PLACEHOLDER, PAGE: PAGE,
+    readDate: readDate, answerKey: answerKey };
 });
