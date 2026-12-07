@@ -339,9 +339,14 @@
     if (!canUnlock()) { if (after) after(); return; }
     if (unlockDlg) unlockDlg.remove();
     var finished = false, msg = h('p', { class: 'rz-note rz-unlock-msg', role: 'status', 'aria-live': 'polite' });
+    // Birthdays use the browser's own date picker (the calendar and wheels on an iPhone). A browser without one
+    // shows a text box instead, and the engine reads any usual way of writing the date.
+    var clear = function () { msg.textContent = ''; msg.classList.remove('rz-bad'); };
     var inputs = LOCK.q.map(function (q, i) {
-      return h('input', { type: 'text', name: 'rz-answer-' + i, autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false',
-        placeholder: q.type === 'date' ? 'Month, day and year' : '', oninput: function () { msg.textContent = ''; msg.classList.remove('rz-bad'); } });
+      var date = q.type === 'date';
+      return h('input', { type: date ? 'date' : 'text', name: 'rz-answer-' + i, autocomplete: 'off', autocapitalize: date ? null : 'none', autocorrect: date ? null : 'off', spellcheck: date ? null : 'false',
+        min: date ? '1900-01-01' : null, max: date ? new Date().toISOString().slice(0, 10) : null,
+        placeholder: date ? 'Month, day and year' : '', oninput: clear, onchange: clear });
     });
     var submit = h('button', { type: 'submit', class: 'rz-btn rz-primary' }, 'Open my details');
     var finish = function () { if (finished) return; finished = true; closeDialog(unlockDlg); if (after) after(); };
@@ -349,7 +354,7 @@
     var say = function (text, bad) { msg.textContent = text; msg.classList.toggle('rz-bad', !!bad); };
     var form = h('form', { class: 'rz-form rz-unlock-form', method: 'dialog' },
       LOCK.q.map(function (q, i) { return h('label', { class: 'rz-field' }, h('span', { text: q.q }), inputs[i]); }),
-      h('p', { class: 'rz-note', text: 'Capital letters don’t matter. Write dates any usual way, with the year.' }),
+      h('p', { class: 'rz-note', text: 'Capital letters don’t matter. Tap a birthday box to pick the date.' }),
       h('div', { class: 'rz-formbar' }, submit, h('button', { type: 'button', class: 'rz-btn', onclick: notNow }, 'Not now'), msg));
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();

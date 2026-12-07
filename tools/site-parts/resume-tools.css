@@ -14,6 +14,8 @@ dialog.rz.rz-unlock{width:min(520px,calc(100vw - 20px));height:fit-content;max-h
 .rz-unlock .rz-frame{max-height:calc(100dvh - 20px)}
 .rz-unlock-form .rz-field{font-size:13px}
 .rz-unlock-form .rz-field input{font-size:16px}
+.rz-unlock-form input[type=date]{min-height:44px;display:block;min-width:0;-webkit-appearance:none;appearance:none}
+.rz-unlock-form input[type=date]::-webkit-date-and-time-value{text-align:left}
 .rz-unlock-msg.rz-bad{color:#9b2335;font-weight:650}
 .rz-frame{display:flex;flex-direction:column;height:100%}
 .rz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:16px 22px 14px;background:var(--navy);color:#fff}
