@@ -46,8 +46,9 @@ all, with one move up:
 | A6 | Maintained accurate account information while adhering to credit policies and procedures. |
 
 **Skills:** bilingual English and Spanish; B2B credit account management; account reconciliation; Microsoft
-Word, Excel and Outlook. **Education:** a high school and a community college (enrolled since fall 2026), listed
-by name and dates with no program and no diploma wording.
+Word, Excel and Outlook. **Education:** a high school diploma and a community college (enrolled since fall 2026).
+The original lists both schools by name and dates, with no program. It shows four completed years of high school
+without using the word "diploma"; the diploma is confirmed, so every version prints "High School Diploma".
 
 ## What a tailored version may say
 
@@ -80,7 +81,7 @@ Unless the candidate confirms it (next section), none of this appears in the sum
 - fraud review, cash handling, teller work, sales, quotas, referrals
 - phone work, typing speed, supervising or training others, reports
 - Spanish used with customers, written Spanish, translation
-- a degree, certificate, diploma, program of study or course
+- a degree, certificate, program of study or course, or any diploma other than the high school diploma
 - any number that is not on the original, and any outcome claim ("reduced", "improved", "increased")
 - "expert", "extensive", "proven track record" and similar padding
 
@@ -97,8 +98,10 @@ used, that Spanish was used with customers. Listings ask for exactly these.
 Each tailored version carries ready-made lines for the points its listing rewards. They stay out until the
 candidate ticks the matching statement, once, on the Profile & résumé tab or in any résumé window. The tick is
 stored in that browser only. Statements that take a value work the same way: the name of the order or credit
-system, the Excel functions actually used, a tested typing speed, the college program, and "High School
-Diploma", which the original does not state.
+system, the Excel functions actually used, a tested typing speed and the college program.
+
+"High School Diploma" is not on that list. It is a fact, printed under Education on every version with nothing
+to tick.
 
 Tick only what really happened. Anything on a résumé can come up in an interview or a reference check.
 

@@ -51,7 +51,7 @@
   var CONFIRM = {};
   E.CONFIRM.forEach(function (c) { CONFIRM[c.k] = c; });
   var GROUPS = [
-    ['Education', ['hs_diploma', 'program']],
+    ['Education', ['program']],
     ['Work done in the credit jobs', ['phone', 'collections', 'aging', 'reports', 'cashapp', 'invoices', 'disputes', 'creditapps', 'fraud', 'sales_cs', 'trained', 'spanish_work']],
     ['Skills and tools', ['spanish_written', 'cash', 'tenkey', 'license', 'erp', 'excel', 'office_more', 'typing', 'extraSkills']],
     ['Lines in your own words', ['extraRep', 'extraAsst']]
@@ -199,15 +199,7 @@
     if (lv) add(side, h('div', { class: 'rz-level' }, dots(lv[2]), h('b', { text: lv[0] }), h('span', { text: lv[1] })));
     if (t.generic) add(side, h('p', { class: 'rz-note', text: 'Built from the closest base version (' + ((data.families[t.family] || {}).label || 'credit and accounts receivable') + ') with the lines reordered to match this listing. Nothing was added that the résumé does not show.' }));
 
-    if (cf.hs_diploma !== true) add(side, section('Quick win', [
-      h('p', { text: 'Most listings ask for a high school diploma. The original résumé lists the school and years only.' }),
-      control('hs_diploma', 'I graduated and have my diploma. Print “High School Diploma” on every résumé.')], 'rz-tip'));
-
-    // the original résumé names the high school without the word "diploma", so say how to make the résumé show it
-    var diplomaNote = cf.hs_diploma === true ? '' : ' (tick the box above so the résumé says it)';
-    if (t.met && t.met.length) add(side, section('What the résumé already covers', h('ul', { class: 'rz-met' }, t.met.map(function (m) {
-      return h('li', { text: /high school (diploma|graduate)|\bGED\b/i.test(m) ? m + diplomaNote : m });
-    }))));
+    if (t.met && t.met.length) add(side, section('What the résumé already covers', h('ul', { class: 'rz-met' }, t.met.map(function (m) { return h('li', { text: m }); }))));
     if (t.kw && t.kw.length) add(side, section('Words from the listing used in this version', [
       h('div', { class: 'rz-kw' }, t.kw.map(function (k) { return h('span', { text: k }); })),
       h('label', { class: 'rz-check rz-small' }, h('input', { type: 'checkbox', checked: view.hl, onchange: function (e) { view.hl = e.target.checked; draw(); } }), h('span', { text: 'Mark them in the preview' }))]));
@@ -308,7 +300,7 @@
     ['Most recent job', [['jobs.rep.title', 'Title'], ['jobs.rep.employer', 'Employer'], ['jobs.rep.location', 'Location'], ['jobs.rep.start', 'Start (month and year)'], ['jobs.rep.end', 'End (month and year)']]],
     ['Job before that', [['jobs.asst.title', 'Title'], ['jobs.asst.employer', 'Employer'], ['jobs.asst.location', 'Location'], ['jobs.asst.start', 'Start'], ['jobs.asst.end', 'End']]],
     ['Education, most recent', [['education.0.school', 'School'], ['education.0.location', 'Location'], ['education.0.dates', 'Dates'], ['education.0.detail', 'Program or note (optional)']]],
-    ['Education, earlier', [['education.1.school', 'School'], ['education.1.location', 'Location'], ['education.1.dates', 'Dates'], ['education.1.detail', 'Note (optional)']]]
+    ['Education, earlier', [['education.1.school', 'School'], ['education.1.location', 'Location'], ['education.1.dates', 'Dates'], ['education.1.detail', 'Note (a high school left blank prints “High School Diploma”)']]]
   ];
   function getPath(o, p) { return p.split('.').reduce(function (a, k) { return a == null ? a : a[k]; }, o); }
   function setPath(o, p, v) {

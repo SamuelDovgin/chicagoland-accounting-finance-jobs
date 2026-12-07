@@ -58,13 +58,12 @@
     },
     education: [
       { school: 'Community college', location: '', dates: '2026 – Present', detail: 'Currently enrolled' },
-      { school: 'High school', location: '', dates: '', detail: '' }
+      { school: 'High school', location: '', dates: '', detail: 'High School Diploma' }
     ]
   };
 
   /* The checklist of things that are likely true but not on the résumé. Nothing here is used until ticked. */
   var CONFIRM = [
-    { k: 'hs_diploma', type: 'bool', q: 'I graduated from high school and have my diploma (the original résumé lists the school and years only).' },
     { k: 'phone', type: 'bool', q: 'I handled customer contact by phone (calls in and out), not only by email.' },
     { k: 'collections', type: 'bool', q: 'My outbound contacts included asking customers for payment on past-due balances.' },
     { k: 'aging', type: 'bool', q: 'I worked from an aging report to see which accounts were past due.' },
@@ -160,11 +159,9 @@
       return { school: clean(e.school), location: clean(e.location), dates: clean(e.dates), detail: clean(e.detail) };
     });
     if (clean(cf.program) && edu.length) edu[0].detail = clean(cf.program);
+    // The résumé lists four completed years of high school and the diploma is confirmed, so it is always printed.
     edu.forEach(function (e) {
-      if (/high school/i.test(e.school + ' ' + e.detail) && !/college/i.test(e.school)) {
-        if (cf.hs_diploma === true) e.detail = e.detail || 'High School Diploma';
-        else if (/diploma/i.test(e.detail)) e.detail = '';
-      }
+      if (!e.detail && /high school/i.test(e.school) && !/college/i.test(e.school)) e.detail = 'High School Diploma';
     });
     var summary = clean(t.sum) + (opts.noAim || !t.aim ? '' : ' ' + clean(t.aim));
     return {

@@ -40,7 +40,7 @@ BANNED = [
  (r'\bcalls?\b|\bcalled\b|\bcalling\b|phone', re.I), (r'\bwpm\b|words per minute|typing', re.I),
  (r'supervis', re.I), (r'\btrain(ed|ing)\b', re.I), (r'\breports?\b|\breporting\b', re.I),
  (r'spanish[- ]speaking|in spanish|translat|interpret', re.I),
- (r'\bdegree\b|bachelor|associate\'?s?\b(?! )|\bassociate degree|certificat|certified|\bdiploma\b', re.I),
+ (r'\bdegree\b|bachelor|associate\'?s?\b(?! )|\bassociate degree|certificat|certified|(?<!high school )\bdiploma\b', re.I),
  (r'\breduc(ed|ing)\b|\bimprov|\bincreas(ed|ing)\b|\bsaved\b|\bachiev|\bexceed', re.I),
  (r'\bexpert\b|extensive|proven track record|seasoned|results[- ]driven|\bdynamic\b|passionate', re.I),
  (r'\b(I|my|me)\b', 0),

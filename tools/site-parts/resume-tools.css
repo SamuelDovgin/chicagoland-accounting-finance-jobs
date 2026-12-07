@@ -43,8 +43,6 @@ dialog.rz.rz-details{width:min(760px,calc(100vw - 28px))}
 .rz-sec p{margin:0 0 8px;color:#43586a}
 .rz-sec ul{margin:0;padding-left:18px;color:#344c60}
 .rz-sec li{margin:3px 0}
-.rz-tip{background:#eef7f5;border:1px solid #bddfda;border-radius:9px;padding:11px 13px}
-.rz-sec.rz-tip{border-top:1px solid #bddfda;padding-top:11px}
 .rz-met{list-style:none;padding-left:0!important}
 .rz-met li{padding-left:20px;position:relative}
 .rz-met li::before{content:"✓";position:absolute;left:2px;color:#146e65;font-weight:800}
