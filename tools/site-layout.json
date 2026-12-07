@@ -2,7 +2,7 @@
  "version": "2026-12-06a",
  "about": "Which job card sits in which list and tier, in display order. Edit and run tools/build_site.py. Card ids never change.",
  "hero": "Built around two and a half years of B2B credit and accounts receivable experience, not a degree. A bilingual candidate’s guide to credit, collections, receivables and customer account jobs, with accounting and banking paths for a business degree now in progress.",
- "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5 and 6, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé, {{n_new}} cards were added and a tailored résumé was written for {{n_tailored}} cards. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
+ "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6 and 7, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé, {{n_new}} cards were added and a tailored résumé was written for {{n_tailored}} cards. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
  "headings": {
   "strong": [
    "Strong-fit openings",
@@ -193,7 +193,6 @@
    "strong-N7",
    "strong-B6",
    "strong-N2",
-   "strong-R3",
    "strong-N14",
    "stretch-N1",
    "stretch-N23"
@@ -224,7 +223,8 @@
   "strong-closed": [
    "strong-S1",
    "stretch-A6",
-   "strong-R4"
+   "strong-R4",
+   "strong-R3"
   ],
   "stretch-S": [
    "stretch-R1",
@@ -258,7 +258,6 @@
    "stretch-N10",
    "stretch-N14",
    "stretch-N3",
-   "stretch-N6",
    "stretch-N7",
    "near-R29",
    "stretch-S5"
@@ -268,7 +267,6 @@
    "stretch-P9",
    "stretch-P5",
    "stretch-R8",
-   "stretch-R7",
    "stretch-P4",
    "stretch-P10",
    "stretch-P11",
@@ -299,7 +297,9 @@
    "stretch-S2",
    "stretch-N16",
    "stretch-A2",
-   "strong-N23"
+   "strong-N23",
+   "stretch-N6",
+   "stretch-R7"
   ],
   "bridge-S": [
    "bridge-N2",
@@ -323,7 +323,6 @@
    "strong-N10",
    "bridge-N9",
    "bridge-R1",
-   "bridge-R3",
    "bridge-N5",
    "bridge-N7",
    "bridge-A3"
@@ -331,7 +330,6 @@
   "bridge-B": [
    "near-R28",
    "near-R23",
-   "stretch-N22",
    "bridge-N8",
    "bridge-N6"
   ],
@@ -343,7 +341,9 @@
    "bridge-S5",
    "bridge-S3",
    "bridge-S4",
-   "bridge-A5"
+   "bridge-A5",
+   "bridge-R3",
+   "stretch-N22"
   ],
   "near-read": [
    "near-P4",
@@ -404,7 +404,6 @@
   "bilingual-A": [
    "strong-N15",
    "strong-N2",
-   "strong-R3",
    "stretch-N1",
    "stretch-N15",
    "stretch-N13",
@@ -417,7 +416,6 @@
    "strong-S5",
    "strong-N6",
    "stretch-R8",
-   "stretch-R7",
    "stretch-N4",
    "stretch-R6",
    "near-R19",
@@ -437,7 +435,9 @@
    "strong-R4",
    "near-R25",
    "stretch-S2",
-   "stretch-N16"
+   "stretch-N16",
+   "strong-R3",
+   "stretch-R7"
   ],
   "public-S": [
    "stretch-R1",
@@ -447,17 +447,14 @@
    "bridge-R2"
   ],
   "public-A": [
-   "strong-R3",
    "strong-R2",
    "stretch-R3",
    "bridge-A1",
    "bridge-N9",
-   "bridge-R1",
-   "bridge-R3"
+   "bridge-R1"
   ],
   "public-B": [
    "stretch-R8",
-   "stretch-R7",
    "stretch-R9",
    "near-R23",
    "stretch-R6",
@@ -485,7 +482,10 @@
   ],
   "public-closed": [
    "bridge-S5",
-   "near-R21"
+   "near-R21",
+   "strong-R3",
+   "stretch-R7",
+   "bridge-R3"
   ]
  },
  "leads": [

@@ -16,7 +16,7 @@ Nothing readable in this repository identifies the candidate. The name, contact 
 - **Bilingual** (40) and **Public sector** (38): the same cards again, filtered. A status or note saved in one place shows in both.
 - **Employer watchlist** (120) and **Search guide**: where to look next, the search terms that match the résumé, and interview questions.
 
-A stated minimum is never a reason to hide a job. If a listing asks for more years, a degree or software the résumé does not show, the card says so in a note and stays where the work puts it. Each open card shows a **résumé match** (Direct, Close, Adjacent or Reach), tags for the kind of employer, and a purple graduation-cap badge when the employer is a school district or college. 13 cards that were closed or unconfirmed when last checked stay at the bottom of their lists so saved notes are not lost.
+A stated minimum is never a reason to hide a job. If a listing asks for more years, a degree or software the résumé does not show, the card says so in a note and stays where the work puts it. Each open card shows a **résumé match** (Direct, Close, Adjacent or Reach), tags for the kind of employer, and a purple graduation-cap badge when the employer is a school district or college. 18 cards that were closed or unconfirmed when last checked stay at the bottom of their lists so saved notes are not lost.
 
 ## Tailored résumés
 
@@ -28,7 +28,7 @@ Every job card has a **Tailored résumé** button. It opens a preview of the ré
 - what in the application can screen someone out: tests, required questions and closing dates;
 - where every line comes from: the original résumé or a confirmed fact.
 
-Nothing is invented. Every line rests on a line of the original résumé or on a fact the candidate confirmed, and a checker enforces it. 172 of the 185 cards have their own version; the rest (closed postings) and any listing pasted into the Profile & résumé tab get one built from the closest of six base versions. The PDF is written in the browser as plain, selectable, one-column text, the layout applicant tracking systems read most reliably. [How the tailored résumés are built](research/resume-tailoring-method.md) has the rules in full.
+Nothing is invented. Every line rests on a line of the original résumé or on a fact the candidate confirmed, and a checker enforces it. 172 of the 185 cards have their own version, five of them for postings that closed or passed their apply-by date on December 7; the other 13 cards (closed postings) and any listing pasted into the Profile & résumé tab get one built from the closest of six base versions. The PDF is written in the browser as plain, selectable, one-column text, the layout applicant tracking systems read most reliably. [How the tailored résumés are built](research/resume-tailoring-method.md) has the rules in full.
 
 ## Privacy
 
@@ -73,6 +73,8 @@ Later on December 6 the candidate’s résumé was read for the first time. It s
 
 On December 7 all 172 tailored résumés were audited and graded against their listings, and the candidate confirmed work the résumé does not spell out: customer phone calls, collections on past-due balances, disputes and deductions, posting payments, Spanish with customers, and reconciliation in both jobs. Every version was then revised with the audit’s fixes and those facts: the listing requirements the pages show went from 59% to 89%. [The audit](research/resume-audit-2026-12-07/README.md) has the grades and every change.
 
+Later on December 7 every open card’s posting was opened again in Chrome. Three had closed: AdventHealth’s registration specialist in Bolingbrook, the Village of Bolingbrook’s Community Development secretary and Sequoia General Contracting’s accounting administrator in Aurora. Two Will County Health Department jobs, the bilingual customer service specialist (CHC/047) and the Monee reimbursement specialist (BH/076), were still listed but past their apply-by dates. All five moved to the closed or unconfirmed groups, which now hold 18 cards; the other 167 were still open.
+
 ## Research archive
 
 - [How the lists changed when the résumé was read](research/retier-2026-12-06.md) lists every card’s old and new place and the reason, and the cards added that day.
@@ -81,7 +83,8 @@ On December 7 all 172 tailored résumés were audited and graded against their l
 - [Job requirements and résumé research](research/job-requirements.md) covers all 185 job cards. Each entry records qualifications, preferred skills, responsibilities, pay and schedule evidence, sources, the résumé match and the résumé evidence to use.
 - [December 5 re-check log](research/availability-recheck-2026-12-05.md) records closed, unconfirmed, reopened and new postings, what was covered, which pages would not load, and the card changes and rank moves that followed the application walk-through.
 - [December 6 re-check log](research/availability-recheck-2026-12-06.md) records a second pass over every active card (none newly closed), the Solina Purchasing Coordinator posting that now lists Bolingbrook, the new leads from that day’s searches, and the later search made after the résumé was read.
-- [Openings archive](research/openings-archive.csv) is a spreadsheet of the 1030 listings captured on December 5 and 6, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
+- [December 7 re-check log](research/availability-recheck-2026-12-07.md) records a third pass over all 172 open cards, the three closed postings and two passed apply-by dates that moved five cards to the closed groups, and the closing dates seen.
+- [Openings archive](research/openings-archive.csv) is a spreadsheet of the 1034 listings captured on December 5, 6 and 7, including ones well outside the current filters. The `bucket` column separates `card` (on the site), `lead` (worth a look, mostly not opened), `held` (kept off the cards, or not yet read), `wider` (other roles for a broader search), `out-of-field` and `out-of-area`.
 - [Second-pass job screening](research/second-pass-screening.md) records the searches and relevant leads held for eligibility, availability, commute or work terms, from December 4 and 5.
 - [Employer watchlist research](research/employer-watchlist.md) records 120 employer-specific search paths and careers sources.
 - [Original link review](research/original-link-review.csv) records all 335 original link instances as of December 4. The 310 distinct destinations were opened in one Chrome tab. The final pass found 272 readable landings, 9 closed, inactive or missing pages, 26 verification or access screens, and three pages with no browser-readable text. Search results and company homepages count as readable landings, with posting availability tracked on the job cards. The association PDF was read separately.
