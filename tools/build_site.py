@@ -6,6 +6,7 @@ It reads
   tools/site-parts/*.html, *.css    the Profile & résumé tab, the Search guide tab and the résumé-tool styles
   tools/site-parts/new-cards.json   job cards added after the résumé was read (optional)
   research/tailored-resumes.json    résumé wording tailored to each job (no personal details)
+  research/commutes.json            miles from Tinley Park and the usual morning drive, one entry per place (optional)
 and writes
   index.html                        cards moved, re-ranked and re-labelled, tabs and counts updated
   assets/tailored-data.js           the tailoring text the page loads when a résumé is opened
@@ -236,6 +237,62 @@ def fill(text, tokens):
     return re.sub(r'\{\{(\w+)\}\}', sub, text)
 
 
+# ---------- distance from Tinley Park ----------
+PLACE_SEP = re.compile(r'( / | and | or )')
+DIST_BUTTON = re.compile(r' ?<button type="button" class="dist"[^>]*>[^<]*</button>')
+
+
+def drive_time(p):
+    if p.get('drive_text'):
+        return p['drive_text']
+    h, m = divmod(p['drive_min'], 60)
+    return ' '.join(x for x in (f'{h} hr' if h else '', f'{m} min' if m else '') if x)
+
+
+def dist_button(p):
+    """The (~N mi) note after a place name; hovering over or tapping it shows the usual morning drive."""
+    to, drive = (f' to {p["to"]}' if p.get('to') else ''), drive_time(p)
+    if p.get('in_town'):
+        note, label = 'in town', 'In Tinley Park'
+    else:
+        note, label = f'~{round(p["miles"])} mi', f'About {round(p["miles"])} miles from Tinley Park'
+    return (f' <button type="button" class="dist" data-tip="{attr("Avg. morning drive" + to)}&#10;{attr(drive)}" '
+            f'aria-label="{attr(f"{label}. Average morning drive{to}: {drive}")}">({note})</button>')
+
+
+def add_distances(page):
+    """Writes the distance note after each place named in a location line. Lines that name no known place stay as they are."""
+    path = ROOT / 'research' / 'commutes.json'
+    if not path.exists():
+        return page, 0
+    data = json.loads(path.read_text(encoding='utf-8'))
+    places, spots = data['places'], data.get('chicago_spots', {})
+    found = 0
+
+    def line(m):
+        nonlocal found
+        text = html.unescape(DIST_BUTTON.sub('', m.group(1)))
+        if re.match(r'(Illinois )?remote', text, re.I):
+            return f'<div class="loc">⌖ {esc(text)}</div>'
+        # only the first part names the workplace: "Westmont · Naperville listed", "Chicago · 53rd and Pulaski"
+        cut = re.search(r' · |; ', text)
+        head, rest = (text[:cut.start()], text[cut.start():]) if cut else (text, '')
+        out = ''
+        for part in PLACE_SEP.split(head):
+            key = re.sub(r'(, IL \d{5}|, Indiana| area)$', '', part)
+            if part == 'Chicago':
+                key = next((v for k, v in spots.items() if k in text), 'Chicago')
+            elif key == 'Chicago':
+                key = ''  # "Chicago area" is the whole region
+            out += esc(part)
+            if key in places:
+                out += dist_button(places[key])
+                found += 1
+        return f'<div class="loc">⌖ {out}{esc(rest)}</div>'
+    page = re.sub(r'<div class="loc">⌖ (.*?)</div>', line, page)
+    return page, found
+
+
 def main():
     page = (ROOT / 'index.html').read_text(encoding='utf-8')
     cfg = json.loads((ROOT / 'tools' / 'site-layout.json').read_text(encoding='utf-8'))
@@ -388,10 +445,13 @@ def main():
     if stale:
         print(f'Note: {" and ".join(stale)} changed after assets/details-lock.js was written. Run node tools/lock-details.mjs, then build again.')
 
+    # every card's location line, the Employers tab included
+    page, n_dist = add_distances(page)
+
     (ROOT / 'index.html').write_text(page, encoding='utf-8')
 
     print(f'{n_jobs} job cards ({n_closed} closed or unconfirmed), {tokens["n_tailored"]} with a tailored résumé, {len(new_cards)} new; '
-          + ', '.join(f'{k} {v}' for k, v in counts.items()))
+          + ', '.join(f'{k} {v}' for k, v in counts.items()) + f'; {n_dist} distance notes')
 
 
 if __name__ == '__main__':
