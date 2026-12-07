@@ -165,7 +165,7 @@
     {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["B2B", "collection calls", "accounts receivable", "payment application", "cash application", "disputes", "payments", "reconcile", "credit", "Bilingual", "Spanish", "Excel"],
+   "kw": ["B2B", "collection calls", "accounts receivable", "payment application", "cash application", "disputes", "payments", "reconcile", "credit", "Bilingual", "Spanish", "Excel", "reconciled"],
    "met": [
     "Two or more years of accounts receivable (credit side, B2B)",
     "Equivalent related work in place of the associate degree",
@@ -548,7 +548,7 @@
     {"t": "Reviewed account balances and confidential credit information to support timely order-release decisions.", "s": ["A2"]},
     {"t": "Monitored credit holds on Net 30 accounts to determine order-release eligibility and supported Credit Representatives with daily operations.", "s": ["A1", "A3"]}
    ],
-   "kw": ["Bilingual", "Spanish", "customer service", "verbal and written communication", "Word", "document", "explain", "status"],
+   "kw": ["Bilingual", "Spanish", "customer service", "verbal and written communication", "Word", "document", "explain", "status", "written", "communication"],
    "met": [
     "Spanish (bilingual English and Spanish, used with customers)",
     "Clear verbal and written communication (calls and email)",
@@ -963,7 +963,7 @@
     {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
     {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]}
    ],
-   "kw": ["B2B collections", "commercial accounts", "reconcile balances", "balances", "payments", "Contact", "Spanish", "Excel", "Word", "Outlook"],
+   "kw": ["B2B collections", "commercial accounts", "reconcile balances", "balances", "payments", "Contact", "Spanish", "Excel", "Word", "Outlook", "B2B"],
    "met": [
     "High school diploma",
     "B2B collections on past-due commercial balances",
@@ -1043,7 +1043,7 @@
     {"t": "Managed an accounts receivable portfolio of high-value B2B client accounts, including million-dollar and multiple six-figure accounts, monitoring outstanding balances, payment activity and credit limits.", "s": ["R1"]},
     {"t": "Contacted clients by phone about outstanding invoices, past-due balances and payment delays, and kept collection records of payment commitments.", "s": ["R2", "phone", "collections"]},
     {"t": "Researched and resolved collection and billing disputes, short payments and other account discrepancies, maintaining accurate documentation.", "s": ["R7", "disputes", "collections"]},
-    {"t": "Reconciled client accounts to maintain accurate records of balances and transactions.", "s": ["R4"]},
+    {"t": "Applied client payments to open invoices (cash application) and reconciled client accounts to maintain accurate records of balances and transactions.", "s": ["R4", "cashapp"]},
     {"t": "Answered inbound client inquiries on Net Terms, payment terms, credit policies and account status, resolving account concerns professionally.", "s": ["R3", "R6"]}
    ],
    "asst": [
@@ -1058,7 +1058,7 @@
     "Related experience offered in place of the preferred degree (2+ years in B2B credit)",
     "Managing a portfolio of client accounts",
     "Contacting clients about outstanding invoices and payment delays",
-    "Payment commitments and current collection records",
+    "Payment commitments, collection records and applying payments to open invoices",
     "Accurate records, attention to detail and discretion with confidential information",
     "Microsoft Outlook, Word and Excel"
    ],
@@ -1653,7 +1653,7 @@
     {"t": "Reviewed account balances and confidential credit information to support timely order-release decisions.", "s": ["A2"]},
     {"t": "Supported Credit Representatives with account reviews, inquiries and daily operations.", "s": ["A3"]}
    ],
-   "kw": ["customer service", "Bilingual", "Spanish"],
+   "kw": ["customer service", "Bilingual", "Spanish", "customer", "service"],
    "met": [
     "High school diploma",
     "Customer service experience (2+ years)",
@@ -1792,7 +1792,7 @@
     {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["accounts receivable", "A/R", "collections", "deductions", "credit reviews", "payments", "customers", "Excel"],
+   "kw": ["accounts receivable", "A/R", "collections", "deductions", "credit reviews", "payments", "customers", "Excel", "review"],
    "met": [
     "High school diploma or GED",
     "Excel",
@@ -2077,7 +2077,7 @@
     {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["AR", "accounts receivable", "collections", "account follow-up", "customer communication", "customers", "internal teams", "payments", "outstanding invoices", "receivable discrepancies"],
+   "kw": ["AR", "accounts receivable", "collections", "account follow-up", "customer communication", "customers", "internal teams", "payments", "outstanding invoices", "receivable discrepancies", "outstanding"],
    "met": [
     "Two years of AR (2+ years, credit side)",
     "Collections follow-up on outstanding invoices and past-due balances",
@@ -2455,7 +2455,7 @@
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]},
     {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
    ],
-   "kw": ["customer support", "payment discrepancies", "reconcile", "transactions", "statements", "payment", "resolutions", "explain"],
+   "kw": ["customer support", "payment discrepancies", "reconcile", "transactions", "statements", "payment", "resolutions", "explain", "discrepancies"],
    "met": [
     "Two years in customer support (2+ years, B2B)",
     "Researching payment discrepancies, short payments and billing disputes",
@@ -2910,7 +2910,7 @@
     {"t": "Reviewed account balances and credit information and determined order-release eligibility for Net 30 business accounts under credit policy.", "s": ["A1", "A2"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["customer service", "account issues", "Bilingual", "Spanish"],
+   "kw": ["customer service", "account issues", "Bilingual", "Spanish", "customers", "customer", "account"],
    "met": [
     "High school diploma",
     "One year of customer service (2+ years serving business customers)",
@@ -4491,7 +4491,7 @@
     {"t": "Reconciled customer accounts, researched discrepancies and maintained accurate account information under credit policies and procedures.", "s": ["A7", "A6"]},
     {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]}
    ],
-   "kw": ["credit review of orders", "accounts on hold", "customer balances", "accounts receivable", "Credit Representatives", "distribution", "Collections", "payment discrepancies", "reconciliation", "customer service", "Excel", "Word"],
+   "kw": ["credit review of orders", "accounts on hold", "customer balances", "accounts receivable", "Credit Representatives", "distribution", "Collections", "payment discrepancies", "reconciliation", "customer service", "Excel", "Word", "discrepancies"],
    "met": [
     "Credit work at a wholesale distributor (2+ years)",
     "Credit review of orders: accounts on hold, release or hold",
@@ -6005,7 +6005,7 @@
     {"t": "Maintained accurate account information while adhering to credit policies and procedures.", "s": ["A6"]},
     {"t": "Managed the department's shared inbox and supported Credit Representatives with account reviews and daily credit operations.", "s": ["A5", "A3"]}
    ],
-   "kw": ["AR experience", "AR", "account research", "cash application", "collections", "customer payments", "Excel"],
+   "kw": ["AR experience", "AR", "account research", "cash application", "collections", "customer payments", "Excel", "payments"],
    "met": [
     "High school diploma",
     "Account research",
@@ -7301,7 +7301,7 @@
     {"t": "Monitored credit holds and reviewed balances on Net 30 B2B accounts to support timely order-release decisions.", "s": ["A1", "A2"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["customer service", "Spanish", "inbound", "outbound"],
+   "kw": ["customer service", "Spanish", "inbound", "outbound", "service"],
    "met": [
     "High school diploma",
     "Customer service experience (2+ years of B2B account inquiries)",
@@ -7757,7 +7757,7 @@
     {"t": "Monitored credit holds and reviewed balances and confidential credit information on Net 30 B2B accounts to support timely order-release decisions.", "s": ["A1", "A2"]},
     {"t": "Supported the Credit Representatives with account reviews, inquiries and the department's daily operations.", "s": ["A3"]}
    ],
-   "kw": ["Bilingual", "English and Spanish", "Collections", "outstanding balance", "inbound calls", "outbound calls", "promises to pay", "customer service", "problem solving", "written communication", "confidentiality"],
+   "kw": ["Bilingual", "English and Spanish", "Collections", "outstanding balance", "inbound calls", "outbound calls", "promises to pay", "customer service", "problem solving", "written communication", "confidentiality", "inbound", "outbound"],
    "met": [
     "Bilingual in English and Spanish, spoken with customers",
     "Equivalent work experience in place of the associate degree",

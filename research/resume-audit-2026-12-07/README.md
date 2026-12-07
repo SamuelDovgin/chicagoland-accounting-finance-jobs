@@ -4,7 +4,6 @@ All 172 tailored résumés on the job cards were graded against their own listin
 day, together with the candidate's corrections and the work he confirmed. This folder holds:
 
 - this page, the summary;
-- [the comparison page](https://samueldovgin.github.io/chicagoland-accounting-finance-jobs/research/resume-audit-2026-12-07/compare.html) (compare.html), every résumé before and after, side by side;
 - [all-changes.md](all-changes.md), every audit change in exact wording;
 - [scores.csv](scores.csv);
 - [proposed-changes.json](proposed-changes.json), the same changes in a form a script can apply and check.
@@ -32,8 +31,8 @@ day, together with the candidate's corrections and the work he confirmed. This f
 
   He has also worked in the company's credit system. It is mentioned at most once per résumé and never named.
 - **The result:**
-  - Requirements named in the listings that the pages show went from 529 to 799 of 895 (59% to 89%).
-  - The listings' own words went from 1,150 to 1,261, and "add if true" lines still waiting for a tick from 636 to 315.
+  - Requirements named in the listings that the pages show went from 529 to 801 of 895 (59% to 89%).
+  - The listings' own words went from 1,150 to 1,278, and "add if true" lines still waiting for a tick from 636 to 315.
   - "Credit" on a typical page went from 16 to 13.
   - Every version still fits one page at full size.
   - Nine cards moved up one match level and none moved down.
@@ -54,7 +53,7 @@ day, together with the candidate's corrections and the work he confirmed. This f
 | Customer phone calls | 89 | 0 | 89 |
 | Researching disputes, deductions and short payments | 70 | 0 | 70 |
 | Spanish with customers | 55 | 0 | 55 |
-| Posting customer payments (cash application) | 54 | 0 | 53 |
+| Posting customer payments (cash application) | 54 | 0 | 54 |
 | Collections on past-due balances | 53 | 0 | 53 |
 
 Each such line names its source in the résumé window ("Confirmed fact"), next to the lines from the original résumé
