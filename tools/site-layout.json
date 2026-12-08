@@ -2,7 +2,7 @@
  "version": "2026-12-06a",
  "about": "Which job card sits in which list and tier, in display order. Edit and run tools/build_site.py. Card ids never change.",
  "hero": "Built around two and a half years of B2B credit and accounts receivable experience, not a degree. A bilingual candidate’s guide to credit, collections, receivables and customer account jobs, with accounting and banking paths for a business degree now in progress.",
- "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6 and 7, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé, {{n_new}} cards were added and a tailored résumé was written for {{n_tailored}} cards. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
+ "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7 and 8, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé, {{n_new}} cards were added and a tailored résumé was written for {{n_tailored}} cards. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
  "headings": {
   "strong": [
    "Strong-fit openings",
@@ -253,7 +253,6 @@
    "stretch-R5",
    "stretch-R4",
    "stretch-N13",
-   "stretch-A3",
    "stretch-N2",
    "stretch-N10",
    "stretch-N14",
@@ -299,7 +298,8 @@
    "stretch-A2",
    "strong-N23",
    "stretch-N6",
-   "stretch-R7"
+   "stretch-R7",
+   "stretch-A3"
   ],
   "bridge-S": [
    "bridge-N2",
@@ -307,12 +307,10 @@
    "bridge-S1",
    "strong-N30",
    "bridge-N3",
-   "bridge-S2",
    "bridge-R2"
   ],
   "bridge-A": [
    "strong-A6",
-   "strong-A5",
    "bridge-N1",
    "bridge-A2",
    "bridge-A1",
@@ -343,11 +341,12 @@
    "bridge-S4",
    "bridge-A5",
    "bridge-R3",
-   "stretch-N22"
+   "stretch-N22",
+   "bridge-S2",
+   "strong-A5"
   ],
   "near-read": [
    "near-P4",
-   "near-P5",
    "near-R14",
    "near-R15",
    "near-R16",
@@ -385,7 +384,8 @@
   ],
   "near-closed": [
    "near-R21",
-   "near-R25"
+   "near-R25",
+   "near-P5"
   ]
  },
  "views": {

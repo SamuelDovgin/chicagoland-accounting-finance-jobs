@@ -171,7 +171,10 @@ def render_card(c):
     if c.get('TERMS'):
         dl += f'<dt>Work terms</dt><dd>{esc(curly(c["TERMS"]))}</dd>'
     rl = ''.join(f'<a class="inline-link" href="{attr(l["url"])}" target="_blank" rel="noopener noreferrer">{esc(l["label"])}</a>' for l in c.get('research_links') or [])
-    research = ('<details class="detail card-research"><summary>Posting check and résumé details</summary><dl>' + dl + '</dl>'
+    # a closed or unconfirmed posting says so first, as the original cards in the closed groups do
+    sn = c.get('status_note')
+    note = f'<p><strong>{esc(curly(sn["lead"]))}</strong> {esc(curly(sn["text"]))}</p>' if sn else ''
+    research = ('<details class="detail card-research"><summary>Posting check and résumé details</summary>' + note + '<dl>' + dl + '</dl>'
                 + (f'<p class="research-links">{rl}</p>' if rl else '') + '</details>')
     name = attr(c['employer'])
     return (f'<article class="item" data-id="{cid}" data-tier="{c.get("tier", "B")}" data-search="{attr(search)}" data-kind="{attr(c.get("kind", "Board"))}"'
