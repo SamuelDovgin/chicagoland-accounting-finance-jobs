@@ -1,6 +1,6 @@
 {
- "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–7, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
- "checked": "2026-12-07",
+ "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–8, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
+ "checked": "2026-12-08",
  "new_days": 7,
  "method": "on: the posting date, to the day (a date on the posting, or a count such as “14 days ago” or “6 days ago”). between: the earliest and latest possible dates when the source was coarser (LinkedIn’s “1 week ago” means 7 to 13 days and “2 weeks ago” 14 to 20; Indeed’s “within 7 days” filter gives only the earliest date); where two checks gave different coarse ages, the range is where both agree. by: posted on or before this date (Workday’s “30+ days ago”). repost: the date is when the listing was reposted or refreshed, so the job itself is older; reposts never get the New badge. Where an employer’s own page and a job board disagreed, the employer’s page was used.",
  "cards": {
@@ -647,6 +647,537 @@
    "job": "Panduit — Order Management Associate",
    "on": "2026-11-13",
    "source": "Panduit’s Workday site: requisition R-30219, posted November 13"
+  },
+  "strong-Q12": {
+   "job": "Hales Property Management — Bookkeeping Assistant (Accounts Receivable)",
+   "on": "2026-12-02",
+   "source": "Indeed on December 8: the posting text says it was published December 2, 2026 (returned by the last-3-days filter)"
+  },
+  "strong-Q14": {
+   "job": "Gripple — Customer Service Representative / Order Processing",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "stretch-Q24": {
+   "job": "Premier Orthopaedic and Hand Center — Medical Biller",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "stretch-Q25": {
+   "job": "Endeavor Health — Denials Management Specialist",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "stretch-Q26": {
+   "job": "Horizon OMS of Chicago — Oral Surgery Treatment Coordinator",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "stretch-Q27": {
+   "job": "Markel — Senior Claims Examiner, Lawyers and Financial Advisor Claims",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "stretch-Q28": {
+   "job": "Sedgwick — Litigation Consultant, Liability (GL and BI)",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "bridge-Q3": {
+   "job": "Kraft Heinz — Buyer, Ingredients (Eggs & Alcohol)",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "bridge-Q4": {
+   "job": "Performance Foodservice — Buyer",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "bridge-Q5": {
+   "job": "VOA Illinois — Staff Accountant",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q20": {
+   "job": "Jack Morton Worldwide — Finance Coordinator",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q21": {
+   "job": "Scheive Family Dental Care — Front Office Coordinator",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q22": {
+   "job": "Brennan & Clark — Customer Service Representative – Recovery Services",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q23": {
+   "job": "Brennan & Clark — Consumer Collector",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q24": {
+   "job": "MSM Solutions — Administrative Assistant",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "near-Q25": {
+   "job": "NFI Industries — Office Lead",
+   "between": [
+    "2026-12-05",
+    "2026-12-08"
+   ],
+   "source": "Indeed on December 8: posted within the last 3 days"
+  },
+  "strong-Q1": {
+   "job": "TopBuild — Accounts Receivable Specialist",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 5 days ago"
+  },
+  "strong-Q2": {
+   "job": "SanMar — Accounts Receivable Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "strong-Q3": {
+   "job": "Instacart — Senior Credit and Collections Associate",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "strong-Q4": {
+   "job": "Alliant Credit Union — Senior Collections Specialist",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago"
+  },
+  "strong-Q5": {
+   "job": "USI Insurance Services (an Aon company) — AR Coordinator",
+   "on": "2026-12-04",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 4 days ago"
+  },
+  "strong-Q6": {
+   "job": "Dorsey & Whitney LLP — Billing Specialist",
+   "on": "2026-12-04",
+   "source": "LinkedIn on December 8: 4 days ago; applications accepted through December 11"
+  },
+  "strong-Q7": {
+   "job": "OSI Group — Customer Service Representative",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "strong-Q8": {
+   "job": "Smurfit Westrock — Customer Service Representative",
+   "on": "2026-12-04",
+   "source": "LinkedIn on December 8: 4 days ago"
+  },
+  "strong-Q9": {
+   "job": "Husch Blackwell LLP — Billing Specialist",
+   "between": [
+    "2026-11-18",
+    "2026-11-24"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 2 weeks ago"
+  },
+  "strong-Q10": {
+   "job": "Cintas — Accounts Receivable Cash Applications Representative",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 17 hours ago"
+  },
+  "strong-Q11": {
+   "job": "PetPlace — Billing Specialist I",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "stretch-Q1": {
+   "job": "CIBC — Loan Operations Specialist",
+   "between": [
+    "2026-11-25",
+    "2026-12-01"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 1 week ago"
+  },
+  "stretch-Q2": {
+   "job": "CareDx — Billing Accounting Specialist",
+   "on": "2026-12-04",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 4 days ago"
+  },
+  "stretch-Q3": {
+   "job": "Old National Bank — Commercial Banking Spec II",
+   "on": "2026-12-05",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 3 days ago"
+  },
+  "stretch-Q4": {
+   "job": "ABOC (American Bank of Commerce) — Loan Processing Clerk",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 21 hours ago"
+  },
+  "stretch-Q5": {
+   "job": "Alliant Credit Union — Consumer Loan Funder",
+   "between": [
+    "2026-11-25",
+    "2026-12-01"
+   ],
+   "source": "LinkedIn on December 8: 1 week ago"
+  },
+  "stretch-Q6": {
+   "job": "CIBC — Private Banking Loan Coordinator",
+   "between": [
+    "2026-11-25",
+    "2026-12-01"
+   ],
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 1 week ago"
+  },
+  "stretch-Q7": {
+   "job": "Northern Trust — Loan Documentation Analyst",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 5 days ago"
+  },
+  "stretch-Q8": {
+   "job": "UChicago Medicine — Revenue Cycle Financial Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "stretch-Q9": {
+   "job": "Alter Domus — Loan Agency Services, Associate II",
+   "on": "2026-12-08",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 3 hours ago"
+  },
+  "stretch-Q10": {
+   "job": "Samsara — Contract and Billing Specialist",
+   "between": [
+    "2026-11-18",
+    "2026-11-24"
+   ],
+   "source": "LinkedIn on December 8: 2 weeks ago"
+  },
+  "stretch-Q11": {
+   "job": "ABOC (American Bank of Commerce) — Credit Analyst",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 18 hours ago"
+  },
+  "stretch-Q12": {
+   "job": "BMO — Specialist II, IC Special Account Management",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 16 hours ago"
+  },
+  "stretch-Q13": {
+   "job": "Bank of America — Syndicated/Agented Fulfillment Consultant",
+   "on": "2026-12-05",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 3 days ago"
+  },
+  "stretch-Q14": {
+   "job": "CIBC — Senior Operations Collateral Specialist",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago"
+  },
+  "stretch-Q15": {
+   "job": "Foley & Lardner LLP — Electronic Billing Analyst",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "stretch-Q16": {
+   "job": "Hightower Advisors — Senior Billing Analyst",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 23 hours ago"
+  },
+  "stretch-Q17": {
+   "job": "Motorola Solutions — Revenue Analyst",
+   "on": "2026-12-06",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 2 days ago"
+  },
+  "stretch-Q18": {
+   "job": "Ovation Healthcare — Specialist, Accounts Receivable",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "stretch-Q19": {
+   "job": "Pinnacle Healthcare Consulting — Accounts Receivable Specialist",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 22 hours ago"
+  },
+  "stretch-Q20": {
+   "job": "RXO — Customer Operations Representative",
+   "on": "2026-12-07",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 1 day ago"
+  },
+  "stretch-Q21": {
+   "job": "Vizient — Service Representative",
+   "on": "2026-12-04",
+   "source": "LinkedIn on December 8: 4 days ago"
+  },
+  "stretch-Q22": {
+   "job": "Pinterest — Payroll Analyst II, Americas",
+   "on": "2026-12-04",
+   "source": "LinkedIn on December 8: 4 days ago"
+  },
+  "stretch-Q23": {
+   "job": "Ritchie Bros. — Customer Operations Specialist",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "bridge-Q1": {
+   "job": "Realty of America — Accounts Payable/Receivable Specialist",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 22 hours ago"
+  },
+  "bridge-Q2": {
+   "job": "Walker Sands — Accounting Coordinator",
+   "on": "2026-12-07",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 22 hours ago"
+  },
+  "near-Q1": {
+   "job": "NWN — Financial Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "near-Q2": {
+   "job": "LanguageLine Solutions — Collections Specialist",
+   "on": "2026-12-02",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 6 days ago"
+  },
+  "near-Q3": {
+   "job": "Primo Brands — Sr. AR Specialist",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago"
+  },
+  "near-Q4": {
+   "job": "A. Stucki Company — Customer Support Specialist",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 23 hours ago"
+  },
+  "near-Q5": {
+   "job": "Stampede Culinary Partners — AP Specialist",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 20 hours ago"
+  },
+  "near-Q6": {
+   "job": "CrossCountry Mortgage — Loan Partner",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 1 day ago"
+  },
+  "near-Q7": {
+   "job": "Digitech — Cash Posting Specialist",
+   "on": "2026-12-04",
+   "source": "LinkedIn on December 8: 4 days ago"
+  },
+  "near-Q8": {
+   "job": "Baylor Scott & White Health — Intake / Follow-Up Collector II",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "near-Q9": {
+   "job": "Baylor Scott & White Health — Credit Balance Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "near-Q10": {
+   "job": "Imagen Dental Partners — Specialist, RCM Patient Receivables",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "near-Q11": {
+   "job": "Sevita — AR Collections Associate",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "near-Q12": {
+   "job": "OneOncology — Accounts Receivable Representative",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago"
+  },
+  "near-Q13": {
+   "job": "United Surgical Partners International (USPI) — A/R Specialist, Collector",
+   "on": "2026-12-03",
+   "source": "LinkedIn on December 8: 5 days ago"
+  },
+  "near-Q14": {
+   "job": "Vitalizing Business Solutions — Collections Specialist",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 1 day ago"
+  },
+  "near-Q15": {
+   "job": "YMCA of Metropolitan Chicago — Business Operations Accountant",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 11 hours ago"
+  },
+  "near-Q16": {
+   "job": "Arrive Logistics — Account Coordinator",
+   "on": "2026-12-07",
+   "source": "LinkedIn on December 8: 1 day ago"
+  },
+  "near-Q17": {
+   "job": "Labcorp — Accounts Receivable Specialist",
+   "on": "2026-12-05",
+   "source": "LinkedIn on December 8: 3 days ago"
+  },
+  "near-Q18": {
+   "job": "Loop — Account Coordinator",
+   "on": "2026-12-08",
+   "repost": true,
+   "source": "LinkedIn on December 8: reposted 4 hours ago"
+  },
+  "strong-Q13": {
+   "job": "Wesco — Customer Service Senior Representative",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago"
+  },
+  "stretch-Q29": {
+   "job": "Illinois Department of Human Services — Office Associate, Spanish Required (Req. 60579)",
+   "on": "2026-12-02",
+   "source": "State of Illinois job page on December 8: dated December 2, 2026; applications open December 7 to 18"
+  },
+  "stretch-Q32": {
+   "job": "Will County Clerk’s Office — Administrative Clerk I",
+   "on": "2026-11-05",
+   "source": "Will County Workforce Services job board on December 8: posted November 5, 2026, apply by November 16, 2026 (the county’s own page shows no dates and still lists the job)"
+  },
+  "stretch-Q30": {
+   "job": "Illinois Department of Human Services — Office Associate (Req. 60632)",
+   "on": "2026-12-03",
+   "source": "State of Illinois job page on December 8: dated December 3, 2026; applications open December 8 to 21"
+  },
+  "stretch-Q31": {
+   "job": "Illinois Attorney General — Office Assistant 26-41",
+   "on": "2026-10-28",
+   "source": "GovernmentJobs.com on December 8: opening date October 28, 2026"
+  },
+  "bridge-Q7": {
+   "job": "Will County Health Department — Staff Accountant (ADM/017)",
+   "on": "2026-11-20",
+   "source": "Will County Health Department job page on December 8: dated 11/20/26, open until filled"
+  },
+  "bridge-Q6": {
+   "job": "Illinois Department of Corrections — Accountant, Stateville Business Office (Req. 60423)",
+   "on": "2026-11-24",
+   "source": "State of Illinois job page on December 8: dated November 24, 2026; applications open December 1 to 14"
+  },
+  "near-Q26": {
+   "job": "Village of North Aurora — Fiscal/Utility Billing Specialist",
+   "on": "2026-12-03",
+   "source": "IGFOA career center on December 8: posted December 3, 2026; closes December 18"
+  },
+  "near-Q28": {
+   "job": "Crisis Center for South Suburbia — Part-Time Accounting Assistant",
+   "on": "2026-12-08",
+   "source": "Jooble on December 8: vacancy posted 1 hour ago"
+  },
+  "strong-Q15": {
+   "job": "Johnstone Supply (The Huestis-Meyers Group) — Warranty, Administrative and Accounting Assistant",
+   "on": "2026-12-08",
+   "source": "Jooble on December 8: posted 1 hour ago (the Indeed copy shows no date)"
+  },
+  "bridge-Q8": {
+   "job": "Carl Buddig & Company — Staff Accountant (3469)",
+   "by": "2026-12-01",
+   "source": "December 8: SimplyHired showed 22 hours ago and another accounting board 7 days ago (Carl Buddig’s Paycom page shows no date)"
+  },
+  "bridge-Q9": {
+   "job": "Calisota Parts LLC — Bookkeeper",
+   "by": "2026-11-08",
+   "source": "December 8: Monster showed 30+ days ago; Jooble showed 5 days ago and other copies December 5–6, probably reposts (the Indeed copy shows no date)"
+  },
+  "stretch-Q33": {
+   "job": "Lightways Hospice and Serious Illness Care — Hospice Billing Specialist",
+   "on": "2026-11-18",
+   "source": "LinkedIn and Teal copies on December 8: dated November 18, 2026 (the BambooHR page shows no date)"
+  },
+  "stretch-Q34": {
+   "job": "Privia Health — Medical Claims Billing Specialist (Connecticut)",
+   "on": "2026-12-02",
+   "source": "LinkedIn on December 8: 6 days ago (Monster also shows December 2)"
+  },
+  "near-Q27": {
+   "job": "Primus Orthopedics — Medical Billing Specialist",
+   "on": "2026-12-04",
+   "source": "Built In Chicago on December 8: posted 4 days ago"
+  },
+  "near-Q29": {
+   "job": "Chicago Center for Sports Medicine and Orthopedic Surgery — Billing Clerk",
+   "on": "2026-12-05",
+   "source": "Jooble on December 8: posted 3 days ago (the Indeed copy shows no date)"
+  },
+  "near-Q30": {
+   "job": "Rich Township — Finance Clerk (part-time)",
+   "on": "2026-11-24",
+   "source": "Rich Township careers page on December 8: listed November 24, 2026"
+  },
+  "near-Q31": {
+   "job": "WEX Inc. — Accounts Receivable Specialist (Cash Application)",
+   "on": "2026-12-03",
+   "repost": true,
+   "source": "WEX’s Workday page on December 8: posted 5 days ago (Built In: reposted 5 days ago)"
+  },
+  "near-Q32": {
+   "job": "Origence — Credit Analyst II (Auto/Indirect Lending)",
+   "by": "2026-11-02",
+   "source": "December 8: a LinkedIn copy dated November 2; Built In showed it again on November 26 and December 3"
+  },
+  "near-Q33": {
+   "job": "Armstrong Transport Group — Credit & Collections Project Analyst",
+   "on": "2026-11-24",
+   "source": "LinkedIn copy dated November 24 (Built In: posted November 27); the Greenhouse page shows no date"
+  },
+  "near-Q34": {
+   "job": "Machinify — Healthcare Billing Recovery Outreach Specialist I (SCA)",
+   "by": "2026-11-17",
+   "source": "December 8: a Teal copy dated November 17 and LinkedIn November 20; Built In showed it again on December 8"
   }
  }
 }

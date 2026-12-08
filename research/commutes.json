@@ -1,13 +1,15 @@
 {
  "about": "How far each place named on a card is from Tinley Park, and the usual weekday morning drive. tools/build_site.py reads this and writes a (~N mi) note after each place in a card’s location line; hovering over or tapping the note shows the drive time. One entry per place; Chicago addresses outside downtown have their own entries.",
  "from": "Tinley Park, IL",
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
  "chicago_spots": {
   "8430 W Bryn Mawr": "Chicago (O’Hare)",
   "53rd and Pulaski": "Chicago (53rd and Pulaski)",
   "New City": "Chicago (New City)",
-  "3920 W Ogden": "Chicago (Ogden Ave)"
+  "3920 W Ogden": "Chicago (Ogden Ave)",
+  "60638": "Chicago (60638)",
+  "2753 W North": "Chicago (Humboldt Park)"
  },
  "places": {
   "Addison": {
@@ -171,6 +173,26 @@
    "drive_miles": 17.9,
    "via": "S Harlem Ave"
   },
+  "Chicago (60638)": {
+   "google_place": "Chicago, IL 60638",
+   "lat": 41.7887483,
+   "lng": -87.7664934,
+   "miles": 15.0,
+   "drive_min": 45,
+   "drive_range": "30 min to 1 hr 5 min",
+   "drive_miles": 16.9,
+   "via": "S Harlem Ave"
+  },
+  "Chicago (Humboldt Park)": {
+   "google_place": "2753 W North Ave, Chicago, IL 60647",
+   "lat": 41.910079,
+   "lng": -87.69665,
+   "miles": 23.8,
+   "drive_min": 80,
+   "drive_range": "1 hr to 1 hr 50 min",
+   "drive_miles": 34.2,
+   "via": "I-57 N"
+  },
   "Chicago (New City)": {
    "google_place": "Back of the Yards, Chicago, IL 60609",
    "lat": 41.8066775,
@@ -220,6 +242,16 @@
    "drive_range": "26–45 min",
    "drive_miles": 20.9,
    "via": "I-80 W"
+  },
+  "Crestwood": {
+   "google_place": "Crestwood, Illinois",
+   "lat": 41.6611444,
+   "lng": -87.7525511,
+   "miles": 6.4,
+   "drive_min": 18,
+   "drive_range": "14–24 min",
+   "drive_miles": 8.3,
+   "via": "IL-43 N/S Harlem Ave"
   },
   "Des Plaines": {
    "google_place": "Des Plaines, Illinois",
@@ -320,6 +352,16 @@
    "drive_range": "16–24 min",
    "drive_miles": 12.2,
    "via": "I-80 E"
+  },
+  "Hickory Hills": {
+   "google_place": "Hickory Hills, Illinois 60457",
+   "lat": 41.7255879,
+   "lng": -87.825055,
+   "miles": 10.7,
+   "drive_min": 28,
+   "drive_range": "20–45 min",
+   "drive_miles": 12.0,
+   "via": "S Harlem Ave"
   },
   "Hines": {
    "google_place": "Hines, Proviso Township, IL",
@@ -490,6 +532,16 @@
    "drive_range": "18–26 min",
    "drive_miles": 15.5,
    "via": "I-57 S"
+  },
+  "Montgomery": {
+   "google_place": "Montgomery, Illinois",
+   "lat": 41.730585,
+   "lng": -88.3459048,
+   "miles": 30.5,
+   "drive_min": 65,
+   "drive_range": "55 min to 1 hr 30 min",
+   "drive_miles": 45.1,
+   "via": "I-355 N"
   },
   "Naperville": {
    "google_place": "Naperville, Illinois",

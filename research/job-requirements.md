@@ -11,7 +11,9 @@ Reviewed December 4, 2026 and re-checked December 5 and 6, 2026. This archive co
 
 Add software, language proficiency, workload or outcomes to a résumé only when you can substantiate them. Pay and work terms are the published terms at review and can change.
 
-[Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses)
+**Added December 8, 2026.** A new search of LinkedIn, Indeed, public-sector job boards and smaller job sites added 91 cards. Their entries are under [Added December 8, 2026](#added-december-8-2026) at the end, in the site’s order; each first line gives the place the card took that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
+
+[Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Added December 8, 2026](#added-december-8-2026)
 
 ## Strong fit
 
@@ -2802,3 +2804,1353 @@ Tinley Park · **Verify availability** · Card `near-R25` · Now Near misses, cl
 - **Online application**  Chamber job board · No live application. [Walk-through](application-audit.md#near-r25)
 
 **Sources**  [Job description](<https://tools.tinleychamber.org/jobs/Details/loan-processor-or-assistant-357326>)
+
+## Added December 8, 2026
+
+### TopBuild — Accounts Receivable Specialist
+
+Remote (United States) · **Open on employer site** · Card `strong-Q1` · Now Strong fit, apply first (S4)
+
+- **Qualifications**  1–3 years of experience in credit and collections or billing, with basic accounting and finance knowledge; high school diploma or GED; excellent written and verbal communication, attention to detail and professionalism; proficiency in Microsoft Office and Outlook.
+- **Preferred or worth confirming**  Experience in building materials distribution, construction or insulation; ability to support Eastern Time business hours.
+- **Work and responsibilities**  Works with customers to resolve open invoices and keep DSO low, researches and resolves disputes and short payments with branches, sales and billing, answers credit hold requests and releases orders based on payment promises, and resolves unapplied payments, overpayments, short-paid invoices and incorrect cash application. The description is written for QXO, which owns TopBuild.
+- **Pay, schedule and availability**  Full time, remote; up to $27.00 an hour (a second range of $17.30–$25.97 also appears); travel under 5%; typical office physical demands; medical, vision, dental and 401(k); 44 people had clicked apply.
+- **Résumé match**  Direct (the same line of work). Credit holds, releasing orders, past-due follow-up, short payments, disputes and cash application are the daily work of his credit desk, and a high school diploma plus 1–3 years in credit and collections is the minimum. Remote, up to $27.00 an hour, inside the $23–30 target, though a second range of $17.30–$25.97 also appears.
+- **Résumé evidence to use**  Lead with credit holds and order release, calls on past-due balances with payment promises, short payment, deduction and billing dispute research, and payments applied to open invoices. Do not claim DSO results, billing work, aging reports or building materials experience unless true.
+- **Advertised pay and source**  Up to $27/hr (a $17.30–$25.97 range is also listed) · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q1)
+
+**Sources**  [Job description](<https://topbuild.wd501.myworkdayjobs.com/TopBuild_External/job/Daytona-Beach-FL---Corp-Headquarters/Accounts-Receivable-Specialist_R-124412>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4484483556/>)
+
+### SanMar — Accounts Receivable Specialist
+
+Remote (United States) · **Open on employer site** · Card `strong-Q2` · Now Strong fit, apply first (S7)
+
+- **Qualifications**  4+ years of collection or customer service experience; experience with large ERP systems, Microsoft D365 and Salesforce; self-directed and able to work with a team; strong negotiating and communication skills; understanding of risk management.
+- **Preferred or worth confirming**  Associate's degree; 4+ years of accounts receivable experience; experience in international shipping and import/trade/banking documents with D365.
+- **Work and responsibilities**  Works directly with SanMar's customers and helps lead an AR team on order flow, collections and risk: covers order pools, guides AR reps on credit limit situations and credit file updates, helps with difficult customer conversations, compiles performance metrics and gives limited coaching.
+- **Pay, schedule and availability**  Full time, remote (SanMar is based in Issaquah, WA); standard range $24.00–$34.00 an hour; annual discretionary bonus up to 5%; 112 hours of PTO to start, 8 paid holidays, 401(k) match of $1 for $1 up to 4%, medical, dental, vision; over 100 people had clicked apply. The posting names no state limit, but SanMar’s remote Credit Analyst posting hires only in 11 states that exclude Illinois, so confirm Illinois residents are eligible before applying.
+- **Résumé match**  Close (heavy day-to-day overlap). Order releases, credit limits, collections and difficult account conversations on business accounts are work he did at his credit desk. Remote at $24.00–$34.00 an hour plus a bonus up to 5%, inside and above the $23–30 target. The ask to address is 4+ years of collection or customer service experience.
+- **Résumé evidence to use**  Lead with credit limits and order releases on the high-value portfolio, past-due follow-up with payment promises, credit limit increase requests and customer account concerns. Mention the 2+ years of credit and receivables work. Do not claim D365, Salesforce, negotiating, trade documents, metrics or coaching unless true.
+- **Advertised pay and source**  $24–$34/hr plus a bonus of up to 5% · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q2)
+
+**Sources**  [Job description](<https://boards.greenhouse.io/sanmar/jobs/5316141007>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497531747/>)
+
+### Instacart — Senior Credit and Collections Associate
+
+Remote (United States) · **Open on employer site** · Card `strong-Q3` · Now Strong fit, strong alternatives (A2)
+
+- **Qualifications**  3+ years of B2B collections experience, including resolving invoice disputes and customer payment issues; foundational understanding of B2B contracts and how their terms translate into billing; advanced proficiency in Excel or Google Sheets; strong verbal and written communication; ability to manage a daily task list across a portfolio and prioritize the highest-risk accounts.
+- **Preferred or worth confirming**  Experience managing large or strategic B2B customer accounts, ideally in retail or grocery; experience supporting credit reviews. The minimums also list experience building AI-assisted or automated workflows for collections, reconciliation, dispute tracking or reporting, and business systems such as HighRadius, Salesforce, Oracle Fusion and Google Workspace.
+- **Work and responsibilities**  Co-owns collections, dispute resolution and credit exposure for Instacart's largest retail partners: reduces balances 31+ days past due, resolves every open dispute, makes credit decisions within policy such as releasing orders on hold, answers collection emails within 1 business day, and takes accounts the outsourced collections team cannot collect.
+- **Pay, schedule and availability**  Full time, remote (Flex First); base range for Illinois $37.02–$39.19 (the posting gives no unit; reads as hourly); new-hire equity grant and annual refresh grants; over 100 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Collections, dispute resolution and credit decisions within policy, such as releasing held orders, are daily work at his credit desk. Remote, with $37.02–$39.19 posted for Illinois (no unit stated; it reads as hourly), above the $23–30 target. The asks to address: 3+ years of B2B collections and advanced Excel.
+- **Résumé evidence to use**  Lead with collections follow-up on past-due B2B balances with payment promises, short payment and billing dispute research, credit holds and order release, and the high-value portfolio. Do not claim advanced Excel, HighRadius, Salesforce, Oracle Fusion, Google Workspace, automation, aging or reporting unless true.
+- **Advertised pay and source**  $37.02–$39.19 Illinois range (read as hourly) · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q3)
+
+**Sources**  [Job description](<https://instacart.careers/job/?gh_jid=8439295>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497888953/>)
+
+### Alliant Credit Union — Senior Collections Specialist
+
+Chicago area · hybrid, office not stated · **Open on employer site** · Card `strong-Q4` · Now Strong fit, strong alternatives (A6)
+
+- **Qualifications**  High school diploma or equivalent; minimum 2 years of collections or related experience.
+- **Preferred or worth confirming**  One secondary language (language not named).
+- **Work and responsibilities**  Manages delinquent member loan and deposit accounts through every stage of delinquency by phone and email: works out repayment, hardship and settlement plans, processes payments and arrangements, skip traces, and supports recovery (repossession, charge-offs, deceased-member accounts, deficiency balances).
+- **Pay, schedule and availability**  Full time; hybrid with work from home up to 3 days a week (office address not stated); hiring range $46,100-$65,300; annual bonus, 401(k) with match, 11 paid holidays, education reimbursement, paid parental leave.
+- **Résumé match**  Close (heavy day-to-day overlap). Phone and email collections on past-due accounts are work he did as Credit Representative, and the minimum is a high school diploma plus 2 years of collections or related experience. A second language is preferred, and he speaks Spanish. $46,100–$65,300 a year, hybrid in Chicago, with education reimbursement. Consumer loans and recovery work are new.
+- **Résumé evidence to use**  Lead with outbound and inbound customer calls on past-due balances, payment promises, Spanish used with customers, payments applied to open invoices and accurate documentation under credit policy. Add the high-value portfolio. Do not claim repayment or settlement plans, skip tracing, repossession, charge-offs or loan servicing unless true.
+- **Advertised pay and source**  $46,100–$65,300/year hiring range plus annual bonus · full-time, hybrid. Found December 8: LinkedIn: collections specialist/representative/collector, past week, Orland Park 25 mi (Dec 8); also a Dec 6 lead.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q4)
+
+**Sources**  [Job description](<https://recruiting2.ultipro.com/ALL1033ALLIA/JobBoard/dc90e825-a948-4516-8a12-125bf49ecf03/OpportunityDetail?opportunityId=50a5758a-1f9e-49a4-9cf3-7ae7c88ae6f5>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4496763660/>) · [Second LinkedIn copy](<https://www.linkedin.com/jobs/view/4496651503/>)
+
+### USI Insurance Services (an Aon company) — AR Coordinator
+
+Remote (United States) · **Open on employer site** · Card `strong-Q5` · Now Strong fit, strong alternatives (A8)
+
+- **Qualifications**  1–3 years of progressive experience in an AR department, with account reconciliation experience; MS Office and Excel proficiency; knowledge of general accounting; accurate and fast data entry; strong attention to detail; organized self-starter who works well in a team.
+- **Preferred or worth confirming**  AS/BA/BS degree; insurance industry experience.
+- **Work and responsibilities**  Collects money due to the agency for the Corporate Accounting Center: reviews credit balances over 60 days and applies or returns them, reviews cash advances with producers and account managers, helps apply incoming payments, prepares account reconciliations and credit references, processes adjustments to clear offsetting invoices and apply unapplied cash, and uses the unpaid audit report as a collection tool.
+- **Pay, schedule and availability**  Full time, remote; $47K–$53K; medical, wellness, dental, vision, 401(k), flexible spending and disability benefits; over 100 people had clicked apply.
+- **Résumé match**  Direct (the same line of work). An AR role built on account reconciliation, applying incoming payments and collecting money due, all work his credit desk covered, with 1–3 years in an AR department asked. Remote at $47K–$53K, about $22.60–$25.50 an hour, the low edge of the $23–30 target. Insurance experience and a degree are pluses.
+- **Résumé evidence to use**  Lead with 2+ years of reconciliation and discrepancy research, applying customer payments, past-due follow-up and accurate documentation, then the high-value portfolio. Do not claim insurance, escheatment, credit balance refunds, adjustments, credit references or report work unless true.
+- **Advertised pay and source**  $47,000–$53,000/year · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q5)
+
+**Sources**  [Job description](<https://jobs.usi.com/Jobs/JobDetail?jobId=33029>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4489985487/>)
+
+### Johnstone Supply (The Huestis-Meyers Group) — Warranty, Administrative and Accounting Assistant
+
+Crestwood · 4621 W 138th St · on-site · **Listed on job board** · Card `strong-Q15` · Now Strong fit, strong alternatives (A9)
+
+- **Qualifications**  Proficient in Microsoft Office; basic accounting knowledge including Accounts Receivable and Accounts Payable; good phone manners and prompt replies by phone and email; highly organized and detail-oriented; excellent customer service skills.
+- **Preferred or worth confirming**  Associate's degree or higher and 2 or more years of experience are preferred but not required.
+- **Work and responsibilities**  Process warranty claims for HVAC/R equipment and parts for eight branch locations (verify documents, submit through manufacturer portals, track and follow up for reimbursement); phone, email and write to customers about past-due invoices, watch aging reports and resolve billing discrepancies; assist with accounts payable and general office duties, including a daily post office run.
+- **Pay, schedule and availability**  Full-time, in person at 4621 West 138th Street, Crestwood, IL 60418 (Jooble and ZipRecruiter list the town as Midlothian). Indeed shows $55,000–$60,000 a year; a Google snippet of ZipRecruiter shows $18.50–$23.75/hr for the same title. The posting text names no benefits, hours or start date.
+- **Résumé match**  Close (heavy day-to-day overlap). On-site in Crestwood, an 18-minute drive; $55,000–$60,000 a year on Indeed (about $26–$29 an hour), inside the $23–30 target. Collection calls on past-due balances, billing dispute research, applied payments, phone and email service and accurate records match the receivables part. Warranty claims and payables are new. The associate's degree is preferred, not required.
+- **Résumé evidence to use**  Lead with collection calls on past-due balances and documented payment commitments, billing dispute and discrepancy research, payments applied to open invoices, phone and email service and accurate records. Do not claim warranty claims, manufacturer portals, aging reports, accounts payable or payment runs unless true.
+- **Advertised pay and source**  $55,000–$60,000/year · full-time. Found December 8: Jooble search on December 8, then the Indeed posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q15)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=8a47c96f4a255ff2>) · [Jooble listing (search page)](<https://jooble.org/SearchResult?rgns=Midlothian%2C%20IL&ukw=warranty%20administrative%20and%20accounting%20assistant>)
+
+### Dorsey & Whitney LLP — Billing Specialist
+
+Chicago · hybrid · **Listed on job board** · Card `strong-Q6` · Now Strong fit, worth a look (B2)
+
+- **Qualifications**  High school diploma or GED; at least 3-5 years of billing or accounts receivable experience; clear written and verbal communication; strong customer service; able to work independently to deadlines.
+- **Preferred or worth confirming**  Large law firm experience; immigration matters; 10-key by touch; 3E and Paperless Proforma billing software; experience working directly with clients.
+- **Work and responsibilities**  Handles every part of billing for assigned attorneys and clients: prepares bills from proformas, transfers, write-offs and deferral requests, audits each bill, prepares outstanding-invoice reports, and helps Accounts Receivable with statements and reminder notices.
+- **Pay, schedule and availability**  Full time, hybrid in Chicago (posting lists seven offices); Illinois pay $35.03-$45.33 an hour; applications accepted through December 11, 2026; benefits for staff working 17+ hours a week; E-Verify.
+- **Résumé match**  Close (heavy day-to-day overlap). Pays $35.03–$45.33 an hour, above his target, hybrid downtown. Statements and reminders on past-due balances, account reconciliation, discrepancy research, customer service and deadlines match his work. Preparing bills, write-offs and law-firm billing systems are new; address the 3–5 years of billing or AR in the application.
+- **Résumé evidence to use**  Lead with statements and past-due follow-up on a high-value B2B portfolio, account reconciliation, billing dispute and discrepancy research, accurate records and customer service under deadlines. Do not claim preparing bills, proformas, write-offs, outstanding-invoice reports, 10-key, 3E or Paperless Proforma unless true.
+- **Advertised pay and source**  $35.03–$45.33/hr Illinois range · full-time, hybrid; apply by December 11. Found December 8: LinkedIn: accounts receivable/cash application/order to cash, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q6)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4497313881/>) · [Dorsey & Whitney careers](<https://recruiting.dorsey.com/viRecruitSelfApply/RecDefault.aspx>)
+
+### Smurfit Westrock — Customer Service Representative
+
+Woodridge · on-site · **Listed on job board** · Card `strong-Q8` · Now Strong fit, worth a look (B6)
+
+- **Qualifications**  High school diploma or GED; 3+ years of customer service-related work experience; strong written and verbal communication; customer-oriented mindset; ability to solve simple to complex issues with a focus on root cause; collaboration across functions.
+- **Preferred or worth confirming**  Previous experience in the manufacturing industry.
+- **Work and responsibilities**  Represents the company to customers and links them with sales and operations: records and processes orders and inquiries by phone and email, shares pricing, inventory availability and production schedules, tracks order activity and delivery problems, runs customer reports, suggests alternative products and resolves customer or production issues with the quality manager.
+- **Pay, schedule and availability**  Full time, on-site in Woodridge, roughly 25 miles from Tinley Park; salary range $60,750–$101,250 with a short-term bonus incentive; medical, dental and vision from day one, HSA with company contributions, 401(k) match, life and disability insurance, 15 days of vacation, 11 holidays, tuition reimbursement; 40 people had clicked apply. This is a separate opening from the New Lenox Assigned Accounts job already on the site (different town and pay range).
+- **Résumé match**  Close (heavy day-to-day overlap). Phone and email service on business accounts, issue resolution, order tracking and internal teams match his credit desk. Pays $60,750–$101,250 plus bonus (about $29 an hour at the bottom); on-site in Woodridge, a 35-minute drive. Asks for 3+ years of customer service: address it with his two and a half years of customer-facing credit work.
+- **Résumé evidence to use**  Lead with customer calls and email on orders, balances and account status, the high-value portfolio and order releases, discrepancy research with accurate documentation, and work with internal teams. Mention current community college enrollment. Do not claim pricing, inventory or production schedule work, customer reports or manufacturing experience unless true.
+- **Advertised pay and source**  $60,750–$101,250/year by level plus short-term bonus · full-time, on-site. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q8)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498226879/>) · [Smurfit Westrock careers](<https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Spc-Customer-Rel-Mgmt/35413>)
+
+### OSI Group — Customer Service Representative
+
+Warrenville · on-site · **Open on employer site** · Card `strong-Q7` · Now Strong fit, worth a look (B8)
+
+- **Qualifications**  High school diploma and/or equivalent work experience; excellent proficiency in the Microsoft Office suite; strong verbal and written communication with customers and all levels of management; strong attention to detail and accuracy; ability to prioritize competing priorities.
+- **Preferred or worth confirming**  1–3 years of experience in a related field.
+- **Work and responsibilities**  Manages customer orders through the order-to-cash process from order entry to delivery: serves as the main customer contact, pulls EDI orders into the ERP, handles the exception approval process for late and under-minimum orders, assists accounting with deduction resolution, identifies the need for credit and debit memos and re-bills, maintains master data and builds customer scorecards.
+- **Pay, schedule and availability**  Full time, on-site in a business office in Warrenville, roughly 32 miles from Tinley Park; hourly range $22.40–$33.60 with a midpoint of $28; no domestic travel; bonuses and other pay programs may apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Order-to-cash customer contact by phone and email, order-release reviews, deduction research and accurate records match his credit desk. Pays $22.40–$33.60 an hour, offers usually from $22.40 to the $28 midpoint, mostly inside his target. On-site in Warrenville, a 55-minute morning drive. EDI, the ERP, portals and score cards would be new.
+- **Résumé evidence to use**  Lead with the credit step of order-to-cash: order-release reviews, customer calls and email, deduction and short-pay research with accurate records, and the shared inbox. Do not claim EDI, an ERP, customer portals, credit or debit memos, re-bills, master data or score cards unless true.
+- **Advertised pay and source**  $22.40–$33.60/hr, offers usually up to the $28 midpoint · full-time, on-site. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q7)
+
+**Sources**  [Job description](<https://recruiting2.ultipro.com/OSI1000OSIG/JobBoard/5c31fa30-0b12-4718-abf6-664d6271de12/OpportunityDetail?opportunityId=95235911-38f8-4a12-ac3c-980e05c62174>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497876191/>)
+
+### Hales Property Management — Bookkeeping Assistant (Accounts Receivable)
+
+Chicago · West Town, 1411 W. Chicago Ave. · on-site for 6 months, then hybrid · **Listed on job board** · Card `strong-Q12` · Now Strong fit, worth a look (B9)
+
+- **Qualifications**  High school diploma or equivalent; strong attention to detail and organization; basic computer skills (Microsoft Office, email); clear written and verbal communication; ability to manage several tasks and deadlines; willingness to learn accounting procedures.
+- **Preferred or worth confirming**  Associate degree or coursework in accounting, finance or business administration; previous administrative, customer service, bookkeeping or accounts receivable experience; QuickBooks Online or property management software.
+- **Work and responsibilities**  The text calls the job an Accounts Receivable Coordinator. Supports daily accounts receivable for a portfolio of community associations: watches delinquent homeowner accounts and sends notices, answers ledger and balance questions, posts approved fees and fines, enters late fees and card charges in QuickBooks Online, prepares electronic bank deposits and routes accounting mail.
+- **Pay, schedule and availability**  Office at 1411 West Chicago Avenue (West Town). Full time, reports to the Director of Accounting; in person for the first 6 months, then hybrid; half-day Fridays when work is done; healthcare, retirement plan with 4% match, bonus opportunities, generous PTO, wellness program.
+- **Résumé match**  Direct (the same line of work). Entry-level AR coordination: delinquent accounts, balance and payment questions, discrepancy research and accurate records match his credit desk, and a high school diploma is the education required. $50,000 a year, about $24 an hour, inside the target, in West Town, Chicago, on-site six months, then hybrid. QuickBooks Online is preferred and new.
+- **Résumé evidence to use**  Lead with past-due follow-up and payment commitments, balance and payment monitoring, answering balance questions, discrepancy research, accurate account records and his community college enrollment. Do not claim QuickBooks Online, property management software, notices, fee posting, homeowner accounts or bank deposits unless true.
+- **Advertised pay and source**  $50,000/year · full-time, hybrid after 6 months. Found December 8: Indeed: accounts receivable, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q12)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=c9b2f39d1f5a12bb>)
+
+### Husch Blackwell LLP — Billing Specialist
+
+Remote · Chicago listed, or any firm office · **Open on employer site** · Card `strong-Q9` · Now Strong fit, long shots (C2)
+
+- **Qualifications**  Associate's degree or equivalent education and work experience; 2+ years of legal billing and client invoicing; knowledge of Elite 3E and of electronic billing, including third-party e-billing vendor sites.
+- **Preferred or worth confirming**  Bachelor's degree preferred; eBillingHub and Paperless Proforma experience preferred.
+- **Work and responsibilities**  Runs the monthly client billing cycle for an assigned group of attorneys: reviews proformas, edits time and cost entries, write-offs, applies available funds, issues and e-bills invoices, answers billing inquiries and resolves billing disputes and rejected invoices.
+- **Pay, schedule and availability**  Full time; may be filled remotely or in any firm office; may need overtime and weekends; Illinois pay range $51,000-$98,000 (varies by state), bonus possible; medical, dental, life, disability, PTO, retirement plan.
+- **Résumé match**  Close (heavy day-to-day overlap). Remote at $51,000–$98,000 a year, about $24.50 an hour at the low end, inside his target. Equivalent education and work experience can stand in for the associate's degree. Applying payments, billing disputes and customer inquiries are his work; address the 2+ years of legal billing, Elite 3E and e-billing sites.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, billing dispute and discrepancy research, customer inquiries, account reconciliation and accurate records on the high-value B2B portfolio. Do not claim legal billing, invoicing, proformas, write-offs, Elite 3E, e-billing sites or trust accounting unless true.
+- **Advertised pay and source**  $51,000–$98,000/year Illinois range · full-time, remote. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q9)
+
+**Sources**  [Job description](<https://recruiting2.ultipro.com/HUS1001HUSCH/JobBoard/b6637591-8c8d-49b8-b093-5524b203b157/OpportunityDetail?opportunityId=89ed9345-419c-49c1-8e2c-27c95b0d98b8>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4432918763/>)
+
+### Wesco — Customer Service Senior Representative
+
+Carol Stream · hybrid · **Open on employer site** · Card `strong-Q13` · Now Strong fit, long shots (C3)
+
+- **Qualifications**  High school degree or equivalent; 5+ years of relevant experience; strong time management and ability to prioritize customer issues; strong attention to detail; proficient with MS Word, Excel and e-mail; able to communicate verbally and in writing and to work well under pressure.
+- **Preferred or worth confirming**  Associate's degree.
+- **Work and responsibilities**  Answers customer inquiries by phone, e-mail and walk-in and resolves complex or unusual problems, handles customer account inquiries and complaints escalated from other departments, processes payments for cash-account customers, researches and resolves customer problems with other departments, backs up the sales counter and mentors team members.
+- **Pay, schedule and availability**  Full time, hybrid in Carol Stream, roughly 40 miles from Tinley Park; $28.62–$35.78 an hour with possible bonus or incentive pay; paid time off, medical, dental, vision and retirement savings; 51 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Pays $28.62–$35.78 an hour, starting inside his target and rising above it; hybrid in Carol Stream, about an hour's drive from Tinley Park. Customer inquiries by phone and email at a B2B distributor, and researching and resolving account problems, overlap closely. The ask is 5+ years; describe his 2+ years of B2B account work.
+- **Résumé evidence to use**  Lead with B2B customer inquiries by phone and email, resolving account concerns, researching discrepancies and disputes, internal inquiries through the shared inbox, accurate documentation and the high-value portfolio. Do not claim counter or walk-in work, cash-account payments, mentoring or years beyond his 2+ unless true.
+- **Advertised pay and source**  $28.62–$35.78/hr · full-time, hybrid. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q13)
+
+**Sources**  [Job description](<https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/36354/>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497043230/>)
+
+### Cintas — Accounts Receivable Cash Applications Representative
+
+Chicago · 60638 (Garfield Ridge and Clearing) · on-site · **Open on employer site** · Card `strong-Q10` · Now Strong fit, long shots (C5)
+
+- **Qualifications**  High school diploma or GED; 1+ years of cash applications experience; fast-paced environment; accuracy and attention to detail; ability to work overtime and/or Saturdays when required; Microsoft Office (Excel, Word, Outlook).
+- **Preferred or worth confirming**  Payment application resolution experience.
+- **Work and responsibilities**  Reconciles, posts and applies a high volume of payments received by lockbox, ACH, credit card and other forms, applies them according to the payment advice and reconciles batches for the Accounts Receivable department.
+- **Pay, schedule and availability**  Full time, 1st shift, on-site; overtime and Saturdays when volume requires; $18.98-$23.93 an hour; medical, dental, vision, 401(k) with match and profit sharing, ESOP, company-paid disability and life, PTO and holidays. Requisition 241218.
+- **Résumé match**  Direct (the same line of work). Applying customer payments to open invoices and reconciling accounts is work he did as Credit Representative; the ask to address is 1+ years of cash application. On-site, first shift, on Chicago’s Southwest Side (60638). Pay of $18.98–$23.93 an hour meets the $23–30 target only at its top.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, reconciling accounts, researching short payments and discrepancies and accurate documentation, then the high-value portfolio. Do not claim lockbox, ACH or credit card payments, batch reconciliation or high-volume processing unless true.
+- **Advertised pay and source**  $18.98–$23.93/hr · full-time, first shift, on-site. Found December 8: LinkedIn: accounts receivable/cash application/order to cash, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q10)
+
+**Sources**  [Job description](<https://careers.cintas.com/job/Chicago-Accounts-Receivable-Cash-Applications%C2%A0Representative-IL-60638/1456583500/>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499440460/>)
+
+### PetPlace — Billing Specialist I
+
+Remote (United States) · **Open on employer site** · Card `strong-Q11` · Now Strong fit, long shots (C7)
+
+- **Qualifications**  High school diploma or GED; 3 years of relevant experience; proficient in the Microsoft Office suite; CRM experience; strong time management and communication; highly organized and detail-oriented.
+- **Preferred or worth confirming**  Knowledge of Salesforce and Microsoft Dynamics.
+- **Work and responsibilities**  B2B billing and collections for customers who buy microchips, scanners and software: covers the billing phone queue and reviews balances in DAX and D365, works the Salesforce billing case queue, sends invoices, receipts and statements, takes card payments, requests credits and rebills, tracks late payments and collects on overdue balances.
+- **Pay, schedule and availability**  Full time, remote (USA), non-exempt and overtime eligible; national range $20.32–$24.38 an hour with no incentive pay; medical, dental, vision, HSA and FSA, retirement plan, PTO, paid holidays, 12 weeks of paid parental leave; 81 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Remote and full-time at $20.32–$24.38 an hour, which straddles the $23 floor of his target; ask where an offer would land. B2B balances, customer calls, statements and collecting on overdue balances are his daily work. Card payments, rebills and CRM systems are new; address the 3 years asked.
+- **Résumé evidence to use**  Lead with B2B collections on past-due balances, customer calls about balances and payments, statements, applying payments to open invoices, billing dispute research and accurate records. Do not claim billing, invoicing, card payments, credits and rebills, DAX, D365, Salesforce or other CRM work unless true.
+- **Advertised pay and source**  $20.32–$24.38/hr national range · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q11)
+
+**Sources**  [Job description](<https://independencepetgroup.wd12.myworkdayjobs.com/PetPlace/job/Pennsylvania/Billing-Specialist-I_JR103190>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4498132902/>) · [Second LinkedIn copy](<https://www.linkedin.com/jobs/view/4498147275/>)
+
+### Gripple — Customer Service Representative / Order Processing
+
+Aurora · 1611 Emily Lane · on-site · **Listed on job board** · Card `strong-Q14` · Now Strong fit, long shots (C9)
+
+- **Qualifications**  3+ years of customer service experience in a manufacturing environment (Indeed's screening question lists it as required); experience with ERP or order-entry systems; strong Microsoft Office (Outlook, Excel, Word); excellent written and verbal communication.
+- **Preferred or worth confirming**  Bilingual, fluent in Spanish: the description says "Preferred", but Indeed's screening question lists Spanish as required, so confirm which it is.
+- **Work and responsibilities**  Enters high volumes of customer orders into the ERP system, verifies customer purchase orders, checks stock and gives order status, answers customer calls and emails on pricing, orders and shipment tracking, and resolves order changes and discrepancies with sales, supply chain and production.
+- **Pay, schedule and availability**  Address: 1611 Emily Lane, Aurora. Full time, 8:30 am to 5:00 pm, on-site at the Aurora headquarters ("not a remote position"); reports to the Customer Service Manager; employee-owned company; medical, dental, vision, life and disability insurance, 401(k) with 9% company contribution, generous paid time off, parental leave.
+- **Résumé match**  Close (heavy day-to-day overlap). Customer calls and emails on orders and balances, discrepancy resolution and Spanish with customers match his credit desk. $45,000–$55,000 a year, about $22–$26 an hour, starting just under the target; on-site in Aurora, 65 minutes from Tinley Park. The three years of manufacturing customer service and ERP order entry are the asks to address.
+- **Résumé evidence to use**  Lead with customer calls and emails on balances, payments and orders (calls in English and Spanish), order-release eligibility on high-value accounts, discrepancy research and accurate records. Do not claim ERP order entry, purchase order checks, stock checks, pricing, shipment tracking or manufacturing experience unless true.
+- **Advertised pay and source**  $45,000–$55,000/year · full-time, 8:30 a.m.–5 p.m., on-site. Found December 8: Indeed: bilingual spanish, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-q14)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=2e121c685bf32c5d>)
+
+### Old National Bank — Commercial Banking Spec II
+
+Hickory Hills · **Open on employer site** · Card `stretch-Q3` · Now Stretch jobs, strong alternatives (A4)
+
+- **Qualifications**  Associate degree in administrative services or business, or equivalent experience; strong working knowledge of Microsoft Word and Excel; effective written and verbal communication with relationship managers, clients and bank partners; attention to detail and the ability to manage changing priorities and deadlines.
+- **Preferred or worth confirming**  4+ years of administrative and/or banking experience, including 2+ years working with commercial processes; the job may be filled at a different level depending on experience.
+- **Work and responsibilities**  Supports commercial relationship managers: gathers financials and documents for loan applications, prepares loan requests in the loan origination software, coordinates loan closings (with notary services if needed), tracks loan maturities, clears past-due financials and post-closing exceptions, opens commercial deposit accounts, and handles client calls, calendars and mailings.
+- **Pay, schedule and availability**  Full time; $18.25–$29.75 an hour depending on location, experience, skills and qualifications; work arrangement not stated on the LinkedIn page; medical, dental and vision benefits.
+- **Résumé match**  Adjacent (the same skills in a different function). Hickory Hills, a short drive from Tinley Park. Pay runs $18.25–$29.75 an hour by experience, so the range reaches the $23–$30 target only in its upper part. Client calls, follow-up, documentation and Word and Excel carry over; loan applications, closings and the loan software are new.
+- **Résumé evidence to use**  Lead with client calls and email, follow-up on statements, balances and payments, accurate documentation, the high-value portfolio and support to Credit Representatives. Do not claim loan applications, closings, notary work, deposit accounts, calendar management, Power BI or loan origination software unless true.
+- **Advertised pay and source**  $18.25–$29.75/hr · full-time. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q3)
+
+**Sources**  [Job description](<https://careers-oldnational.icims.com/jobs/21232/commercial-banking-spec-ii/job>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4490744479/>)
+
+### CareDx — Billing Accounting Specialist
+
+Remote (United States) · **Open on employer site** · Card `stretch-Q2` · Now Stretch jobs, strong alternatives (A6)
+
+- **Qualifications**  High school diploma or equivalent; 6–12 months of experience in data entry or medical billing; typing speed of at least 50 words per minute; understanding of HIPAA and handling of protected health information; working knowledge of health insurance and terminology; meticulous and analytical in a high-volume production setting.
+- **Preferred or worth confirming**  Strong preference for experience posting payments in the Telcor system.
+- **Work and responsibilities**  Payment, denial and correspondence posting for a specialty oncology business: reconciles electronic or paper remittances and EOBs to bank receipts and applies them to patient accounts, posts denial reasons, prepares refund checks and approvals, and handles incoming and outgoing mail including claim packages and patient statements.
+- **Pay, schedule and availability**  Full time, remote (US-only roles $21.65–$28.60 an hour; the Bay Area range is $24.05–$32.70); duties mention sorting mail and maintaining the on-site print room, so some on-site presence may be expected; bonus and RSU eligibility; over 100 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote payment posting at $21.65–$28.60 an hour, mostly inside his $23–30 target. Applying payments, reconciling accounts, researching short payments and keeping accurate records carry over, and the minimum names data entry or medical billing. Telcor, EOBs, denial reasons and a 50 words-a-minute typing speed are the asks to address.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, reconciling accounts, short-pay and discrepancy research with accurate documentation, data entry accuracy and the shared inbox. Do not claim medical billing, EOBs, Telcor, HIPAA, refund checks, mail or print-room work or a typing speed unless true.
+- **Advertised pay and source**  $21.65–$28.60/hr · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q2)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/caredxinc/jobs/4404460009>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4490024127/>)
+
+### Illinois Department of Human Services — Office Associate, Spanish Required (Req. 60579)
+
+Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q29` · Now Stretch jobs, strong alternatives (A9)
+
+- **Qualifications**  Knowledge, skill and mental development equivalent to completion of high school; two years of office experience; the ability to speak, read and write Spanish at a colloquial skill level (a minimum for this bilingual position); currently authorized to work in the United States on a full-time basis.
+- **Preferred or worth confirming**  A resume or CV is recommended but not required. The posting says bilingual skills are welcome.
+- **Work and responsibilities**  Front-desk work: process incoming mail, answer phones and greet visitors; sort and distribute correspondence, faxes and drop-box contents; edit basic client records in the Integrated Eligibility System (IES); back up reception and timekeeping; translate functions and procedures into Spanish for people who cannot speak or read English.
+- **Pay, schedule and availability**  Full time, Mon–Fri 8:30am–5pm with an unpaid hour for lunch (37.5 hours a week); on-site at the Humboldt Park Family & Community Resource Center, reporting to headquarters (6200 N Hiawatha Ave) as operational need requires; AFSCME clerical bargaining unit (RC014) and the labor contract governs how the job is filled; 3 vacancies; benefits include a state pension, group insurance, paid time off and paid parental leave; closes Dec 18; apply online only.
+- **Résumé match**  Adjacent (the same skills in a different function). Front-desk work at the Humboldt Park center in Chicago: phones, mail, visitors and client records, Spanish required. His 2+ years of credit-department office work carry over, as do calls, the shared inbox and Spanish with customers. Pay starts near $25.50 an hour plus 5% bilingual pay. Reading and writing Spanish is the main ask.
+- **Résumé evidence to use**  Lead with Spanish used with customers, customer phone calls in and out, the shared inbox, accurate records and confidential information. Keep the credit specifics short. Do not claim reading or writing Spanish, translating, mail or visitor handling, or timekeeping unless true.
+- **Advertised pay and source**  $49,728–$65,148/year plus 5% bilingual pay · full-time, Mon–Fri 8:30–5; closes December 18. Found December 8: State of Illinois job sitemap (illinois.jobs2web.com/sitemap.xml), Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q29)
+
+**Sources**  [Job description](<https://illinois.jobs2web.com/job/Chicago-OFFICE-ASSOCIATE-IL/1455391300/>)
+
+### CIBC — Loan Operations Specialist
+
+Chicago · 70 W. Madison · **Open on employer site** · Card `stretch-Q1` · Now Stretch jobs, strong alternatives (A10)
+
+- **Qualifications**  At least 1 year of similar loan service experience; strong computer skills; working knowledge of IBS (Metavante) and ACBS loan systems or comparable loan applications.
+- **Work and responsibilities**  Final step in closing a loan: disbursement of funds and ongoing servicing; processes payments, advances and payoffs, investigates unapplied or rejected funds, prepares cashier's checks, monitors incoming wire mailboxes and resolves open reconciliation items.
+- **Pay, schedule and availability**  Full time, 40 hours a week, Chicago (70 W Madison St); on-site or hybrid not stated; salary range $55,000-$60,000 plus possible bonus; medical, dental, vision, HSA, PTO, 401(k); no visa sponsorship.
+- **Résumé match**  Adjacent (the same skills in a different function). Posting payments, investigating unapplied funds and clearing open reconciliation items overlap with his payment posting, reconciliation and discrepancy research. Pays $55,000–$60,000, about $26.44–$28.85 an hour, inside the $23–$30 target, in the Loop, 23 miles from home. Asks for one year of loan servicing and IBS or ACBS; he has worked in the company's credit system.
+- **Résumé evidence to use**  Lead with payment posting, account reconciliation, short-pay, deduction and billing dispute research, accurate documentation and the high-value portfolio. Do not claim loan servicing, advances, disbursements, cashier's checks, wire work, payoffs, IBS or ACBS unless true.
+- **Advertised pay and source**  $55,000–$60,000/year · full-time, 40 hours. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q1)
+
+**Sources**  [Job description](<https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/Loan-Operations-Specialist_2620662>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4479892360/>)
+
+### Northern Trust — Loan Documentation Analyst
+
+Chicago · on-site · **Open on employer site** · Card `stretch-Q7` · Now Stretch jobs, worth a look (B4)
+
+- **Qualifications**  2 years of loan documentation or related experience; knowledge of personal and commercial loan documentation; analytical and computer skills to review documents, spot deficiencies, prepare reports and use system databases.
+- **Work and responsibilities**  Reviews legal and administrative documents for new, renewed and increased loans, tracks documentation deficiencies and trailing documents against deadlines, audits existing loan files and reports status to account officers.
+- **Pay, schedule and availability**  Full time; on-site in Chicago; salary range $52,800-$79,200; 401(k) and pension, medical, dental, vision, PTO, discretionary bonus; no visa sponsorship.
+- **Résumé match**  Reach (a level up or a new field). On-site in the Loop, 23 miles from home, at $52,800–$79,200, about $25.38–$38.08 an hour, so it starts inside the $23–$30 target. Reviewing account information, spotting discrepancies, documenting findings and meeting deadlines overlap. Loan documents, loan file audits and bank systems are new; the posting asks for 2 years of loan documentation or related experience.
+- **Résumé evidence to use**  Lead with account and credit information review under credit policy, discrepancy research, accurate documentation, time-sensitive order-release decisions and the company's credit system. Do not claim loan documentation, legal document review, deficiency tracking, waivers or loan file audits unless true.
+- **Advertised pay and source**  $52,800–$79,200/year · full-time, on-site. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q7)
+
+**Sources**  [Job description](<https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Loan-Documentation-Analyst_R163884>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4488644153/>)
+
+### CIBC — Private Banking Loan Coordinator
+
+Chicago · 120 S. LaSalle · **Open on employer site** · Card `stretch-Q6` · Now Stretch jobs, worth a look (B5)
+
+- **Qualifications**  2-5 years in the financial services industry, ideally supporting high-net-worth clients; loan processing experience and familiarity with loan documentation; strong Microsoft Office skills with emphasis on Excel; knowledge of federal and state regulatory requirements.
+- **Preferred or worth confirming**  Bachelor's degree preferred.
+- **Work and responsibilities**  Manages loan files and closings for new and renewal loans, runs OFAC and other due diligence, clears AML loan exceptions, processes payments, reversals, accrual adjustments and payoffs, and keeps loan tracking queues for a team of Private Bankers.
+- **Pay, schedule and availability**  Full time, 40 hours a week; on-site and remote mix to be discussed at interview; salary $65,000-$75,000 plus possible bonus; medical, dental, vision, HSA, PTO, 401(k); no visa sponsorship.
+- **Résumé match**  Reach (a level up or a new field). Loop job at 120 S LaSalle, 23 miles from home, paying $65,000–$75,000 (about $31.25–$36.06 an hour), above the $23–$30 target. Applying payments, past-due follow-up, credit accounts and Excel overlap. It asks 2 to 5 years in financial services; loan documentation and OFAC and AML checks are new.
+- **Résumé evidence to use**  Lead with applying customer payments, follow-up on past-due balances, the high-value portfolio, reconciliation, accurate documentation and Excel, Word and Outlook. Do not claim loan processing, loan documents, OFAC or AML checks, tax forms, accruals, high-net-worth clients or advanced Excel unless true.
+- **Advertised pay and source**  $65,000–$75,000/year · full-time, 40 hours. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q6)
+
+**Sources**  [Job description](<https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/Private-Banking-Loan-Coordinator_2620899>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4480187001/>)
+
+### Premier Orthopaedic and Hand Center — Medical Biller
+
+Flossmoor · 19801 Governors Hwy. · on-site · **Listed on job board** · Card `stretch-Q24` · Now Stretch jobs, worth a look (B7)
+
+- **Qualifications**  2+ years of hands-on medical billing (orthopedics, pain management or PT/OT strongly preferred); experience with EMR/practice-management systems and billing work queues; strong grasp of CPT, ICD-10 and HCPCS coding including modifiers and NCCI edits; familiarity with commercial insurance, Medicare, Workers' Compensation fee schedules and medical liens; strong written skills for insurance appeals.
+- **Preferred or worth confirming**  eClinicalWorks (eCW) experience is a plus (training is provided); CPB (Certified Professional Biller) or CPC (Certified Professional Coder) certification.
+- **Work and responsibilities**  Prepares, scrubs and submits claims for an orthopedic, pain management, therapy and equipment practice; posts insurance ERAs/EOBs and patient and lien payments; audits payments against fee schedules to find underpayments; works denials and aging A/R, drafts appeals, and explains EOBs and balances to patients by phone or portal.
+- **Pay, schedule and availability**  Address: 19801 Governors Highway, Flossmoor. Full time, on-site; health, dental and vision insurance, 401(k) with employer match, paid time off and paid holidays.
+- **Résumé match**  Reach (a level up or a new field). Flossmoor is 18 minutes from Tinley Park, and $24–$28 an hour is inside the target. Posting payments, past-due follow-up, short-payment research and explaining balances by phone overlap the work. The two-year medical billing ask, with CPT and ICD-10 coding and payer work, is new; ask whether receivables experience counts and what training covers.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, past-due follow-up with payment commitments, short-payment, deduction and billing dispute research, reconciliation and phone calls on balances. Do not claim claims, coding, insurance or payer work, fee schedules, appeals, eClinicalWorks or aging reports unless true.
+- **Advertised pay and source**  $24–$28/hr · full-time, on-site. Found December 8: Indeed: billing specialist, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q24)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=7a4b79d74857d535>)
+
+### Lightways Hospice and Serious Illness Care — Hospice Billing Specialist
+
+Joliet · hybrid or remote · **Open on employer site** · Card `stretch-Q33` · Now Stretch jobs, worth a look (B8)
+
+- **Qualifications**  Minimum two years' experience in hospice billing (general medical billing alone will not qualify); working knowledge of Medicare hospice eligibility and CMS guidelines, including the 5-day NOE and NOTR filing timelines.
+- **Preferred or worth confirming**  Things to confirm: the posting calls the level mid-level; hybrid and fully remote schedules are offered to candidates within the service area; pay is listed as DOE.
+- **Work and responsibilities**  Manage the hospice revenue cycle from admission to final reconciliation: verify insurance and Medicare/Medicaid hospice eligibility, submit Notices of Election and Termination/Revocation, prepare clean claims, follow up on claims, handle reconsiderations and appeals, post payments and reconcile accounts receivable; track nursing-home room and board reimbursements.
+- **Pay, schedule and availability**  Full-time, Finance department, Joliet administrative offices; no daily onsite attendance required, with hybrid and fully remote schedules available within the service area; $28.00–$34.00 DOE; 401(k) match, health, dental, vision and pet insurance, PTO and paid holidays. Lightways is an independent nonprofit hospice founded in 1982.
+- **Résumé match**  Reach (a level up or a new field). Hybrid or remote, with the Joliet office 24 minutes from Tinley Park on office days; $28–$34 an hour starts inside the $23–30 target. The work is hospice claims, payer follow-up and billing records; the résumé offers calls, dispute research, account follow-up and reconciliation on business accounts. Address the two-year hospice billing minimum, then apply.
+- **Résumé evidence to use**  Lead with payments posted to open invoices, reconciled accounts, past-due follow-up with payment commitments, short-pay, deduction and billing dispute research and calls on balances. Do not claim hospice or medical billing, claims, Medicare, insurance or payer work, appeals or aging reports unless true.
+- **Advertised pay and source**  $28–$34/hr by experience · full-time. Found December 8: Jooble search on December 8, then the BambooHR posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q33)
+
+**Sources**  [Job description](<https://joliethospice.bamboohr.com/careers/499>) · [LinkedIn listing](<https://www.linkedin.com/jobs/view/hospice-billing-specialist-at-lightways-hospice-and-serious-illness-care-4492035931>) · [Jooble listing](<https://jooble.org/jdp/1811004374908927792>)
+
+### UChicago Medicine — Revenue Cycle Financial Specialist
+
+Remote · Burr Ridge listed · **Open on employer site** · Card `stretch-Q8` · Now Stretch jobs, worth a look (B9)
+
+- **Qualifications**  Two years of experience in medical insurance verification and other hospital finance areas (including hospital billing); Windows PC experience; initiative and problem solving; strong analytic and financial assessment skills; knowledge of accounting principles.
+- **Preferred or worth confirming**  Bachelor's degree.
+- **Work and responsibilities**  Registers and counsels patients by phone: verifies benefits, gets authorizations, screens for financial assistance and Medicaid, collects payments due, resolves charge disputes, processes patient refunds and sets payment arrangements on past-due balances.
+- **Pay, schedule and availability**  Full time, Monday-Friday days, fully remote (may live outside Chicagoland; on-site training or meetings required); CBA code 743 Clerical (union-represented); pre-employment physical, background check, drug screen, flu vaccine rule; medical benefits.
+- **Résumé match**  Reach (a level up or a new field). Fully remote Monday–Friday days at $23.50–$35.67 an hour, all above his $23 target; on-site training or meetings are required, with Burr Ridge listed, about 40 minutes from home. Phone work on balances, payments, past due follow-up and charge disputes matches his calls, collections and dispute research. Insurance verification and hospital billing are new.
+- **Résumé evidence to use**  Lead with customer calls on balances and payments, past due follow-up with payment commitments, billing dispute and short-pay research, and reconciliation. Mention Spanish with customers. Do not claim insurance verification, authorizations, Medicaid screening, hospital billing, refunds, payment arrangements or accounting principles unless true.
+- **Advertised pay and source**  $23.50–$35.67/hr · full-time, weekday days, remote. Found December 8: LinkedIn: billing specialist/coordinator/analyst, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q8)
+
+**Sources**  [Job description](<https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/4327/>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4498560530/>)
+
+### ABOC (American Bank of Commerce) — Loan Processing Clerk
+
+Chicago · on-site · **Listed on job board** · Card `stretch-Q4` · Now Stretch jobs, worth a look (B11)
+
+- **Qualifications**  High school diploma or equivalent; three years of banking experience that includes processing with loan, accounting or transactional banking software; Microsoft 365; good written and verbal communication.
+- **Preferred or worth confirming**  Associate's degree in business or accounting.
+- **Work and responsibilities**  Processes loan payments and GL reconciliation in Loan Operations: balances and reconciles loan receivables, handles new notes and renewals, sends statements and payoff figures, prepares corrected bills and payoff letters, and clears exception items for loan officers.
+- **Pay, schedule and availability**  Full time, on-site in Chicago; $45K-$55K; medical, dental, pension plan, commuter benefits.
+- **Résumé match**  Adjacent (the same skills in a different function). Processing payments, reconciling receivables, sending statements and clearing exception items overlap with his payment posting, reconciliation and statement follow-up. Pays $45K–$55K, about $21.63–$26.44 an hour, reaching the $23–$30 target at the upper end; on-site in Chicago. Asks for three years of banking; the diploma meets the stated education.
+- **Résumé evidence to use**  Lead with payment posting, account reconciliation, statements and balance follow-up, short-pay and billing dispute research, accurate documentation and written and verbal communication. Do not claim loan, general ledger or banking software work, payoff letters, new notes, vault custody or loan participations unless true.
+- **Advertised pay and source**  $45,000–$55,000/year · full-time, on-site. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q4)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498612976/>)
+
+### Alliant Credit Union — Consumer Loan Funder
+
+Chicago area · hybrid, office not stated · **Open on employer site** · Card `stretch-Q5` · Now Stretch jobs, worth a look (B12)
+
+- **Qualifications**  High school diploma or equivalent; 1 year of closing, processing, customer service or related experience.
+- **Preferred or worth confirming**  Notary Public.
+- **Work and responsibilities**  Processes loan funding requests: sends and audits closing documents, coordinates with underwriters and loan consultants, prepares checks, advances and wires, sets up automatic payments, and clears rejected documents and subordination requests.
+- **Pay, schedule and availability**  Full time; hybrid with work from home up to 3 days a week; hiring range $41,900-$59,400; annual performance bonus, 401(k) with match, 11 paid holidays, education reimbursement, paid parental leave.
+- **Résumé match**  Reach (a level up or a new field). He meets the stated minimum: a high school diploma and one year of closing, processing or customer service, shown by 2+ years of B2B customer service. Loan closing, funding and notary work are new. Hybrid, up to 3 days from home, at about $20.14–$28.56 an hour, reaching the $23–$30 target in the upper part.
+- **Résumé evidence to use**  Lead with customer service on credit accounts by phone, email and the shared inbox, accurate documentation, discrepancy research, order-release decisions under credit policy and Spanish with customers. Do not claim loan closing or funding, checks, wires, notary work, liens or a core loan system unless true.
+- **Advertised pay and source**  $41,900–$59,400/year hiring range · full-time, hybrid. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q5)
+
+**Sources**  [Job description](<https://recruiting2.ultipro.com/ALL1033ALLIA/JobBoard/dc90e825-a948-4516-8a12-125bf49ecf03/OpportunityDetail?opportunityId=3ec2f54d-9cee-4b4d-8a8f-1174c49cc514>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4495344031/>)
+
+### Illinois Department of Human Services — Office Associate (Req. 60632)
+
+Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q30` · Now Stretch jobs, worth a look (B15)
+
+- **Qualifications**  Knowledge, skill and mental development equivalent to completion of high school; two years of office experience; currently authorized to work in the United States on a full-time basis.
+- **Preferred or worth confirming**  A resume or CV is recommended but not required; a friendly, personable speaking voice, precision, discretion and the ability to handle stress well. Bilingual skills are welcome, but no Spanish requirement is listed (the Bilingual Option field is blank).
+- **Work and responsibilities**  Mail handling, phone work and reception: sort and route incoming mail, drop-box contents, faxes and memos; update basic client details in the Integrated Eligibility System (IES); back up reception and fill in on timekeeping; general clerical work and keeping files, supplies and forms in order.
+- **Pay, schedule and availability**  Full time, Mon–Fri 8:30am–5pm with an unpaid hour for lunch; Humboldt Park Family & Community Resource Center, with reporting to headquarters as operational need requires; union position (AFSCME clerical agreement); state pension, health, dental, vision and life coverage, 12 sick days, 10–25 vacation days, 13 paid holidays and 12 weeks of paid parental leave; 1 opening; closes Dec 21; apply online only.
+- **Résumé match**  Adjacent (the same skills in a different function). Mail, phone and reception work at the Humboldt Park center in Chicago, with client updates in IES. Both minimums, high school and two years of office experience, match his 2+ years in a credit department; calls, inbox and confidential records carry over. Pay starts near $25.50 an hour. Paper mail, reception and IES are new.
+- **Résumé evidence to use**  Lead with customer phone calls, the shared inbox, accurate records, and precision and discretion with confidential information. Mention Spanish used with customers as a welcome extra. Do not claim paper mail, reception, timekeeping or file and supply work unless true.
+- **Advertised pay and source**  $49,728–$65,148/year · full-time, Mon–Fri 8:30–5; closes December 21. Found December 8: State of Illinois job sitemap (illinois.jobs2web.com/sitemap.xml), Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q30)
+
+**Sources**  [Job description](<https://illinois.jobs2web.com/job/Chicago-OFFICE-ASSOCIATE-IL/1455657300/>)
+
+### Will County Clerk’s Office — Administrative Clerk I
+
+Joliet · 302 N Chicago St · on-site · **Open on employer site** · Card `stretch-Q32` · Now Stretch jobs, worth a look (B16)
+
+- **Qualifications**  High school graduate or equivalency; strong data-entry accuracy and proofreading; type at least 35 wpm and pass a pre-employment typing assessment; current Illinois driver's license and insurance; professional dress code; lift up to 30 lbs and push or pull a cart up to 250 lbs, and pass physical lift assessments.
+- **Work and responsibilities**  Scan and key in voter registration applications and answer eligibility questions; produce and mail new voter ID cards; update registration records and confirm or reject voter matches in the state system; process NCOA, ERIC and deceased-voter updates; handle provisional ballots and same-day registrations; manage vote-by-mail requests, including mailings and phone customer service.
+- **Pay, schedule and availability**  Full time, first shift (per the Will County Workforce Services board copy); evening and weekend hours and strict blackout periods are mandatory during the election cycle; benefits: medical, dental and vision, short- and long-term disability, sick and personal days, holidays, parental leave, IMRF pension, deferred compensation, vacation and tuition reimbursement; pay steps 1–10. The county’s own Employment Opportunities page still listed the job with an Apply Online link on December 8 and shows no dates, but the Workforce Services board copy says posted November 5, 2026, apply by November 16, 2026: ask Will County HR whether it is still open. Apply online, or by mail, fax or in person.
+- **Résumé match**  Adjacent (the same skills in a different function). Joliet, a 24-minute drive from Tinley Park. Election-office clerical work: keying in voter registrations, updating records, answering eligibility and vote-by-mail questions. Accurate records, discrepancy research and customer calls carry over. Pay starts near $24.76 an hour (40-hour week), inside his target. The 35 wpm typing test and election-season evening and weekend hours are the asks.
+- **Résumé evidence to use**  Lead with accurate records and data-entry accuracy, discrepancy research, customer phone calls and order-release eligibility decisions under set procedures. Keep the credit specifics short. Do not claim voter registration, scanning, mailings, a state system, proofreading or a typing speed unless true.
+- **Advertised pay and source**  $51,500.57–$64,314.90/year (steps 1–10) · full-time, first shift; evenings and weekends required in election season. Found December 8: Will County employment page (willcounty.gov), read at offset 100000, Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q32)
+
+**Sources**  [Job description](<https://willcounty.gov/County-Offices/Administration/Human-Resources/Employment-Opportunities>)
+
+### Illinois Attorney General — Office Assistant 26-41
+
+Chicago · **Open on employer site** · Card `stretch-Q31` · Now Stretch jobs, worth a look (B18)
+
+- **Qualifications**  Completion of four years of high school, GED or equivalent, and two years of responsible clerical experience; basic computer skills, accurate typing and consistent data coding; familiarity with a range of office equipment; able to handle items up to 15 pounds; clear speaking and writing.
+- **Work and responsibilities**  Keep office supplies stocked and handed out, answer phones and process copy requests; handle incoming mail (stamp, sort, file, route, pick up); take information to and from courts, agencies and vendors; log data from letters, documents and memos into a paper or electronic docketing system; set up case folders and labels; handle file disposal against document schedules and legal rules.
+- **Pay, schedule and availability**  Full time; “Position requires in office attendance”; General Law bureau, Administration; opening date October 28, 2026, no closing date shown, still taking applications on December 8; benefits: health and dental, free vision, State Employees’ Retirement System pension, 457 deferred compensation, commuter savings, flexible spending, HSA, life and disability insurance, holidays, vacation and sick leave; apply through the GovernmentJobs online application.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, in office, about 70 minutes by car from Tinley Park: clerical work with phones, incoming mail, copy requests, supplies and docketing. His phone calls, shared inbox, accurate records and data entry carry over. Pay is about $22–$28 an hour, starting just under target. The two clerical years are the main ask.
+- **Résumé evidence to use**  Lead with accurate records and data entry, customer telephone calls, the shared inbox, and clear speaking and writing. Keep the credit specifics short. Do not claim mail handling, copying, supplies, docketing, case files, courthouse errands or a typing speed unless true.
+- **Advertised pay and source**  $45,660–$58,884/year · full-time, in office. Found December 8: governmentjobs.com: no keyword, Chicago 25 mi, page 2 (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q31)
+
+**Sources**  [Job description](<https://www.governmentjobs.com/jobs/5533578-0/office-assistant-26-41>)
+
+### Ovation Healthcare — Specialist, Accounts Receivable
+
+Remote (United States) · **Open on employer site** · Card `stretch-Q18` · Now Stretch jobs, long shots (C3)
+
+- **Qualifications**  High school diploma or equivalent; 3–5 years of collections experience in a hospital business office; direct account follow-up or billing experience; medical terminology, ICD-10, CPT and DRG knowledge; able to work independently from home in a fast-paced setting.
+- **Preferred or worth confirming**  Additional training in hospital insurance collections; intermediate Excel.
+- **Work and responsibilities**  Follows up with insurance payers on outstanding claims and collects on assigned accounts: documents work in the workflow tool with status codes, escalates unpaid claims to payer supervisors, writes first- and second-level appeals of denials, works underpayments and researches payer correspondence while meeting daily productivity and quality goals.
+- **Pay, schedule and availability**  Full time, 100% remote; base range $40,994.80–$61,492.20, typically hired in the lower to midpoint; medical, dental, vision, HSA with employer contributions, 401(k) with discretionary match, paid time off and holidays, company-issued equipment; over 100 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote collections on assigned accounts: documented follow-up and underpayment research match his past-due follow-up, short-payment research and account records. Pays $40,995–$61,492 a year (about $19.71–$29.56 an hour), usually hired in the lower to midpoint (midpoint about $24.64). Medical codes, appeals and 3–5 years of hospital collections are the asks to address.
+- **Résumé evidence to use**  Lead with follow-up on past-due balances for an assigned portfolio, payment commitments, short-pay and deduction research, and accurate documentation of each account. Mention Excel. Do not claim hospital or insurance collections, payer escalations, appeals, medical codes or intermediate Excel functions unless true.
+- **Advertised pay and source**  $40,994.80–$61,492.20/year, usually hired in the lower half · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q18)
+
+**Sources**  [Job description](<https://ovationhealthcare.wd5.myworkdayjobs.com/ovationhealthcare/job/United-States-Remote/Specialist--Accounts-Receivable_R2938>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4498573750/>)
+
+### Pinnacle Healthcare Consulting — Accounts Receivable Specialist
+
+Remote (United States) · **Listed on job board** · Card `stretch-Q19` · Now Stretch jobs, long shots (C4)
+
+- **Qualifications**  High school diploma or equivalent; a minimum of 2 years of medical billing experience (or graduation from an accredited medical college); understanding of government and managed care payment methods, including contractual adjustment, allowed amount, coinsurance and denials; knowledge of business office procedures; Microsoft Office.
+- **Preferred or worth confirming**  Associate degree or higher in medical billing and coding or a related field (not required with 2 years of physician-practice billing); CPT, ICD and HCPCS coding knowledge; billing platforms such as Epic, Ideal, Allscripts, Centricity or Athena; experience in nephrology, OB/GYN, gastroenterology, internal medicine or long-term care.
+- **Work and responsibilities**  Physician-billing AR for independent practices: investigates outstanding claims and incomplete payments with payers, works daily denials, re-files claims and appeals, answers patient billing calls and researches account issues, documents activity, prepares accounts for collections and follows HIPAA and billing regulations.
+- **Pay, schedule and availability**  Full time, remote; medical, dental, vision, STD, LTD, HSA with employer contribution and 401(k) match; stays until 6:00 PM Eastern about once every six weeks to cover the phones; over 100 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Remote physician-billing AR at $22–$25 an hour on LinkedIn, though the description says starting at $20. Answering phones, researching account issues, following up on incomplete payments and documenting activity match his calls and discrepancy research. Two years of medical billing, payer terms and denials are the asks to address.
+- **Résumé evidence to use**  Lead with customer calls and account research, follow-up on past-due balances, short-pay and billing dispute research, cash application and documentation. Mention Microsoft Office. Do not claim medical billing, denials, appeals, HIPAA, CPT or ICD coding or billing platforms unless true.
+- **Advertised pay and source**  $22–$25/hr on LinkedIn (from $20/hr in the description) · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q19)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498621273/>)
+
+### Endeavor Health — Denials Management Specialist
+
+Warrenville · **Listed on job board** · Card `stretch-Q25` · Now Stretch jobs, long shots (C5)
+
+- **Qualifications**  High school education required; 2 years of previous patient billing or 2 years of managed care experience; extensive computer knowledge; knowledge of standard billing guidelines, CPT/ICD-9 coding and usual and customary (U&C) schedules.
+- **Work and responsibilities**  Reviews and resolves denied patient insurance claims (medical necessity, pre-certification, authorization, level of care): contacts payers or patients, resubmits corrected claims, writes appeal letters with medical records, follows up on appeals, spots denial trends and sends a monthly Managed Care Denial Report to department leaders.
+- **Pay, schedule and availability**  Full time, Monday to Friday 8:00 am to 4:30 pm (the job details also list on call); the page does not say on-site, hybrid or remote; pay band set by experience; tuition reimbursement, free parking, medical, dental, vision, HSA, retirement with company match, paid time off and holidays, annual incentive plan eligibility.
+- **Résumé match**  Reach (a level up or a new field). Warrenville is 55 minutes from Tinley Park, and the page does not say on-site or remote. Pay is $23.70–$35.55 an hour, starting inside the target and rising above it. Dispute research, customer follow-up and documentation overlap; two years of patient billing or managed care, claims coding and payer appeals are the asks to address.
+- **Résumé evidence to use**  Lead with researching and resolving short payments, deductions and billing disputes, contacting customers to follow up, accurate documentation and the high-value portfolio. Do not claim patient billing, insurance claims, appeals, authorizations, medical necessity, coding or payer work, or trend reports, unless true.
+- **Advertised pay and source**  $23.70–$35.55/hr · full-time, Mon–Fri 8–4:30. Found December 8: Indeed: billing specialist, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q25)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=974714db56677d58>)
+
+### Horizon OMS of Chicago — Oral Surgery Treatment Coordinator
+
+Lombard · 6 E. St. Charles Rd. · on-site · **Listed on job board** · Card `stretch-Q26` · Now Stretch jobs, long shots (C6)
+
+- **Qualifications**  Previous dental office experience required; experience with treatment plan presentation and insurance verification; knowledge of dental insurance billing and claim submission; strong attention to detail and financial accuracy; excellent communication and multitasking.
+- **Preferred or worth confirming**  Oral surgery or dental specialty practice experience; medical insurance billing with CPT and ICD-10 codes; DSN practice management software.
+- **Work and responsibilities**  Schedules consultations and surgeries, presents treatment plans and payment options, verifies dental and medical insurance benefits and gets preauthorizations, prepares and submits dental and medical claims, follows up on denials and unpaid balances, posts patient and insurance payments, and reconciles patient accounts from EOBs.
+- **Pay, schedule and availability**  Address: 6 E Saint Charles Rd, Lombard. Part time or full time (25 to 40 hours a week); dental insurance and opportunities for advancement are the only benefits listed.
+- **Résumé match**  Reach (a level up or a new field). Posting payments, following up on unpaid balances, reconciling accounts and explaining payment terms and balances to customers match part of the work; financial accuracy is a stated ask. $26.58–$32.01 an hour, mostly inside the target, 25 to 40 hours, in Lombard, 60 minutes from Tinley Park. Dental office experience is the main ask to address.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, follow-up on past-due balances, account reconciliation, explaining payment terms and balances to customers, and accurate records. Do not claim dental office, insurance verification, preauthorization, claims, treatment plan or scheduling work, CPT or ICD-10 codes or DSN software unless true.
+- **Advertised pay and source**  $26.58–$32.01/hr (the text says $28–$32) · 25–40 hours a week, on-site. Found December 8: Indeed: accounts receivable, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q26)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1985e4fc4b8c6e4c>)
+
+### ABOC (American Bank of Commerce) — Credit Analyst
+
+Chicago · hybrid · **Listed on job board** · Card `stretch-Q11` · Now Stretch jobs, long shots (C7)
+
+- **Qualifications**  3-5 years of experience in commercial banking or credit analysis; strong financial analysis, organizational and communication skills; proficiency in Excel and Microsoft 365.
+- **Preferred or worth confirming**  Bachelor's degree in finance, accounting, business or a related field preferred.
+- **Work and responsibilities**  Analyzes financial statements, tax returns and cash flow for commercial and union-related borrowers, prepares credit memos and loan presentations, supports loan processing and closings, and monitors covenants, maturities and past-due activity.
+- **Pay, schedule and availability**  Full time; hybrid, Chicago; medical, dental, vision, 401(k), life insurance, education assistance, paid vacation.
+- **Résumé match**  Reach (a level up or a new field). Pays $60K–$80K, about $29 to $38 an hour, starting near the top of his target; hybrid in Chicago. Monitoring balances and credit limits, past-due follow-up and accurate credit documentation overlap with the daily work. The ask to address: 3–5 years of commercial banking or credit analysis; financial statement analysis would be new.
+- **Résumé evidence to use**  Lead with the high-value commercial portfolio, balances and credit limits, past due follow-up and payment commitments, reconciliations and accurate documentation under credit policy. Mention current community college enrollment. Do not claim financial statement or tax return analysis, credit memos, loan processing or covenants unless true.
+- **Advertised pay and source**  $60,000–$80,000/year · full-time, hybrid. Found December 8: LinkedIn: credit analyst/specialist/representative/coordinator, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q11)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498652123/>)
+
+### Alter Domus — Loan Agency Services, Associate II
+
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q9` · Now Stretch jobs, long shots (C8)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, economics or a related field, or commensurate work experience; 2+ years of experience in bank loan agency, syndication or investment management operations; deadline-driven, organized and detail-oriented; working knowledge of financial, accounting and operations concepts.
+- **Preferred or worth confirming**  High proficiency in Microsoft Excel; experience with Bloomberg and other loan research tools is a plus.
+- **Work and responsibilities**  Acts as liaison between borrowers and lenders on loan agency deals: reads credit agreements to update the agency system, calculates, invoices and disburses deal fees, collects and disburses interest, principal and fee payments, coordinates funds movement for funding and closing, and processes rollovers, rate settings, prepayments and amendments, with heavy data entry in agency systems and Excel.
+- **Pay, schedule and availability**  Full time, hybrid; salary range depending on experience $55,000–$80,000; Employee Share Plan, support for professional accreditations, flexible arrangements, generous holidays plus a birthday day off; 28 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, at $55,000–$80,000, about $26.44–$38.46 an hour, starting inside the $23–$30 target. Payments, reconciliation, data entry, deadlines and Excel carry over; loan agency or syndication work, credit agreements and fee calculations are new, and 2+ years are asked. Commensurate work experience can stand in for the bachelor's degree.
+- **Résumé evidence to use**  Lead with applying customer payments, account reconciliation, accurate data and records, credit terms and policies, time-sensitive decisions and the high-value portfolio. Do not claim loan agency, syndication or investment operations, fee calculation, invoicing, funds movement, Bloomberg or staff training unless true.
+- **Advertised pay and source**  $55,000–$80,000/year · full-time, hybrid. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q9)
+
+**Sources**  [Job description](<https://careers.alterdomus.com/en/job/chicago/loan-agency-services-associate-ii/38735/46373897984>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4484007254/>)
+
+### Samsara — Contract and Billing Specialist
+
+Remote (United States) · Chicago listed · **Listed on job board** · Card `stretch-Q10` · Now Stretch jobs, long shots (C12)
+
+- **Qualifications**  4+ years in billing operations, order to cash, revenue operations, deal desk, contracts or a similar finance and operations role; investigative skills across CRM, billing and contract systems; sound judgment on credits, concessions, reprocessing and refunds; familiarity with order forms, amendments and terms.
+- **Preferred or worth confirming**  Escalated or high-dollar billing dispute experience; Salesforce, NetSuite or similar ERP and CPQ tools; Zendesk and Gainsight; customer success or support background; subscription billing exposure.
+- **Work and responsibilities**  Single owner of complex billing and contract cases for Mid-Market and Commercial accounts: reconstructs what went wrong across contracts and systems, prepares concession, cancellation and return requests for approval, keeps customers (including delinquent accounts) informed, and drives Billing Support, Order-to-Cash, Finance and Legal to the fix.
+- **Pay, schedule and availability**  Full time; remote in the US except the San Francisco, New York and Washington DC metro areas; base pay plus bonus and equity; professional development stipend; no relocation help.
+- **Résumé match**  Reach (a level up or a new field). Remote at $84,787.50–$128,250 a year plus bonus and equity, well above his target. Billing dispute and discrepancy research, past-due follow-up and credit holds on high-value accounts match his work; address the 4+ years of billing operations or order to cash, contracts, credits and CRM systems.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy research, credit holds and order release as the credit step of order to cash, contact with customers about past-due balances, and replies to internal teams. Do not claim contracts, concessions, refunds, Salesforce, NetSuite, CPQ or subscription billing unless true.
+- **Advertised pay and source**  $84,787.50–$128,250/year base · full-time, remote. Found December 8: LinkedIn lead from Dec 6, read Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q10)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491791178/>)
+
+### Foley & Lardner LLP — Electronic Billing Analyst
+
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q15` · Now Stretch jobs, long shots (C13)
+
+- **Qualifications**  High school diploma or equivalent; minimum of 3 years of law-firm e-billing or billing experience; strong Excel (VLOOKUP, pivot tables); ability to take ownership of tasks and projects.
+- **Preferred or worth confirming**  Associate's or bachelor's degree in a related field; e-billing systems such as eBillingHub, Legal Tracker, CounselLink, Brightflag or InTapp; AP/AR, collections or cash application experience.
+- **Work and responsibilities**  Handles the firm's electronic billing: runs e-billing reports, sets up and migrates client e-billing in 3E and eBillingHub, checks Outside Counsel Guidelines, tracks and resubmits rejected invoices, and supports e-billing coordinators.
+- **Pay, schedule and availability**  Full time, hybrid in Chicago; salary range $77,300-$108,200 (offer between minimum and midpoint); paid time off, holidays, medical, dental, vision, 401(k), disability, life, adoption and backup care benefits.
+- **Résumé match**  Reach (a level up or a new field). Hybrid downtown at $77,300–$108,200 a year, with an offer between the minimum and midpoint, well above his target. Preferred AR, collections and cash application experience matches his work, and tracking rejected invoices resembles discrepancy research. Address the 3 years of law-firm e-billing or billing, strong Excel and e-billing systems.
+- **Résumé evidence to use**  Lead with collections follow-up, payments applied to open invoices, billing dispute and discrepancy research with accurate documentation, reconciliation and Excel. Do not claim e-billing, 3E, eBillingHub, Legal Tracker, CounselLink, Brightflag, InTapp, VLOOKUP, pivot tables or mentoring unless true.
+- **Advertised pay and source**  $77,300–$108,200/year, offers between the minimum and midpoint · full-time, hybrid. Found December 8: LinkedIn: billing specialist/coordinator/analyst, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q15)
+
+**Sources**  [Job description](<https://careers-foley.icims.com/jobs/3761/electronic-billing-analyst/job>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497691162/>)
+
+### Hightower Advisors — Senior Billing Analyst
+
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q16` · Now Stretch jobs, long shots (C14)
+
+- **Qualifications**  Bachelor's degree in finance, accounting, business administration or a related field; 5+ years as a Billing Analyst or in a similar role; strong grasp of billing principles; Excel (pivot tables, VLOOKUP).
+- **Preferred or worth confirming**  Financial services and RIA experience; billing software such as Envestnet Wealth Management and Black Diamond.
+- **Work and responsibilities**  Onboards and terminates accounts for advisory fee billing: compiles quarterly termination analyses to find refund-eligible accounts, runs billing test runs for new advisory businesses, answers advisor billing questions and keeps audit-ready records.
+- **Pay, schedule and availability**  Full time, hybrid: in the Chicago office Monday-Thursday, work from home Fridays; base up to $90,000 plus bonus; benefits from day one, 401(k) match, HSA contribution, student loan assistance, flexible PTO.
+- **Résumé match**  Reach (a level up or a new field). Hybrid downtown, in the office Monday through Thursday, with base up to $90,000 plus bonus, above his target. Accurate account records, discrepancy research and answering internal teams carry over from his credit desk. The bachelor's degree, 5+ years as a billing analyst and advisory fee billing are the asks to address.
+- **Résumé evidence to use**  Lead with accurate account records and documentation, discrepancy and billing dispute research, reconciliation, answering internal teams and Excel. Mention current community college enrollment. Do not claim advisory fee billing, refunds, billing test runs, Envestnet, Black Diamond, RIA or financial services experience, pivot tables or VLOOKUP unless true.
+- **Advertised pay and source**  Base up to $90,000 plus discretionary bonus · full-time, hybrid. Found December 8: LinkedIn: billing specialist/coordinator/analyst, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q16)
+
+**Sources**  [Job description](<https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9419>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499281356/>)
+
+### Motorola Solutions — Revenue Analyst
+
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q17` · Now Stretch jobs, long shots (C15)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, business or a related field, or equivalent professional experience; 3+ years in billing, accounting, finance or revenue operations; B2B SaaS or subscription billing experience; hands-on Salesforce; basic ASC 606; Excel including reconciliations.
+- **Preferred or worth confirming**  Salesforce CPQ and ERP integration (Sage Intacct) strongly preferred.
+- **Work and responsibilities**  Owns SaaS contract review and sync, invoicing and billing adjustments for the Rave Mobile Safety division: checks agreements in Salesforce, issues invoices and credits, investigates billing discrepancies, validates revenue data and supports month-end close.
+- **Pay, schedule and availability**  Full time, hybrid in Chicago; target base $75,000-$85,000 plus incentive bonus; under 10% travel; medical, dental, vision, 401(k) match, 10 paid holidays, stock purchase plan.
+- **Résumé match**  Reach (a level up or a new field). Hybrid downtown at a $75,000–$85,000 target base plus bonus, above his target. Reconciled accounts, billing dispute and discrepancy research and Excel match the posting, and equivalent professional experience can stand in for the bachelor's. Address the 3+ years in billing or finance, B2B SaaS billing, Salesforce and ASC 606.
+- **Résumé evidence to use**  Lead with account reconciliation, billing dispute and discrepancy research, accurate documentation and Excel on a high-value B2B portfolio. Do not claim SaaS or subscription billing, contract review, invoicing, credits, revenue validation, month-end close, Salesforce, CPQ, Sage Intacct or ASC 606 unless true.
+- **Advertised pay and source**  $75,000–$85,000/year target base · full-time, hybrid. Found December 8: LinkedIn: accounts receivable/cash application/order to cash, past week, Orland Park 25 mi (Dec 8); also seen in search 4.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q17)
+
+**Sources**  [Job description](<https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Revenue-Analyst_R70758>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4489356008/>)
+
+### BMO — Specialist II, IC Special Account Management
+
+Chicago · **Open on employer site** · Card `stretch-Q12` · Now Stretch jobs, long shots (C16)
+
+- **Qualifications**  Typically 4–6 years of relevant experience and a post-secondary degree in a related field, or an equivalent combination of education and experience; credit qualifications to the bank's standards; in-depth knowledge of banking products, credit portfolio management policies and financing guidelines.
+- **Work and responsibilities**  Manages a defined portfolio of high-risk borrowing accounts to reduce the bank's loss exposure: monitors financial and risk performance, documents credit decisions with terms, conditions and collateral, applies knowledge of foreclosure and bankruptcy, and works with legal and insolvency professionals. Also builds regular and ad hoc reports and dashboards.
+- **Pay, schedule and availability**  Full time, salaried; posted range $55,000–$120,000 (wide, set by experience and location); work arrangement not stated on the LinkedIn page; health insurance, tuition reimbursement, life and accident insurance, retirement savings. Workday requisition R260033448.
+- **Résumé match**  Reach (a level up or a new field). Pays $55,000–$120,000, about $26 an hour at the bottom; work arrangement not stated. Monitoring a high-value portfolio, credit limits and past due balances, with documented account work, overlaps with his daily work. Asks for 4–6 years and a degree or equivalent combination: offer 2+ years of credit work plus college enrollment.
+- **Résumé evidence to use**  Lead with the high-value portfolio and credit limits, past due follow-up and payment commitments, short-pay and billing dispute research, and credit policies and terms. Mention current community college enrollment. Do not claim foreclosure, bankruptcy, collateral, financial analysis, dashboards or banking products unless true.
+- **Advertised pay and source**  $55,000–$120,000/year · full-time. Found December 8: LinkedIn: credit analyst/specialist/representative/coordinator, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q12)
+
+**Sources**  [Job description](<https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/XMLNAME-13835---Specialist-II-IC-Special-Account-Management-I_R260033448>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499455739/>)
+
+### Bank of America — Syndicated/Agented Fulfillment Consultant
+
+Chicago · **Open on employer site** · Card `stretch-Q13` · Now Stretch jobs, long shots (C17)
+
+- **Qualifications**  2+ years of quality assurance, quality control operations or related experience; experience in a lead support role or point of contact with knowledge of commercial lending or commercial terminology; proficient knowledge of LIQ (LoanIQ).
+- **Preferred or worth confirming**  Syndicated loan experience; legal, finance, accounting or mathematical background; bachelor's degree or equivalent loan administration experience.
+- **Work and responsibilities**  Operations role for syndicated and agented commercial loans: leads the design and implementation of products, systems and services in an operations environment, manages projects and team activities for special initiatives, and acts as technical expert, trainer and relationship builder for business partners across lines of business.
+- **Pay, schedule and availability**  Full time, 40 hours a week, 1st shift; work arrangement not stated on the LinkedIn page (employer link says multiple locations); $63K–$105K posted on LinkedIn.
+- **Résumé match**  Reach (a level up or a new field). Pays $63K–$105K, from about $30 an hour, in Chicago; work arrangement not stated. His reconciliations, discrepancy research, point of contact work on customer inquiries and knowledge of commercial credit terms match the ask. LoanIQ and syndicated loans would be new: if asked, name the credit system he has used.
+- **Résumé evidence to use**  Lead with reconciliations and discrepancy research (2+ years), the point of contact role on customer inquiries, commercial credit terms and limits, and accurate records under policy. Do not claim LoanIQ, syndicated loans, lead or project roles, or training others unless true.
+- **Advertised pay and source**  $63,000–$105,000/year · full-time. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q13)
+
+**Sources**  [Job description](<https://careers.bankofamerica.com/en-us/job-detail/26030761/syndicated-agented-fulfillment-consultant-multiple-locations>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4466040437/>)
+
+### CIBC — Senior Operations Collateral Specialist
+
+Chicago · **Open on employer site** · Card `stretch-Q14` · Now Stretch jobs, long shots (C18)
+
+- **Qualifications**  Minimum 5+ years of banking or financial experience; strong analytical skills with a focus on accuracy and detail; strong knowledge or experience with borrowing base certificates, secured loans, A/R agings, sales journals, credit memo journals, cash receipt journals and inventory reports; strong PC skills (PowerPoint, Excel, Word, Outlook, Access).
+- **Preferred or worth confirming**  Experience with an ABL collateral monitoring system; knowledge of proprietary systems; working knowledge of CIBC operations.
+- **Work and responsibilities**  Monitors and administers an asset-based lending portfolio: inputs borrowing base certificates into the collateral monitoring system and reconciles them to client A/R agings, sales and credit memo journals and inventory reports, flags collateral trends and discrepancies, tracks borrowing availability, and processes loan advances, payments and interest rate contracts.
+- **Pay, schedule and availability**  Full time, 40 hours a week; the mix of on-site and remote work is discussed at interview; 120 S LaSalle St, Chicago; expected salary $70,000–$85,000 with possible incentive pay; medical, dental, vision, HSA, life and disability insurance, paid time off, 401(k).
+- **Résumé match**  Reach (a level up or a new field). Downtown in the Loop, a Metra ride from Tinley Park, paying $70,000–$85,000 (about $34 to $41 an hour), above his target. Reconciling accounts, researching discrepancies and watching credit limits match his work. Asks for 5+ years of banking or financial experience; borrowing base and ABL work would be new.
+- **Résumé evidence to use**  Lead with reconciliations and discrepancy research (2+ years), credit limits and balance monitoring on the high-value portfolio, past due follow-up and accurate records. Do not claim borrowing base certificates, ABL or collateral systems, aging reports, loan processing, Access or PowerPoint unless true.
+- **Advertised pay and source**  $70,000–$85,000/year · full-time. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q14)
+
+**Sources**  [Job description](<https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/Senior-Operations-Collateral-Specialist_2623913>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497009501/>)
+
+### RXO — Customer Operations Representative
+
+Chicago · **Open on employer site** · Card `stretch-Q20` · Now Stretch jobs, long shots (C19)
+
+- **Qualifications**  Excellent verbal and written communication skills; self-motivated with the capacity to work with minimal supervision or in a team; ability to work in a fast-paced environment.
+- **Preferred or worth confirming**  1 year of sales or customer service experience; 1 year of related experience or training with a general understanding of the transportation industry; attention to detail and follow-up skills.
+- **Work and responsibilities**  Supports sales in managing a branch's key accounts: enters loads in the TMS, schedules pickup and delivery appointments, tracks shipments from start to delivery and updates customers, handles shipment issues and prepares loads for accounting.
+- **Pay, schedule and availability**  Full time; $22.60–$24.04 an hour with possible bonus or commission; work arrangement not stated on the LinkedIn page; paid time off with up to 8 holidays, 401(k) with up to 5% match, tuition reimbursement; over 100 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Chicago, $22.60–$24.04 an hour plus possible bonus or commission, straddling the bottom of his target; the work arrangement is not stated. Managing key accounts, updating customers, following up on issues and accurate records overlap; loads, the TMS and freight are new. Customer service experience is preferred, and he has it; tuition reimbursement is offered.
+- **Résumé evidence to use**  Lead with the high-value account portfolio, customer calls and updates, follow-up on open account issues, accurate documentation and attention to detail. Do not claim loads, the TMS, scheduling pickups, shipment tracking, freight, sales support or accounting handoffs for shipments unless true.
+- **Advertised pay and source**  $22.60–$24.04/hr plus possible bonus or commission · full-time. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q20)
+
+**Sources**  [Job description](<https://rxo.wd501.myworkdayjobs.com/rxojobs/job/Chicago-Illinois/Customer-Operations-Representative_JR104077>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4429004198/>)
+
+### Ritchie Bros. — Customer Operations Specialist
+
+Remote · Chicago listed · **Open on employer site** · Card `stretch-Q23` · Now Stretch jobs, long shots (C20)
+
+- **Qualifications**  Four-year college degree; at least 2 years of experience in a freight brokerage that moves flatbed freight; exceptional written and verbal communication with professional phone and email etiquette; strong attention to detail; proficiency in Microsoft Office, Outlook and Excel and the ability to learn transportation management systems.
+- **Preferred or worth confirming**  Familiarity with heavy equipment; strong problem-solving and conflict-resolution skills; ability to work independently and as part of a team.
+- **Work and responsibilities**  Manages Book It Now freight orders from booking through fulfillment: builds orders in the TMS, calls customers, carriers and pickup locations to confirm details and resolve discrepancies, keeps customers updated on shipment status and delays, and tracks loads with carriers and dispatchers.
+- **Pay, schedule and availability**  Full time, remote; $21.19–$26.48 an hour; 401(k); 30 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Remote, $21.19–$26.48 an hour; the upper part of the range is inside his $23–30 target. Calling customers to confirm details, resolving discrepancies and keeping accurate records overlap with his phone and email work. The posting asks for a four-year degree and at least two years in flatbed freight brokerage; the TMS would be learned.
+- **Résumé evidence to use**  Lead with customer calls and email on balances, payments and orders, resolving account discrepancies, accurate documentation, attention to detail and the high-value portfolio. Do not claim freight brokerage, flatbed, carriers, dispatchers, TMS or heavy equipment experience unless true.
+- **Advertised pay and source**  $21.19–$26.48/hr · full-time, remote. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q23)
+
+**Sources**  [Job description](<https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/12506/>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4495436312/>)
+
+### Vizient — Service Representative
+
+Chicago · on-site · **Open on employer site** · Card `stretch-Q21` · Now Stretch jobs, long shots (C21)
+
+- **Qualifications**  2 or more years of experience in a client services position or related field; superior communication skills; ability to react positively to shifting priorities for multiple projects and to perform under pressure with tight deadlines.
+- **Preferred or worth confirming**  Relevant degree; strong collaboration, analytical, problem-solving and organizational skills; a passion for healthcare.
+- **Work and responsibilities**  Provides administrative and account management support to the service team to drive client retention: answers, triages and follows up on client research requests, coordinates client meetings, onboards new members and gives website demos, analyzes client utilization reports, builds monthly check-in decks and drives attendance at webcasts and conferences.
+- **Pay, schedule and availability**  Full time, on-site in Chicago; salary range $68,500–$116,300 and incentive eligible; 80 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Chicago at $68,500–$116,300 with incentive pay, from about $33 an hour, above his target. Answering and following up on client requests, supporting accounts and keeping records accurate match his daily work, and his 2+ years of B2B account service fit the two-year minimum. Meeting logistics, onboarding, decks and healthcare would be new.
+- **Résumé evidence to use**  Lead with customer account support by phone and email, the high-value portfolio, resolving account concerns and discrepancies, internal inquiries through the shared inbox and time-sensitive work. Mention current community college enrollment. Do not claim client decks, onboarding, demos, webcasts, utilization analysis or healthcare experience.
+- **Advertised pay and source**  $68,500–$116,300/year, incentive eligible · full-time, on-site. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q21)
+
+**Sources**  [Job description](<https://careers.vizientinc.com/careers/job/446722469515>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4496985218/>)
+
+### Pinterest — Payroll Analyst II, Americas
+
+Remote · Chicago listed · **Open on employer site** · Card `stretch-Q22` · Now Stretch jobs, long shots (C22)
+
+- **Qualifications**  Minimum 4 years of hands-on payroll operations experience, ideally supporting Americas payrolls; bachelor's degree in a related field or equivalent experience; proficiency in Excel (vlookup, pivot tables) with large data sets; knowledge of multi-state and local payroll tax compliance and of final pay and overtime rules by state; strong written and verbal communication.
+- **Preferred or worth confirming**  Payroll certification such as CPP (equivalent practical experience may be considered); Workday and ADP SmartCompliance a plus; knowledge of payroll in Argentina, Brazil, Canada and Mexico and of payroll reporting for equity transactions.
+- **Work and responsibilities**  Runs end-to-end payroll for assigned countries with external providers: prepares, reviews and reconciles payroll inputs and reports each pay period, processes semi-monthly and equity payrolls for 3,000+ US employees, delivers payroll tax remittances and filings, and is the point of contact for employee payroll questions and discrepancies.
+- **Pay, schedule and availability**  Full time, remote and open to anywhere in the US (in-person collaboration 1–2 times every 6 months); US-based applicants only; base salary $81,921–$143,362 plus equity eligibility; over 100 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Remote from anywhere in the US at $81,921–$143,362 plus equity, far above his target, with in-person collaboration only once or twice every six months. His reconciliations, discrepancy research, point of contact work on inquiries and Excel carry over. Asks for four years of payroll operations, which would be new to him.
+- **Résumé evidence to use**  Lead with reconciliations and discrepancy research (2+ years), point of contact work on customer inquiries, accurate and confidential records, written and verbal communication, and Excel, Word and Outlook. Do not claim payroll processing, payroll tax, Workday, ADP, vlookups, pivot tables or equity payroll unless true.
+- **Advertised pay and source**  $81,921–$143,362/year plus equity · full-time, remote. Found December 8: LinkedIn: accounts payable/accounting assistant/accounting clerk/payroll specialist, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q22)
+
+**Sources**  [Job description](<https://www.pinterestcareers.com/jobs/8430190/payroll-analyst-ii-americas/>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4498230263/>)
+
+### Markel — Senior Claims Examiner, Lawyers and Financial Advisor Claims
+
+Rosemont · 10275 W. Higgins Rd. · **Listed on job board** · Card `stretch-Q27` · Now Stretch jobs, long shots (C23)
+
+- **Qualifications**  College degree and/or professional designation required (JD preferred); 3+ years of professional liability claims or litigation experience preferred; sound comprehension of professional liability coverage; able to manage complex litigation, set loss and expense reserves and evaluate settlement values; excellent written and oral communication; about 10% travel; US work authorization, no visa sponsorship.
+- **Preferred or worth confirming**  Excess liability (quota share, first layer and high layer) claims or litigation experience; insurance coverage litigation experience.
+- **Work and responsibilities**  Investigates, negotiates and settles complex professional liability claims for lawyers, accountants and financial advisors; analyzes coverage and drafts coverage letters; manages litigation filed nationwide and directs defense counsel; works with underwriting and the claims manager; trains other examiners.
+- **Pay, schedule and availability**  Office at 10275 West Higgins Road, Rosemont (the page does not say on-site, hybrid or remote). Full time; about 10% travel; annual incentive plan eligibility; health, dental and vision plans, 401(k) match, employee stock purchase plan, paid time off, parental leave; no agencies.
+- **Résumé match**  Reach (a level up or a new field). Rosemont is 80 minutes from Tinley Park, and the $78,000–$134,090 range across U.S. locations is above the $23–30 target. His dispute and discrepancy research, accurate documentation and written and oral communication overlap the investigative work. A degree or designation, claims or litigation experience and coverage analysis are new; say his associate degree is in progress.
+- **Résumé evidence to use**  Lead with investigating and resolving account discrepancies, short payments and billing disputes with accurate documentation, the high-value portfolio, credit limit and order-release decisions under policy, and clear written and oral communication. Do not claim claims handling, litigation, coverage, reserves, negotiation, training others or a degree.
+- **Advertised pay and source**  $78,000–$134,090/year (range across U.S. locations) · full-time. Found December 8: Indeed: disputes, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q27)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=fec6a16a73cede2a>)
+
+### Sedgwick — Litigation Consultant, Liability (GL and BI)
+
+Remote · Downers Grove listed · **Listed on job board** · Card `stretch-Q28` · Now Stretch jobs, long shots (C24)
+
+- **Qualifications**  High school diploma or GED required (bachelor's degree, professional certification and JD preferred); ten years of experience handling litigation including five years of claims management, or an equivalent combination of education and experience; home-state licensing is named in the title.
+- **Preferred or worth confirming**  Bachelor's degree; professional certification for the line of business; Juris Doctorate.
+- **Work and responsibilities**  Handles high-end liability cases with serious injuries and complex coverage: builds the defense strategy, assigns and monitors local counsel, responds to plaintiff's counsel, sets and adjusts accrued liability, identifies settlements and subrogation, and attends mediations, trials or hearings.
+- **Pay, schedule and availability**  Shown as remote in Downers Grove (the title says hybrid); flexible work schedule; starting pay $70k–$90k for this jurisdiction; always accepting applications; 401(k) with match from day one, medical, dental, vision, paid time off, referral incentive.
+- **Résumé match**  Reach (a level up or a new field). Remote, Downers Grove listed (50 minutes from Tinley Park if hybrid), $70,000–$90,000 a year, above the $23–30 target. A high school diploma or GED is the education required, and an equivalent combination of education and experience can replace the ten years of litigation. His dispute research and documentation overlap; litigation, claims and licensing are new.
+- **Résumé evidence to use**  Lead with researching and resolving disputes and discrepancies with accurate documentation, high-value account decisions under credit policy, and communication with customers by phone and email. Do not claim litigation, claims management, coverage, counsel, settlement or subrogation work, home-state licensing or a degree.
+- **Advertised pay and source**  $70,000–$90,000/year starting range for this state · full-time, remote. Found December 8: Indeed: disputes, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q28)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=d711b316e8481134>)
+
+### Privia Health — Medical Claims Billing Specialist (Connecticut)
+
+Remote (United States) · **Open on employer site** · Card `stretch-Q34` · Now Stretch jobs, long shots (C25)
+
+- **Qualifications**  High school graduate and 3+ years of experience in a medical billing office or equivalent claims experience; must understand the drivers of revenue cycle performance and be able to investigate and resolve complex claims; must comply with HIPAA rules and regulations.
+- **Preferred or worth confirming**  Experience with Connecticut payers and providers; Microsoft Excel skills (pivot tables, VLOOKUP, sort/filtering, formulas); experience with athenaHealth and/or athenaOne. To confirm: the description's first paragraph calls the job "Accounts Receivable (AR) Manager" although the title says Specialist and the duties are individual claim work.
+- **Work and responsibilities**  Manage the accounts receivable for assigned claims: analyze the aged AR for root causes, investigate, resolve and appeal claim denials (including contacting payer representatives), make independent decisions on claim adjustments and resubmissions, and answer daily correspondence from physician practices, using Salesforce case management and the Trizetto platform for denial analysis, against daily and monthly KPIs.
+- **Pay, schedule and availability**  Full-time, remote ("Remote, USA"; the posting names no state limit and no work hours, so a person living in Illinois can apply as far as the page shows, though Privia has not confirmed it); $25.00–$26.45 an hour base plus an annual bonus targeted at 10%; may include overnight travel to support large care center go-lives; remote workers need at least 5 Mbps download and 3 Mbps upload internet, with expense reimbursement for regular home-office workers; benefits not described on the page.
+- **Résumé match**  Reach (a level up or a new field). Remote, $25.00–$26.45 an hour, inside his $23–30 target; no state limit is posted, so an Illinois resident can apply as far as the page shows. Claim denials, appeals and payer follow-up are the work; his calls, dispute research, account follow-up and reconciliation are the nearest match. Claims experience (3+ years) is the main ask.
+- **Résumé evidence to use**  Lead with past-due follow-up and documented payment commitments, short-pay, deduction and billing dispute research, reconciliation, and customer calls and email. Do not claim insurance claims, denials, appeals, payer contact, athenaOne, Trizetto, Salesforce, aged AR analysis or Connecticut payer work unless true.
+- **Advertised pay and source**  $25.00–$26.45/hr plus a bonus targeted at 10% · full-time, remote. Found December 8: Built In Chicago search on December 8, then the SmartRecruiters posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-q34)
+
+**Sources**  [Job description](<https://jobs.smartrecruiters.com/PriviaHealth/744000164811289-medical-claims-billing-specialist-connecticut->) · [Built In Chicago listing](<https://www.builtinchicago.org/job/medical-claims-billing-specialist-connecticut/12852899>) · [LinkedIn listing](<https://www.linkedin.com/jobs/view/medical-claims-billing-specialist-connecticut-at-privia-health-4497682665>)
+
+### Realty of America — Accounts Payable/Receivable Specialist
+
+Berwyn · on-site · **Listed on job board** · Card `bridge-Q1` · Now Degree bridge, strong alternatives (A3)
+
+- **Qualifications**  
+- **Work and responsibilities**  Handles vendor payables (bills, reimbursements, ACH and e-check payments, 1099 prep) and agent billbacks and receivables (billing agents back for MLS fees, applying payments, keeping agent account balances and open-balance reports), and answers agents' billing questions.
+- **Pay, schedule and availability**  Full time, non-exempt; on-site in Berwyn; reports to the Controller; pay $60,000-$72,000 plus benefits; works with the Transactions, Agent Settlement and Compliance teams.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Berwyn, about an hour by car, at $60,000–$72,000 a year, roughly $29–$35 an hour: the top of his target and above. The receivables half matches: applying payments, account balances, billing questions and an accounting inbox. Vendor bills, reimbursements, ACH and e-check payments and 1099 prep are new; ask how they are taught.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, keeping account balances, answering billing and account questions, reconciliation, discrepancy research and the shared inbox. Do not claim vendor bills, reimbursements, ACH or e-check payments, 1099s, GL coding, W-9s, billing agents back or open-balance reports unless true.
+- **Advertised pay and source**  $60,000–$72,000/year · full-time, non-exempt, on-site. Found December 8: LinkedIn: accounts receivable/cash application/order to cash, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q1)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498605182/>)
+
+### Carl Buddig & Company — Staff Accountant (3469)
+
+Tinley Park · corporate office · on-site · **Open on employer site** · Card `bridge-Q8` · Now Degree bridge, strong alternatives (A4)
+
+- **Qualifications**  Bachelor's degree in Accounting required; working knowledge of GAAP, general ledger accounting, account reconciliations and month-end close; proficiency in Microsoft Excel required.
+- **Preferred or worth confirming**  CPA eligibility or interest in pursuing the CPA; entry-level accounting experience (internships, entry-level roles or about 1–2 years); experience preparing journal entries, reconciliations and schedules; Microsoft D365, Power BI or other ERP/reporting tools.
+- **Work and responsibilities**  Prepare and post routine journal entries, accruals and reclasses; perform monthly balance sheet account reconciliations and clear reconciling items; post and validate daily batches in D365 (sales, cash and accounts receivable activity); support weekly AP journal entries and the month-end close.
+- **Pay, schedule and availability**  Full time, 1st shift, at the Tinley Park corporate office; $55,000–$68,000 depending on experience plus a possible discretionary bonus; medical, dental, vision, life, FSA, HSA, 401(k) with company match, vacation and PTO, and tuition reimbursement. Described as an entry-level role for someone with a couple of years of experience. The company says it does not use AI to make employment decisions.
+- **Résumé match**  Reach (a level up or a new field). On-site in Tinley Park, his own town, at $55,000–$68,000 a year plus a possible bonus (about $26–$33 an hour), starting inside the $23–30 target, with tuition reimbursement. Account reconciliations, receivables activity, discrepancy research and Excel overlap. Address the required accounting bachelor's degree, journal entries, GAAP and D365 in the application, then apply.
+- **Résumé evidence to use**  Lead with account reconciliations and discrepancy research (2+ years), payments applied to open invoices, accurate records and Excel, and say community college is under way. Do not claim journal entries, accruals, general ledger, GAAP, month-end close, D365 or Power BI unless true.
+- **Advertised pay and source**  $55,000–$68,000/year plus a possible bonus · full-time, first shift. Found December 8: SimplyHired search on December 8, then Carl Buddig’s Paycom posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q8)
+
+**Sources**  [Job description](<https://www.paycomonline.net/v4/ats/web.php/portal/80D0F088C589ABD5BD642EDC300351DC/jobs/151053>) · [SimplyHired listing](<https://www.simplyhired.com/job/mQTTkFqx51lhNg44HNiFLPQrQSgTW1TggvrDYQjiILiB6PTxC6uC2Q>)
+
+### Calisota Parts LLC — Bookkeeper
+
+Frankfort · 285 Industry Ave · on-site · **Listed on job board** · Card `bridge-Q9` · Now Degree bridge, strong alternatives (A5)
+
+- **Qualifications**  Minimum of 5 years of professional bookkeeping or accounting experience; QuickBooks experience; previous bookkeeping or accounting experience in a manufacturing environment; strong working knowledge of AP, AR, bank reconciliations and general ledger activity; proficiency with Microsoft Office, particularly Excel and Outlook.
+- **Preferred or worth confirming**  JobBOSS ERP experience strongly preferred; manufacturing ERP and job-costing environments; familiarity with inventory, purchasing, work orders and manufacturing cost flow; month-end close and management reports; payroll processing, sales tax or routine compliance work.
+- **Work and responsibilities**  Maintain day-to-day bookkeeping records; manage accounts payable and receivable, including invoice entry, payment processing and customer collections; reconcile bank, credit card and balance sheet accounts; record transactions in QuickBooks; resolve vendor and customer account discrepancies; assist with month-end close.
+- **Pay, schedule and availability**  Full-time, on-site at 285 Industry Avenue, Frankfort, IL 60423; $28–$30 an hour (competitive pay based on experience); paid time off, flexible schedules and holidays; growth opportunities as the company expands; "family-oriented team culture".
+- **Résumé match**  Reach (a level up or a new field). Frankfort, an 18-minute drive from Tinley Park, at $28–$30 an hour, the top of the $23–30 target. Customer collections, applied payments, reconciliation and account discrepancies overlap the receivables half. Five years of bookkeeping, QuickBooks, payables and manufacturing are the asks to address; offer his 2+ years of credit and receivables work and apply.
+- **Résumé evidence to use**  Lead with customer collections on past-due balances, payments applied to open invoices, reconciled accounts, customer account discrepancy research and accurate records, plus Excel and Outlook. Do not claim bookkeeping, QuickBooks, payables, bank or ledger work, month-end close, payroll or manufacturing experience unless true.
+- **Advertised pay and source**  $28–$30/hr · full-time. Found December 8: Jooble search on December 8, then the Indeed posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q9)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=db79f3f75aaff36f>) · [Jooble listing](<https://jooble.org/jdp/4687531844571475446>) · [ZipRecruiter listing](<https://www.ziprecruiter.com/c/calisota-parts/Job/Bookkeeper/-in-Frankfort,IL>) · [JobLeads listing](<https://www.jobleads.com/us/job/manufacturing-bookkeeper-flexible-schedule-growth--frankfort--e34c96b30a1470de38ff539277da3dc79>)
+
+### Walker Sands — Accounting Coordinator
+
+Chicago · hybrid · **Open on employer site** · Card `bridge-Q2` · Now Degree bridge, worth a look (B2)
+
+- **Qualifications**  A four-year degree in accounting, finance or another business discipline; at least 1–2 years of prior experience in transactional-level accounting functions; proficient with spreadsheets and financial software; strong written and verbal communication.
+- **Preferred or worth confirming**  Experience with FinancialForce/Certinia Accounting is a major plus.
+- **Work and responsibilities**  Month-end balance sheet reconciliations (fixed assets, prepaids, accruals, payroll liabilities), AR and client billing (invoicing, statements, monitoring outstanding balances, resolving billing inquiries and payment discrepancies), AP and credit card processing, twice-monthly payroll entry, and process documentation.
+- **Pay, schedule and availability**  Full time, hybrid in Chicago; starting salary $51,000–$65,000 with company-performance bonus potential; flexible PTO, 8 paid holidays, half-day summer Fridays, a week off between Christmas and New Year, employer-matched 401(k), health coverage; 41 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Hybrid downtown at $51,000–$65,000, about $24.50–$31.25 an hour, inside his target to just above. The AR half matches: statements, outstanding balances, billing inquiries, payment discrepancies and reconciliations. Fixed assets, accruals, AP and payroll entry are new, and the four-year degree is the ask to address; say he is enrolled in community college.
+- **Résumé evidence to use**  Lead with account reconciliations and discrepancy research, statements and balances on high-value B2B accounts, billing dispute and payment discrepancy research, payments applied to open invoices, accurate documentation and Excel. Do not claim balance sheet reconciliations, fixed assets, accruals, AP, payroll, invoicing, month-end close or FinancialForce unless true.
+- **Advertised pay and source**  $51,000–$65,000/year starting, plus bonus potential · full-time, hybrid. Found December 8: LinkedIn: accounts payable/accounting assistant/accounting clerk/payroll specialist, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q2)
+
+**Sources**  [Job description](<https://walkersands.com/careers?gh_jid=8394455>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4490194267/>)
+
+### Will County Health Department — Staff Accountant (ADM/017)
+
+Joliet · **Open on employer site** · Card `bridge-Q7` · Now Degree bridge, worth a look (B3)
+
+- **Qualifications**  Accredited bachelor's degree in accounting, finance or business; one year of experience in accounting, finance, grants or business; valid Illinois driver's license with minimum auto liability insurance; legally authorized to work in the United States.
+- **Preferred or worth confirming**  Strong organizational and project management skills with the ability to independently manage multiple grants; handling deadlines and reporting obligations, detail orientation, analytical reasoning and time management.
+- **Work and responsibilities**  Maintain a computerized fund accounting program and prepare expense and revenue reports; handle reimbursement paperwork and vouchers; prepare budgets for grants and programs and track their financial performance; take in, reconcile and deposit agency money.
+- **Pay, schedule and availability**  Open until filled; Administrative Services department; hours not stated; Will County benefits: medical, dental and vision, short- and long-term disability, sick and personal time, parental leave, holidays and vacation, IMRF pension (regular and SLEP) and deferred compensation; a collective bargaining agreement is linked; a medical exam or drug screen may be required before placement.
+- **Résumé match**  Reach (a level up or a new field). Health department staff accountant job in Joliet, a 24-minute drive from Tinley Park: fund accounting program, expense and revenue reports, grant budgets. Pay of $60,000–$70,000 a year is about $28.85–$33.65 an hour, the top of his target and above. His 2+ years of reconciliation and discrepancy research carry over; the bachelor's degree is the ask.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research (2+ years), accurate documentation, applying customer payments and the high-value portfolio. Mention community college enrollment. Do not claim fund accounting, grants, budgets, vouchers, expense or revenue reports, or handling agency money unless true.
+- **Advertised pay and source**  $60,000–$70,000 · open until filled. Found December 8: willcountyhealth.org/jobs listing page (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q7)
+
+**Sources**  [Job description](<https://willcountyhealth.org/staff-accountant-adm-017/>)
+
+### Illinois Department of Corrections — Accountant, Stateville Business Office (Req. 60423)
+
+Crest Hill · Stateville, 16830 S Broadway St · on-site · **Open on employer site** · Card `bridge-Q6` · Now Degree bridge, worth a look (B5)
+
+- **Qualifications**  Knowledge, skill and mental development equivalent to completion of four years of college with accounting and business administration coursework, or four years in a technical accounting role (state employees in the Upward Mobility Program can qualify through a proficiency certificate instead); clear an IDOC/IDJJ background check and drug screening.
+- **Preferred or worth confirming**  A business-focused degree or related field; two or more years of professional accounting or auditing work; two years working with state or non-state accounting and auditing laws and rules; two years creating accounting and control records for contracts.
+- **Work and responsibilities**  Set up and maintain accounting and control records for contract services and utility payments; keep the SAP invoice journal and reconcile outstanding payables and inventory in SAP; log property activity in the Property Control System; maintain locally held, benefit, commissary and travel funds; help process employee travel vouchers.
+- **Pay, schedule and availability**  Full time, fully on-site (no hybrid), 8am–4pm Mon–Fri with weekends off; AFSCME Technical Employees bargaining unit (RC062); medical, dental, vision and life coverage, pension, deferred compensation and paid leave; closes Dec 14; apply online only.
+- **Résumé match**  Reach (a level up or a new field). Stateville in Crest Hill, a 35-minute drive from Tinley Park, on-site Monday–Friday 8–4 with a pension; closes December 14. Starts at $5,342 a month (about $31 an hour), above the $23–30 target. Reconciliation, payment activity and accurate records carry over; SAP, fund accounting and the four-year equivalent are the asks to address.
+- **Résumé evidence to use**  Lead with account reconciliation (2+ years, both jobs), monitoring payment activity and balances, applying customer payments to open invoices, discrepancy research and accurate documentation. Mention the company's credit system once. Do not claim SAP, payables, inventory, fund or property accounting, travel vouchers or contract records unless done.
+- **Advertised pay and source**  $5,342–$7,571/month (about $64,100–$90,850/year) · full-time, Mon–Fri 8–4; closes December 14. Found December 8: State of Illinois job sitemap (illinois.jobs2web.com/sitemap.xml), Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q6)
+
+**Sources**  [Job description](<https://illinois.jobs2web.com/job/Crest-Hill-DOC-Stateville-CC-RC-Business-Office-ACCOUNTANT-IL/1453569500/>)
+
+### Performance Foodservice — Buyer
+
+Montgomery · **Listed on job board** · Card `bridge-Q4` · Now Degree bridge, long shots (C2)
+
+- **Qualifications**  High school diploma/GED or equivalent experience; 1–2 years of purchasing or a related area.
+- **Preferred or worth confirming**  Bachelor's degree in business, supply chain or a related area; Foodstar or other buying-system experience and Microsoft Office, especially Excel for analysis and planning; 2–4 years of purchasing in the foodservice industry.
+- **Work and responsibilities**  Finds and selects suppliers, negotiates price and quantity, keeps product in stock to service levels, resolves vendor problems with invoicing, product or delivery, helps with special orders, and gives product and pricing information to the sales force.
+- **Pay, schedule and availability**  Full time; benefits from day one, employee stock purchase plan, 401(k) match, education assistance, paid time off. The page does not say on-site, hybrid or remote (no remote or hybrid mention at all).
+- **Résumé match**  Reach (a level up or a new field). Pays $65,000–$75,000 a year, above the $23–30 target, in Montgomery, a 65-minute drive; on-site or hybrid is not stated. A diploma or equivalent experience meets the education line. The ask is 1–2 years of purchasing or a related area: offer his order-release and account work. Suppliers, price negotiation and Foodstar would be new.
+- **Résumé evidence to use**  Lead with discrepancy and billing dispute research, order-release reviews on held orders, accurate records and customer and internal inquiries through the shared inbox. Mention Excel, Word, Outlook and the company's credit system once. Do not claim purchasing, supplier selection, price negotiation, Foodstar or foodservice experience unless true.
+- **Advertised pay and source**  $65,000–$75,000/year by experience · full-time. Found December 8: Indeed: purchasing, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q4)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=3eebe3a588251fc3>)
+
+### VOA Illinois — Staff Accountant
+
+Chicago · South Loop (60605) · on-site, hybrid after 90 days · **Listed on job board** · Card `bridge-Q5` · Now Degree bridge, long shots (C3)
+
+- **Qualifications**  Bachelor's degree from an accredited college in accounting, finance or business; at least 3 years of related professional experience; thorough understanding of Generally Accepted Accounting Principles.
+- **Work and responsibilities**  Supports month-end and year-end close, prepares monthly journal entries, reconciles bank statements to the GL and balance sheet accounts, oversees check/ACH processing and corporate card transactions, oversees the payroll process, works with auditors and grantors, and helps with budgets and grant reporting.
+- **Pay, schedule and availability**  South Loop office (60605). Full time, exempt, about 40 hours a week in the office (hybrid eligible after 90 days); faith-based nonprofit; medical, dental, vision, 403(b) with match, generous paid time off, Public Service Loan Forgiveness eligible employer, on-demand pay, referral program.
+- **Résumé match**  Reach (a level up or a new field). South Loop, a 70-minute drive from Tinley Park, on-site until hybrid after 90 days. Pays $44,000–$52,800 a year (about $21–$25 an hour), reaching the $23–30 target only at the top. Account reconciliations, discrepancy research and accurate records carry over. Address the bachelor's degree, three years of accounting and GAAP in the application, then apply.
+- **Résumé evidence to use**  Lead with account reconciliations and discrepancy research (2+ years), applying customer payments to open invoices, accurate records and inquiries from customers and internal teams. Do not claim month-end close, journal entries, bank or general ledger reconciliations, check or ACH processing, payroll, GAAP or grant accounting unless true.
+- **Advertised pay and source**  $44,000–$52,800/year · full-time, exempt. Found December 8: Indeed: payroll, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q5)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5c25900a519195e0>)
+
+### Kraft Heinz — Buyer, Ingredients (Eggs & Alcohol)
+
+Chicago · Aon Center · hybrid, 3 office days · **Listed on job board** · Card `bridge-Q3` · Now Degree bridge, long shots (C4)
+
+- **Qualifications**  Bachelor's degree in supply chain, operations management, finance or a related field (equivalent related experience considered instead of a degree); 2+ years in direct procurement, purchasing, strategic sourcing or a related field; strong written, verbal and analytical skills; advanced Microsoft Office; understanding of source-to-pay tools (SAP, Ariba).
+- **Preferred or worth confirming**  Commodity and price risk management experience is highly beneficial.
+- **Work and responsibilities**  Member of the North American procurement team: runs the strategic sourcing process for a food-ingredient category (about $80MM of spend), leads sourcing events, negotiations and contracting, builds the category strategy and budget, manages supplier relationships and delivers productivity and cash flow targets.
+- **Pay, schedule and availability**  Chicago/Aon Center; works virtually up to two days a week and in person at least three days; performance-based bonus; health, dental, vision, life, disability, 401(k), paid time off.
+- **Résumé match**  Reach (a level up or a new field). Pay is $77,800–$97,300 a year plus bonus, above the $23–30 target; hybrid with three office days at the Aon Center downtown, 70 minutes by car from Tinley Park. His high-value portfolio, accurate records and written and verbal communication overlap. Sourcing, negotiation, SAP and Ariba are new; equivalent related experience can stand in for the degree.
+- **Résumé evidence to use**  Lead with managing a high-value B2B account portfolio, accurate records, discrepancy and dispute research, order-release decisions under credit policy and written and verbal communication. Do not claim procurement, purchasing, sourcing, supplier or contract work, negotiation, SAP, Ariba, commodity risk or advanced Excel unless true.
+- **Advertised pay and source**  $77,800–$97,300/year plus performance bonus · full-time, hybrid. Found December 8: Indeed: purchasing, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-q3)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1d96e31e7d2106d4>)
+
+### Primo Brands — Sr. AR Specialist
+
+Remote (United States) · **Open on employer site** · Card `near-Q3` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma, GED or equivalent work experience; advanced Microsoft Excel skills; excellent written and oral communication; ability to prioritize and work independently; strong decision making and problem solving; proven dependability and organization.
+- **Preferred or worth confirming**  3–5 years of experience working within RMS.
+- **Work and responsibilities**  Manages about $3MM of AR for a portfolio of high-revenue commercial customers: works with customers' AP departments to collect past-due balances, records and reconciles payments across systems, resolves payment issues at the root cause, creates customized invoices and revisions, builds past-due trend reports and maintains customer master data using SAP and customer portals.
+- **Pay, schedule and availability**  Full time, remote (location listed as Texas; whether other states qualify is not stated); pay not posted; measured on bad debt, portfolio and national aging and turnaround time; HSA, FSA, 401(k), disability and commuter benefits; strong English required; over 100 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Managing a portfolio of commercial accounts, collecting past-due balances, recording and reconciling payments and resolving payment issues are close to his credit desk, and a diploma or equivalent work experience is accepted. Remote, Texas listed; pay not posted. Advanced Excel, SAP, invoicing and trend reports are the asks to address.
+- **Résumé evidence to use**  Lead with the high-value portfolio, past-due follow-up with payment commitments, payments applied to open invoices, reconciliation, and short payment and billing dispute research with accurate documentation. Do not claim SAP, RMS, advanced Excel, customized invoicing, trend reports or customer master data work unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q3)
+
+**Sources**  [Job description](<https://careers.primobrands.com/jobs/41251/Sr.%20AR%20Specialist>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497254664/>)
+
+### LanguageLine Solutions — Collections Specialist
+
+Remote (United States) · **Open on employer site** · Card `near-Q2` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent.
+- **Preferred or worth confirming**  Associate degree or coursework in accounting, finance or business; 1+ years in accounts receivable, collections, billing, cash application, customer service or finance operations (preferred, not required); business-to-business collections portfolio experience; ERP, CRM or collections systems such as Salesforce or Great Plains; basic Excel.
+- **Work and responsibilities**  Manages an assigned portfolio of customer accounts and collects open and past-due receivables: reviews AR aging to prioritize follow-up, calls and emails customers to secure payment or payment commitments, researches disputed balances using invoices, contracts and billing records, works with sales, customer service and billing to resolve discrepancies, and documents every step.
+- **Pay, schedule and availability**  Full time, remote (California listed), non-exempt, reports to the AR & Collections Manager; no travel expected; pay not posted; the parent company is Teleperformance; over 100 people had clicked apply.
+- **Résumé match**  Direct (the same line of work). Calls and emails to customers on past-due balances with payment commitments, researching disputed balances and a B2B portfolio match his credit desk, and only a high school diploma is required. Remote, California listed, so confirm Illinois is open. Pay is not posted: ask the range against the $23–30 target.
+- **Résumé evidence to use**  Lead with calls and email on past-due balances and payment commitments, the high-value B2B portfolio, short payment and billing dispute research and payments applied to open invoices. Do not claim aging reports, Salesforce, Great Plains, contract review or billing record work unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q2)
+
+**Sources**  [Job description](<https://languageline.wd5.myworkdayjobs.com/en-US/LLS_Careers/job/US-California-Remote/Collections-Specialist_R13497>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4489640055/>)
+
+### A. Stucki Company — Customer Support Specialist
+
+Lemont · hybrid · **Listed on job board** · Card `near-Q4` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; 2+ years in customer service, customer support, order management, sales support or a related role in a manufacturing or industrial environment; previous experience using SAP (required); direct customer work resolving inquiries and following up; proficiency with Microsoft Office, especially Outlook and Excel.
+- **Preferred or worth confirming**  Associate degree in business, supply chain or a related field; experience with ERP and customer relationship management systems.
+- **Work and responsibilities**  Enters and manages customer orders in the ERP (SAP), confirms pricing, inventory and delivery details, updates customers on delays, resolves order discrepancies and delivery issues, escalates complex cases, coordinates with inside sales, supply chain and logistics, and tracks order accuracy and cycle-time metrics.
+- **Pay, schedule and availability**  Full time, hybrid in Lemont (3 days in office, 2 at home); pay not posted; the company covers 80% of medical, dental and vision premiums, 401(k) with match and immediate vesting, company-paid life insurance, 11 paid holidays; 32 applicants.
+- **Résumé match**  Adjacent (the same skills in a different function). Hybrid in Lemont (3 office days, 2 at home), a 26-minute morning drive; pay not posted. Updating customers, resolving discrepancies, working with internal teams and accurate records overlap with his credit desk. The asks to address: SAP (required) and a manufacturing or industrial setting; his 2+ years of customer service match the years.
+- **Résumé evidence to use**  Lead with customer contact by phone and email on balances and orders, discrepancy resolution, order-release reviews and accurate records. Mention current community college enrollment. Do not claim SAP, any ERP or CRM, order entry, pricing or inventory work, or order metrics unless true.
+- **Advertised pay and source**  Pay not posted · full-time, hybrid. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q4)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4496475823/>)
+
+### Vitalizing Business Solutions — Collections Specialist
+
+Chicago · on-site · **Open on employer site** · Card `near-Q14` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or GED; Real ID and Social Security card; clear, professional English; proficiency in Microsoft Office; able to work on-site at the Chicago office, including overtime and scheduled holidays; must complete outbound call center debt collections training.
+- **Preferred or worth confirming**  Collection experience preferred; handling escalations; active listening and empathy.
+- **Work and responsibilities**  Works under close supervision and detailed procedures to make initial contact with debtors, tell them about delinquencies and explain repayment and resolution options; routine outbound collection calls while entering data in several systems.
+- **Pay, schedule and availability**  Full time, on-site at the Chicago office; overtime and scheduled holidays possible; pay and benefits not posted.
+- **Résumé match**  Close (heavy day-to-day overlap). On-site in Chicago, pay not posted. Outbound calls to debtors about delinquent balances, accurate data entry and explaining terms overlap with his past-due follow-up on B2B accounts. A diploma or GED is the only education, and collection experience is preferred. Outbound debt collections training must be completed: ask when it takes place.
+- **Résumé evidence to use**  Lead with outbound calls to customers about past-due balances, asking for payment and documenting commitments, inbound inquiries, accurate data entry and clear professional communication. Do not claim debt collection law, wage garnishment, repayment plans, settlements, escalations or call center experience unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 8: LinkedIn: collections specialist/representative/collector, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q14)
+
+**Sources**  [Job description](<https://www.paycomonline.net/v4/ats/web.php/portal/73BA5025316498376F16A81489F061D1/jobs/93414>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4496473589/>)
+
+### Primus Orthopedics — Medical Billing Specialist
+
+Tinley Park · on-site · **Listed on job board** · Card `near-Q27` · Now Near misses, details still to read
+
+- **Qualifications**  Minimum of 2 years of experience in medical billing, specifically in an orthopedic or similar specialty practice; proficiency with medical billing software, preferably ECW (eClinicalWorks), and a solid understanding of EFTs; knowledge of medical terminology, ICD-10 and CPT coding.
+- **Preferred or worth confirming**  Associate or bachelor's degree in finance, accounting, healthcare administration or a related field is preferred; certification in medical billing and coding is highly desirable.
+- **Work and responsibilities**  Post insurance payments from mail batches and EFTs and reconcile them; follow up on outstanding claims; investigate and appeal underpaid or denied claims and work the Payer Denied Bucket; handle mail batch rejections and track appeals; answer patient billing questions by phone and email.
+- **Pay, schedule and availability**  In-office at the Tinley Park practice (Built In: In-Office, Junior level); cross-trained as a backup for other billing positions. Pay, hours and benefits are not shown on the Built In page.
+- **Résumé match**  Reach (a level up or a new field). In Tinley Park, his own town; pay is not posted. The work is posting insurance payments and EFTs, claim follow-up, denial appeals and ICD-10 and CPT coding; his customer calls, payment posting, reconciliation, past-due follow-up and dispute research are the nearest match. Two years of orthopedic medical billing is the main ask.
+- **Résumé evidence to use**  Lead with payments applied to open invoices and reconciled accounts, past-due follow-up with payment commitments, short-pay, deduction and billing dispute research, and phone and email inquiries. Do not claim medical billing, insurance, EFT, claims, denials, appeals, coding, eClinicalWorks or aging reports unless true.
+- **Advertised pay and source**  Pay not posted · in office. Found December 8: Built In Chicago search on December 8, then the posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q27)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/medical-billing-specialist/12871710>)
+
+### Chicago Center for Sports Medicine and Orthopedic Surgery — Billing Clerk
+
+Tinley Park · on-site · **Listed on job board** · Card `near-Q29` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent (required); previous experience in a healthcare, medical billing or clerical role (orthopedic practice a plus); familiarity with billing documentation and HIPAA compliance; proficiency with Microsoft Office (Word, Excel, Outlook).
+- **Preferred or worth confirming**  Associate's degree preferred; eClinicalWorks experience preferred.
+- **Work and responsibilities**  Clerical and administrative support for the billing department: prepare and maintain patient billing files and insurance medical records, log billing correspondence, handle incoming and outgoing mail and faxes, data entry and reconciliation of account information, and basic tracking of current patient accounts. The posting says it does not include billing claims directly.
+- **Pay, schedule and availability**  Full-time, Monday to Friday, in person at the Tinley Park practice; pay is not posted (a third-party site estimates $36,000–$44,000 a year); vision insurance, paid holidays and paid time off listed, plus health and dental options. Apply by emailing a résumé and cover letter to the two addresses on the posting.
+- **Résumé match**  Adjacent (the same skills in a different function). In Tinley Park, his own town; full-time Monday to Friday, pay not posted. The work is clerical support for the billing department (files, correspondence, mail and faxes, data entry, account reconciliation), not claims billing. His accurate records, shared inbox and reconciliation carry over; healthcare or clerical experience and HIPAA are the asks to address.
+- **Résumé evidence to use**  Lead with accurate account records and data entry, reconciling accounts and discrepancies, the shared credit inbox, confidential account information and Excel, Word and Outlook. Do not claim healthcare, medical billing, insurance records, HIPAA training, eClinicalWorks or billing claims unless true.
+- **Advertised pay and source**  Pay not posted · full-time, Mon–Fri. Found December 8: Jooble search on December 8, then the Indeed posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q29)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=686a053e2e6e6402>) · [Jooble listing](<https://jooble.org/jdp/-1432943273565345424>)
+
+### NWN — Financial Specialist
+
+Remote (United States) · **Open on employer site** · Card `near-Q1` · Now Near misses, details still to read
+
+- **Qualifications**  0–2+ years of experience in credit, cash applications, accounts receivable, billing or order-to-cash processes; strong analytical and problem-solving skills with attention to detail; proficiency in Microsoft Excel; clear written and verbal communication; ability to manage multiple priorities in a deadline-driven setting.
+- **Preferred or worth confirming**  Familiarity with ERP and CRM systems such as NetSuite and Salesforce; comfort adopting AI tools; a collaborative mindset.
+- **Work and responsibilities**  On the Credit and Resolution Desk within Controllership: runs customer credit reviews to set credit limits and payment terms, does quality review of deal documentation, reconciles credit, billing and cash application activity, resolves escalated disputes, order-to-cash exceptions and unapplied cash, and documents the root cause and the fix.
+- **Pay, schedule and availability**  Full time, remote (home or another approved location); the page says travel is required without giving an amount; pay not posted; medical, dental, vision, HSA and FSA, 401(k) with match, unlimited PTO and paid holidays; background check required; over 100 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Credit limit requests and payment terms, reconciling and applying payments, disputes and documenting the fix are all familiar from his credit desk, and the posting asks for 0–2+ years. Remote; pay is not posted, so ask the range against the $23–30 target. Travel is required, with the amount unstated.
+- **Résumé evidence to use**  Lead with credit limit increase requests and payment terms guidance, payments applied to open invoices, reconciliation, short payment and billing dispute research and accurate documentation, with 2+ years of credit and receivables work. Do not claim NetSuite, Salesforce, billing, AI tools or new-customer credit reviews unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q1)
+
+**Sources**  [Job description](<https://careers-carousel.icims.com/jobs/7907/financial-specialist/job>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497586923/>)
+
+### Armstrong Transport Group — Credit & Collections Project Analyst
+
+Remote (United States) · **Open on employer site** · Card `near-Q33` · Now Near misses, details still to read
+
+- **Qualifications**  The posting lists no minimum requirements (Built In marks the level as entry level).
+- **Preferred or worth confirming**  Things to confirm: pay (job boards estimate $54,000–$85,000, none from the employer), hours, and any state limits on remote work.
+- **Work and responsibilities**  Support credit and collections initiatives: regular credit line reviews at customer and office level (utilization, exposure, payment behavior, dispute history), DSO and aging analysis with credit line recommendations, collections performance reports, dashboards and office-level reports for agent reviews, and project support on policy, system and workflow changes.
+- **Pay, schedule and availability**  Remote (US); reports to the Credit & Collections Project Manager and supports an agent network; the posting shows no pay, hours or benefits. LinkedIn describes a team of over 100 corporate employees.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote, pay not posted (job boards estimate $54,000–$85,000, none from the employer), so ask the range against the $23–30 target. Credit limit requests, balance and payment monitoring, past-due follow-up and dispute research overlap. The work leans toward analysis: DSO, aging, reports and dashboards are the new parts, and no minimums are listed.
+- **Résumé evidence to use**  Lead with the high-value portfolio, credit limits and increase requests, credit holds and order-release reviews, past-due follow-up, dispute and discrepancy research and accurate documentation. Do not claim reports, dashboards, DSO or aging analysis, risk segmentation or any reporting tool unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: Built In Chicago search on December 8, then the Greenhouse posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q33)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/armstrongtransportgroup/jobs/5493818008>) · [Built In Chicago listing](<https://www.builtinchicago.org/job/credit-collections-project-analyst/12548917>) · [LinkedIn listing](<https://www.linkedin.com/jobs/view/credit-collections-project-analyst-at-armstrong-transport-group-4494406482>)
+
+### Digitech — Cash Posting Specialist
+
+Remote (United States) · **Open on employer site** · Card `near-Q7` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; strong multitasking in a high-volume, deadline-driven setting; high computer literacy across multiple systems and dual monitors; solid math skills and financial accuracy; dependable and able to work independently in a remote setting.
+- **Preferred or worth confirming**  Previous experience processing payments, reconciling accounts, or working in cash posting or revenue cycle roles.
+- **Work and responsibilities**  Posts, allocates and reconciles payments from Medicare, Medicaid, commercial carriers and patients: processes EFTs, checks and card payments, posts payments and adjustments to patient accounts, balances client accounts daily, reconciles to bank statements, resolves posting variances and misapplied funds, and documents everything.
+- **Pay, schedule and availability**  Full time, 100% remote; reports to the Manager of the Cash Posting Department; pay not posted; over 100 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Pay not posted: remote cash posting, where applying payments, reconciling accounts, resolving variances and documenting the work sit close to his cash application and discrepancy research. Only a diploma is required, and the preference names processing payments and reconciling accounts. Healthcare payer rules, EFTs and card payments are new; ask for the range early.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, reconciling accounts so balances and transactions agree, researching short payments and discrepancies, and documenting each one. Mention the company's credit system once. Do not claim EFTs, card payments, bank statements, batch totals or healthcare payer rules unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q7)
+
+**Sources**  [Job description](<https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2031>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4497321141/>)
+
+### Stampede Culinary Partners — AP Specialist
+
+Bridgeview · hybrid · **Listed on job board** · Card `near-Q5` · Now Near misses, details still to read
+
+- **Qualifications**  5+ years of directly applicable accounts payable experience; high-volume corporate AP background; associate's degree in accounting or equivalent relevant work experience; intermediate Excel (pivot tables, lookups, data analysis); experience with ERP systems and AP automation tools.
+- **Work and responsibilities**  Processes and codes invoices with three-way matching to purchase orders, reviews vendor statements and researches outstanding balances and discrepancies, supports payment runs, prepares the AP aging report, reconciles the AP ledger, maintains vendor records and 1099 data, and handles the AP shared inbox.
+- **Pay, schedule and availability**  Full time, hybrid in Bridgeview; pay not posted (competitive salary and annual bonus eligibility); health, dental and vision, HSA/FSA, 401(k) with employer match, short- and long-term disability, PTO, floating holidays, employee discounts.
+- **Résumé match**  Adjacent (the same skills in a different function). Hybrid in Bridgeview, 12 miles from Tinley Park; pay not posted (salary and bonus). Reconciling accounts, researching balances and discrepancies and a shared inbox overlap on the receivables side. The posting asks for 5+ years of payables and accepts equivalent work experience for the degree; invoice coding, matching and ERP tools would be new.
+- **Résumé evidence to use**  Lead with account reconciliation and discrepancy research across both jobs, researching balances, the shared department inbox, accurate documentation and Excel. Do not claim accounts payable, invoice coding, three-way matching, vendor records, 1099 data, aging reports, an ERP or payables automation unless true.
+- **Advertised pay and source**  Pay not posted (competitive salary, annual bonus) · full-time, hybrid. Found December 8: LinkedIn: accounts payable/accounting assistant/accounting clerk/payroll specialist, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q5)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499415381/>) · [Adzuna copy](<https://www.adzuna.com/details/5957577474>)
+
+### Jack Morton Worldwide — Finance Coordinator
+
+Addison · hybrid (or Dayton, New Jersey) · **Listed on job board** · Card `near-Q20` · Now Near misses, details still to read
+
+- **Qualifications**  1–2 years of experience in a finance setting, ideally in an agency environment; extreme proficiency in Microsoft Excel; strong knowledge of financial reporting and project management systems; exceptional attention to detail; comfortable in a fast-paced, deadline-driven setting.
+- **Preferred or worth confirming**  BA/BS in finance or accounting preferred; Procim experience for budgets and purchase orders is "a huge plus"; ability to work hybrid in Dayton, NJ or Addison, IL preferred.
+- **Work and responsibilities**  Supports project teams with budget setup and updates in a budget management tool, opens, tracks, closes and reconciles purchase orders, processes invoices for payment, manages the blocked invoice list and pending vendor set-up, supports post-event reconciliation and pulls hours and costs by project.
+- **Pay, schedule and availability**  Pay is not posted; hybrid preferred at Addison, IL or Dayton, NJ; requisition #2342; full-time is not stated on the page.
+- **Résumé match**  Adjacent (the same skills in a different function). Hybrid in Addison, a 60-minute drive from Tinley Park; pay is not posted. Tracking, reconciling, accurate records and deadline-driven release decisions carry over, and 2+ years of credit and receivables work answers the 1–2 years in a finance setting. Excel proficiency, Procim, purchase orders and invoice processing are the asks to address.
+- **Résumé evidence to use**  Lead with tracking balances and credit holds, account reconciliation, discrepancy research, accurate records and time-sensitive release decisions. Mention Excel, Word, Outlook and the company's credit system once. Do not claim purchase orders, vendor set-up, invoice processing, budgets, Procim, financial reporting or extreme Excel proficiency unless true.
+- **Advertised pay and source**  Pay not posted · hybrid. Found December 8: Indeed: accounts payable, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q20)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=db3f22764b31327e>)
+
+### Village of North Aurora — Fiscal/Utility Billing Specialist
+
+North Aurora · on-site · **Listed on job board** · Card `near-Q26` · Now Near misses, details still to read
+
+- **Qualifications**  No education, certification or years-of-experience requirements are listed; qualified candidates must be detail oriented and able to multi-task, with strong customer care, people skills and clear communication, sound judgment, reconciling information and complex math.
+- **Preferred or worth confirming**  General accounting principles knowledge and the ability to use Microsoft Office.
+- **Work and responsibilities**  Coordinate the preparation and issuance of bi-monthly utility billings, plus late and final bills; answer customer questions and requests and arrange service shutoffs as needed; help the Water Department with meter reads, equipment swaps, final readings and work orders; assist in other Finance areas as needed.
+- **Pay, schedule and availability**  Full time, non-exempt; generally Monday through Friday, 8:00am to 4:30pm; benefits not listed; closes Dec 18; send a cover letter, résumé and three professional references to the Village HR office (25 E State St, by mail or email).
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in North Aurora, a 60-minute drive from Tinley Park, Monday–Friday 8–4:30; pay is not posted, so ask the range against the $23–30 target. No education or years minimum is listed. Customer questions, reconciling information, accuracy and Microsoft Office carry over; utility billing, shutoffs and meter work are new. Closes December 18.
+- **Résumé evidence to use**  Lead with customer inquiries on balances, payments and account status, reconciling accounts, accurate account information and Microsoft Office. Mention credit holds and past-due follow-up as the closest match to late bills and shutoffs. Do not claim billing, invoicing, meter or work order experience unless true.
+- **Advertised pay and source**  Pay not posted · full-time, Mon–Fri 8–4:30; closes December 18. Found December 8: IGFOA career center (igfoa.org/career-center), Dec 8.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q26)
+
+**Sources**  [Job description](<https://igfoa.org/jobs/fiscal-utility-billing-specialist/>)
+
+### CrossCountry Mortgage — Loan Partner
+
+Mokena · on-site · **Open on employer site** · Card `near-Q6` · Now Near misses, details still to read
+
+- **Qualifications**  High School Diploma or equivalent; 3+ years of residential mortgage processing experience; skilled in reviewing documentation for accuracy, completeness and consistency; excellent math, analytical, communication and time-management skills; proficiency with Outlook, Word and Excel.
+- **Preferred or worth confirming**  Encompass experience; knowledge of mortgage lending processes, loan documentation and regulatory requirements.
+- **Work and responsibilities**  Client-facing mortgage pipeline support: responds to purchase and refinance leads, collects and verifies documentation, builds and maintains loan files in Encompass for Processing, manages rate locks and closing dates, logs activity in Jungo/CRM, and calls pre-approved buyers and the top referral partners weekly.
+- **Pay, schedule and availability**  Full time, on-site at the Mokena branch; pay not posted (a competitive compensation plan is mentioned, not detailed); medical, dental, vision, 401(k), short-term disability, employee assistance and wellness programs.
+- **Résumé match**  Reach (a level up or a new field). Mokena, 6 miles from home, on-site. Pay is not posted, only a competitive compensation plan. Client calls, follow-up, reviewing credit information and documentation for accuracy overlap, and Outlook, Word and Excel are exactly the software named. Mortgage processing (3+ years asked), Encompass and weekly referral calls are new.
+- **Résumé evidence to use**  Lead with client calls (in English and Spanish) and email, follow-up, reviewing credit information, accurate documentation and Outlook, Word and Excel. Do not claim mortgage processing, Encompass, rate locks, income verification, lead response or referral outreach unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 8: LinkedIn: loan operations/documentation/servicing/processor, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q6)
+
+**Sources**  [Job description](<https://crosscountrymortgage.wd1.myworkdayjobs.com/CCMCareers/job/LC11313---10010-W-190th-Place-Mokena-IL/Loan-Partner_JR03876>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499253414/>)
+
+### Baylor Scott & White Health — Intake / Follow-Up Collector II
+
+Remote (United States) · **Listed on job board** · Card `near-Q8` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or GED; 2 years of experience.
+- **Work and responsibilities**  Collects from insurance companies on assigned accounts: contacts payer representatives to check claim status, appeal or dispute payments and penalties owed under managed care contracts, keeps collection records in the accounts receivable system, calculates amounts due from managed care rate grids and contracts, processes write-offs and legal referrals, and answers account correspondence.
+- **Pay, schedule and availability**  Full time, remote; pay not posted; 89 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Pay not posted: remote collections on assigned accounts asking only for a diploma or GED and 2 years of experience, which his 2+ years of credit and AR work cover. Past-due follow-up, dispute and short-payment research, account records and correspondence carry over. Managed care rate grids, CPT codes, write-offs and legal referrals are new.
+- **Résumé evidence to use**  Lead with collections follow-up on past-due balances and payment commitments, billing dispute and short-pay research, accurate account records and correspondence through the shared inbox. Do not claim insurance or payer work, write-offs, legal referrals, rate-grid calculations, CPT codes or managed care contracts unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q8)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498819828/>)
+
+### Baylor Scott & White Health — Credit Balance Specialist
+
+Remote (United States) · **Listed on job board** · Card `near-Q9` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or GED; less than 1 year of experience.
+- **Work and responsibilities**  Examines every patient credit balance before a refund or adjustment: works out why an account has a credit balance, checks for posting errors, searches related accounts before refunding private-pay credits, applies managed care contract adjustments, processes the paperwork and reports trends to management.
+- **Pay, schedule and availability**  Full time, remote; pay not posted; immediate health and welfare benefits, 401(k) with dollar-for-dollar match up to 5%, tuition reimbursement, PTO from day 1; over 100 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Pay not posted: remote credit balance review that asks only for a diploma and under one year of experience. Working out why an account has a credit balance, checking for posting errors and searching related accounts match his reconciliation, payment application and discrepancy research. Managed care contracts and coding laws are new.
+- **Résumé evidence to use**  Lead with reconciling accounts and researching discrepancies, applying customer payments, checking balances and records, and documenting each resolution. Do not claim patient accounts, refunds, managed care contract adjustments, billing and coding laws or reporting to management unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q9)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498860766/>)
+
+### Imagen Dental Partners — Specialist, RCM Patient Receivables
+
+Remote (United States) · **Open on employer site** · Card `near-Q10` · Now Near misses, details still to read
+
+- **Qualifications**  2+ years of experience in dental or healthcare revenue cycle management, patient billing, accounts receivable or collections; working knowledge of patient AR, statement cycles, payment workflows, account aging and collections; ability to handle high-volume workloads with accuracy; strong analytical, problem-solving and communication skills.
+- **Preferred or worth confirming**  Multi-location dental organization or DSO experience; dental practice management systems such as Denticon, Open Dental, Eaglesoft or Dentrix; patient payment platforms, collection agencies or AR workflow tools; Freshservice, SharePoint, Excel and Microsoft 365; analysis of AR aging reports and KPIs.
+- **Work and responsibilities**  Owns patient accounts receivable for assigned dental practices: reviews outstanding balances, supports the patient statement process, works aged balances with research and follow-up, coordinates accounts for collection agency placement, analyzes AR trends, completes EFT and bank-drop processes and answers patient receivables requests in Freshservice.
+- **Pay, schedule and availability**  Full time, remote; pay not posted; over 100 people had clicked apply.
+- **Résumé match**  Close (heavy day-to-day overlap). Pay not posted: remote patient receivables for dental practices, where the 2+ years asked accept accounts receivable or collections, which his 2+ years of B2B credit and AR meet. Statements, follow-up on outstanding balances and resolving payment discrepancies carry over. Dental systems, Freshservice, collection agency placement and EFT or bank-drop work are new.
+- **Résumé evidence to use**  Lead with receivables follow-up on past-due balances and statements, payment commitments, short-pay and discrepancy research, and documented account activity on an assigned portfolio. Mention Excel. Do not claim dental or patient billing, aging reports, collection agency placement, EFT or bank-drop work or any dental systems unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q10)
+
+**Sources**  [Job description](<https://careers.imagendentalpartners.com/jobs/9438>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4498897690/>)
+
+### Sevita — AR Collections Associate
+
+Remote (United States) · **Open on employer site** · Card `near-Q11` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; self-motivated and detail oriented; excellent communication skills; highly organized with the ability to multi-task; analytical skills and the ability to collect information from different sources; effective use of Microsoft Office. The posting says no experience in medical collections is necessary.
+- **Preferred or worth confirming**  Associate's or bachelor's degree in a finance-related field.
+- **Work and responsibilities**  Follows up on claims that were paid incorrectly or not paid at all: works denials daily in the workflow system and payer or clearinghouse portals, updates notes, notifies field staff and billers, rebills electronically or by paper or portal, reviews the unapplied cash log with the cash team, works credit balances and overpayments, and completes refund, cash-move and adjustment forms under SOX controls.
+- **Pay, schedule and availability**  Full time, remote (Minneapolis, MN listed); pay not posted; travel as needed; sedentary desk work; over 100 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Pay not posted: remote healthcare AR collections (Minneapolis listed) where the posting says no medical collections experience is necessary. Following up on incorrect or missing payments, unapplied cash, credit balances and notes match his payment application, short-payment research and documentation. Payer portals, rebilling and SOX controls are new.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, short-pay and deduction research, discrepancy resolution with accurate documentation, and following credit policies and procedures. Mention Microsoft Office. Do not claim insurance claims, denials, payer portals, rebilling, refunds, SOX controls or a finance degree unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q11)
+
+**Sources**  [Job description](<https://jobs.sevitahealth.com/us/en/job/TMNEUS800987EXTERNALENUS/AR-Collections-Associate>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4495428949/>)
+
+### OneOncology — Accounts Receivable Representative
+
+Remote (United States) · **Open on employer site** · Card `near-Q12` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or GED; a minimum of five years of medical billing and insurance claim filing experience; familiarity with medical billing software.
+- **Work and responsibilities**  Processes health insurance claims with insurance companies: researches authorizations, works with providers and manages pended claims, keeps claims near 35 average days outstanding, identifies non-payment trends, prepares appeal documentation and processes carrier correspondence.
+- **Pay, schedule and availability**  Full time, remote; pay not posted (varies by state and experience); no close date, applications accepted until an offer is accepted; pre-employment background check; over 100 people had clicked apply.
+- **Résumé match**  Reach (a level up or a new field). Remote, no close date, pay not posted. Follow-up on past-due balances, short-payment and billing dispute research, payment monitoring and accurate documentation carry over. The ask is five years of medical billing and claim filing plus billing software; a diploma or GED is the only education. Describe his 2+ years of receivables work and apply.
+- **Résumé evidence to use**  Lead with follow-up on past-due balances and payment commitments, short-payment and billing dispute research, payment and balance monitoring, and accurate documentation. Mention the shared inbox for correspondence. Do not claim medical billing, claim filing, authorizations, appeals, payers or billing software unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q12)
+
+**Sources**  [Job description](<https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Accounts-Receivable-Representative_R-0000027030-1>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4496669511/>)
+
+### United Surgical Partners International (USPI) — A/R Specialist, Collector
+
+Remote (United States) · **Open on employer site** · Card `near-Q13` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; 2+ years of ASC (surgery center) revenue cycle or orthopedic collections experience; ability to read insurance explanations of benefits and managed care contracts; effective verbal and written communication; ability to multi-task against deadlines; intermediate Microsoft Office including Excel and Outlook.
+- **Preferred or worth confirming**  Experience with a variety of health care insurance payers; Advantx, Vision, HST and Waystar.
+- **Work and responsibilities**  Follows up on all outstanding A/R, including unpaid, underpaid and denied claims and self-pay: manages a daily work queue by dollar value, sends appeals with medical documentation, takes patient calls on balances, checks payment accuracy against contracts and fee schedules, negotiates out-of-network payments with third-party administrators and recommends adjustments or refunds.
+- **Pay, schedule and availability**  Full time, remote; reports to the Client Operations Manager; pay not posted; 67 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote surgery-center collections, pay not posted. Follow-up on outstanding balances, a daily queue by dollar value, calls about balances and checking payments for accuracy overlap with his past-due follow-up, high-value portfolio and short-payment research. The ask is 2+ years of surgery-center or orthopedic collections plus EOBs and contracts: describe his receivables work and apply.
+- **Résumé evidence to use**  Lead with follow-up on outstanding balances, the high-value portfolio, customer calls about balances and payments, short-payment and billing dispute research, accurate documentation and Excel and Outlook. Do not claim insurance, claims, appeals, EOBs, contracts, negotiation, refunds, payer systems or medical collections unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q13)
+
+**Sources**  [Job description](<https://careers.uspi.com/job/remote/a-r-specialist-collector/35934/104100982672>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4496988670/>)
+
+### YMCA of Metropolitan Chicago — Business Operations Accountant
+
+Chicago · on-site · **Open on employer site** · Card `near-Q15` · Now Near misses, details still to read
+
+- **Qualifications**  Associate's degree or equivalent with 1 to 3 years of prior experience in accounting, payroll and accounts payable; advanced Excel skills and comfort with query and reporting tools (Power BI, Traction Rec, Paycom); strong organization, communication, time management and teamwork; ability to travel daily within the greater Chicagoland area.
+- **Work and responsibilities**  Operational, financial and administrative support across several branches: petty cash and bank deposits, special check requests, contribution intake, local invoicing, vendor setup and purchasing support, contract and facility support, program setup in Traction Rec, and monthly financial review and budget support.
+- **Pay, schedule and availability**  Full time, 100% in office but at a different city branch each day, with daily travel across Chicagoland; pay not posted; the LinkedIn title says Business Operations Accountant while the description text is headed Business Support Coordinator.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Chicago, pay not posted, with a different branch each day and daily travel across Chicagoland. Equivalent experience can meet the associate's degree, and his reconciliation, payment recording and accurate records carry over. Payroll, payables, petty cash, deposits, purchasing and Power BI, Traction Rec or Paycom would be new.
+- **Résumé evidence to use**  Lead with account reconciliation across both jobs, applying customer payments, researching discrepancies with accurate documentation, time-sensitive work, teamwork with internal staff and Excel. Do not claim payroll, payables, petty cash, deposits, purchasing, invoicing, Power BI, Paycom or Traction Rec unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 8: LinkedIn: accounts payable/accounting assistant/accounting clerk/payroll specialist, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q15)
+
+**Sources**  [Job description](<https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/CE7BDB520B40968FCBB09782A9FF1471/jobs/27851>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499492792/>)
+
+### Crisis Center for South Suburbia — Part-Time Accounting Assistant
+
+Tinley Park · on-site · **Listed on job board** · Card `near-Q28` · Now Near misses, part time or temporary
+
+- **Qualifications**  Comfortable with Microsoft Office, especially spreadsheets and word processing; careful, detail-oriented and well organized; can rank tasks and juggle several deadlines; communicates well and solves problems; keeps financial and staff information private; ability to complete the required 40-hour domestic violence training within 90 days of hire.
+- **Preferred or worth confirming**  Associate degree in accounting, finance, business administration or a related field; 2–3 years in bookkeeping or accounting roles; prior payroll work; experience with fund-based accounting programs; knowing MIP and APS is a bonus.
+- **Work and responsibilities**  Pay vendor bills, checks and electronic transfers through MIP and keep vendor files current; log deposits, cash, donations and grant funds, and prepare and take bank deposits; process biweekly payroll in APS payroll software, check timesheets and handle 403(b) remittances; track insurance bills, prepaid amounts and gift card stock; pull backup paperwork for financial reports, grant reporting and audits; cross-train with the Accountant.
+- **Pay, schedule and availability**  Part time, 20 hours a week, reports to the Finance & Strategy Officer; benefits not listed; mostly seated computer work with occasional bank runs; a nonprofit serving people touched by domestic violence (40+ years, 50+ employees).
+- **Résumé match**  Adjacent (the same skills in a different function). Part time, 20 hours a week in Tinley Park, his own town, at $27–$32 an hour: inside the target to just above it. Careful records, Excel and Word, confidentiality and juggling deadlines carry over. Payables, payroll, deposits, MIP and APS are new; the required 40-hour domestic violence training comes within 90 days of hire.
+- **Résumé evidence to use**  Lead with account reconciliation and discrepancy research, accurate records, applying customer payments to open invoices, Excel, Word and Outlook, and confidential account information. Mention the shared inbox and time-sensitive deadlines. Do not claim payables, payroll, deposits, bookkeeping, MIP, APS or fund accounting unless true.
+- **Advertised pay and source**  $27–$32/hr · part-time, 20 hours a week. Found December 8: Jooble: accounting clerk, Tinley Park IL (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q28)
+
+**Sources**  [Job description](<https://jooble.org/jdp/9100214485342807718>)
+
+### Rich Township — Finance Clerk (part-time)
+
+Richton Park · 22013 Governors Hwy · on-site · **Open on employer site** · Card `near-Q30` · Now Near misses, part time or temporary
+
+- **Qualifications**  Bachelor's degree in Accounting, Finance or a related field; minimum of two years of experience in accounting or finance; proficiency in ADP payroll systems and QuickBooks Desktop; strong Microsoft Excel skills, including PivotTables.
+- **Preferred or worth confirming**  Things to confirm: hours (Indeed shows 7 to 21 a week) and pay (Indeed shows $20–$28 an hour; the township's description says commensurate with experience).
+- **Work and responsibilities**  Under the Finance Director, provide accounting, payroll and administrative support: process payroll in ADP (wages, deductions, taxes, new hires, garnishments), prepare and reconcile accounts, review financial statements, scan and file payment vouchers, enter data in QuickBooks Desktop and help with audits.
+- **Pay, schedule and availability**  Part-time, hourly, non-exempt; in person at Rich Township, 22013 Governors Highway, Richton Park; reports to the Finance Director; no benefits listed. Apply by email with a résumé, cover letter and two professional references, "Finance Clerk" in the subject; open until filled.
+- **Résumé match**  Adjacent (the same skills in a different function). Part-time in Richton Park, 22 minutes from Tinley Park; Indeed shows $20–$28 an hour and the township says pay depends on experience, so it reaches his $23–30 target only in the upper part. Reconciling accounts, documentation and data entry overlap; the bachelor's degree, ADP payroll, QuickBooks Desktop and PivotTables are the asks to address.
+- **Résumé evidence to use**  Lead with account reconciliations, discrepancy research with accurate documentation, data entry and account maintenance, and the high-value portfolio. Do not claim payroll work, ADP, QuickBooks Desktop, PivotTables, financial statements, audits or a degree.
+- **Advertised pay and source**  $20–$28/hr per Indeed (the township says pay depends on experience) · part-time. Found December 8: Jooble search on December 8, then the township’s job description read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q30)
+
+**Sources**  [Job description](<https://www.richtownship.org/_files/ugd/1e46c9_8b37c1a35bac434ca1e1695f64829eda.pdf>) · [Rich Township careers page](<https://www.richtownship.org/careers>) · [Indeed listing](<https://www.indeed.com/viewjob?jk=2007099c55128120>) · [Jooble listing](<https://jooble.org/jdp/-5754566579935919536>)
+
+### Scheive Family Dental Care — Front Office Coordinator
+
+Glen Ellyn · 467 Roosevelt Rd. · on-site · **Listed on job board** · Card `near-Q21` · Now Near misses, part time or temporary
+
+- **Qualifications**  Minimum of 2 years of administrative dental office experience ("This is firm"); strong understanding of dental insurance, scheduling and practice management systems, specifically Eaglesoft; excellent communication and conflict resolution; leadership and team-building skills.
+- **Work and responsibilities**  Leads the front office of a private dental practice: oversees scheduling, patient flow and office productivity, manages collections and patient ledgers, supports the third-party insurance processor and oversees accounts receivable, orders supplies, writes office procedures and keeps personnel records.
+- **Pay, schedule and availability**  Address: 467 Roosevelt Rd, Glen Ellyn. Listed as full time but the schedule is 30–32 hours: Monday, Tuesday and Thursday 9 am to 5 pm, Wednesday and Friday 9 am to 12 pm; paid time off and holidays, performance bonus opportunities, continuing education.
+- **Résumé match**  Reach (a level up or a new field). Glen Ellyn, a 55-minute drive from Tinley Park, $27–$30 an hour for 30–32 weekday hours, inside the target. Collections, account balances, receivables and clear communication overlap the duties. The posting calls two years of dental office experience firm and adds dental insurance, Eaglesoft and leadership; address each in the application, then apply.
+- **Résumé evidence to use**  Lead with collections follow-up on past-due balances with payment commitments, account balances and receivables, customer calls in English and Spanish, resolving account concerns and accurate confidential records. Do not claim dental, insurance, scheduling, supply ordering, HR or leadership experience, or Eaglesoft, unless true.
+- **Advertised pay and source**  $27–$30/hr · 30–32 hours a week, weekday days. Found December 8: Indeed: accounts receivable, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q21)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=aa3bf3bb90115287>)
+
+### Brennan & Clark — Customer Service Representative – Recovery Services
+
+Oak Brook · on-site · **Listed on job board** · Card `near-Q22` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma required; strong customer service and active listening; strong written and verbal communication; computer literate, able to input and retrieve data in database systems. Entry-level candidates are urged to apply.
+- **Work and responsibilities**  Makes outbound business-to-business "gentle reminder" calls and takes inbound calls to resolve overdue balances for clients, works a set work queue, resolves billing issues, negotiates approved payment arrangements, decides whether an account should go to third-party collections, and logs every conversation.
+- **Pay, schedule and availability**  Full time, Monday to Friday, 8 am to 5 pm, no weekends, on-site only in Oak Brook; paid and on-the-job training; starting pay up to $21/hr plus bonus and uncapped commission; half-day summer Fridays; medical, dental, vision, 401(k), paid time off and holidays.
+- **Résumé match**  Direct (the same line of work). Outbound business-to-business reminder calls and inbound calls on overdue balances match his past-due calls, billing dispute research and documented payment commitments; entry-level candidates are urged to apply. Oak Brook, 55 minutes from Tinley Park, on-site 8–5, at $20–$21 an hour plus bonus and commission, under the $23 target. Negotiating payment arrangements would be new.
+- **Résumé evidence to use**  Lead with outbound calls on overdue balances and payment commitments, inbound calls and account concerns, billing dispute research and accurate documentation. Add Spanish used with customers and the company's credit system once. Do not claim negotiating payment arrangements, deciding on third-party collections or named database software unless true.
+- **Advertised pay and source**  $20–$21/hr plus bonus and uncapped commission · full-time, Mon–Fri 8–5. Found December 8: Indeed: collections, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q22)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5a343c7e2be711e8>)
+
+### WEX Inc. — Accounts Receivable Specialist (Cash Application)
+
+Remote (United States) · **Open on employer site** · Card `near-Q31` · Now Near misses, pay below target
+
+- **Qualifications**  High School Diploma or GED required, plus an Associate degree in Accounting, Business or Finance OR 2+ years of directly relevant cash application/accounting experience; proficiency in PC applications, specifically Google Sheets (lookups, logic formulas, data sorting, text manipulation); sound comprehension of cash accounting mechanics and accounts receivable subledgers; must pass a background investigation.
+- **Preferred or worth confirming**  Enthusiasm for automation, AI and emerging technologies (AI tools such as Gemini or ChatGPT or similar). Confirm that Illinois residents may work this remote job: the posting says only US - Remote.
+- **Work and responsibilities**  Verify, post and apply incoming payments (Fedwires, ACH, check lockboxes, pre-authorized debits) within turnaround deadlines; reconcile daily multi-bank activity; investigate payment discrepancies, misapplied cash and partial settlements with Receivables, Credit, Collections and Customer Service; process routine account adjustments, small-balance write-offs and refunds; work shared customer support inboxes and unapplied cash research.
+- **Pay, schedule and availability**  Full-time, US - Remote (Workday location), Cash Application organization; $19.70–$23.10 an hour (Built In rounds to $20–$23); most non-sales roles are eligible for a quarterly or annual bonus; health, dental and vision insurance, retirement plan, PTO, HSA and FSA, life and disability insurance, tuition reimbursement.
+- **Résumé match**  Direct (the same line of work). Pay below target: $19.70–$23.10 an hour plus bonus eligibility, so only the top meets the $23–30 target. Remote. Applying customer payments, reconciling accounts and researching payment discrepancies are work he did as Credit Representative. Asks to address: an associate degree or 2+ years of cash application, Google Sheets, and Fedwire, ACH and lockbox payments.
+- **Résumé evidence to use**  Lead with applying customer payments to open invoices, reconciling accounts, researching short payments and discrepancies with accurate documentation, and the shared inbox. Mention the company's credit system once. Do not claim Fedwire, ACH, lockbox or multi-bank work, Google Sheets, write-offs, refunds or AI tools unless true.
+- **Advertised pay and source**  $19.70–$23.10/hr plus bonus eligibility · full-time, remote. Found December 8: Built In Chicago search on December 8, then the Workday posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q31)
+
+**Sources**  [Job description](<https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/Accounts-Receivable-Specialist_R23421>) · [Built In Chicago listing](<https://www.builtinchicago.org/job/accounts-receivable-specialist/12452685>)
+
+### Arrive Logistics — Account Coordinator
+
+Chicago · on-site · **Open on employer site** · Card `near-Q16` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or equivalent and a bachelor's degree in a relevant field of study are both listed; proven work ethic; able to multitask in a fast-paced, high-pressure setting; able to take verbal and written instruction and execute; polished verbal and written communication.
+- **Work and responsibilities**  Floor operations support for existing client accounts: builds loads, sends bills of lading and trailer information to transload facilities, reports empties to carriers, closes loads in the customer's TMS, schedules pickups and deliveries, does basic billing tasks and tells business development about shipment updates and accessorial charges.
+- **Pay, schedule and availability**  Full time, on-site in downtown Chicago; $21.00 an hour plus bonus eligibility and benefits; medical, dental, vision, matching 401(k), paid holidays and vacation, wellness days, commuter-friendly location.
+- **Résumé match**  Reach (a level up or a new field). On-site in downtown Chicago at $21.00 an hour plus bonus, below the $23–30 target. Daily account support, time-sensitive decisions, accurate records and clear communication with clients and internal teams overlap with his credit-desk work. Loads, carriers and the TMS would be new, and the posting lists both a diploma and a bachelor's degree.
+- **Résumé evidence to use**  Lead with daily account work on a high-value portfolio, time-sensitive order-release decisions, customer and internal communication by phone and email, accurate records and following procedures. Do not claim load building, TMS, carriers, shipping documents, accessorial charges, billing or training others unless true.
+- **Advertised pay and source**  $21/hr plus bonus eligibility · full-time, on-site. Found December 8: LinkedIn: account coordinator/account specialist/customer account representative, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q16)
+
+**Sources**  [Job description](<https://jobs.lever.co/arrivelogistics/9277ace1-a2b5-429b-b7d9-b1abd1070ed2>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4499276410/>)
+
+### Brennan & Clark — Consumer Collector
+
+Oak Brook · on-site · **Listed on job board** · Card `near-Q23` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma required; strong customer service, active listening and negotiation skills; computer literate, able to enter and retrieve data in database systems. Entry-level candidates are urged to apply; the Indeed summary lists 1 year of Microsoft Suite or entry-level customer service.
+- **Preferred or worth confirming**  Associate or other schooling is not asked; high school or equivalent is listed as preferred on the Indeed summary.
+- **Work and responsibilities**  Calls and emails consumers about past-due accounts, verifies account and payment details, negotiates payment plans and settlements, documents every contact and promise to pay, follows up, and stays within FDCPA and state collection rules.
+- **Pay, schedule and availability**  Full time, 8 am to 5 pm, on-site only in Oak Brook; training provided; starting pay up to $21/hr plus bonus and uncapped commission (average earnings listed at $40,000–$70,000 a year); half-day summer Fridays; medical, dental, vision, 401(k), paid time off and holidays.
+- **Résumé match**  Close (heavy day-to-day overlap). Consumer rather than business accounts, but the daily work overlaps: calls and emails on past-due accounts, documenting promises to pay, and follow-up. Oak Brook, 55 minutes from Tinley Park, at $20–$21 an hour plus bonus and commission, under the $23 target. Payment plans and FDCPA rules would be new; training is provided.
+- **Résumé evidence to use**  Lead with calls and emails to customers on past-due balances, payment commitments and follow-up, plus billing dispute research, account balance review and accurate documentation. Mention the company's credit system once. Do not claim payment plans, settlements, FDCPA or collection law knowledge, consumer accounts or database software unless true.
+- **Advertised pay and source**  $20–$21/hr plus bonus and uncapped commission · full-time, 8–5. Found December 8: Indeed: collections, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q23)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=b894e30a111b0c33>)
+
+### Loop — Account Coordinator
+
+Chicago · on-site (the text also says remote) · **Open on employer site** · Card `near-Q18` · Now Near misses, pay below target
+
+- **Qualifications**  1-2 years as an Account Coordinator or in an equivalent logistics or operations role; customer service experience with large accounts, carriers or vendors; MS Office with basic to intermediate Excel (sort, filter, pivots, VLOOKUP); high school diploma or equivalent.
+- **Preferred or worth confirming**  Associate degree or equivalent experience preferred.
+- **Work and responsibilities**  Account Coordinator II who processes weekly client freight invoices (review, coding, approvals, delivery), works client and carrier issues, runs funding reconciliations, check expedites and stop-payment requests, sets up and tests EDI, and supports level I coordinators.
+- **Pay, schedule and availability**  Full time, non-exempt, overtime eligible; US hires start through a partner staffing agency at $18-$25 an hour; header says on-site Chicago while the text says remote, Monday to Friday 8:00-4:30 Eastern.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, on-site (text also says remote), at $18–$25 an hour through a staffing agency; only the top reaches his target. Customer service on large accounts, reconciliations and issue research carry over; freight invoices, EDI and logistics would be new. A diploma meets the minimum; experience can stand in for the preferred degree.
+- **Résumé evidence to use**  Lead with customer service on a high-value portfolio, account reconciliation, discrepancy research and documentation, and Excel. Mention working account issues with customers and internal staff. Do not claim logistics, freight invoice processing, EDI, check expedites, stop payments, carriers or vendors unless true.
+- **Advertised pay and source**  $18–$25/hr; US hires start through a staffing agency · full-time. Found December 8: LinkedIn: accounts receivable/cash application/order to cash, past week, Orland Park 25 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q18)
+
+**Sources**  [Job description](<https://ats.rippling.com/loop/jobs/e7f3b3f7-6fc2-4729-942a-281f3e88c7dc>) · [LinkedIn posting](<https://www.linkedin.com/jobs/view/4491528711/>)
+
+### Labcorp — Accounts Receivable Specialist
+
+Remote (United States) · **Listed on job board** · Card `near-Q17` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or equivalent; 1 year or more of work experience; basic proficiency in Microsoft Outlook, intermediate proficiency in Excel and basic proficiency in Access.
+- **Preferred or worth confirming**  1 year or more of accounts receivable and data entry experience.
+- **Work and responsibilities**  Healthcare AR follow-up: researches payer websites for correct billing information, identifies issues and trends with assigned payers, works aged AR to the standard procedure, meets production and quality metrics, and works with leadership and partner teams on denials.
+- **Pay, schedule and availability**  Full time, remote, Monday–Friday 8 a.m.–5 p.m. Eastern; $17.75–$21.00 an hour; the application window closes 12/9/2026; medical, dental, vision, life, disability, 401(k), PTO, tuition reimbursement and employee stock purchase plan; over 100 people had clicked apply.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote at $17.75–$21.00 an hour, below the $23–30 target, with tuition reimbursement. A diploma and one year of work are required, and one year of receivables and data entry is preferred, which he has. Follow-up on past-due balances, issue research and accurate records carry over; payer websites, denials and Access are new. Closes December 9.
+- **Résumé evidence to use**  Lead with receivables follow-up on past-due balances, accurate account records and data entry, short-payment and discrepancy research, and following procedures. Mention Excel, Word and Outlook. Do not claim healthcare billing, payers, denials, aged AR reports, Access or production metrics unless true.
+- **Advertised pay and source**  $17.75–$21/hr · full-time, remote. Found December 8: LinkedIn: accounts receivable/collections specialist/credit analyst, remote, United States, past week (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q17)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498519501/>)
+
+### MSM Solutions — Administrative Assistant
+
+Elmhurst · on-site · **Listed on job board** · Card `near-Q24` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma; proficient with Word, Excel and Outlook; strong attention to detail and multitasking; reliability and teamwork; 2–3 years working in an office environment.
+- **Preferred or worth confirming**  Helpful: ComputerEase, Procore, Textura, LCP Tracker or Elations systems; bilingual (language not named); union payroll and union contribution reporting.
+- **Work and responsibilities**  Supports the office of a union construction company: data entry and certified payroll, weekly reports, help with the weekly payroll process, field personnel records and employment verifications, wage garnishments and IDES surveys, accounts payable invoice checks and vouchers, and recording receipts in the accounting program.
+- **Pay, schedule and availability**  Full time, in the office Monday to Friday 8 am to 5 pm, salaried, reports to the Office Manager; union benefits, health, dental and vision insurance, paid time off and paid holidays.
+- **Résumé match**  Adjacent (the same skills in a different function). Elmhurst, a 60-minute drive from Tinley Park, on-site 8–5 at $35,000–$50,000 a year (about $17–$24 an hour), mostly under the $23–30 target. Word, Excel and Outlook, data entry, accurate records and 2+ years in a credit department's office match the minimums, and he is bilingual. Certified payroll, payables vouchers and construction systems would be new.
+- **Résumé evidence to use**  Lead with data entry and maintenance of account records, reconciliation, confidential account information, customer and internal inquiries through the shared inbox, applying customer payments, and following procedures. Add bilingual English and Spanish. Do not claim payroll, payables vouchers, weekly reports, garnishments or construction software unless true.
+- **Advertised pay and source**  $35,000–$50,000/year by experience · full-time, salaried, Mon–Fri 8–5. Found December 8: Indeed: collections, last 3 days, Tinley Park 35 mi (Dec 8); shown in the page's "Similar to jobs you explored" block.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q24)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=ebb53b673797e881>)
+
+### Machinify — Healthcare Billing Recovery Outreach Specialist I (SCA)
+
+Remote (United States) · **Open on employer site** · Card `near-Q34` · Now Near misses, pay below target
+
+- **Qualifications**  Knowledge and experience with medical claim billing procedures, medical terminology and medical coding (UB04 and CMS 1500 forms), preferably in generating, auditing, recovering or researching claims including Medicare and Medicaid; experience with Coordination of Benefits (COB), Third Party Liability (TPL) and Medicare Secondary Payer (MSP), with proven ability to read EOBs; must pass client clearances and company background and drug screening; a signed Teleworker Agreement (high-speed internet, dedicated workspace).
+- **Preferred or worth confirming**  Experience in a role generating, auditing, recovering or researching medical claims is preferred; the posting gives no years or degree.
+- **Work and responsibilities**  Review Medicare Secondary Payer case files to validate liability, answer questions from insurance carriers and legal representatives by phone and in writing to bring cases to payment, run monthly outreach calls (agendas, minutes), update client and company systems with call notes and account status, and help colleagues read EOBs, while meeting production and quality goals.
+- **Pay, schedule and availability**  Remote, "work from anywhere in the US" (digital-first); $20.00–$21.50 an hour; overtime may be required and some client holidays; medical, dental and vision, FSA/HSA, tuition reimbursement, 401(k) with company match; background and drug screening; the work is on Medicare Secondary Payer recovery cases (the posting mentions the company's earlier name, Performant).
+- **Résumé match**  Reach (a level up or a new field). Pay below target: $20.00–$21.50 an hour, remote. The work is Medicare Secondary Payer recovery: reviewing case files and answering insurers and legal representatives by phone and in writing to bring cases to payment. His closest match is calls, dispute research, account follow-up and reconciliation; medical billing, coding, COB, TPL and EOBs are new.
+- **Résumé evidence to use**  Lead with phone follow-up on past-due balances and payment commitments, short-pay, deduction and billing dispute research, reconciliation and accurate documentation. Mention the company's credit system once. Do not claim medical billing, coding, claims, Medicare, COB, TPL, MSP, EOBs or HIPAA knowledge unless true.
+- **Advertised pay and source**  $20.00–$21.50/hr · full-time, remote. Found December 8: Built In Chicago search on December 8, then the Greenhouse posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q34)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/machinifyinc/jobs/4510333009>) · [Built In Chicago listing](<https://www.builtinchicago.org/job/healthcare-billing-recovery-outreach-specialist-i-sca/12962049>) · [LinkedIn listing](<https://www.linkedin.com/jobs/view/healthcare-billing-recovery-outreach-specialist-i-sca-at-machinify-4490491127>)
+
+### NFI Industries — Office Lead
+
+Joliet · 2901 Channahon Rd. · on-site · **Listed on job board** · Card `near-Q25` · Now Near misses, evening hours
+
+- **Qualifications**  High school diploma or equivalent; 2–5 years of office experience; proficient with Microsoft Office; intermediate typing and 10-key by touch; shipping software such as UPS and FedEx; excellent communication, time management and customer service skills; able to work irregular or extended hours including nights, weekends and holidays.
+- **Work and responsibilities**  Coordinates and supervises daily office activities and administers payroll (reporting, balances, P&L and exception reports), keeps HR personnel and attendance records, processes accounts payable from POs and requisitions and tracks vendor aging, answers and routes calls, and handles filing and mail.
+- **Pay, schedule and availability**  Address: 2901 Channahon Road, Joliet. Full time at a $22.75/hr base (extra pay may apply for shift work); extended hours, weekends, nights and holidays as needed; medical, dental, vision, prescription coverage, 401(k), life insurance, wellness program, paid time off and paid parental leave.
+- **Résumé match**  Reach (a level up or a new field). Joliet, 24 minutes from Tinley Park, at a $22.75 base, just under the $23 target. Calls, accurate records, customer service and Microsoft Office overlap, and 2+ years of credit department work answers the 2–5 years asked. Nights, weekends and holidays as needed, payroll, payables and ten-key are the asks to address.
+- **Résumé evidence to use**  Lead with customer calls and internal inquiries, accurate records and data entry, the shared inbox, time-sensitive daily operations, and support of the Credit Representatives. Add Microsoft Office and bilingual English and Spanish. Do not claim supervising, payroll, payables, vendor aging, ten-key, typing speed or shipping software unless true.
+- **Advertised pay and source**  $22.75/hr base · full-time; nights, weekends and holidays as needed. Found December 8: Indeed: accounts payable, last 3 days, Tinley Park 35 mi (Dec 8).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q25)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=e7f4cc6fca540733>)
+
+### Origence — Credit Analyst II (Auto/Indirect Lending)
+
+Remote (Illinois is one of nine states allowed) · **Open on employer site** · Card `near-Q32` · Now Near misses, evening hours
+
+- **Qualifications**  High school diploma or equivalency; four to six years of underwriting experience in a consumer lending/underwriting environment within a financial institution, with general knowledge of financial industry policies and operations; excellent communication and analytical skills; Microsoft Word, Excel and PowerPoint; must live in one of nine listed states (Illinois is on the list); a flexible schedule within 7:00 am to 9:00 pm MST, seven days a week.
+- **Preferred or worth confirming**  Knowledge of financial institution operations, regulatory compliance, point-of-purchase or indirect auto lending or leasing; previous processing or funding experience; experience in L360, Meridian Link or Ideal.
+- **Work and responsibilities**  Underwrite and decide indirect auto loan and lease applications within approval limits (credit bureaus, DTI, LTV, PTI, dealer risk), negotiate terms with credit unions and dealers, collect missing documents by phone and email, send completed loan packages for funding, monitor dealer productivity and support fraud checks and software testing.
+- **Pay, schedule and availability**  Full-time, remote within the nine listed states including Illinois; coverage window 7:00 am to 9:00 pm MST (8 am to 10 pm Central) seven days a week with a varied schedule; $20–$27 an hour on Origence's own page; 401(k) with 8% company match, PTO, tuition reimbursement, health and wellness benefits, annual bonus eligibility. Department shown as Underwriting QA.
+- **Résumé match**  Reach (a level up or a new field). Remote (Illinois is allowed), but shifts fall between 8 a.m. and 10 p.m. Central, seven days a week, on a varied schedule. Pay is $20–$27 an hour on Origence's page and $25–$32 on a Built In copy. Credit review, limits and documentation overlap; four to six years of consumer underwriting is the ask.
+- **Résumé evidence to use**  Lead with credit holds and order-release eligibility on Net 30 B2B accounts, balance and credit information review against limits and policy, limit increase requests, accurate documentation and customer calls and email. Do not claim underwriting, loan or lease decisions, DTI, LTV, dealer work, fraud checks or loan systems unless true.
+- **Advertised pay and source**  $20–$27/hr (a Built In copy shows $25–$32) · full-time; shifts between 8 a.m. and 10 p.m. Central, seven days a week. Found December 8: Built In Chicago search on December 8, then the ClearCompany posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-q32)
+
+**Sources**  [Job description](<https://apply.clearcompany.com/origence?noheader=False&jobId=bf9c1eb2-4454-ed0a-9cda-7e530284f4ea>) · [Second Origence posting](<https://apply.clearcompany.com/origence?noheader=False&jobId=396d775f-366c-f5df-8619-f1b49df78093>) · [Built In Chicago listing ($25–$32)](<https://www.builtinchicago.org/job/credit-analyst-ii/12018382>) · [LinkedIn listing (CU Direct)](<https://www.linkedin.com/jobs/view/credit-analyst-ii-indirect-lending-auto-at-cu-direct-4489022688>)

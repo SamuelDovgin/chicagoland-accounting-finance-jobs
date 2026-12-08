@@ -158,7 +158,8 @@ def render_card(c):
                                         c.get('school') or '', ' '.join(c.get('key_terms') or [])] if x)
     src = c.get('source_label') or c.get('kind', 'Board')
     av = c.get('availability', 'board')
-    top = (f'<div class="cardtop"><span class="rank B">Tier B</span><span class="source">{esc(src)}</span>'
+    tier = c.get('tier', 'B')
+    top = (f'<div class="cardtop"><span class="rank {tier}">Tier {tier}</span><span class="source">{esc(src)}</span>'
            f'<span class="availability {av}" title="Checked {long_date(c.get("checked", "2026-12-06"))}">{AVAIL.get(av, AVAIL["board"])}</span></div>')
     cat_html = '<div class="cat-tags">' + ''.join(f'<span class="cat {CATS[n]}">{esc(n)}</span>' for n in cats if n in CATS) + '</div>' if any(n in CATS for n in cats) else ''
     school = f'<div class="school-flag" title="{SCHOOL_TITLE.get(c["school"], "This employer is a school")}">{SCHOOL_SVG}{esc(c["school"])}</div>' if c.get('school') else ''
@@ -409,7 +410,8 @@ def main():
     n_jobs = len(placed)
     n_closed = sum(1 for v in info.values() if v['closed'])
     tokens = {
-        'n_jobs': n_jobs, 'n_open': n_jobs - n_closed, 'n_closed': n_closed, 'n_tailored': sum(1 for i in placed if i in jobs), 'n_new': len(new_cards),
+        'n_jobs': n_jobs, 'n_open': n_jobs - n_closed, 'n_closed': n_closed, 'n_tailored': sum(1 for i in placed if i in jobs), 'n_new': sum(1 for c in new_cards if c.get('added', '2026-12-06') == '2026-12-06'),
+        'n_added': sum(1 for c in new_cards if c.get('added') == '2026-12-08'),
         'n_strong': counts['strong'], 'n_stretch': counts['stretch'], 'n_bridge': counts['bridge'], 'n_near': counts['near'],
         'n_bilingual': counts['bilingual'], 'n_public': counts['public'], 'n_watch': counts['watch'], 'repo': REPO,
         'n_moved': sum(1 for i, v in info.items() if i.split('-')[0] in JOB_PANELS and i.split('-')[0] != v['group'].split('-')[0] and not any(c['id'] == i for c in new_cards)),
