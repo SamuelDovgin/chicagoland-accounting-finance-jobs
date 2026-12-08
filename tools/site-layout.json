@@ -2,11 +2,11 @@
  "version": "2026-12-06a",
  "about": "Which job card sits in which list and tier, in display order. Edit and run tools/build_site.py. Card ids never change.",
  "hero": "Built around two and a half years of B2B credit and accounts receivable experience, not a degree. A bilingual candidate’s guide to credit, collections, receivables and customer account jobs, with accounting and banking paths for a business degree now in progress.",
- "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7 and 8, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
+ "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7 and 8, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more and the lists were reranked again. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
  "headings": {
   "strong": [
    "Strong-fit openings",
-   "The candidate’s own line of work: B2B credit, collections, accounts receivable, order-to-cash and customer account support. Reranked December 6, 2026 against the résumé. A posting that asks for more years, a degree or software the résumé does not show stays on the list, with the gap noted on the card."
+   "The candidate’s own line of work: B2B credit, collections, accounts receivable, order-to-cash and customer account support. Reranked December 8, 2026 against the résumé, the work the candidate confirmed on December 7 and the morning drive times. A posting that asks for more years, a degree or software the résumé does not show stays on the list, with the gap noted on the card."
   ],
   "strong-S": [
    "Apply first",
@@ -30,7 +30,7 @@
   ],
   "stretch": [
    "Stretch openings",
-   "A step sideways or a level up from credit work: experienced payables, fraud and risk review, banking and lending, claims, healthcare billing and public-sector office jobs. Far reaches are kept on purpose, because employers often hire applicants who miss a stated minimum. Reranked December 6, 2026."
+   "A step sideways or a level up from credit work: experienced payables, fraud and risk review, banking and lending, claims, healthcare billing and public-sector office jobs. Far reaches are kept on purpose, because employers often hire applicants who miss a stated minimum. Reranked December 8, 2026."
   ],
   "stretch-S": [
    "Apply first",
@@ -54,7 +54,7 @@
   ],
   "bridge": [
    "Degree-bridge openings",
-   "Entry accounting, payables, payroll and purchasing jobs, and employers with tuition help, to build toward a business or accounting degree while studying at community college. Reranked December 6, 2026."
+   "Entry accounting, payables, payroll and purchasing jobs, and employers with tuition help, to build toward a business or accounting degree while studying at community college. Reranked December 8, 2026."
   ],
   "bridge-S": [
    "Apply first",
@@ -159,81 +159,81 @@
  },
  "layout": {
   "strong-S": [
-   "strong-B4",
    "strong-N3",
-   "strong-P1",
-   "strong-Q1",
-   "stretch-N18",
-   "strong-N1",
-   "strong-Q2",
-   "strong-N18",
-   "strong-B2",
-   "strong-A2",
+   "strong-B4",
+   "strong-P4",
    "strong-N19",
-   "strong-N8",
+   "stretch-N18",
+   "strong-N18",
    "strong-A3",
-   "strong-R1"
+   "strong-Q5",
+   "strong-Q1",
+   "strong-Q15",
+   "strong-N1",
+   "strong-N8"
   ],
   "strong-A": [
-   "strong-P4",
    "strong-Q3",
-   "strong-N4",
-   "strong-N33",
-   "strong-N5",
-   "strong-Q4",
-   "strong-B3",
-   "strong-Q5",
-   "strong-Q15",
-   "strong-N15",
-   "strong-P3",
+   "strong-Q2",
    "strong-P9",
-   "strong-P8",
-   "strong-N13",
-   "strong-N12",
-   "strong-S6",
-   "strong-N16",
-   "strong-B1",
-   "stretch-N21",
-   "strong-S4",
-   "strong-N28",
-   "strong-N7",
-   "strong-B6",
-   "strong-N2",
-   "strong-N14",
-   "stretch-N1",
-   "stretch-N23"
-  ],
-  "strong-B": [
+   "strong-P3",
    "strong-P2",
-   "strong-Q6",
-   "strong-S5",
-   "strong-P6",
-   "strong-P10",
    "strong-Q8",
+   "strong-B6",
+   "strong-S5",
+   "strong-N2",
+   "strong-Q6",
+   "strong-Q4",
+   "strong-B1",
+   "strong-N12",
+   "strong-A4",
+   "strong-N13",
+   "strong-N33",
+   "strong-R1",
+   "strong-N7",
+   "strong-N4",
+   "stretch-N21",
+   "strong-B3",
+   "strong-B2",
+   "strong-A2",
    "stretch-N19",
    "strong-Q7",
+   "strong-P10",
+   "stretch-N8",
+   "strong-S6",
+   "strong-N16"
+  ],
+  "strong-B": [
+   "strong-Q13",
+   "strong-Q9",
+   "stretch-N23",
+   "strong-N15",
+   "strong-N5",
    "strong-Q12",
-   "strong-N17",
-   "strong-P11",
-   "strong-P12",
-   "strong-A4",
+   "strong-P1",
+   "strong-N14",
+   "strong-P6",
    "strong-N32",
-   "strong-N20",
+   "strong-N17",
+   "strong-Q14",
+   "stretch-N1",
+   "strong-P8",
+   "strong-P12",
+   "strong-Q11",
+   "strong-N28",
+   "strong-P11",
    "strong-N31",
    "strong-N6",
-   "stretch-N8"
+   "strong-N20"
   ],
   "strong-C": [
    "strong-P7",
-   "strong-Q9",
-   "strong-Q13",
-   "strong-P13",
    "strong-Q10",
+   "strong-P13",
    "strong-P5",
-   "strong-Q11",
    "strong-N21",
-   "strong-Q14",
-   "strong-N22"
+   "strong-N22",
+   "strong-S4"
   ],
   "strong-closed": [
    "strong-S1",
@@ -242,84 +242,85 @@
    "strong-R3"
   ],
   "stretch-S": [
-   "stretch-R1",
    "stretch-P1",
    "stretch-R2",
+   "stretch-N15",
    "strong-A1",
+   "stretch-S4",
+   "stretch-R5",
    "stretch-N5",
-   "stretch-N27",
    "stretch-S1",
-   "strong-N25",
-   "stretch-S4"
+   "stretch-N27",
+   "strong-N25"
   ],
   "stretch-A": [
-   "stretch-P2",
-   "stretch-P3",
    "stretch-P7",
-   "stretch-Q3",
-   "stretch-S3",
-   "stretch-Q2",
+   "stretch-P2",
    "strong-N9",
-   "strong-R2",
-   "stretch-Q29",
-   "stretch-Q1",
-   "strong-N24",
-   "strong-N27",
-   "strong-S3",
    "strong-B5",
-   "stretch-N15",
+   "stretch-P8",
+   "stretch-R1",
+   "stretch-Q29",
+   "stretch-Q30",
    "stretch-R3",
-   "stretch-R5",
-   "stretch-R4",
+   "stretch-P3",
+   "stretch-Q2",
+   "stretch-Q1",
+   "strong-N27",
+   "strong-N24",
+   "stretch-S3",
+   "stretch-P10",
    "stretch-N13",
-   "stretch-N2",
+   "stretch-R4",
+   "stretch-Q3",
+   "strong-R2",
    "stretch-N10",
-   "stretch-N14",
+   "stretch-N2",
    "stretch-N3",
-   "stretch-N7",
-   "near-R29",
-   "stretch-S5"
+   "near-R29"
   ],
   "stretch-B": [
-   "stretch-P8",
+   "stretch-P13",
+   "stretch-P6",
+   "stretch-Q33",
+   "near-R19",
+   "stretch-R8",
+   "stretch-Q24",
+   "stretch-Q8",
+   "stretch-Q21",
    "stretch-P9",
+   "stretch-P4",
+   "stretch-P11",
+   "stretch-Q11",
+   "stretch-Q9",
+   "stretch-Q32",
+   "stretch-N24",
+   "stretch-N26",
+   "stretch-A5",
+   "stretch-N11",
    "stretch-P5",
    "stretch-Q7",
    "stretch-Q6",
-   "stretch-R8",
-   "stretch-Q24",
-   "stretch-Q33",
-   "stretch-Q8",
-   "stretch-P4",
    "stretch-Q4",
    "stretch-Q5",
-   "stretch-P10",
-   "stretch-P11",
-   "stretch-Q30",
-   "stretch-Q32",
    "stretch-R9",
    "stretch-Q31",
-   "stretch-N4",
-   "stretch-N24",
+   "strong-S3",
+   "stretch-N14",
    "stretch-N25",
-   "stretch-N26",
+   "stretch-N4",
    "stretch-R6",
-   "stretch-A5",
    "strong-N26",
-   "stretch-N11",
-   "near-R19",
+   "stretch-N7",
+   "stretch-S5",
    "stretch-N12",
    "stretch-N17"
   ],
   "stretch-C": [
-   "stretch-P6",
-   "stretch-P13",
    "stretch-Q18",
    "stretch-Q19",
    "stretch-Q25",
    "stretch-Q26",
-   "stretch-Q11",
-   "stretch-Q9",
    "stretch-N9",
    "stretch-P12",
    "stretch-A1",
@@ -332,7 +333,6 @@
    "stretch-Q14",
    "stretch-Q20",
    "stretch-Q23",
-   "stretch-Q21",
    "stretch-Q22",
    "stretch-Q27",
    "stretch-Q28",
@@ -352,45 +352,45 @@
   ],
   "bridge-S": [
    "bridge-N2",
-   "strong-S2",
+   "bridge-N1",
    "bridge-S1",
-   "strong-N30",
+   "strong-A6",
+   "bridge-N4",
    "bridge-N3",
+   "strong-S2",
+   "strong-N30",
    "bridge-R2"
   ],
   "bridge-A": [
-   "strong-A6",
-   "bridge-N1",
-   "bridge-Q1",
-   "bridge-Q8",
    "bridge-Q9",
-   "bridge-A2",
-   "bridge-A1",
-   "strong-N11",
-   "stretch-N20",
-   "bridge-N4",
-   "strong-N29",
-   "strong-N10",
+   "bridge-Q8",
+   "bridge-Q7",
+   "bridge-N5",
+   "bridge-Q1",
    "bridge-N9",
    "bridge-R1",
-   "bridge-N5",
+   "bridge-A3",
+   "bridge-A2",
+   "bridge-A1",
    "bridge-N7",
-   "bridge-A3"
+   "strong-N29"
   ],
   "bridge-B": [
    "near-R28",
    "bridge-Q2",
-   "bridge-Q7",
-   "near-R23",
    "bridge-Q6",
-   "bridge-N8",
-   "bridge-N6"
+   "near-R23",
+   "bridge-Q4",
+   "bridge-Q3",
+   "stretch-N20",
+   "strong-N11",
+   "strong-N10",
+   "bridge-N8"
   ],
   "bridge-C": [
-   "bridge-N10",
-   "bridge-Q4",
    "bridge-Q5",
-   "bridge-Q3",
+   "bridge-N10",
+   "bridge-N6",
    "bridge-A4"
   ],
   "bridge-closed": [
@@ -404,43 +404,43 @@
    "strong-A5"
   ],
   "near-read": [
+   "near-Q2",
+   "near-Q1",
    "near-P4",
    "near-Q3",
-   "near-Q2",
-   "near-Q4",
-   "near-Q14",
-   "near-Q27",
-   "near-Q29",
-   "near-Q1",
-   "near-Q33",
    "near-Q7",
+   "near-Q10",
+   "near-Q4",
+   "near-Q29",
    "near-Q5",
-   "near-Q20",
-   "near-R14",
-   "near-R15",
+   "near-R27",
+   "near-Q33",
+   "near-Q9",
+   "near-Q8",
+   "near-Q14",
    "near-R16",
    "near-R18",
-   "near-R27",
-   "near-R17",
-   "near-R20",
-   "near-Q26",
-   "near-Q6",
-   "near-Q8",
-   "near-Q9",
-   "near-Q10",
+   "near-R14",
+   "near-R15",
+   "near-Q20",
+   "near-Q27",
    "near-Q11",
-   "near-Q12",
+   "near-R20",
+   "near-R17",
    "near-Q13",
+   "near-Q6",
+   "near-Q26",
+   "near-Q12",
    "near-Q15"
   ],
   "near-part": [
+   "near-R4",
+   "near-Q28",
    "near-R1",
    "near-R2",
-   "near-Q28",
    "near-Q30",
-   "near-R3",
-   "near-R4",
    "near-Q21",
+   "near-R3",
    "near-R5"
   ],
   "near-far": [
@@ -449,10 +449,10 @@
    "near-R8"
   ],
   "near-pay": [
+   "near-Q31",
    "near-P2",
    "near-P3",
    "near-Q22",
-   "near-Q31",
    "near-Q16",
    "near-Q23",
    "near-Q18",
@@ -481,47 +481,47 @@
  },
  "views": {
   "bilingual-S": [
-   "strong-B4",
    "strong-N3",
-   "strong-N1",
+   "strong-B4",
    "strong-N19",
-   "stretch-R1",
+   "strong-N1",
    "stretch-R2",
+   "stretch-N15",
    "stretch-N5",
-   "stretch-N27",
    "stretch-S1",
+   "stretch-N27",
    "bridge-R2"
   ],
   "bilingual-A": [
-   "strong-N15",
+   "strong-S5",
    "strong-N2",
-   "stretch-N1",
-   "stretch-N15",
+   "stretch-R1",
+   "stretch-Q29",
    "stretch-N13",
    "stretch-N2",
-   "stretch-N3",
-   "stretch-N7",
-   "stretch-S5",
-   "stretch-Q29"
+   "stretch-N3"
   ],
   "bilingual-B": [
-   "strong-S5",
+   "strong-N15",
+   "strong-Q14",
+   "stretch-N1",
    "strong-N6",
+   "near-R19",
    "stretch-R8",
    "stretch-N4",
    "stretch-R6",
-   "near-R19",
+   "stretch-N7",
+   "stretch-S5",
    "stretch-N17",
-   "near-R1",
    "near-R18",
-   "near-P3"
+   "near-R1"
   ],
   "bilingual-C": [
    "near-R24",
    "stretch-A4",
    "bridge-N10",
    "near-R20",
-   "strong-Q14"
+   "near-P3"
   ],
   "bilingual-closed": [
    "strong-S1",
@@ -533,53 +533,53 @@
    "stretch-R7"
   ],
   "public-S": [
-   "stretch-R1",
-   "bridge-N2",
    "stretch-R2",
+   "bridge-N2",
    "bridge-S1",
    "bridge-R2"
   ],
   "public-A": [
-   "strong-R2",
+   "stretch-R1",
+   "stretch-Q29",
+   "stretch-Q30",
    "stretch-R3",
-   "bridge-A1",
+   "strong-R2",
+   "bridge-Q7",
    "bridge-N9",
    "bridge-R1",
-   "stretch-Q29"
+   "bridge-A1"
   ],
   "public-B": [
    "stretch-R8",
+   "stretch-Q32",
    "stretch-R9",
-   "near-R23",
+   "stretch-Q31",
    "stretch-R6",
-   "bridge-N6",
-   "near-R14",
-   "near-R15",
+   "bridge-Q6",
+   "near-R23",
    "near-R16",
    "near-R18",
-   "near-R1",
-   "near-R3",
+   "near-R14",
+   "near-R15",
    "near-R4",
+   "near-R1",
+   "near-Q30",
+   "near-R3",
    "near-R6",
    "near-R7",
    "near-R9",
-   "near-R10",
-   "stretch-Q32",
-   "stretch-Q30",
-   "stretch-Q31",
-   "bridge-Q7",
-   "bridge-Q6",
-   "near-Q30"
+   "near-R10"
   ],
   "public-C": [
    "near-R22",
+   "bridge-N6",
+   "near-R17",
+   "near-Q26",
+   "near-R5",
    "near-R11",
    "near-R12",
-   "near-R17",
-   "near-R5",
    "near-R13",
-   "near-R26",
-   "near-Q26"
+   "near-R26"
   ],
   "public-closed": [
    "bridge-S5",
@@ -591,56 +591,56 @@
  },
  "leads": [
   {
-   "id": "strong-B4",
-   "why": "Oak Brook; B2B credit and collections, the same work as the résumé, with Spanish a plus; $50,000–$65,000."
-  },
-  {
    "id": "strong-N3",
    "why": "Lisle; a collections portfolio for a large manufacturer, one of them Mexico accounts; $60,000–$70,000."
   },
   {
-   "id": "strong-P1",
-   "why": "Chicago; a junior credit analyst job whose duties match the résumé, with experience preferred rather than required; $21.63–$24.04/hr."
-  },
-  {
-   "id": "strong-Q1",
-   "why": "Remote; credit holds, order release, disputes and cash application for a building-products distributor, the same work as the résumé; up to $27/hr."
-  },
-  {
-   "id": "stretch-N18",
-   "why": "Richton Park, a short drive; accounts receivable at a manufacturer; $23–$25/hr indicated."
+   "id": "strong-B4",
+   "why": "Oak Brook; B2B credit and collections, the same work as the résumé, with Spanish a plus; $50,000–$65,000."
   },
   {
    "id": "strong-P4",
    "why": "Bedford Park, about 15 miles; credit holds, order release and account reconciliation, posted by a recruiter; $50,000–$75,000."
   },
   {
+   "id": "strong-N19",
+   "why": "Westchester; Spanish required for member account service; $32.92–$42.51/hr."
+  },
+  {
+   "id": "stretch-N18",
+   "why": "Richton Park, a short drive; accounts receivable at a manufacturer; $23–$25/hr indicated."
+  },
+  {
    "id": "strong-N18",
    "why": "Addison; credit analyst at an electrical distributor, close to the credit-hold and credit-limit work; $26–$34.50/hr."
+  },
+  {
+   "id": "strong-A3",
+   "why": "Naperville; accounts receivable with collections, cash application and credit-hold reviews, the same work as the résumé; $26–$27/hr."
+  },
+  {
+   "id": "strong-Q5",
+   "why": "Remote; applying payments, reconciling accounts and collecting money due, with 1–3 years in accounts receivable asked; $47,000–$53,000."
+  },
+  {
+   "id": "strong-Q1",
+   "why": "Remote; credit holds, order release, disputes and cash application for a building-products distributor, the same work as the résumé; up to $27/hr."
+  },
+  {
+   "id": "strong-Q15",
+   "why": "Crestwood, an 18-minute drive; past-due calls and billing discrepancies alongside warranty claims; $55,000–$60,000 on Indeed."
   },
   {
    "id": "strong-N1",
    "why": "Frankfort; bilingual order and account support; high school with 0–2 years; $21.63–$26.44/hr, hybrid."
   },
   {
-   "id": "strong-N19",
-   "why": "Westchester; Spanish required for member account service; $32.92–$42.51/hr."
-  },
-  {
    "id": "stretch-P1",
    "why": "Remote for Chicago-area residents; senior collections on business accounts, a level up; $70,300–$86,000."
   },
   {
-   "id": "stretch-R1",
-   "why": "Chicago; state office job with bilingual pay; $49,728–$65,148; closes December 14."
-  },
-  {
    "id": "bridge-N2",
    "why": "Markham; school district payables with no degree required; closes December 11."
-  },
-  {
-   "id": "strong-R1",
-   "why": "Tinley Park; distributor order management minutes from home; $20–$24/hr."
   }
  ]
 }

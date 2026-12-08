@@ -11,7 +11,9 @@ Reviewed December 4, 2026 and re-checked December 5 and 6, 2026. This archive co
 
 Add software, language proficiency, workload or outcomes to a résumé only when you can substantiate them. Pay and work terms are the published terms at review and can change.
 
-**Added December 8, 2026.** A new search of LinkedIn, Indeed, public-sector job boards and smaller job sites added 91 cards. Their entries are under [Added December 8, 2026](#added-december-8-2026) at the end, in the site’s order; each first line gives the place the card took that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
+**Added December 8, 2026.** A new search of LinkedIn, Indeed, public-sector job boards and smaller job sites added 91 cards. Their entries are under [Added December 8, 2026](#added-december-8-2026) at the end, in the site’s order that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
+
+**Reranked December 8, 2026.** Later that day every open card’s tier and rank were set again, with the work the candidate confirmed on December 7 and the morning drive times in hand ([what moved and why](retier-2026-12-08.md)). Each entry’s first line gives the card’s place after that rerank; the entries themselves stay in the order they had.
 
 [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Added December 8, 2026](#added-december-8-2026)
 
@@ -19,7 +21,7 @@ Add software, language proficiency, workload or outcomes to a résumé only when
 
 ### Reliable Safety & Flow — Credit & Collections Specialist
 
-Oak Brook · **Open on employer site** · Card `strong-B4` · Now Strong fit, apply first (S1)
+Oak Brook · **Open on employer site** · Card `strong-B4` · Now Strong fit, apply first (S2)
 
 - **Qualifications**  Associate degree or equivalent related work, two or more years of accounts receivable, Excel pivot tables and VLOOKUP, Dynamics 365 and Power BI, and a basic grasp of accounting and payment application.
 - **Preferred or worth confirming**  Bilingual English and Spanish is listed as a plus.
@@ -35,7 +37,7 @@ Oak Brook · **Open on employer site** · Card `strong-B4` · Now Strong fit, ap
 
 ### Molex — Collections Analyst – Mexico or Data Centers portfolio
 
-Lisle · **Open on employer site** · Card `strong-N3` · Now Strong fit, apply first (S2)
+Lisle · **Open on employer site** · Card `strong-N3` · Now Strong fit, apply first (S1)
 
 - **Qualifications**  Relevant collections, AR, AP or finance experience and Excel pivots, lookups and data manipulation. Professional English and Spanish fluency required for the Mexico portfolio.
 - **Preferred or worth confirming**  Business-related bachelor’s or HS/GED with relevant experience, global customers, electronic invoicing, customer portals, SAP, GetPaid and analytics or automation.
@@ -50,7 +52,7 @@ Lisle · **Open on employer site** · Card `strong-N3` · Now Strong fit, apply 
 
 ### Levata — Junior Credit Analyst
 
-Chicago · on-site · **Open on employer site** · Card `strong-P1` · Now Strong fit, apply first (S3)
+Chicago · on-site · **Open on employer site** · Card `strong-P1` · Now Strong fit, worth a look (B7)
 
 - **Qualifications**  Previous experience in credit, accounts receivable, accounting or order processing is preferred but not required. The posting asks for strong attention to detail, the ability to identify discrepancies, clear written and verbal communication and prioritizing under deadlines.
 - **Preferred or worth confirming**  An associate or bachelor’s degree in finance, accounting, economics or business (or an equivalent combination of education and experience), Excel, familiarity with ERP or CRM systems and a basic understanding of credit or accounting principles.
@@ -65,7 +67,7 @@ Chicago · on-site · **Open on employer site** · Card `strong-P1` · Now Stron
 
 ### ITW Automotive (SCNA) — Accounts Receivable Specialist
 
-Richton Park · **Open on employer site** · Card `stretch-N18` · Now Strong fit, apply first (S4)
+Richton Park · **Open on employer site** · Card `stretch-N18` · Now Strong fit, apply first (S5)
 
 - **Qualifications**  Bachelor’s degree in accounting or finance or equivalent experience, two to four years of AR, billing or collections (manufacturing preferred), ERP knowledge and advanced Excel with pivot tables and lookups.
 - **Preferred or worth confirming**  Automotive manufacturer customers and portals, deduction management and Power BI.
@@ -80,7 +82,7 @@ Richton Park · **Open on employer site** · Card `stretch-N18` · Now Strong fi
 
 ### H.B. Fuller — Customer Service Agent – Bilingual
 
-Frankfort · **Open on employer site** · Card `strong-N1` · Now Strong fit, apply first (S5)
+Frankfort · **Open on employer site** · Card `strong-N1` · Now Strong fit, apply first (S11)
 
 - **Qualifications**  High school or equivalent, 0–2 years in customer service, order management or related roles, written and spoken English, Microsoft Office and ability to learn SAP.
 - **Preferred or worth confirming**  Additional business education or language skills. Ask which language the Frankfort team needs and how it assesses proficiency.
@@ -110,7 +112,7 @@ Addison · **Open on employer site** · Card `strong-N18` · Now Strong fit, app
 
 ### Odyssey Logistics — Credit & Collections Coordinator II
 
-Lombard · **Open on employer site** · Card `strong-B2` · Now Strong fit, apply first (S7)
+Lombard · **Open on employer site** · Card `strong-B2` · Now Strong fit, strong alternatives (A22)
 
 - **Qualifications**  High school or GED and at least two years in credit, collections, AR or related finance.
 - **Preferred or worth confirming**  Accounting or related associate degree.
@@ -125,7 +127,7 @@ Lombard · **Open on employer site** · Card `strong-B2` · Now Strong fit, appl
 
 ### NOW Health Group — Credit & Admin Specialist I
 
-Bloomingdale · **Open on employer site** · Card `strong-A2` · Now Strong fit, apply first (S8)
+Bloomingdale · **Open on employer site** · Card `strong-A2` · Now Strong fit, strong alternatives (A23)
 
 - **Qualifications**  High school or GED plus two to four years of related work or training, or equivalent. Ability to document credit decisions and resolve detailed account discrepancies.
 - **Preferred or worth confirming**  Prior Oracle exposure was noted in the research snapshot.
@@ -140,7 +142,7 @@ Bloomingdale · **Open on employer site** · Card `strong-A2` · Now Strong fit,
 
 ### Chicago & Vicinity Laborers’ District Council Benefit Funds — Customer Service Representative – Bilingual
 
-Westchester · **Listed on job board** · Card `strong-N19` · Now Strong fit, apply first (S9)
+Westchester · **Listed on job board** · Card `strong-N19` · Now Strong fit, apply first (S4)
 
 - **Qualifications**  Spanish, clear verbal and written communication, basic Word skills and ability to document benefit interactions.
 - **Preferred or worth confirming**  Knowledge of welfare benefits and eligibility requirements.
@@ -155,7 +157,7 @@ Westchester · **Listed on job board** · Card `strong-N19` · Now Strong fit, a
 
 ### Fitzsimmons Hospital Services — Collections & Accounts Receivable Specialist
 
-Oak Forest · **Listed on job board** · Card `strong-N8` · Now Strong fit, apply first (S10)
+Oak Forest · **Listed on job board** · Card `strong-N8` · Now Strong fit, apply first (S12)
 
 - **Qualifications**  High school diploma or GED, two years in collections, AR, billing or related finance/customer service, high-volume phone/email work, and Excel, Word and Outlook.
 - **Preferred or worth confirming**  Durable medical equipment, healthcare billing or equipment rental experience.
@@ -170,7 +172,7 @@ Oak Forest · **Listed on job board** · Card `strong-N8` · Now Strong fit, app
 
 ### Sourcebooks — Accounts Receivable Specialist
 
-Naperville · **Open on employer site** · Card `strong-A3` · Now Strong fit, apply first (S11)
+Naperville · **Open on employer site** · Card `strong-A3` · Now Strong fit, apply first (S7)
 
 - **Qualifications**  Associate degree in accounting, finance or business or equivalent AR experience, two or more years of AR including collections and credit, hands-on SAP receivables, experience using AI or similar tools, and Excel pivot tables and lookups.
 - **Preferred or worth confirming**  SAP S/4HANA, a bachelor’s degree, ERP implementation experience and retail or trade customer deductions.
@@ -186,7 +188,7 @@ Naperville · **Open on employer site** · Card `strong-A3` · Now Strong fit, a
 
 ### Panduit — Order Management Associate
 
-Tinley Park · **Open on employer site** · Card `strong-R1` · Now Strong fit, apply first (S12)
+Tinley Park · **Open on employer site** · Card `strong-R1` · Now Strong fit, strong alternatives (A17)
 
 - **Qualifications**  High school diploma or GED; Word, Excel, PowerPoint and Teams; an in-person interview at the Tinley Park headquarters.
 - **Preferred or worth confirming**  CRM experience. Only the top of the pay range reaches the $23 target, so ask where a starting offer would land.
@@ -201,7 +203,7 @@ Tinley Park · **Open on employer site** · Card `strong-R1` · Now Strong fit, 
 
 ### The Bolton Group (recruiter for a Bedford Park company) — Credit and Collections Specialist
 
-Bedford Park · on-site · **Listed on job board** · Card `strong-P4` · Now Strong fit, strong alternatives (A1)
+Bedford Park · on-site · **Listed on job board** · Card `strong-P4` · Now Strong fit, apply first (S3)
 
 - **Qualifications**  One to two years of relevant experience or training, or equivalent practical experience; hands-on knowledge of an ERP or CRM system; Outlook, Word and Excel.
 - **Preferred or worth confirming**  None listed separately. The hiring company is not named; the recruiter describes a Bedford Park company with national accounts, chains and outside territory sales.
@@ -216,7 +218,7 @@ Bedford Park · on-site · **Listed on job board** · Card `strong-P4` · Now St
 
 ### Parksite — Credit & Collections Administrator
 
-Batavia · **Open on employer site** · Card `strong-N4` · Now Strong fit, strong alternatives (A2)
+Batavia · **Open on employer site** · Card `strong-N4` · Now Strong fit, strong alternatives (A19)
 
 - **Qualifications**  Two or more years in AR, credit administration, collections or related finance, understanding of cash application and proficiency with ERP, Office and Excel.
 - **Preferred or worth confirming**  Department experience in credit, AR or payments, ACH/check/card processing, refunds, deposits and credit-limit support.
@@ -231,7 +233,7 @@ Batavia · **Open on employer site** · Card `strong-N4` · Now Strong fit, stro
 
 ### Matson Logistics — Credit & Collections Representative
 
-Downers Grove · **Open on employer site** · Card `strong-N33` · Now Strong fit, strong alternatives (A3)
+Downers Grove · **Open on employer site** · Card `strong-N33` · Now Strong fit, strong alternatives (A16)
 
 - **Qualifications**  High school diploma or GED plus three or more years in collections, accounts receivable, customer service or related work, or an equivalent mix of education and experience. Strong Excel and Word, accurate data entry in business systems, and good organization and communication.
 - **Preferred or worth confirming**  Outlook skill, transportation, freight or intermodal knowledge, and familiarity with AI tools are listed as extras. Ask how large the account portfolio is and whether the work is fully on-site.
@@ -246,7 +248,7 @@ Downers Grove · **Open on employer site** · Card `strong-N33` · Now Strong fi
 
 ### Heritage Crystal Clean — Credit & Collections Specialist
 
-Hoffman Estates · **Open on employer site** · Card `strong-N5` · Now Strong fit, strong alternatives (A4)
+Hoffman Estates · **Open on employer site** · Card `strong-N5` · Now Strong fit, worth a look (B5)
 
 - **Qualifications**  High school diploma, at least one year in collections or customer service, Excel, Outlook and Word, and careful prioritization and communications.
 - **Preferred or worth confirming**  Billing, collections and AR procedures.
@@ -261,7 +263,7 @@ Hoffman Estates · **Open on employer site** · Card `strong-N5` · Now Strong f
 
 ### Amperage Electrical Supply — Credit & Collections Specialist
 
-Roselle · **Listed on job board** · Card `strong-B3` · Now Strong fit, strong alternatives (A5)
+Roselle · **Listed on job board** · Card `strong-B3` · Now Strong fit, strong alternatives (A21)
 
 - **Qualifications**  Excel, Outlook, strong math and clear communication. The posting describes regular work in both Roselle and Woodridge.
 - **Preferred or worth confirming**  Ask the employer how it weighs commercial credit, lien and waiver experience.
@@ -276,7 +278,7 @@ Roselle · **Listed on job board** · Card `strong-B3` · Now Strong fit, strong
 
 ### Lakeshore Recycling Systems — Collections Specialist
 
-Rosemont · **Listed on job board** · Card `strong-N15` · Now Strong fit, strong alternatives (A6)
+Rosemont · **Listed on job board** · Card `strong-N15` · Now Strong fit, worth a look (B4)
 
 - **Qualifications**  High school diploma or equivalent, two years of B2B collections, and Excel, Word and Outlook.
 - **Preferred or worth confirming**  Fluent Spanish, consumer collections, construction or waste industry experience, and NACM or similar training. Finance degree preferred.
@@ -291,7 +293,7 @@ Rosemont · **Listed on job board** · Card `strong-N15` · Now Strong fit, stro
 
 ### O’Hagan Meyer — Accounts Receivable Specialist
 
-Chicago · Loop · hybrid · **Listed on job board** · Card `strong-P3` · Now Strong fit, strong alternatives (A7)
+Chicago · Loop · hybrid · **Listed on job board** · Card `strong-P3` · Now Strong fit, strong alternatives (A4)
 
 - **Qualifications**  No year minimum is stated: knowledge of standard accounts receivable policies, processes and practices, client relations, accuracy and attention to detail, and Word and Excel.
 - **Preferred or worth confirming**  Prior accounts receivable or collections experience is preferred; law firm experience is a strong plus.
@@ -306,7 +308,7 @@ Chicago · Loop · hybrid · **Listed on job board** · Card `strong-P3` · Now 
 
 ### Sidley Austin LLP — Accounts Receivable Specialist
 
-Chicago · hybrid · **Listed on job board** · Card `strong-P9` · Now Strong fit, strong alternatives (A8)
+Chicago · hybrid · **Listed on job board** · Card `strong-P9` · Now Strong fit, strong alternatives (A3)
 
 - **Qualifications**  A bachelor’s degree in a related field is preferred, and directly related experience may be considered in its place. Thorough working knowledge of Microsoft Outlook, Word and Excel, plus organization, attention to detail, judgment and discretion with confidential matters.
 - **Preferred or worth confirming**  Law firm or professional services collections or billing experience, legal billing software such as Aderant or Elite 3E, and e-billing platforms such as TyMetrix, Collaborati or BrightFlag.
@@ -321,7 +323,7 @@ Chicago · hybrid · **Listed on job board** · Card `strong-P9` · Now Strong f
 
 ### BEARPAW (Romeo & Juliette Inc) — Wholesale Account Coordinator
 
-Remote (United States) · **Listed on job board** · Card `strong-P8` · Now Strong fit, strong alternatives (A9)
+Remote (United States) · **Listed on job board** · Card `strong-P8` · Now Strong fit, worth a look (B14)
 
 - **Qualifications**  Minimum of 3 years of customer service, wholesale account management or order management experience in a fast-paced consumer products setting; highly proficient in Outlook, Excel and Word; organized, detail-minded and discreet with confidential information.
 - **Preferred or worth confirming**  Experience with wholesale customers and large national retailers is strongly preferred; supporting sales representatives, managing customer accounts, EDI, ERP systems and wholesale order processing are preferred.
@@ -336,7 +338,7 @@ Remote (United States) · **Listed on job board** · Card `strong-P8` · Now Str
 
 ### The Raymond Corporation — Accounts Receivable Specialist
 
-Warrenville · **Open on employer site** · Card `strong-N13` · Now Strong fit, strong alternatives (A10)
+Warrenville · **Open on employer site** · Card `strong-N13` · Now Strong fit, strong alternatives (A15)
 
 - **Qualifications**  High school diploma or GED, one year of accounting or related experience, and proficiency with Outlook, Word and Excel.
 - **Preferred or worth confirming**  Work documenting receivable correspondence, investigating accounts and maintaining accurate payment records.
@@ -351,7 +353,7 @@ Warrenville · **Open on employer site** · Card `strong-N13` · Now Strong fit,
 
 ### AIT Worldwide Logistics — Accounts Receivable Agent
 
-Itasca · **Open on employer site** · Card `strong-N12` · Now Strong fit, strong alternatives (A11)
+Itasca · **Open on employer site** · Card `strong-N12` · Now Strong fit, strong alternatives (A13)
 
 - **Qualifications**  High school degree, accurate account follow-up and clear customer communication.
 - **Preferred or worth confirming**  One year of AR and familiarity with Microsoft Office, CargoWise, AS/400 and GetPaid.
@@ -366,7 +368,7 @@ Itasca · **Open on employer site** · Card `strong-N12` · Now Strong fit, stro
 
 ### Securitas Technology — Accounts Receivable Coordinator
 
-Burr Ridge · **Listed on job board** · Card `strong-S6` · Now Strong fit, strong alternatives (A12)
+Burr Ridge · **Listed on job board** · Card `strong-S6` · Now Strong fit, strong alternatives (A28)
 
 - **Qualifications**  High school or equivalent, accounting software experience such as SAP, Excel and Word, accurate data entry and effective customer communication.
 - **Preferred or worth confirming**  Familiarity with database or ERP systems and accounting controls.
@@ -381,7 +383,7 @@ Burr Ridge · **Listed on job board** · Card `strong-S6` · Now Strong fit, str
 
 ### Solina Group — Accounting Assistant – Accounts Receivable
 
-Bolingbrook · **Open on employer site** · Card `strong-N16` · Now Strong fit, strong alternatives (A13)
+Bolingbrook · **Open on employer site** · Card `strong-N16` · Now Strong fit, strong alternatives (A29)
 
 - **Qualifications**  High school or GED, three to five years in accounting, AR or administrative/clerical work, and Excel and Word.
 - **Preferred or worth confirming**  Customer portal work, receivables follow-up and accurate documentation are relevant.
@@ -396,7 +398,7 @@ Bolingbrook · **Open on employer site** · Card `strong-N16` · Now Strong fit,
 
 ### Fortune Fish & Gourmet — AR Collections Specialist
 
-Bensenville · **Listed on job board** · Card `strong-B1` · Now Strong fit, strong alternatives (A14)
+Bensenville · **Listed on job board** · Card `strong-B1` · Now Strong fit, strong alternatives (A12)
 
 - **Qualifications**  At least three years of AR, credit, collections or related accounting, direct phone negotiation and Excel, Word and Outlook. The posting says combinations may be considered.
 - **Preferred or worth confirming**  Microsoft Dynamics 365 Business Central.
@@ -411,7 +413,7 @@ Bensenville · **Listed on job board** · Card `strong-B1` · Now Strong fit, st
 
 ### The Custom Companies — Collections & Reporting Specialist
 
-Northlake · **Open on employer site** · Card `stretch-N21` · Now Strong fit, strong alternatives (A15)
+Northlake · **Open on employer site** · Card `stretch-N21` · Now Strong fit, strong alternatives (A20)
 
 - **Qualifications**  Analytical and organizational skills, Excel and Microsoft Office, experience preparing reports with financial or operating data and clear communication.
 - **Preferred or worth confirming**  Collections, receivables, accounting or administrative experience; ERP or reporting tools.
@@ -426,7 +428,7 @@ Northlake · **Open on employer site** · Card `stretch-N21` · Now Strong fit, 
 
 ### Levata — Fraud Review Specialist
 
-Chicago; verify office address · **Open on employer site** · Card `strong-S4` · Now Strong fit, strong alternatives (A16)
+Chicago; verify office address · **Open on employer site** · Card `strong-S4` · Now Strong fit, long shots (C7)
 
 - **Qualifications**  High school diploma or equivalent, ability to compare records across systems, consistent decisions under a defined process, clear writing and discretion with payment data.
 - **Preferred or worth confirming**  Fraud, payments, bank operations, order management, sales operations, service or administrative experience. Familiarity with chargebacks is useful.
@@ -441,7 +443,7 @@ Chicago; verify office address · **Open on employer site** · Card `strong-S4` 
 
 ### Edward Don & Company (Sysco) — Contract Billing Coordinator
 
-Woodridge · **Open on employer site** · Card `strong-N28` · Now Strong fit, strong alternatives (A17)
+Woodridge · **Open on employer site** · Card `strong-N28` · Now Strong fit, worth a look (B17)
 
 - **Qualifications**  High school diploma with accounting reconciliation or billing experience, or an associate degree with business coursework, or an equivalent combination. Word, Excel and independent organization.
 - **Preferred or worth confirming**  Associate degree, two or more years of office sales or customer service and previous SAP experience.
@@ -471,7 +473,7 @@ Tinley Park · **Listed on job board** · Card `strong-N7` · Now Strong fit, st
 
 ### Smurfit Westrock — Customer Service Representative – Assigned Accounts
 
-New Lenox · **Listed on job board** · Card `strong-B6` · Now Strong fit, strong alternatives (A19)
+New Lenox · **Listed on job board** · Card `strong-B6` · Now Strong fit, strong alternatives (A7)
 
 - **Qualifications**  High school diploma or GED and Microsoft Office including Outlook, Teams, Excel, Word and PowerPoint.
 - **Preferred or worth confirming**  Associate or bachelor degree and one to three years in manufacturing.
@@ -486,7 +488,7 @@ New Lenox · **Listed on job board** · Card `strong-B6` · Now Strong fit, stro
 
 ### Reliable Safety & Flow — Customer Care Representative – International
 
-Romeoville · **Open on employer site** · Card `strong-N2` · Now Strong fit, strong alternatives (A20)
+Romeoville · **Open on employer site** · Card `strong-N2` · Now Strong fit, strong alternatives (A9)
 
 - **Qualifications**  Bachelor’s degree or equivalent B2B customer service experience, ERP proficiency, written and verbal communication and ability to resolve conflict.
 - **Preferred or worth confirming**  Spanish, French or another language, and CRM experience.
@@ -501,7 +503,7 @@ Romeoville · **Open on employer site** · Card `strong-N2` · Now Strong fit, s
 
 ### Will County Health Department — Customer Service Specialist – Bilingual Spanish (CHC/047)
 
-Joliet · **Open on employer site** · Card `strong-R3` · Now Strong fit, strong alternatives (A21)
+Joliet · **Open on employer site** · Card `strong-R3` · Now Strong fit, closed or unconfirmed
 
 - **Qualifications**  High school diploma plus three years of customer service or call center work. Spanish is required and assessed.
 - **Preferred or worth confirming**  Healthcare or community health center experience. Ask where in the range a starting offer would fall.
@@ -516,7 +518,7 @@ Joliet · **Open on employer site** · Card `strong-R3` · Now Strong fit, stron
 
 ### Levata — Accounts Receivable Specialist
 
-Chicago · **Open on employer site** · Card `strong-N14` · Now Strong fit, strong alternatives (A22)
+Chicago · **Open on employer site** · Card `strong-N14` · Now Strong fit, worth a look (B8)
 
 - **Qualifications**  Two or more years in accounting and strong computer and Excel skills.
 - **Preferred or worth confirming**  Associate or bachelor degree preferred.
@@ -531,7 +533,7 @@ Chicago · **Open on employer site** · Card `strong-N14` · Now Strong fit, str
 
 ### Old Second National Bank — NSL Collections Specialist I, II or III – Early Stage
 
-Oakbrook Terrace · **Open on employer site** · Card `stretch-N1` · Now Strong fit, strong alternatives (A23)
+Oakbrook Terrace · **Open on employer site** · Card `stretch-N1` · Now Strong fit, worth a look (B13)
 
 - **Qualifications**  High school or equivalent plus one year of related experience for I–II, two for III, or equivalent education and experience. Microsoft Office, communication and schedule flexibility.
 - **Preferred or worth confirming**  Bilingual English and Spanish, auto or powersport collections and Jack Henry SilverLake.
@@ -546,7 +548,7 @@ Oakbrook Terrace · **Open on employer site** · Card `stretch-N1` · Now Strong
 
 ### HARIBO of America — Senior Specialist, Accounts Receivable
 
-Rosemont · **Open on employer site** · Card `stretch-N23` · Now Strong fit, strong alternatives (A24)
+Rosemont · **Open on employer site** · Card `stretch-N23` · Now Strong fit, worth a look (B3)
 
 - **Qualifications**  At least three years of accounts receivable with deductions and collections experience, high school diploma or GED, and Excel.
 - **Preferred or worth confirming**  Associate or bachelor’s degree, SAP and consumer packaged goods experience.
@@ -561,7 +563,7 @@ Rosemont · **Open on employer site** · Card `stretch-N23` · Now Strong fit, s
 
 ### CME Group — A/R Specialist
 
-Chicago · 20 S. Wacker · hybrid · **Open on employer site** · Card `strong-P2` · Now Strong fit, worth a look (B1)
+Chicago · 20 S. Wacker · hybrid · **Open on employer site** · Card `strong-P2` · Now Strong fit, strong alternatives (A5)
 
 - **Qualifications**  Direct experience in business-to-business collections and commercial accounts receivable, Workday or a comparable ERP system, familiarity with automated cash application software, and intermediate Excel.
 - **Preferred or worth confirming**  A bachelor’s degree in finance, accounting or business is preferred; equivalent practical experience in financial operations is accepted.
@@ -576,7 +578,7 @@ Chicago · 20 S. Wacker · hybrid · **Open on employer site** · Card `strong-P
 
 ### G&W Electric — Order Entry Representative
 
-Romeoville · **Open on employer site** · Card `strong-S5` · Now Strong fit, worth a look (B2)
+Romeoville · **Open on employer site** · Card `strong-S5` · Now Strong fit, strong alternatives (A8)
 
 - **Qualifications**  Three years of order-entry or related customer service with some shipping, receiving or inventory exposure. The copy also asks for two years in manufacturing and international customer service. Word, Excel, Access and Outlook are named.
 - **Preferred or worth confirming**  Associate degree or equivalent and bilingual Spanish are advantages.
@@ -592,7 +594,7 @@ Romeoville · **Open on employer site** · Card `strong-S5` · Now Strong fit, w
 
 ### Cintas — Accounts Receivable Collections Representative
 
-Chicago · on-site · **Listed on job board** · Card `strong-P6` · Now Strong fit, worth a look (B3)
+Chicago · on-site · **Listed on job board** · Card `strong-P6` · Now Strong fit, worth a look (B9)
 
 - **Qualifications**  High school diploma or GED, two or more years of collections experience, and Microsoft Office (Excel, Word, Outlook).
 - **Preferred or worth confirming**  SAP and AS400 experience, accuracy and attention to detail, and customer service skills.
@@ -607,7 +609,7 @@ Chicago · on-site · **Listed on job board** · Card `strong-P6` · Now Strong 
 
 ### Reveal — Collections Specialist
 
-Chicago · hybrid · **Listed on job board** · Card `strong-P10` · Now Strong fit, worth a look (B4)
+Chicago · hybrid · **Listed on job board** · Card `strong-P10` · Now Strong fit, strong alternatives (A26)
 
 - **Qualifications**  The posting lists a bachelor’s degree in finance, accounting, business administration or a related field and states no years of experience. It asks for strong written and verbal English, organization, analytical skill and attention to detail.
 - **Preferred or worth confirming**  Nothing is listed as preferred. The work uses NetSuite for invoices and Salesforce for contracts.
@@ -622,7 +624,7 @@ Chicago · hybrid · **Listed on job board** · Card `strong-P10` · Now Strong 
 
 ### Affiliated Customer Service — Billing Coordinator
 
-Downers Grove · **Listed on job board** · Card `stretch-N19` · Now Strong fit, worth a look (B5)
+Downers Grove · **Listed on job board** · Card `stretch-N19` · Now Strong fit, strong alternatives (A24)
 
 - **Qualifications**  One year of accounting and one year of Excel marked required on Indeed, one to three years of related experience, accounting software, organization and a professional phone manner.
 - **Preferred or worth confirming**  A bachelor’s degree in accounting, finance or business is strongly preferred.
@@ -637,7 +639,7 @@ Downers Grove · **Listed on job board** · Card `stretch-N19` · Now Strong fit
 
 ### Traffic Tech — Accounts Receivable Representative
 
-Chicago · **Listed on job board** · Card `strong-N17` · Now Strong fit, worth a look (B6)
+Chicago · **Listed on job board** · Card `strong-N17` · Now Strong fit, worth a look (B11)
 
 - **Qualifications**  Two years of high-volume AR or collections, accurate account follow-up and clear customer communication.
 - **Preferred or worth confirming**  Sage 300, GetPaid or a comparable ERP or collections system.
@@ -652,7 +654,7 @@ Chicago · **Listed on job board** · Card `strong-N17` · Now Strong fit, worth
 
 ### Hub Group — Account Management Specialist
 
-Oak Brook · 2001 Hub Group Way · **Open on employer site** · Card `strong-P11` · Now Strong fit, worth a look (B7)
+Oak Brook · 2001 Hub Group Way · **Open on employer site** · Card `strong-P11` · Now Strong fit, worth a look (B18)
 
 - **Qualifications**  Proficiency with Microsoft Office (Outlook, Excel, Word), effective written and verbal communication, attention to detail, and the ability to work a weekend rotation when scheduled.
 - **Preferred or worth confirming**  A bachelor’s degree in business, logistics, supply chain or management, transportation industry experience, and experience with EDI and web tender portals are all listed as preferred.
@@ -667,7 +669,7 @@ Oak Brook · 2001 Hub Group Way · **Open on employer site** · Card `strong-P11
 
 ### Foodservices Brand Group — Customer Service Representative – Retail Accounts
 
-Remote · Greater Chicago Area · **Listed on job board** · Card `strong-P12` · Now Strong fit, worth a look (B8)
+Remote · Greater Chicago Area · **Listed on job board** · Card `strong-P12` · Now Strong fit, worth a look (B15)
 
 - **Qualifications**  5+ years of customer service, order management or account coordination experience; familiarity with EDI transactions, ERP systems and retailer portals; an understanding of retail compliance, routing guides and chargeback and deduction processes; Excel.
 - **Preferred or worth confirming**  Experience supporting big-box or mass retail accounts and hands-on use of retailer vendor portals.
@@ -682,7 +684,7 @@ Remote · Greater Chicago Area · **Listed on job board** · Card `strong-P12` �
 
 ### Sonova — Accounts Receivable Specialist
 
-Aurora · **Listed on job board** · Card `strong-A4` · Now Strong fit, worth a look (B9)
+Aurora · **Listed on job board** · Card `strong-A4` · Now Strong fit, strong alternatives (A14)
 
 - **Qualifications**  High school or equivalent, at least three years in AR, collections, cash application or related finance, SAP and basic Excel. Hybrid workers need 200 Mbps down and 10 Mbps up per the posting.
 - **Preferred or worth confirming**  Accounting, finance or business associate degree, XIPAY, Outlook and intermediate Excel.
@@ -712,7 +714,7 @@ Chicago · **Listed on job board** · Card `strong-N32` · Now Strong fit, worth
 
 ### Alpha Baking Company — Accounts Receivable Clerk
 
-Chicago · **Open on employer site** · Card `strong-N20` · Now Strong fit, worth a look (B11)
+Chicago · **Open on employer site** · Card `strong-N20` · Now Strong fit, worth a look (B21)
 
 - **Qualifications**  High school diploma or equivalent, prior AR experience, computer, organization and communication skills.
 - **Preferred or worth confirming**  Experience reviewing quantity, damage and price claims in distribution is relevant.
@@ -727,7 +729,7 @@ Chicago · **Open on employer site** · Card `strong-N20` · Now Strong fit, wor
 
 ### Gurtler Industries — B2B Customer Service & Order Management Coordinator
 
-South Holland · **Listed on job board** · Card `strong-N31` · Now Strong fit, worth a look (B12)
+South Holland · **Listed on job board** · Card `strong-N31` · Now Strong fit, worth a look (B19)
 
 - **Qualifications**  At least three years of business-to-business customer service with product order processing, hands-on order entry in an ERP or similar system, invoice or billing discrepancy work, three years of detailed data entry, Excel and Outlook. Retail or general call center experience alone does not qualify.
 - **Preferred or worth confirming**  Customer service or order management for a manufacturer, industrial distributor or wholesaler; purchase orders, pricing, inventory, shipping documents, returns and credits.
@@ -742,7 +744,7 @@ South Holland · **Listed on job board** · Card `strong-N31` · Now Strong fit,
 
 ### Express Employment · client undisclosed — Bilingual Customer Service & Account Manager
 
-Mokena · **Listed on job board** · Card `strong-N6` · Now Strong fit, worth a look (B13)
+Mokena · **Listed on job board** · Card `strong-N6` · Now Strong fit, worth a look (B20)
 
 - **Qualifications**  The description asks for English and Spanish, a résumé and an interview. The headline references Spanish or Arabic, so confirm which language the client requires.
 - **Preferred or worth confirming**  Cabinet layout, showroom or construction-product familiarity may help. The description does not state a college degree requirement.
@@ -757,7 +759,7 @@ Mokena · **Listed on job board** · Card `strong-N6` · Now Strong fit, worth a
 
 ### AppFolio — Customer Care Specialist II – Payment Support
 
-Remote · Chicago listed · **Open on employer site** · Card `stretch-N8` · Now Strong fit, worth a look (B14)
+Remote · Chicago listed · **Open on employer site** · Card `stretch-N8` · Now Strong fit, strong alternatives (A27)
 
 - **Qualifications**  Two years in customer support, experience researching payment discrepancies, and one year of remote or hybrid work with assigned-shift adherence.
 - **Preferred or worth confirming**  Payments, billing or financial product support.
@@ -787,7 +789,7 @@ Oakbrook Terrace · 635 Butterfield Rd · **Listed on job board** · Card `stron
 
 ### Uber Freight — Collections Specialist II (Intermodal Transportation)
 
-Chicago · 433 W Van Buren St · hybrid · **Listed on job board** · Card `strong-P13` · Now Strong fit, long shots (C2)
+Chicago · 433 W Van Buren St · hybrid · **Listed on job board** · Card `strong-P13` · Now Strong fit, long shots (C3)
 
 - **Qualifications**  High school diploma or GED and at least 1 year of business-to-business collections experience.
 - **Preferred or worth confirming**  Google Workspace experience and intermodal or transportation experience; organized, persistent and willing to escalate open issues.
@@ -802,7 +804,7 @@ Chicago · 433 W Van Buren St · hybrid · **Listed on job board** · Card `stro
 
 ### Biehl & Biehl — Commercial Collection Representative
 
-Carol Stream · **Listed on job board** · Card `strong-P5` · Now Strong fit, long shots (C3)
+Carol Stream · **Listed on job board** · Card `strong-P5` · Now Strong fit, long shots (C4)
 
 - **Qualifications**  No minimum is stated: prior collections experience is useful, but the posting says conscientiousness, precise speech and a willingness to be trained matter more. Paid training is provided.
 - **Preferred or worth confirming**  Prior collections experience. Ask how the bonus plan works and what a typical first-year total is.
@@ -817,7 +819,7 @@ Carol Stream · **Listed on job board** · Card `strong-P5` · Now Strong fit, l
 
 ### Sonova — Order Entry Representative
 
-Aurora · **Open on employer site** · Card `strong-N21` · Now Strong fit, long shots (C4)
+Aurora · **Open on employer site** · Card `strong-N21` · Now Strong fit, long shots (C5)
 
 - **Qualifications**  High school diploma, GED or equivalent, one year in manufacturing and Microsoft Office comfort.
 - **Preferred or worth confirming**  Some college, two years of manufacturing data entry and SAP or other ERP experience.
@@ -832,7 +834,7 @@ Aurora · **Open on employer site** · Card `strong-N21` · Now Strong fit, long
 
 ### MedGyn Products — Accounts Receivable Clerk
 
-Westmont · **Listed on job board** · Card `strong-N22` · Now Strong fit, long shots (C5)
+Westmont · **Listed on job board** · Card `strong-N22` · Now Strong fit, long shots (C6)
 
 - **Qualifications**  Two years in similar work and an associate degree or equivalent education and experience.
 - **Preferred or worth confirming**  Two consecutive years of college coursework preferred.
@@ -891,7 +893,7 @@ Tinley Park · **Verify availability** · Card `strong-R4` · Now Strong fit, cl
 
 ### Illinois Department of Human Services — Office Associate – Spanish Speaking
 
-Chicago · 3920 W Ogden Ave · **Open on employer site** · Card `stretch-R1` · Now Stretch jobs, apply first (S1)
+Chicago · 3920 W Ogden Ave · **Open on employer site** · Card `stretch-R1` · Now Stretch jobs, strong alternatives (A6)
 
 - **Qualifications**  High school diploma plus two years of office work, 45 words a minute keyboarding, and the ability to speak and read Spanish.
 - **Preferred or worth confirming**  Ask about the bilingual pay amount, union membership and whether any hybrid work is possible.
@@ -906,7 +908,7 @@ Chicago · 3920 W Ogden Ave · **Open on employer site** · Card `stretch-R1` ·
 
 ### GATX — Senior Collection Specialist
 
-Remote · must live in the Chicago area (training and occasional meetings downtown) · **Open on employer site** · Card `stretch-P1` · Now Stretch jobs, apply first (S2)
+Remote · must live in the Chicago area (training and occasional meetings downtown) · **Open on employer site** · Card `stretch-P1` · Now Stretch jobs, apply first (S1)
 
 - **Qualifications**  Some college and/or three to five years of work experience in credit/collection and/or customer service, proficiency in collections, and Excel for reports, basic formulas and VLOOKUPs, plus Outlook, Word and Teams.
 - **Preferred or worth confirming**  SAP experience and an understanding of the rail billing process are each described as extremely helpful.
@@ -921,7 +923,7 @@ Remote · must live in the Chicago area (training and occasional meetings downto
 
 ### Village of Riverside — Resident Services Representative
 
-Riverside · **Open on employer site** · Card `stretch-R2` · Now Stretch jobs, apply first (S3)
+Riverside · **Open on employer site** · Card `stretch-R2` · Now Stretch jobs, apply first (S2)
 
 - **Qualifications**  High school diploma; Outlook, Word, Teams and Excel.
 - **Preferred or worth confirming**  Municipal experience, bilingual skills, and cash receipting or permit software.
@@ -952,7 +954,7 @@ Harvey · **Open on employer site** · Card `strong-A1` · Now Stretch jobs, app
 
 ### Huntington Bank — Customer Experience Banker – Bilingual Spanish
 
-Bolingbrook · **Open on employer site** · Card `stretch-N5` · Now Stretch jobs, apply first (S5)
+Bolingbrook · **Open on employer site** · Card `stretch-N5` · Now Stretch jobs, apply first (S7)
 
 - **Qualifications**  High school diploma or GED and one year of customer service or qualifying military experience, or bachelor’s degree. Confirm the branch’s Spanish assessment.
 - **Preferred or worth confirming**  Banking, goal-driven customer service, cash handling and digital banking are useful.
@@ -967,7 +969,7 @@ Bolingbrook · **Open on employer site** · Card `stretch-N5` · Now Stretch job
 
 ### Huntington Bank — Customer Experience Banker – Bilingual Spanish
 
-Chicago · 53rd and Pulaski · **Open on employer site** · Card `stretch-N27` · Now Stretch jobs, apply first (S6)
+Chicago · 53rd and Pulaski · **Open on employer site** · Card `stretch-N27` · Now Stretch jobs, apply first (S9)
 
 - **Qualifications**  High school diploma or GED and at least one year of customer service (or qualifying military service), or a bachelor’s degree. Bilingual Spanish is listed as a basic qualification; confirm how it is assessed.
 - **Preferred or worth confirming**  One or more years of customer service in banking, financial services or goal-driven retail sales, cash handling skills, and comfort with mobile and online banking.
@@ -982,7 +984,7 @@ Chicago · 53rd and Pulaski · **Open on employer site** · Card `stretch-N27` �
 
 ### Huntington Bank — Customer Experience Banker – Spanish preferred
 
-Romeoville · **Open on employer site** · Card `stretch-S1` · Now Stretch jobs, apply first (S7)
+Romeoville · **Open on employer site** · Card `stretch-S1` · Now Stretch jobs, apply first (S8)
 
 - **Qualifications**  High school or GED and one year of customer service or qualifying military work, or a bachelor’s degree alternative.
 - **Preferred or worth confirming**  Banking, financial-service or goal-oriented retail service, cash handling, digital banking comfort and bilingual Spanish.
@@ -997,7 +999,7 @@ Romeoville · **Open on employer site** · Card `stretch-S1` · Now Stretch jobs
 
 ### Dentons US LLP — Accounts Payable Clerk
 
-Chicago · **Open on employer site** · Card `strong-N25` · Now Stretch jobs, apply first (S8)
+Chicago · **Open on employer site** · Card `strong-N25` · Now Stretch jobs, apply first (S10)
 
 - **Qualifications**  Strong organization, communication and Microsoft Office skills, and ability to work accurately in a high-volume setting.
 - **Preferred or worth confirming**  Law-firm AP, 3E and Chrome River.
@@ -1012,7 +1014,7 @@ Chicago · **Open on employer site** · Card `strong-N25` · Now Stretch jobs, a
 
 ### Solina — Purchasing Coordinator (R-1007)
 
-Bolingbrook · also listed for Eastvale, California · **Open on employer site** · Card `stretch-S4` · Now Stretch jobs, apply first (S9)
+Bolingbrook · also listed for Eastvale, California · **Open on employer site** · Card `stretch-S4` · Now Stretch jobs, apply first (S5)
 
 - **Qualifications**  High school diploma or equivalent; an associate’s or bachelor’s degree in business or supply chain is preferred. About two years of purchasing, administrative or supply chain work (manufacturing preferred) or other transferable experience, Microsoft Office with strong Excel, and ERP or MRP procurement systems.
 - **Preferred or worth confirming**  Any combination of education and experience is considered. The posting’s primary location reads Eastvale, California, so confirm that Bolingbrook is the hiring site. Employment depends on a reference check, a criminal background check and a drug screen.
@@ -1027,7 +1029,7 @@ Bolingbrook · also listed for Eastvale, California · **Open on employer site**
 
 ### Cozzini Bros. — Senior AR Analyst
 
-Chicago · 8430 W Bryn Mawr Ave (near O’Hare) · hybrid · **Listed on job board** · Card `stretch-P2` · Now Stretch jobs, strong alternatives (A1)
+Chicago · 8430 W Bryn Mawr Ave (near O’Hare) · hybrid · **Listed on job board** · Card `stretch-P2` · Now Stretch jobs, strong alternatives (A2)
 
 - **Qualifications**  At least five years of accounts receivable and credit/collections experience, professional verbal and written communication, and proficient Excel.
 - **Preferred or worth confirming**  National account collections experience is a plus. Customer emails and collection notes are kept in NetSuite.
@@ -1042,7 +1044,7 @@ Chicago · 8430 W Bryn Mawr Ave (near O’Hare) · hybrid · **Listed on job boa
 
 ### AAR — Credit Analyst
 
-Wood Dale · on-site · **Open on employer site** · Card `stretch-P3` · Now Stretch jobs, strong alternatives (A2)
+Wood Dale · on-site · **Open on employer site** · Card `stretch-P3` · Now Stretch jobs, strong alternatives (A10)
 
 - **Qualifications**  Four years of experience in a credit-related role, with an associate degree, or four years of related experience, or an equivalent combination; Excel and Word; basic accounting principles and the general ledger.
 - **Preferred or worth confirming**  No separate preferred list. Analytical, problem-solving and communication skills are named.
@@ -1057,7 +1059,7 @@ Wood Dale · on-site · **Open on employer site** · Card `stretch-P3` · Now St
 
 ### Express 4X4 Truck Rental (Sasser) — Senior Accounts Receivable Specialist
 
-Oak Brook · hybrid · **Listed on job board** · Card `stretch-P7` · Now Stretch jobs, strong alternatives (A3)
+Oak Brook · hybrid · **Listed on job board** · Card `stretch-P7` · Now Stretch jobs, strong alternatives (A1)
 
 - **Qualifications**  High school diploma or GED; a minimum of 5 years of accounts receivable or collections experience; working knowledge of GAAP; strong Excel.
 - **Preferred or worth confirming**  A bachelor’s degree in accounting or a related field is strongly preferred; accounting software experience, Intacct a plus.
@@ -1072,7 +1074,7 @@ Oak Brook · hybrid · **Listed on job board** · Card `stretch-P7` · Now Stret
 
 ### Wintrust — Fraud Analyst
 
-Rosemont · **Open on employer site** · Card `stretch-S3` · Now Stretch jobs, strong alternatives (A4)
+Rosemont · **Open on employer site** · Card `stretch-S3` · Now Stretch jobs, strong alternatives (A15)
 
 - **Qualifications**  High school or equivalent, two or more years in one of the listed fraud, risk or banking backgrounds, fraud case-management tools such as Verafin, Alloy, Actimize, ACI or FIS Falcon, and Word, Excel and Outlook.
 - **Preferred or worth confirming**  Highlight direct bank transaction or claims experience where applicable.
@@ -1088,7 +1090,7 @@ Rosemont · **Open on employer site** · Card `stretch-S3` · Now Stretch jobs, 
 
 ### Henricksen — Accounts Payable Specialist
 
-Oak Brook · **Open on employer site** · Card `strong-N9` · Now Stretch jobs, strong alternatives (A5)
+Oak Brook · **Open on employer site** · Card `strong-N9` · Now Stretch jobs, strong alternatives (A3)
 
 - **Qualifications**  Three years of AP, spreadsheet and PDF skills, familiarity with digital signatures and paperless workflows, and strong communication.
 - **Preferred or worth confirming**  AS/400 P8 and advanced Excel.
@@ -1103,7 +1105,7 @@ Oak Brook · **Open on employer site** · Card `strong-N9` · Now Stretch jobs, 
 
 ### Metra — Office Services Clerk Lead
 
-Chicago · **Open on employer site** · Card `strong-R2` · Now Stretch jobs, strong alternatives (A6)
+Chicago · **Open on employer site** · Card `strong-R2` · Now Stretch jobs, strong alternatives (A20)
 
 - **Qualifications**  High school diploma plus three years of office administration, good data entry, 30 words a minute and the ability to lift up to 50 pounds.
 - **Preferred or worth confirming**  Microsoft AX or other ERP experience. Confirm the work location and schedule.
@@ -1118,7 +1120,7 @@ Chicago · **Open on employer site** · Card `strong-R2` · Now Stretch jobs, st
 
 ### BEAR Construction — Accounts Payable Specialist
 
-Rolling Meadows · **Open on employer site** · Card `strong-N24` · Now Stretch jobs, strong alternatives (A7)
+Rolling Meadows · **Open on employer site** · Card `strong-N24` · Now Stretch jobs, strong alternatives (A14)
 
 - **Qualifications**  High school or equivalent, two years in AP or related work, Outlook, Word and Excel, organization and attention to detail.
 - **Preferred or worth confirming**  Construction-vendor documentation and purchase-order controls are relevant.
@@ -1133,7 +1135,7 @@ Rolling Meadows · **Open on employer site** · Card `strong-N24` · Now Stretch
 
 ### Reliable Safety & Flow — Accounts Payable Specialist
 
-Oak Brook · **Open on employer site** · Card `strong-N27` · Now Stretch jobs, strong alternatives (A8)
+Oak Brook · **Open on employer site** · Card `strong-N27` · Now Stretch jobs, strong alternatives (A13)
 
 - **Qualifications**  Two to four years of accounts payable, including at least two years of three-way matching of order, proof of delivery and invoice; ERP experience such as M3, D365, Oracle, JD Edwards or SAP; and full-cycle AP knowledge.
 - **Preferred or worth confirming**  AP experience in manufacturing, distribution or supply chain. Medius is a plus.
@@ -1148,7 +1150,7 @@ Oak Brook · **Open on employer site** · Card `strong-N27` · Now Stretch jobs,
 
 ### Ace Hardware — Accounts Payable Associate (REQ-33649)
 
-Oak Brook · **Open on employer site** · Card `strong-S3` · Now Stretch jobs, strong alternatives (A9)
+Oak Brook · **Open on employer site** · Card `strong-S3` · Now Stretch jobs, worth a look (B26)
 
 - **Qualifications**  Associate degree or relevant high-volume corporate AP work. Word and strong Excel including formulas and pivot tables.
 - **Preferred or worth confirming**  Relevant experience in a large corporate environment supports the education alternative.
@@ -1163,7 +1165,7 @@ Oak Brook · **Open on employer site** · Card `strong-S3` · Now Stretch jobs, 
 
 ### Chervon North America — AP Specialist
 
-Naperville · **Listed on job board** · Card `strong-B5` · Now Stretch jobs, strong alternatives (A10)
+Naperville · **Listed on job board** · Card `strong-B5` · Now Stretch jobs, strong alternatives (A4)
 
 - **Qualifications**  Strong Word and Excel and clear communication. The posting references a finance or accounting degree and two to three years of equivalent experience in the same qualification.
 - **Preferred or worth confirming**  Bachelor’s preferred and Oracle ERP helpful.
@@ -1178,7 +1180,7 @@ Naperville · **Listed on job board** · Card `strong-B5` · Now Stretch jobs, s
 
 ### Damotech — Bilingual Logistics Coordinator
 
-Lockport and Naperville · **Listed on job board** · Card `stretch-N15` · Now Stretch jobs, strong alternatives (A11)
+Lockport and Naperville · **Listed on job board** · Card `stretch-N15` · Now Stretch jobs, apply first (S3)
 
 - **Qualifications**  English and Spanish, one to three years of project coordination, and experience with installation scheduling, field service, warehouse operations or logistics.
 - **Preferred or worth confirming**  Experience coordinating installers, project managers, operations and customers.
@@ -1193,7 +1195,7 @@ Lockport and Naperville · **Listed on job board** · Card `stretch-N15` · Now 
 
 ### Madden Mental Health Center (Illinois Department of Human Services) — Office Coordinator
 
-Hines · **Open on employer site** · Card `stretch-R3` · Now Stretch jobs, strong alternatives (A12)
+Hines · **Open on employer site** · Card `stretch-R3` · Now Stretch jobs, strong alternatives (A9)
 
 - **Qualifications**  High school diploma plus two years of related office work (two years of business college or independent business experience can substitute) and 30 words a minute.
 - **Preferred or worth confirming**  Ask about union membership and how timekeeping is handled.
@@ -1208,7 +1210,7 @@ Hines · **Open on employer site** · Card `stretch-R3` · Now Stretch jobs, str
 
 ### Magid Glove & Safety — Distributor Sales Representative
 
-Romeoville · **Open on employer site** · Card `stretch-R5` · Now Stretch jobs, strong alternatives (A13)
+Romeoville · **Open on employer site** · Card `stretch-R5` · Now Stretch jobs, apply first (S6)
 
 - **Qualifications**  High school diploma and at least three years handling customer inquiries, orders or inside sales by phone; AS400 and CRM familiarity.
 - **Preferred or worth confirming**  Bachelor’s degree preferred, not required.
@@ -1223,7 +1225,7 @@ Romeoville · **Open on employer site** · Card `stretch-R5` · Now Stretch jobs
 
 ### First Chicago Insurance — Auto Claims Adjuster Trainee
 
-Bedford Park · **Open on employer site** · Card `stretch-R4` · Now Stretch jobs, strong alternatives (A14)
+Bedford Park · **Open on employer site** · Card `stretch-R4` · Now Stretch jobs, strong alternatives (A18)
 
 - **Qualifications**  Customer service experience plus analytical, organizational and phone skills. No degree is listed as required, though the ad is aimed at recent and upcoming graduates.
 - **Preferred or worth confirming**  Ask whether work experience stands in for the graduate focus and where in the range trainees start.
@@ -1238,7 +1240,7 @@ Bedford Park · **Open on employer site** · Card `stretch-R4` · Now Stretch jo
 
 ### Elevate — Bilingual Program Support Associate
 
-Remote · Chicago listed · **Listed on job board** · Card `stretch-N13` · Now Stretch jobs, strong alternatives (A15)
+Remote · Chicago listed · **Listed on job board** · Card `stretch-N13` · Now Stretch jobs, strong alternatives (A17)
 
 - **Qualifications**  Bilingual English and Spanish, advanced CRM such as Salesforce, two to four years of relevant experience or capacity to support several comparable programs, and multitasking.
 - **Preferred or worth confirming**  Bachelor’s degree preferred.
@@ -1253,7 +1255,7 @@ Remote · Chicago listed · **Listed on job board** · Card `stretch-N13` · Now
 
 ### Advocate Health — Accounts Payable Analyst
 
-Oak Brook · **Open on employer site** · Card `stretch-A3` · Now Stretch jobs, strong alternatives (A16)
+Oak Brook · **Open on employer site** · Card `stretch-A3` · Now Stretch jobs, closed or unconfirmed
 
 - **Qualifications**  Bachelor’s preferred or three years of directly relevant healthcare AP accepted in lieu of the degree. Board copy cites a related-experience minimum with potential waiver.
 - **Preferred or worth confirming**  Healthcare AP, procure-to-pay and electronic invoice file handling.
@@ -1269,7 +1271,7 @@ Oak Brook · **Open on employer site** · Card `stretch-A3` · Now Stretch jobs,
 
 ### Savista — Eligibility Specialist I – Bilingual Spanish
 
-Olympia Fields · **Listed on job board** · Card `stretch-N2` · Now Stretch jobs, strong alternatives (A17)
+Olympia Fields · **Listed on job board** · Card `stretch-N2` · Now Stretch jobs, strong alternatives (A22)
 
 - **Qualifications**  High school or GED, English and Spanish proficiency, at least one year customer-facing work, reliable transport and driver’s license. Nearby hospital coverage may be needed.
 - **Preferred or worth confirming**  Healthcare, financial counseling, insurance verification, public assistance programs or medical AR.
@@ -1284,7 +1286,7 @@ Olympia Fields · **Listed on job board** · Card `stretch-N2` · Now Stretch jo
 
 ### United Airlines — Analyst – Fraud Operations
 
-Remote · Chicago listed · **Listed on job board** · Card `stretch-N10` · Now Stretch jobs, strong alternatives (A18)
+Remote · Chicago listed · **Listed on job board** · Card `stretch-N10` · Now Stretch jobs, strong alternatives (A21)
 
 - **Qualifications**  A bachelor’s degree or equivalent experience and at least two years reviewing alerts, transactions or customer activity in fraud, customer service or operations.
 - **Preferred or worth confirming**  Case-management, fraud, identity, payment, contact center or visualization tools.
@@ -1299,7 +1301,7 @@ Remote · Chicago listed · **Listed on job board** · Card `stretch-N10` · Now
 
 ### Wintrust Wealth Management — Trust Associate I
 
-Rosemont · **Open on employer site** · Card `stretch-N14` · Now Stretch jobs, strong alternatives (A19)
+Rosemont · **Open on employer site** · Card `stretch-N14` · Now Stretch jobs, worth a look (B27)
 
 - **Qualifications**  One to three years in a supporting role, careful record handling and clear client communication.
 - **Preferred or worth confirming**  Associate or bachelor degree preferred.
@@ -1314,7 +1316,7 @@ Rosemont · **Open on employer site** · Card `stretch-N14` · Now Stretch jobs,
 
 ### Oak Street Health · CVS Health — Welcome Coordinator – Bilingual Spanish Required
 
-Blue Island · **Open on employer site** · Card `stretch-N3` · Now Stretch jobs, strong alternatives (A20)
+Blue Island · **Open on employer site** · Card `stretch-N3` · Now Stretch jobs, strong alternatives (A23)
 
 - **Qualifications**  Spanish for this opening, strong computer skills, basics of Google Workspace, professional phone skills and US work authorization.
 - **Preferred or worth confirming**  Customer service and some college are strongly preferred.
@@ -1329,7 +1331,7 @@ Blue Island · **Open on employer site** · Card `stretch-N3` · Now Stretch job
 
 ### AdventHealth — Registration Specialist
 
-Bolingbrook · **Open on employer site** · Card `stretch-N6` · Now Stretch jobs, strong alternatives (A21)
+Bolingbrook · **Open on employer site** · Card `stretch-N6` · Now Stretch jobs, closed or unconfirmed
 
 - **Qualifications**  High school graduate or equivalent, precise customer communications and ability to work across registration and insurance processes.
 - **Preferred or worth confirming**  Associate degree, one year of customer service, and insurance benefits knowledge preferred.
@@ -1344,7 +1346,7 @@ Bolingbrook · **Open on employer site** · Card `stretch-N6` · Now Stretch job
 
 ### Athletico — Spanish Speaking Front Office Coordinator
 
-Melrose Park · **Open on employer site** · Card `stretch-N7` · Now Stretch jobs, strong alternatives (A22)
+Melrose Park · **Open on employer site** · Card `stretch-N7` · Now Stretch jobs, worth a look (B32)
 
 - **Qualifications**  High school diploma or GED and one to two years of customer service. This listing targets Spanish-speaking support.
 - **Preferred or worth confirming**  Healthcare administration, insurance knowledge and experience requesting or processing payments.
@@ -1359,7 +1361,7 @@ Melrose Park · **Open on employer site** · Card `stretch-N7` · Now Stretch jo
 
 ### Old National Bank — Digital Consumer Lending Specialist
 
-Tinley Park · also listed for Chanhassen, Minnesota · **Open on employer site** · Card `near-R29` · Now Stretch jobs, strong alternatives (A23)
+Tinley Park · also listed for Chanhassen, Minnesota · **Open on employer site** · Card `near-R29` · Now Stretch jobs, strong alternatives (A24)
 
 - **Qualifications**  Two to three years of consumer lending experience and call center experience, and NMLS (listed as required). A bachelor’s degree in business or finance is preferred, or equivalent work experience; three to five years of banking experience is preferred. Microsoft products and bank software.
 - **Preferred or worth confirming**  Ask how the NMLS requirement works for a new hire, and whether collections, loan servicing or call center credit work counts toward the lending experience.
@@ -1374,7 +1376,7 @@ Tinley Park · also listed for Chanhassen, Minnesota · **Open on employer site*
 
 ### Oncourse Home Solutions — Contact Center Customer & Sales Representative
 
-Naperville · **Listed on job board** · Card `stretch-S5` · Now Stretch jobs, strong alternatives (A24)
+Naperville · **Listed on job board** · Card `stretch-S5` · Now Stretch jobs, worth a look (B33)
 
 - **Qualifications**  At least one year of sales or customer-facing work, comfort with scripts and multiple screens, and motivation to meet commission goals.
 - **Preferred or worth confirming**  High-volume contact center sales, quota attainment, subscription or home services sales, Salesforce or HubSpot.
@@ -1389,7 +1391,7 @@ Naperville · **Listed on job board** · Card `stretch-S5` · Now Stretch jobs, 
 
 ### Ozinga — Inside Sales Representative
 
-Mokena · **Open on employer site** · Card `stretch-P8` · Now Stretch jobs, worth a look (B1)
+Mokena · **Open on employer site** · Card `stretch-P8` · Now Stretch jobs, strong alternatives (A5)
 
 - **Qualifications**  High school diploma or equivalent; general knowledge of ready-mix products and building materials; customer service aptitude, negotiation and communication skills; proficient in Microsoft Suite.
 - **Preferred or worth confirming**  A bachelor’s degree and ready-mix or building-materials sales experience are preferred.
@@ -1404,7 +1406,7 @@ Mokena · **Open on employer site** · Card `stretch-P8` · Now Stretch jobs, wo
 
 ### Republic Bank of Chicago — Loan Operations Team 3
 
-Greater Chicago Area · hybrid (office not stated) · **Listed on job board** · Card `stretch-P9` · Now Stretch jobs, worth a look (B2)
+Greater Chicago Area · hybrid (office not stated) · **Listed on job board** · Card `stretch-P9` · Now Stretch jobs, worth a look (B9)
 
 - **Qualifications**  High school diploma or equivalent; familiarity with lending and general banking concepts; Microsoft Excel, Word and Outlook; strong communication, organization and customer service.
 - **Preferred or worth confirming**  2 years of loan processing or loan servicing experience with a focus on commercial lending is preferred.
@@ -1419,7 +1421,7 @@ Greater Chicago Area · hybrid (office not stated) · **Listed on job board** ·
 
 ### JPMorganChase — Loan Origination Specialist III
 
-Chicago · 131 S Dearborn St (Loop) · **Listed on job board** · Card `stretch-P5` · Now Stretch jobs, worth a look (B3)
+Chicago · 131 S Dearborn St (Loop) · **Listed on job board** · Card `stretch-P5` · Now Stretch jobs, worth a look (B19)
 
 - **Qualifications**  At least one year supporting loan origination, loan processing, documentation review or a related lending operations function, baseline knowledge of loan origination workflows and documentation types, and time management, issue resolution and stakeholder communication skills.
 - **Preferred or worth confirming**  Knowledge of lending controls and documentation standards, higher-complexity transactions and process improvement work.
@@ -1434,7 +1436,7 @@ Chicago · 131 S Dearborn St (Loop) · **Listed on job board** · Card `stretch-
 
 ### Cook County Health — Third Party Billing and Follow Up Representative
 
-Matteson · 600 Holiday Plaza Dr · **Open on employer site** · Card `stretch-R8` · Now Stretch jobs, worth a look (B4)
+Matteson · 600 Holiday Plaza Dr · **Open on employer site** · Card `stretch-R8` · Now Stretch jobs, worth a look (B5)
 
 - **Qualifications**  High school diploma plus one year of healthcare billing.
 - **Preferred or worth confirming**  Bilingual skills are preferred.
@@ -1449,7 +1451,7 @@ Matteson · 600 Holiday Plaza Dr · **Open on employer site** · Card `stretch-R
 
 ### Will County Health Department — Reimbursement Specialist (BH/076)
 
-Monee · **Open on employer site** · Card `stretch-R7` · Now Stretch jobs, worth a look (B5)
+Monee · **Open on employer site** · Card `stretch-R7` · Now Stretch jobs, closed or unconfirmed
 
 - **Qualifications**  High school diploma plus two years of medical or program billing, and a driver’s license.
 - **Preferred or worth confirming**  Spanish is desired.
@@ -1464,7 +1466,7 @@ Monee · **Open on employer site** · Card `stretch-R7` · Now Stretch jobs, wor
 
 ### Edward Don & Company (Sysco) — Credit Supervisor
 
-Woodridge · **Open on employer site** · Card `stretch-P4` · Now Stretch jobs, worth a look (B6)
+Woodridge · **Open on employer site** · Card `stretch-P4` · Now Stretch jobs, worth a look (B10)
 
 - **Qualifications**  A bachelor’s degree with four years of credit/collections in a high-volume distribution environment, or a high school diploma with seven to nine years, or an equivalent combination; intermediate to advanced A/R software, Excel and Word; experience managing a team.
 - **Preferred or worth confirming**  A degree in business, finance or accounting, prior supervisory experience, NACM certifications (CBA, CCRA, CBF) and SAP.
@@ -1479,7 +1481,7 @@ Woodridge · **Open on employer site** · Card `stretch-P4` · Now Stretch jobs,
 
 ### Randa Apparel & Accessories — Associate Account Executive
 
-Rosemont · hybrid · **Listed on job board** · Card `stretch-P10` · Now Stretch jobs, worth a look (B7)
+Rosemont · hybrid · **Listed on job board** · Card `stretch-P10` · Now Stretch jobs, strong alternatives (A16)
 
 - **Qualifications**  Bachelor’s degree or equivalent degree or experience; 0–2 years of sales or buying experience (internships count); knowledge of retail math; Outlook and Microsoft Office, especially Excel.
 - **Preferred or worth confirming**  Retail buying office or vendor/wholesale industry experience.
@@ -1494,7 +1496,7 @@ Rosemont · hybrid · **Listed on job board** · Card `stretch-P10` · Now Stret
 
 ### Glanbia — Customer Service Coordinator
 
-Downers Grove (or North Aurora) · hybrid · **Listed on job board** · Card `stretch-P11` · Now Stretch jobs, worth a look (B8)
+Downers Grove (or North Aurora) · hybrid · **Listed on job board** · Card `stretch-P11` · Now Stretch jobs, worth a look (B11)
 
 - **Qualifications**  A bachelor’s degree is listed as required, with a minimum of 4 years of customer service or similar experience. Working knowledge of Microsoft Office, SAP SD and pricing procedures, and EDI transactions; experience handling larger strategic customers.
 - **Preferred or worth confirming**  Nothing is listed separately as preferred; broad knowledge of the supply chain organization is asked for.
@@ -1509,7 +1511,7 @@ Downers Grove (or North Aurora) · hybrid · **Listed on job board** · Card `st
 
 ### Illinois Attorney General — Administrative Clerk 26-35
 
-Chicago · **Open on employer site** · Card `stretch-R9` · Now Stretch jobs, worth a look (B9)
+Chicago · **Open on employer site** · Card `stretch-R9` · Now Stretch jobs, worth a look (B24)
 
 - **Qualifications**  Associate’s-level training in management, business or public administration plus two years of professional administrative clerical work, or a clerical training program plus three years of related work.
 - **Preferred or worth confirming**  Ask whether work experience can stand in for the training requirement.
@@ -1524,7 +1526,7 @@ Chicago · **Open on employer site** · Card `stretch-R9` · Now Stretch jobs, w
 
 ### PNC — Bilingual Spanish Teller
 
-Crest Hill · **Open on employer site** · Card `stretch-N4` · Now Stretch jobs, worth a look (B10)
+Crest Hill · **Open on employer site** · Card `stretch-N4` · Now Stretch jobs, worth a look (B29)
 
 - **Qualifications**  Spanish speaking assessment required. The posting says this level typically requires no specific degree, experience, certification or license.
 - **Preferred or worth confirming**  Customer-facing service, referrals, technology education and risk awareness are relevant skills.
@@ -1539,7 +1541,7 @@ Crest Hill · **Open on employer site** · Card `stretch-N4` · Now Stretch jobs
 
 ### Fifth Third Bank — CSR/Teller – Orland Park – FT
 
-Orland Park, IL 60462 · **Open on employer site** · Card `stretch-N24` · Now Stretch jobs, worth a look (B11)
+Orland Park, IL 60462 · **Open on employer site** · Card `stretch-N24` · Now Stretch jobs, worth a look (B15)
 
 - **Qualifications**  High school diploma or GED; extensive cash handling; comfort with the public and the dress code; knowledge of retail policies and procedures; initiative and sound judgment; flexibility in scheduling.
 - **Preferred or worth confirming**  No Spanish requirement or preference is stated. Ask about the start rate within the posted range, the regular schedule including any Saturdays, and how the teller job leads to personal banker or operations roles.
@@ -1554,7 +1556,7 @@ Orland Park, IL 60462 · **Open on employer site** · Card `stretch-N24` · Now 
 
 ### Old National Bank — Client Service Representative
 
-Tinley Park · **Open on employer site** · Card `stretch-N25` · Now Stretch jobs, worth a look (B12)
+Tinley Park · **Open on employer site** · Card `stretch-N25` · Now Stretch jobs, worth a look (B28)
 
 - **Qualifications**  High school diploma or GED equivalent.
 - **Preferred or worth confirming**  One to two years of banking, sales or customer service experience and two or more years of cash handling or teller experience are preferred. Ask where in the $17.00–$27.50 range a new hire starts, the regular schedule including Saturdays, and whether the job is tied to one branch or covers several in the market.
@@ -1569,7 +1571,7 @@ Tinley Park · **Open on employer site** · Card `stretch-N25` · Now Stretch jo
 
 ### Fifth Third Bank — Float CSR/Teller – South Holland – Full-Time
 
-South Holland, IL 60473 · **Open on employer site** · Card `stretch-N26` · Now Stretch jobs, worth a look (B13)
+South Holland, IL 60473 · **Open on employer site** · Card `stretch-N26` · Now Stretch jobs, worth a look (B16)
 
 - **Qualifications**  High school diploma or GED; extensive cash handling; comfort with the public and the dress code; knowledge of retail policies and procedures; initiative and sound judgment; flexibility in scheduling.
 - **Preferred or worth confirming**  No Spanish requirement or preference is stated. The posting adds the ability to work collaboratively in different financial centers and says travel will be required. Ask which centers the float covers, how travel is handled, the start rate within the posted range and the regular schedule including Saturdays.
@@ -1584,7 +1586,7 @@ South Holland, IL 60473 · **Open on employer site** · Card `stretch-N26` · No
 
 ### Will County Health Department — Interpreter Clerk – Bilingual Spanish (CHC/052)
 
-Joliet · **Open on employer site** · Card `stretch-R6` · Now Stretch jobs, worth a look (B14)
+Joliet · **Open on employer site** · Card `stretch-R6` · Now Stretch jobs, worth a look (B30)
 
 - **Qualifications**  High school diploma, one year of interpreting in a health or social service setting, and a language assessment.
 - **Preferred or worth confirming**  Ask whether interpreting done informally at work counts toward the year of experience.
@@ -1599,7 +1601,7 @@ Joliet · **Open on employer site** · Card `stretch-R6` · Now Stretch jobs, wo
 
 ### CorVel — Workers’ Compensation Claims Specialist
 
-Downers Grove · **Open on employer site** · Card `stretch-A5` · Now Stretch jobs, worth a look (B15)
+Downers Grove · **Open on employer site** · Card `stretch-A5` · Now Stretch jobs, worth a look (B17)
 
 - **Qualifications**  A bachelor’s degree or combination of education and related experience, strong communication and problem solving, Excel, and a current workers’ compensation license or certification kept up during employment.
 - **Preferred or worth confirming**  At least one year of insurance industry and claims management experience. Ask which license is needed on day one.
@@ -1615,7 +1617,7 @@ Downers Grove · **Open on employer site** · Card `stretch-A5` · Now Stretch j
 
 ### Independence Pet Group — Accounts Payable Specialist
 
-Remote · US-based · **Open on employer site** · Card `strong-N26` · Now Stretch jobs, worth a look (B16)
+Remote · US-based · **Open on employer site** · Card `strong-N26` · Now Stretch jobs, worth a look (B31)
 
 - **Qualifications**  High school or equivalent, three or more years of high-volume accounts payable, month-end accrual work, research on unbilled expenses and discrepancies, and strong Excel including lookups and pivot tables.
 - **Preferred or worth confirming**  Business or accounting coursework and experience with ERP or accounts payable software.
@@ -1630,7 +1632,7 @@ Remote · US-based · **Open on employer site** · Card `strong-N26` · Now Stre
 
 ### Reverb — Trust & Safety Intelligence Analyst
 
-Chicago · **Open on employer site** · Card `stretch-N11` · Now Stretch jobs, worth a look (B17)
+Chicago · **Open on employer site** · Card `stretch-N11` · Now Stretch jobs, worth a look (B18)
 
 - **Qualifications**  Experience in fraud, trust and safety, payments risk, investigations, analytics or a related field, plus experience using data to evaluate risk and maintaining structured documentation.
 - **Preferred or worth confirming**  SQL, business intelligence tools, fraud systems, control testing or change management.
@@ -1645,7 +1647,7 @@ Chicago · **Open on employer site** · Card `stretch-N11` · Now Stretch jobs, 
 
 ### Diocese of Joliet — Bilingual Office Administrator to the Bishop
 
-Crest Hill · **Open on employer site** · Card `near-R19` · Now Stretch jobs, worth a look (B18)
+Crest Hill · **Open on employer site** · Card `near-R19` · Now Stretch jobs, worth a look (B4)
 
 - **Qualifications**  Professional English and Spanish, including drafting and proofreading Spanish correspondence; at least five years of executive-level administrative support; a bachelor’s degree preferred, or an equivalent mix of education and experience.
 - **Preferred or worth confirming**  Catholic or mission-driven experience is strongly preferred.
@@ -1660,7 +1662,7 @@ Crest Hill · **Open on employer site** · Card `near-R19` · Now Stretch jobs, 
 
 ### Byram Healthcare — Collections Associate
 
-Downers Grove · **Listed on job board** · Card `stretch-N12` · Now Stretch jobs, worth a look (B19)
+Downers Grove · **Listed on job board** · Card `stretch-N12` · Now Stretch jobs, worth a look (B34)
 
 - **Qualifications**  High school diploma or equivalent, one year of customer service or related experience, Microsoft Office and familiarity with medical terminology and insurance codes.
 - **Preferred or worth confirming**  Medical equipment, insurer communication and claims documentation experience.
@@ -1675,7 +1677,7 @@ Downers Grove · **Listed on job board** · Card `stretch-N12` · Now Stretch jo
 
 ### RB Global · IAA — Buyer Care Specialist I
 
-Westchester · **Open on employer site** · Card `stretch-N17` · Now Stretch jobs, worth a look (B20)
+Westchester · **Open on employer site** · Card `stretch-N17` · Now Stretch jobs, worth a look (B35)
 
 - **Qualifications**  Three years of customer service and proficiency with Outlook, Word and Excel.
 - **Preferred or worth confirming**  English and Spanish is a plus on RB Global’s posting; automotive, insurance or car-rental background.
@@ -1690,7 +1692,7 @@ Westchester · **Open on employer site** · Card `stretch-N17` · Now Stretch jo
 
 ### Midland Federal Savings & Loan — Commercial Loan Booking Specialist
 
-Bridgeview · **Listed on job board** · Card `stretch-P6` · Now Stretch jobs, long shots (C1)
+Bridgeview · **Listed on job board** · Card `stretch-P6` · Now Stretch jobs, worth a look (B2)
 
 - **Qualifications**  Three to five years of commercial loan operations or loan booking is preferred, with strong knowledge of commercial lending documentation and loan structures, previous Fiserv experience, and Excel, Word and Outlook.
 - **Preferred or worth confirming**  Cleartouch is strongly preferred, along with loan origination and workflow systems.
@@ -1705,7 +1707,7 @@ Bridgeview · **Listed on job board** · Card `stretch-P6` · Now Stretch jobs, 
 
 ### Marquette Bank — Loan Documentation Specialist
 
-Orland Park · **Open on employer site** · Card `stretch-P13` · Now Stretch jobs, long shots (C2)
+Orland Park · **Open on employer site** · Card `stretch-P13` · Now Stretch jobs, worth a look (B1)
 
 - **Qualifications**  Minimum 5 years of experience with commercial real estate, construction and commercial loan documentation; working knowledge of bank operations, systems and regulatory guidelines.
 - **Preferred or worth confirming**  A bachelor’s degree is preferred, or a certification in business law, business finance or commercial real estate lending.
@@ -1720,7 +1722,7 @@ Orland Park · **Open on employer site** · Card `stretch-P13` · Now Stretch jo
 
 ### Ramp — Fraud Operations Specialist
 
-Remote · confirm Illinois eligibility · **Open on employer site** · Card `stretch-N9` · Now Stretch jobs, long shots (C3)
+Remote · confirm Illinois eligibility · **Open on employer site** · Card `stretch-N9` · Now Stretch jobs, long shots (C5)
 
 - **Qualifications**  At least two years of fraud prevention or investigations and relevant card, payment, invoice, lending or comparable experience. Shift flexibility required.
 - **Preferred or worth confirming**  NACHA rules, card network disputes, chargebacks, ACH recovery and startup or process-improvement experience.
@@ -1735,7 +1737,7 @@ Remote · confirm Illinois eligibility · **Open on employer site** · Card `str
 
 ### Adyen — Collections Analyst
 
-Chicago · hybrid · **Listed on job board** · Card `stretch-P12` · Now Stretch jobs, long shots (C4)
+Chicago · hybrid · **Listed on job board** · Card `stretch-P12` · Now Stretch jobs, long shots (C6)
 
 - **Qualifications**  Experience in collections, account recovery or credit operations at a lender, bank, fintech or payments company, with hands-on management of a portfolio of overdue business or consumer credit accounts and working knowledge of US collections and servicing regulations. Collections or CRM tools and Excel or Google Sheets; no years or degree are stated.
 - **Preferred or worth confirming**  Collecting on commercial credit products such as merchant cash advances, working capital loans and charge cards, familiarity with FDCPA and UDAAP, legal escalations and settlements, and SQL or Looker.
@@ -1750,7 +1752,7 @@ Chicago · hybrid · **Listed on job board** · Card `stretch-P12` · Now Stretc
 
 ### Wintrust — Default Loan Servicing Specialist
 
-Rosemont · **Open on employer site** · Card `stretch-A1` · Now Stretch jobs, long shots (C5)
+Rosemont · **Open on employer site** · Card `stretch-A1` · Now Stretch jobs, long shots (C7)
 
 - **Qualifications**  Seven or more years of residential bankruptcy law and foreclosure knowledge, strong communication, analysis and customer service, a bachelor’s degree or equivalent and advanced Excel.
 - **Preferred or worth confirming**  Collections, loss mitigation, workout group or law firm experience.
@@ -1766,7 +1768,7 @@ Rosemont · **Open on employer site** · Card `stretch-A1` · Now Stretch jobs, 
 
 ### First Chicago Insurance — Total Loss Claims Specialist
 
-Bedford Park · **Open on employer site** · Card `near-R24` · Now Stretch jobs, long shots (C6)
+Bedford Park · **Open on employer site** · Card `near-R24` · Now Stretch jobs, long shots (C21)
 
 - **Qualifications**  Two to three years of auto claims or auto-related work.
 - **Preferred or worth confirming**  Spanish; a degree is preferred, not required.
@@ -1781,7 +1783,7 @@ Bedford Park · **Open on employer site** · Card `near-R24` · Now Stretch jobs
 
 ### Illinois Attorney General — Legal Secretary 26-44
 
-Chicago · **Open on employer site** · Card `near-R22` · Now Stretch jobs, long shots (C7)
+Chicago · **Open on employer site** · Card `near-R22` · Now Stretch jobs, long shots (C22)
 
 - **Qualifications**  Two years of legal secretarial or business college plus one year of secretarial work, or high school plus three years of secretarial or related work.
 - **Preferred or worth confirming**  WordPerfect; a legal setting.
@@ -1796,7 +1798,7 @@ Chicago · **Open on employer site** · Card `near-R22` · Now Stretch jobs, lon
 
 ### First Chicago Insurance — Entry-level Claims Call Center Specialist
 
-Bedford Park · **Open on employer site** · Card `stretch-A4` · Now Stretch jobs, long shots (C8)
+Bedford Park · **Open on employer site** · Card `stretch-A4` · Now Stretch jobs, long shots (C23)
 
 - **Qualifications**  High school or equivalent, previous customer service, insurance, claims or high-volume call center experience, phone and organization skills, typing of at least 30 words per minute and comfort across several systems.
 - **Preferred or worth confirming**  Auto insurance or auto claims experience, insurance terminology and bilingual skills.
@@ -1885,7 +1887,7 @@ Markham · **Open on employer site** · Card `bridge-N2` · Now Degree bridge, a
 
 ### Revere Electric Supply — Accounts Payable Associate
 
-Mokena · **Listed on job board** · Card `strong-S2` · Now Degree bridge, apply first (S2)
+Mokena · **Listed on job board** · Card `strong-S2` · Now Degree bridge, apply first (S7)
 
 - **Qualifications**  High school diploma or equivalent, electrical distribution experience, Microsoft Office, basic accounting and the ability to prioritize independently. The posting also describes a background check and drug screen.
 - **Preferred or worth confirming**  Accounting associate degree, two to three years of AP or accounting work and Epicor Eclipse. A separate qualifications block mentions purchasing or operations experience.
@@ -1916,7 +1918,7 @@ Flossmoor · **Open on employer site** · Card `bridge-S1` · Now Degree bridge,
 
 ### Castle Automotive Group — Accounting Clerk
 
-Oakbrook Terrace · **Open on employer site** · Card `strong-N30` · Now Degree bridge, apply first (S4)
+Oakbrook Terrace · **Open on employer site** · Card `strong-N30` · Now Degree bridge, apply first (S8)
 
 - **Qualifications**  Strong computer skills, clear communication and a professional approach. Customer service experience is a plus.
 - **Preferred or worth confirming**  The listing title says Accounting Clerk and the description says Accounting Administrator; confirm which role is being filled.
@@ -1931,7 +1933,7 @@ Oakbrook Terrace · **Open on employer site** · Card `strong-N30` · Now Degree
 
 ### Lauterbach & Amen — Accounts Payable Clerk
 
-Naperville · **Open on employer site** · Card `bridge-N3` · Now Degree bridge, apply first (S5)
+Naperville · **Open on employer site** · Card `bridge-N3` · Now Degree bridge, apply first (S6)
 
 - **Qualifications**  Zero to two years of AP, general accounting knowledge, intermediate Microsoft Office and strong communication and organization.
 - **Preferred or worth confirming**  Setting up new vendors.
@@ -1946,7 +1948,7 @@ Naperville · **Open on employer site** · Card `bridge-N3` · Now Degree bridge
 
 ### Le Méridien / Crescent Hotels — Accounting Clerk
 
-Oak Brook · **Open on employer site** · Card `bridge-S2` · Now Degree bridge, apply first (S6)
+Oak Brook · **Open on employer site** · Card `bridge-S2` · Now Degree bridge, closed or unconfirmed
 
 - **Qualifications**  Associate degree, two to three years of related hotel-finance work or training, or equivalent combined education and experience. Strong computer skills.
 - **Preferred or worth confirming**  Hotel finance experience is one stated route.
@@ -1962,7 +1964,7 @@ Oak Brook · **Open on employer site** · Card `bridge-S2` · Now Degree bridge,
 
 ### Moraine Valley Community College — Human Resources Assistant
 
-Palos Hills · **Open on employer site** · Card `bridge-R2` · Now Degree bridge, apply first (S7)
+Palos Hills · **Open on employer site** · Card `bridge-R2` · Now Degree bridge, apply first (S9)
 
 - **Qualifications**  High school diploma and three years in HR, administrative assistant or customer service work; software testing is part of hiring.
 - **Preferred or worth confirming**  Associate degree; bilingual skills are welcomed.
@@ -1977,7 +1979,7 @@ Palos Hills · **Open on employer site** · Card `bridge-R2` · Now Degree bridg
 
 ### ENTACT — Accounts Payable Clerk
 
-Westmont · Naperville listed · **Open on employer site** · Card `strong-A6` · Now Degree bridge, strong alternatives (A1)
+Westmont · Naperville listed · **Open on employer site** · Card `strong-A6` · Now Degree bridge, apply first (S4)
 
 - **Qualifications**  Accounting software, Word, Excel and ten-key skills. Strong organization, detail and flexibility with deadlines.
 - **Preferred or worth confirming**  Two to three years of AP, Viewpoint accounting, familiarity with purchase orders and subcontracts.
@@ -1993,7 +1995,7 @@ Westmont · Naperville listed · **Open on employer site** · Card `strong-A6` �
 
 ### Lithotype — Accounts Payable Clerk
 
-Bolingbrook · **Listed on job board** · Card `strong-A5` · Now Degree bridge, strong alternatives (A2)
+Bolingbrook · **Listed on job board** · Card `strong-A5` · Now Degree bridge, closed or unconfirmed
 
 - **Qualifications**  High school or GED, two to four years of AP or general accounting or equivalent education and experience, enterprise financial systems and the ability to manage volume and deadlines.
 - **Preferred or worth confirming**  Accounting or business coursework or degree and printing industry background.
@@ -2009,7 +2011,7 @@ Bolingbrook · **Listed on job board** · Card `strong-A5` · Now Degree bridge,
 
 ### DuPage Overhead Garage Doors — Accounts Payable / Accounts Receivable Specialist
 
-Woodridge · **Listed on job board** · Card `bridge-N1` · Now Degree bridge, strong alternatives (A3)
+Woodridge · **Listed on job board** · Card `bridge-N1` · Now Degree bridge, apply first (S2)
 
 - **Qualifications**  AP, AR, bookkeeping or other accounting experience, debits and credits, double-entry concepts, Excel and QuickBooks. The description does not name a minimum degree.
 - **Preferred or worth confirming**  GAAP familiarity is preferred. SOX, technical, public or governmental accounting exposure is beneficial.
@@ -2024,7 +2026,7 @@ Woodridge · **Listed on job board** · Card `bridge-N1` · Now Degree bridge, s
 
 ### Chicagoland Equipment & Supply — AP/AR Specialist
 
-Hodgkins · **Open on employer site** · Card `bridge-A2` · Now Degree bridge, strong alternatives (A4)
+Hodgkins · **Open on employer site** · Card `bridge-A2` · Now Degree bridge, strong alternatives (A9)
 
 - **Qualifications**  High school or equivalent, at least three years of progressive AP and AR experience covering vendor payments, cash application and account research, three-way matching, an ERP or accounting system and Excel.
 - **Preferred or worth confirming**  Invoice capture, approval routing, automated collections or automated cash application.
@@ -2040,7 +2042,7 @@ Hodgkins · **Open on employer site** · Card `bridge-A2` · Now Degree bridge, 
 
 ### Berwyn North SD 98 — Accounts Payable Generalist
 
-Berwyn · **Open on employer site** · Card `bridge-A1` · Now Degree bridge, strong alternatives (A5)
+Berwyn · **Open on employer site** · Card `bridge-A1` · Now Degree bridge, strong alternatives (A10)
 
 - **Qualifications**  Working knowledge of payables, purchasing and internal controls, accounting software, Microsoft Office and Excel, and careful handling of confidential records.
 - **Preferred or worth confirming**  Bachelor’s in accounting, finance, business or a related field preferred; relevant experience may be considered. Payables or bookkeeping experience is preferred, and school or government accounting is a plus.
@@ -2056,7 +2058,7 @@ Berwyn · **Open on employer site** · Card `bridge-A1` · Now Degree bridge, st
 
 ### Shamrock Labels — Accounting Clerk
 
-Oak Brook · **Listed on job board** · Card `strong-N11` · Now Degree bridge, strong alternatives (A6)
+Oak Brook · **Listed on job board** · Card `strong-N11` · Now Degree bridge, worth a look (B8)
 
 - **Qualifications**  Accounting associate degree or equivalent applicable experience. Accurate invoice matching and documentation.
 - **Preferred or worth confirming**  Experience reconciling vendor statements and handling distribution documents is directly relevant.
@@ -2071,7 +2073,7 @@ Oak Brook · **Listed on job board** · Card `strong-N11` · Now Degree bridge, 
 
 ### Guardian Equipment — Accounting Specialist
 
-Chicago · **Listed on job board** · Card `stretch-N20` · Now Degree bridge, strong alternatives (A7)
+Chicago · **Listed on job board** · Card `stretch-N20` · Now Degree bridge, worth a look (B7)
 
 - **Qualifications**  High school diploma, three to five years of accounting or bookkeeping experience (co-ops and internships can count), Microsoft Office, accurate data entry and quick learning.
 - **Preferred or worth confirming**  Ask how tuition reimbursement works and which order or EDI systems are used.
@@ -2086,7 +2088,7 @@ Chicago · **Listed on job board** · Card `stretch-N20` · Now Degree bridge, s
 
 ### FLX Fabrication — Accounting Assistant
 
-Chicago · New City · **Listed on job board** · Card `bridge-N4` · Now Degree bridge, strong alternatives (A8)
+Chicago · New City · **Listed on job board** · Card `bridge-N4` · Now Degree bridge, apply first (S5)
 
 - **Qualifications**  Familiarity with QuickBooks or similar software, basic Excel and understanding of invoices, POs, credits and expense coding.
 - **Preferred or worth confirming**  One to three years AP, bookkeeping or accounting support, or relevant skills and training. Accounting coursework, bookkeeping certificate and multi-company work help.
@@ -2101,7 +2103,7 @@ Chicago · New City · **Listed on job board** · Card `bridge-N4` · Now Degree
 
 ### Saddle Creek Logistics Services — Accounting Clerk
 
-Joliet · **Open on employer site** · Card `strong-N29` · Now Degree bridge, strong alternatives (A9)
+Joliet · **Open on employer site** · Card `strong-N29` · Now Degree bridge, strong alternatives (A12)
 
 - **Qualifications**  High school diploma, two years of accounting experience marked required on Indeed (the description calls two to five years desirable), Microsoft Office, Excel and accounting principles.
 - **Preferred or worth confirming**  Additional education.
@@ -2116,7 +2118,7 @@ Joliet · **Open on employer site** · Card `strong-N29` · Now Degree bridge, s
 
 ### Milton Industries — Accounts Payable Clerk
 
-Chicago · **Open on employer site** · Card `strong-N10` · Now Degree bridge, strong alternatives (A10)
+Chicago · **Open on employer site** · Card `strong-N10` · Now Degree bridge, worth a look (B9)
 
 - **Qualifications**  One to three years of AP or general accounting, ERP invoice processing, Excel, three-way matching, GL coding and basic accounting.
 - **Preferred or worth confirming**  Associate or bachelor degree preferred with equivalent experience considered. Plex, manufacturing, freight or tariff invoices and 1099 work are pluses.
@@ -2131,7 +2133,7 @@ Chicago · **Open on employer site** · Card `strong-N10` · Now Degree bridge, 
 
 ### Prairie-Hills Elementary School District 144 — Anticipated Payroll Specialist
 
-Markham · **Open on employer site** · Card `bridge-N9` · Now Degree bridge, strong alternatives (A11)
+Markham · **Open on employer site** · Card `bridge-N9` · Now Degree bridge, strong alternatives (A6)
 
 - **Qualifications**  High school diploma and at least two years of related payroll-system experience or training, plus Excel and precise documentation.
 - **Preferred or worth confirming**  Associate degree, basic bookkeeping and familiarity with school payroll or pension processes.
@@ -2146,7 +2148,7 @@ Markham · **Open on employer site** · Card `bridge-N9` · Now Degree bridge, s
 
 ### Pace Suburban Bus — Administrative Secretary Payroll
 
-Bridgeview · **Open on employer site** · Card `bridge-R1` · Now Degree bridge, strong alternatives (A12)
+Bridgeview · **Open on employer site** · Card `bridge-R1` · Now Degree bridge, strong alternatives (A7)
 
 - **Qualifications**  High school diploma plus two or more years of office and automated payroll work.
 - **Preferred or worth confirming**  Experience with union contracts, Oracle Cloud and ADP.
@@ -2161,7 +2163,7 @@ Bridgeview · **Open on employer site** · Card `bridge-R1` · Now Degree bridge
 
 ### Village of Bolingbrook — Secretary (Level I), Community Development
 
-Bolingbrook · **Open on employer site** · Card `bridge-R3` · Now Degree bridge, strong alternatives (A13)
+Bolingbrook · **Open on employer site** · Card `bridge-R3` · Now Degree bridge, closed or unconfirmed
 
 - **Qualifications**  High school diploma and advanced office software skills; background check, physical and drug screen.
 - **Preferred or worth confirming**  Accounting or finance degree; OpenGov and Tyler Munis experience.
@@ -2176,7 +2178,7 @@ Bolingbrook · **Open on employer site** · Card `bridge-R3` · Now Degree bridg
 
 ### Henricksen — Purchasing Coordinator
 
-Oak Brook · **Open on employer site** · Card `bridge-N5` · Now Degree bridge, strong alternatives (A14)
+Oak Brook · **Open on employer site** · Card `bridge-N5` · Now Degree bridge, strong alternatives (A4)
 
 - **Qualifications**  High school diploma or equivalent and three years in professional administration.
 - **Preferred or worth confirming**  AS/400 P8, Microsoft 365, digital signatures and PDF workflows.
@@ -2191,7 +2193,7 @@ Oak Brook · **Open on employer site** · Card `bridge-N5` · Now Degree bridge,
 
 ### Oncourse Home Solutions — Specialist, Accounts Payable Compliance
 
-Naperville · **Open on employer site** · Card `bridge-N7` · Now Degree bridge, strong alternatives (A15)
+Naperville · **Open on employer site** · Card `bridge-N7` · Now Degree bridge, strong alternatives (A11)
 
 - **Qualifications**  High school, GED or equivalent experience, two years in AP, accounting operations or finance compliance, vendor-master and tax documentation, and AP payment controls.
 - **Preferred or worth confirming**  Associate degree and experience supporting 1099s, tax reporting and audit work.
@@ -2206,7 +2208,7 @@ Naperville · **Open on employer site** · Card `bridge-N7` · Now Degree bridge
 
 ### 41 North Contractors — Accounting Clerk
 
-Lisle · **Open on employer site** · Card `bridge-A3` · Now Degree bridge, strong alternatives (A16)
+Lisle · **Open on employer site** · Card `bridge-A3` · Now Degree bridge, strong alternatives (A8)
 
 - **Qualifications**  High school diploma, the posting’s stated three-to-seven-year professional accounting range, QuickBooks and proficiency in Excel, Word, Google tools and databases.
 - **Preferred or worth confirming**  Confirm whether construction accounting and subcontract experience are strict screens or preferred.
@@ -2237,7 +2239,7 @@ Woodridge · 800 South Frontage Road · **Open on employer site** · Card `near-
 
 ### Illinois Attorney General — Accountant, Charitable Trust 26-26
 
-Chicago · **Open on employer site** · Card `near-R23` · Now Degree bridge, worth a look (B2)
+Chicago · **Open on employer site** · Card `near-R23` · Now Degree bridge, worth a look (B4)
 
 - **Qualifications**  Bachelor’s preferred plus one year of accounting or auditing, or an equivalent mix of education and experience.
 - **Preferred or worth confirming**  The GovernmentJobs posting was open on December 5; applying needs a GovernmentJobs account.
@@ -2252,7 +2254,7 @@ Chicago · **Open on employer site** · Card `near-R23` · Now Degree bridge, wo
 
 ### Sequoia General Contracting — Accounting Administrator
 
-Aurora · **Listed on job board** · Card `stretch-N22` · Now Degree bridge, worth a look (B3)
+Aurora · **Listed on job board** · Card `stretch-N22` · Now Degree bridge, closed or unconfirmed
 
 - **Qualifications**  Organization, autonomy and consistent follow-through on deadlines. Confirm the minimum experience with the employer.
 - **Preferred or worth confirming**  Construction accounting coursework or experience, a business associate degree, Sage 100, Procore and DocuSign.
@@ -2267,7 +2269,7 @@ Aurora · **Listed on job board** · Card `stretch-N22` · Now Degree bridge, wo
 
 ### Lumity — Accounting and Operations Assistant
 
-Chicago and Maywood · **Listed on job board** · Card `bridge-N8` · Now Degree bridge, worth a look (B4)
+Chicago and Maywood · **Listed on job board** · Card `bridge-N8` · Now Degree bridge, worth a look (B10)
 
 - **Qualifications**  At least one year of organizational bookkeeping in QuickBooks Online and strong Microsoft 365 skills including Excel and SharePoint.
 - **Preferred or worth confirming**  Nonprofit experience is preferred.
@@ -2282,7 +2284,7 @@ Chicago and Maywood · **Listed on job board** · Card `bridge-N8` · Now Degree
 
 ### City of East Chicago — HR/Payroll Coordinator
 
-East Chicago, Indiana · **Listed on job board** · Card `bridge-N6` · Now Degree bridge, worth a look (B5)
+East Chicago, Indiana · **Listed on job board** · Card `bridge-N6` · Now Degree bridge, long shots (C3)
 
 - **Qualifications**  High school diploma or equivalent and working knowledge of payroll, timekeeping and personnel documentation.
 - **Preferred or worth confirming**  Associate degree, two years in payroll, accounting, HR or related administration, municipal work and HR or payroll systems.
@@ -2297,7 +2299,7 @@ East Chicago, Indiana · **Listed on job board** · Card `bridge-N6` · Now Degr
 
 ### First Chicago Insurance — Direct Bill Assistant
 
-Bedford Park · **Open on employer site** · Card `bridge-N10` · Now Degree bridge, long shots (C1)
+Bedford Park · **Open on employer site** · Card `bridge-N10` · Now Degree bridge, long shots (C2)
 
 - **Qualifications**  Pleasant phone manner, accurate data entry, multitasking, communication, Excel and Word.
 - **Preferred or worth confirming**  High school diploma with some accounting experience, an associate degree in business or accounting, and English and Spanish.
@@ -2312,7 +2314,7 @@ Bedford Park · **Open on employer site** · Card `bridge-N10` · Now Degree bri
 
 ### Apex — Accounting Intern
 
-Oak Brook · **Listed on job board** · Card `bridge-A4` · Now Degree bridge, long shots (C2)
+Oak Brook · **Listed on job board** · Card `bridge-A4` · Now Degree bridge, long shots (C4)
 
 - **Qualifications**  Currently pursuing a bachelor’s in accounting, finance or related field, Excel and accounting or ERP skills, and ability to meet the part-time schedule.
 - **Preferred or worth confirming**  Microsoft Business Central is ideal.
@@ -2402,7 +2404,7 @@ Remote · company based in Dearborn, Michigan · **Listed on job board** · Card
 
 ### NSI Group — Customer Operations Specialist
 
-Remote · must live within 1–2 hours of Elmhurst / Glendale Heights · **Listed on job board** · Card `near-P5` · Now Near misses, details still to read
+Remote · must live within 1–2 hours of Elmhurst / Glendale Heights · **Listed on job board** · Card `near-P5` · Now Near misses, closed or unconfirmed
 
 - **Qualifications**  The posting lists a bachelor’s degree in business administration or a related field and 2–3 years of experience in customer operations, sales support or order management. Strong Google Sheets and Google Workspace, macOS, and attention to detail.
 - **Preferred or worth confirming**  Consumer packaged goods or food industry experience, retail or supermarket-chain customers, ERP experience (SAP Business One a strong plus) and familiarity with EDI.
@@ -2809,7 +2811,7 @@ Tinley Park · **Verify availability** · Card `near-R25` · Now Near misses, cl
 
 ### TopBuild — Accounts Receivable Specialist
 
-Remote (United States) · **Open on employer site** · Card `strong-Q1` · Now Strong fit, apply first (S4)
+Remote (United States) · **Open on employer site** · Card `strong-Q1` · Now Strong fit, apply first (S9)
 
 - **Qualifications**  1–3 years of experience in credit and collections or billing, with basic accounting and finance knowledge; high school diploma or GED; excellent written and verbal communication, attention to detail and professionalism; proficiency in Microsoft Office and Outlook.
 - **Preferred or worth confirming**  Experience in building materials distribution, construction or insulation; ability to support Eastern Time business hours.
@@ -2824,7 +2826,7 @@ Remote (United States) · **Open on employer site** · Card `strong-Q1` · Now S
 
 ### SanMar — Accounts Receivable Specialist
 
-Remote (United States) · **Open on employer site** · Card `strong-Q2` · Now Strong fit, apply first (S7)
+Remote (United States) · **Open on employer site** · Card `strong-Q2` · Now Strong fit, strong alternatives (A2)
 
 - **Qualifications**  4+ years of collection or customer service experience; experience with large ERP systems, Microsoft D365 and Salesforce; self-directed and able to work with a team; strong negotiating and communication skills; understanding of risk management.
 - **Preferred or worth confirming**  Associate's degree; 4+ years of accounts receivable experience; experience in international shipping and import/trade/banking documents with D365.
@@ -2839,7 +2841,7 @@ Remote (United States) · **Open on employer site** · Card `strong-Q2` · Now S
 
 ### Instacart — Senior Credit and Collections Associate
 
-Remote (United States) · **Open on employer site** · Card `strong-Q3` · Now Strong fit, strong alternatives (A2)
+Remote (United States) · **Open on employer site** · Card `strong-Q3` · Now Strong fit, strong alternatives (A1)
 
 - **Qualifications**  3+ years of B2B collections experience, including resolving invoice disputes and customer payment issues; foundational understanding of B2B contracts and how their terms translate into billing; advanced proficiency in Excel or Google Sheets; strong verbal and written communication; ability to manage a daily task list across a portfolio and prioritize the highest-risk accounts.
 - **Preferred or worth confirming**  Experience managing large or strategic B2B customer accounts, ideally in retail or grocery; experience supporting credit reviews. The minimums also list experience building AI-assisted or automated workflows for collections, reconciliation, dispute tracking or reporting, and business systems such as HighRadius, Salesforce, Oracle Fusion and Google Workspace.
@@ -2854,7 +2856,7 @@ Remote (United States) · **Open on employer site** · Card `strong-Q3` · Now S
 
 ### Alliant Credit Union — Senior Collections Specialist
 
-Chicago area · hybrid, office not stated · **Open on employer site** · Card `strong-Q4` · Now Strong fit, strong alternatives (A6)
+Chicago area · hybrid, office not stated · **Open on employer site** · Card `strong-Q4` · Now Strong fit, strong alternatives (A11)
 
 - **Qualifications**  High school diploma or equivalent; minimum 2 years of collections or related experience.
 - **Preferred or worth confirming**  One secondary language (language not named).
@@ -2869,7 +2871,7 @@ Chicago area · hybrid, office not stated · **Open on employer site** · Card `
 
 ### USI Insurance Services (an Aon company) — AR Coordinator
 
-Remote (United States) · **Open on employer site** · Card `strong-Q5` · Now Strong fit, strong alternatives (A8)
+Remote (United States) · **Open on employer site** · Card `strong-Q5` · Now Strong fit, apply first (S8)
 
 - **Qualifications**  1–3 years of progressive experience in an AR department, with account reconciliation experience; MS Office and Excel proficiency; knowledge of general accounting; accurate and fast data entry; strong attention to detail; organized self-starter who works well in a team.
 - **Preferred or worth confirming**  AS/BA/BS degree; insurance industry experience.
@@ -2884,7 +2886,7 @@ Remote (United States) · **Open on employer site** · Card `strong-Q5` · Now S
 
 ### Johnstone Supply (The Huestis-Meyers Group) — Warranty, Administrative and Accounting Assistant
 
-Crestwood · 4621 W 138th St · on-site · **Listed on job board** · Card `strong-Q15` · Now Strong fit, strong alternatives (A9)
+Crestwood · 4621 W 138th St · on-site · **Listed on job board** · Card `strong-Q15` · Now Strong fit, apply first (S10)
 
 - **Qualifications**  Proficient in Microsoft Office; basic accounting knowledge including Accounts Receivable and Accounts Payable; good phone manners and prompt replies by phone and email; highly organized and detail-oriented; excellent customer service skills.
 - **Preferred or worth confirming**  Associate's degree or higher and 2 or more years of experience are preferred but not required.
@@ -2899,7 +2901,7 @@ Crestwood · 4621 W 138th St · on-site · **Listed on job board** · Card `stro
 
 ### Dorsey & Whitney LLP — Billing Specialist
 
-Chicago · hybrid · **Listed on job board** · Card `strong-Q6` · Now Strong fit, worth a look (B2)
+Chicago · hybrid · **Listed on job board** · Card `strong-Q6` · Now Strong fit, strong alternatives (A10)
 
 - **Qualifications**  High school diploma or GED; at least 3-5 years of billing or accounts receivable experience; clear written and verbal communication; strong customer service; able to work independently to deadlines.
 - **Preferred or worth confirming**  Large law firm experience; immigration matters; 10-key by touch; 3E and Paperless Proforma billing software; experience working directly with clients.
@@ -2914,7 +2916,7 @@ Chicago · hybrid · **Listed on job board** · Card `strong-Q6` · Now Strong f
 
 ### Smurfit Westrock — Customer Service Representative
 
-Woodridge · on-site · **Listed on job board** · Card `strong-Q8` · Now Strong fit, worth a look (B6)
+Woodridge · on-site · **Listed on job board** · Card `strong-Q8` · Now Strong fit, strong alternatives (A6)
 
 - **Qualifications**  High school diploma or GED; 3+ years of customer service-related work experience; strong written and verbal communication; customer-oriented mindset; ability to solve simple to complex issues with a focus on root cause; collaboration across functions.
 - **Preferred or worth confirming**  Previous experience in the manufacturing industry.
@@ -2929,7 +2931,7 @@ Woodridge · on-site · **Listed on job board** · Card `strong-Q8` · Now Stron
 
 ### OSI Group — Customer Service Representative
 
-Warrenville · on-site · **Open on employer site** · Card `strong-Q7` · Now Strong fit, worth a look (B8)
+Warrenville · on-site · **Open on employer site** · Card `strong-Q7` · Now Strong fit, strong alternatives (A25)
 
 - **Qualifications**  High school diploma and/or equivalent work experience; excellent proficiency in the Microsoft Office suite; strong verbal and written communication with customers and all levels of management; strong attention to detail and accuracy; ability to prioritize competing priorities.
 - **Preferred or worth confirming**  1–3 years of experience in a related field.
@@ -2944,7 +2946,7 @@ Warrenville · on-site · **Open on employer site** · Card `strong-Q7` · Now S
 
 ### Hales Property Management — Bookkeeping Assistant (Accounts Receivable)
 
-Chicago · West Town, 1411 W. Chicago Ave. · on-site for 6 months, then hybrid · **Listed on job board** · Card `strong-Q12` · Now Strong fit, worth a look (B9)
+Chicago · West Town, 1411 W. Chicago Ave. · on-site for 6 months, then hybrid · **Listed on job board** · Card `strong-Q12` · Now Strong fit, worth a look (B6)
 
 - **Qualifications**  High school diploma or equivalent; strong attention to detail and organization; basic computer skills (Microsoft Office, email); clear written and verbal communication; ability to manage several tasks and deadlines; willingness to learn accounting procedures.
 - **Preferred or worth confirming**  Associate degree or coursework in accounting, finance or business administration; previous administrative, customer service, bookkeeping or accounts receivable experience; QuickBooks Online or property management software.
@@ -2959,7 +2961,7 @@ Chicago · West Town, 1411 W. Chicago Ave. · on-site for 6 months, then hybrid 
 
 ### Husch Blackwell LLP — Billing Specialist
 
-Remote · Chicago listed, or any firm office · **Open on employer site** · Card `strong-Q9` · Now Strong fit, long shots (C2)
+Remote · Chicago listed, or any firm office · **Open on employer site** · Card `strong-Q9` · Now Strong fit, worth a look (B2)
 
 - **Qualifications**  Associate's degree or equivalent education and work experience; 2+ years of legal billing and client invoicing; knowledge of Elite 3E and of electronic billing, including third-party e-billing vendor sites.
 - **Preferred or worth confirming**  Bachelor's degree preferred; eBillingHub and Paperless Proforma experience preferred.
@@ -2974,7 +2976,7 @@ Remote · Chicago listed, or any firm office · **Open on employer site** · Car
 
 ### Wesco — Customer Service Senior Representative
 
-Carol Stream · hybrid · **Open on employer site** · Card `strong-Q13` · Now Strong fit, long shots (C3)
+Carol Stream · hybrid · **Open on employer site** · Card `strong-Q13` · Now Strong fit, worth a look (B1)
 
 - **Qualifications**  High school degree or equivalent; 5+ years of relevant experience; strong time management and ability to prioritize customer issues; strong attention to detail; proficient with MS Word, Excel and e-mail; able to communicate verbally and in writing and to work well under pressure.
 - **Preferred or worth confirming**  Associate's degree.
@@ -2989,7 +2991,7 @@ Carol Stream · hybrid · **Open on employer site** · Card `strong-Q13` · Now 
 
 ### Cintas — Accounts Receivable Cash Applications Representative
 
-Chicago · 60638 (Garfield Ridge and Clearing) · on-site · **Open on employer site** · Card `strong-Q10` · Now Strong fit, long shots (C5)
+Chicago · 60638 (Garfield Ridge and Clearing) · on-site · **Open on employer site** · Card `strong-Q10` · Now Strong fit, long shots (C2)
 
 - **Qualifications**  High school diploma or GED; 1+ years of cash applications experience; fast-paced environment; accuracy and attention to detail; ability to work overtime and/or Saturdays when required; Microsoft Office (Excel, Word, Outlook).
 - **Preferred or worth confirming**  Payment application resolution experience.
@@ -3004,7 +3006,7 @@ Chicago · 60638 (Garfield Ridge and Clearing) · on-site · **Open on employer 
 
 ### PetPlace — Billing Specialist I
 
-Remote (United States) · **Open on employer site** · Card `strong-Q11` · Now Strong fit, long shots (C7)
+Remote (United States) · **Open on employer site** · Card `strong-Q11` · Now Strong fit, worth a look (B16)
 
 - **Qualifications**  High school diploma or GED; 3 years of relevant experience; proficient in the Microsoft Office suite; CRM experience; strong time management and communication; highly organized and detail-oriented.
 - **Preferred or worth confirming**  Knowledge of Salesforce and Microsoft Dynamics.
@@ -3019,7 +3021,7 @@ Remote (United States) · **Open on employer site** · Card `strong-Q11` · Now 
 
 ### Gripple — Customer Service Representative / Order Processing
 
-Aurora · 1611 Emily Lane · on-site · **Listed on job board** · Card `strong-Q14` · Now Strong fit, long shots (C9)
+Aurora · 1611 Emily Lane · on-site · **Listed on job board** · Card `strong-Q14` · Now Strong fit, worth a look (B12)
 
 - **Qualifications**  3+ years of customer service experience in a manufacturing environment (Indeed's screening question lists it as required); experience with ERP or order-entry systems; strong Microsoft Office (Outlook, Excel, Word); excellent written and verbal communication.
 - **Preferred or worth confirming**  Bilingual, fluent in Spanish: the description says "Preferred", but Indeed's screening question lists Spanish as required, so confirm which it is.
@@ -3034,7 +3036,7 @@ Aurora · 1611 Emily Lane · on-site · **Listed on job board** · Card `strong-
 
 ### Old National Bank — Commercial Banking Spec II
 
-Hickory Hills · **Open on employer site** · Card `stretch-Q3` · Now Stretch jobs, strong alternatives (A4)
+Hickory Hills · **Open on employer site** · Card `stretch-Q3` · Now Stretch jobs, strong alternatives (A19)
 
 - **Qualifications**  Associate degree in administrative services or business, or equivalent experience; strong working knowledge of Microsoft Word and Excel; effective written and verbal communication with relationship managers, clients and bank partners; attention to detail and the ability to manage changing priorities and deadlines.
 - **Preferred or worth confirming**  4+ years of administrative and/or banking experience, including 2+ years working with commercial processes; the job may be filled at a different level depending on experience.
@@ -3049,7 +3051,7 @@ Hickory Hills · **Open on employer site** · Card `stretch-Q3` · Now Stretch j
 
 ### CareDx — Billing Accounting Specialist
 
-Remote (United States) · **Open on employer site** · Card `stretch-Q2` · Now Stretch jobs, strong alternatives (A6)
+Remote (United States) · **Open on employer site** · Card `stretch-Q2` · Now Stretch jobs, strong alternatives (A11)
 
 - **Qualifications**  High school diploma or equivalent; 6–12 months of experience in data entry or medical billing; typing speed of at least 50 words per minute; understanding of HIPAA and handling of protected health information; working knowledge of health insurance and terminology; meticulous and analytical in a high-volume production setting.
 - **Preferred or worth confirming**  Strong preference for experience posting payments in the Telcor system.
@@ -3064,7 +3066,7 @@ Remote (United States) · **Open on employer site** · Card `stretch-Q2` · Now 
 
 ### Illinois Department of Human Services — Office Associate, Spanish Required (Req. 60579)
 
-Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q29` · Now Stretch jobs, strong alternatives (A9)
+Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q29` · Now Stretch jobs, strong alternatives (A7)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to completion of high school; two years of office experience; the ability to speak, read and write Spanish at a colloquial skill level (a minimum for this bilingual position); currently authorized to work in the United States on a full-time basis.
 - **Preferred or worth confirming**  A resume or CV is recommended but not required. The posting says bilingual skills are welcome.
@@ -3079,7 +3081,7 @@ Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer sit
 
 ### CIBC — Loan Operations Specialist
 
-Chicago · 70 W. Madison · **Open on employer site** · Card `stretch-Q1` · Now Stretch jobs, strong alternatives (A10)
+Chicago · 70 W. Madison · **Open on employer site** · Card `stretch-Q1` · Now Stretch jobs, strong alternatives (A12)
 
 - **Qualifications**  At least 1 year of similar loan service experience; strong computer skills; working knowledge of IBS (Metavante) and ACBS loan systems or comparable loan applications.
 - **Work and responsibilities**  Final step in closing a loan: disbursement of funds and ongoing servicing; processes payments, advances and payoffs, investigates unapplied or rejected funds, prepares cashier's checks, monitors incoming wire mailboxes and resolves open reconciliation items.
@@ -3093,7 +3095,7 @@ Chicago · 70 W. Madison · **Open on employer site** · Card `stretch-Q1` · No
 
 ### Northern Trust — Loan Documentation Analyst
 
-Chicago · on-site · **Open on employer site** · Card `stretch-Q7` · Now Stretch jobs, worth a look (B4)
+Chicago · on-site · **Open on employer site** · Card `stretch-Q7` · Now Stretch jobs, worth a look (B20)
 
 - **Qualifications**  2 years of loan documentation or related experience; knowledge of personal and commercial loan documentation; analytical and computer skills to review documents, spot deficiencies, prepare reports and use system databases.
 - **Work and responsibilities**  Reviews legal and administrative documents for new, renewed and increased loans, tracks documentation deficiencies and trailing documents against deadlines, audits existing loan files and reports status to account officers.
@@ -3107,7 +3109,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-Q7` · Now Stre
 
 ### CIBC — Private Banking Loan Coordinator
 
-Chicago · 120 S. LaSalle · **Open on employer site** · Card `stretch-Q6` · Now Stretch jobs, worth a look (B5)
+Chicago · 120 S. LaSalle · **Open on employer site** · Card `stretch-Q6` · Now Stretch jobs, worth a look (B21)
 
 - **Qualifications**  2-5 years in the financial services industry, ideally supporting high-net-worth clients; loan processing experience and familiarity with loan documentation; strong Microsoft Office skills with emphasis on Excel; knowledge of federal and state regulatory requirements.
 - **Preferred or worth confirming**  Bachelor's degree preferred.
@@ -3122,7 +3124,7 @@ Chicago · 120 S. LaSalle · **Open on employer site** · Card `stretch-Q6` · N
 
 ### Premier Orthopaedic and Hand Center — Medical Biller
 
-Flossmoor · 19801 Governors Hwy. · on-site · **Listed on job board** · Card `stretch-Q24` · Now Stretch jobs, worth a look (B7)
+Flossmoor · 19801 Governors Hwy. · on-site · **Listed on job board** · Card `stretch-Q24` · Now Stretch jobs, worth a look (B6)
 
 - **Qualifications**  2+ years of hands-on medical billing (orthopedics, pain management or PT/OT strongly preferred); experience with EMR/practice-management systems and billing work queues; strong grasp of CPT, ICD-10 and HCPCS coding including modifiers and NCCI edits; familiarity with commercial insurance, Medicare, Workers' Compensation fee schedules and medical liens; strong written skills for insurance appeals.
 - **Preferred or worth confirming**  eClinicalWorks (eCW) experience is a plus (training is provided); CPB (Certified Professional Biller) or CPC (Certified Professional Coder) certification.
@@ -3137,7 +3139,7 @@ Flossmoor · 19801 Governors Hwy. · on-site · **Listed on job board** · Card 
 
 ### Lightways Hospice and Serious Illness Care — Hospice Billing Specialist
 
-Joliet · hybrid or remote · **Open on employer site** · Card `stretch-Q33` · Now Stretch jobs, worth a look (B8)
+Joliet · hybrid or remote · **Open on employer site** · Card `stretch-Q33` · Now Stretch jobs, worth a look (B3)
 
 - **Qualifications**  Minimum two years' experience in hospice billing (general medical billing alone will not qualify); working knowledge of Medicare hospice eligibility and CMS guidelines, including the 5-day NOE and NOTR filing timelines.
 - **Preferred or worth confirming**  Things to confirm: the posting calls the level mid-level; hybrid and fully remote schedules are offered to candidates within the service area; pay is listed as DOE.
@@ -3152,7 +3154,7 @@ Joliet · hybrid or remote · **Open on employer site** · Card `stretch-Q33` ·
 
 ### UChicago Medicine — Revenue Cycle Financial Specialist
 
-Remote · Burr Ridge listed · **Open on employer site** · Card `stretch-Q8` · Now Stretch jobs, worth a look (B9)
+Remote · Burr Ridge listed · **Open on employer site** · Card `stretch-Q8` · Now Stretch jobs, worth a look (B7)
 
 - **Qualifications**  Two years of experience in medical insurance verification and other hospital finance areas (including hospital billing); Windows PC experience; initiative and problem solving; strong analytic and financial assessment skills; knowledge of accounting principles.
 - **Preferred or worth confirming**  Bachelor's degree.
@@ -3167,7 +3169,7 @@ Remote · Burr Ridge listed · **Open on employer site** · Card `stretch-Q8` ·
 
 ### ABOC (American Bank of Commerce) — Loan Processing Clerk
 
-Chicago · on-site · **Listed on job board** · Card `stretch-Q4` · Now Stretch jobs, worth a look (B11)
+Chicago · on-site · **Listed on job board** · Card `stretch-Q4` · Now Stretch jobs, worth a look (B22)
 
 - **Qualifications**  High school diploma or equivalent; three years of banking experience that includes processing with loan, accounting or transactional banking software; Microsoft 365; good written and verbal communication.
 - **Preferred or worth confirming**  Associate's degree in business or accounting.
@@ -3182,7 +3184,7 @@ Chicago · on-site · **Listed on job board** · Card `stretch-Q4` · Now Stretc
 
 ### Alliant Credit Union — Consumer Loan Funder
 
-Chicago area · hybrid, office not stated · **Open on employer site** · Card `stretch-Q5` · Now Stretch jobs, worth a look (B12)
+Chicago area · hybrid, office not stated · **Open on employer site** · Card `stretch-Q5` · Now Stretch jobs, worth a look (B23)
 
 - **Qualifications**  High school diploma or equivalent; 1 year of closing, processing, customer service or related experience.
 - **Preferred or worth confirming**  Notary Public.
@@ -3197,7 +3199,7 @@ Chicago area · hybrid, office not stated · **Open on employer site** · Card `
 
 ### Illinois Department of Human Services — Office Associate (Req. 60632)
 
-Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q30` · Now Stretch jobs, worth a look (B15)
+Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer site** · Card `stretch-Q30` · Now Stretch jobs, strong alternatives (A8)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to completion of high school; two years of office experience; currently authorized to work in the United States on a full-time basis.
 - **Preferred or worth confirming**  A resume or CV is recommended but not required; a friendly, personable speaking voice, precision, discretion and the ability to handle stress well. Bilingual skills are welcome, but no Spanish requirement is listed (the Bilingual Option field is blank).
@@ -3212,7 +3214,7 @@ Chicago · 2753 W North Ave (Humboldt Park) · on-site · **Open on employer sit
 
 ### Will County Clerk’s Office — Administrative Clerk I
 
-Joliet · 302 N Chicago St · on-site · **Open on employer site** · Card `stretch-Q32` · Now Stretch jobs, worth a look (B16)
+Joliet · 302 N Chicago St · on-site · **Open on employer site** · Card `stretch-Q32` · Now Stretch jobs, worth a look (B14)
 
 - **Qualifications**  High school graduate or equivalency; strong data-entry accuracy and proofreading; type at least 35 wpm and pass a pre-employment typing assessment; current Illinois driver's license and insurance; professional dress code; lift up to 30 lbs and push or pull a cart up to 250 lbs, and pass physical lift assessments.
 - **Work and responsibilities**  Scan and key in voter registration applications and answer eligibility questions; produce and mail new voter ID cards; update registration records and confirm or reject voter matches in the state system; process NCOA, ERIC and deceased-voter updates; handle provisional ballots and same-day registrations; manage vote-by-mail requests, including mailings and phone customer service.
@@ -3226,7 +3228,7 @@ Joliet · 302 N Chicago St · on-site · **Open on employer site** · Card `stre
 
 ### Illinois Attorney General — Office Assistant 26-41
 
-Chicago · **Open on employer site** · Card `stretch-Q31` · Now Stretch jobs, worth a look (B18)
+Chicago · **Open on employer site** · Card `stretch-Q31` · Now Stretch jobs, worth a look (B25)
 
 - **Qualifications**  Completion of four years of high school, GED or equivalent, and two years of responsible clerical experience; basic computer skills, accurate typing and consistent data coding; familiarity with a range of office equipment; able to handle items up to 15 pounds; clear speaking and writing.
 - **Work and responsibilities**  Keep office supplies stocked and handed out, answer phones and process copy requests; handle incoming mail (stamp, sort, file, route, pick up); take information to and from courts, agencies and vendors; log data from letters, documents and memos into a paper or electronic docketing system; set up case folders and labels; handle file disposal against document schedules and legal rules.
@@ -3240,7 +3242,7 @@ Chicago · **Open on employer site** · Card `stretch-Q31` · Now Stretch jobs, 
 
 ### Ovation Healthcare — Specialist, Accounts Receivable
 
-Remote (United States) · **Open on employer site** · Card `stretch-Q18` · Now Stretch jobs, long shots (C3)
+Remote (United States) · **Open on employer site** · Card `stretch-Q18` · Now Stretch jobs, long shots (C1)
 
 - **Qualifications**  High school diploma or equivalent; 3–5 years of collections experience in a hospital business office; direct account follow-up or billing experience; medical terminology, ICD-10, CPT and DRG knowledge; able to work independently from home in a fast-paced setting.
 - **Preferred or worth confirming**  Additional training in hospital insurance collections; intermediate Excel.
@@ -3255,7 +3257,7 @@ Remote (United States) · **Open on employer site** · Card `stretch-Q18` · Now
 
 ### Pinnacle Healthcare Consulting — Accounts Receivable Specialist
 
-Remote (United States) · **Listed on job board** · Card `stretch-Q19` · Now Stretch jobs, long shots (C4)
+Remote (United States) · **Listed on job board** · Card `stretch-Q19` · Now Stretch jobs, long shots (C2)
 
 - **Qualifications**  High school diploma or equivalent; a minimum of 2 years of medical billing experience (or graduation from an accredited medical college); understanding of government and managed care payment methods, including contractual adjustment, allowed amount, coinsurance and denials; knowledge of business office procedures; Microsoft Office.
 - **Preferred or worth confirming**  Associate degree or higher in medical billing and coding or a related field (not required with 2 years of physician-practice billing); CPT, ICD and HCPCS coding knowledge; billing platforms such as Epic, Ideal, Allscripts, Centricity or Athena; experience in nephrology, OB/GYN, gastroenterology, internal medicine or long-term care.
@@ -3270,7 +3272,7 @@ Remote (United States) · **Listed on job board** · Card `stretch-Q19` · Now S
 
 ### Endeavor Health — Denials Management Specialist
 
-Warrenville · **Listed on job board** · Card `stretch-Q25` · Now Stretch jobs, long shots (C5)
+Warrenville · **Listed on job board** · Card `stretch-Q25` · Now Stretch jobs, long shots (C3)
 
 - **Qualifications**  High school education required; 2 years of previous patient billing or 2 years of managed care experience; extensive computer knowledge; knowledge of standard billing guidelines, CPT/ICD-9 coding and usual and customary (U&C) schedules.
 - **Work and responsibilities**  Reviews and resolves denied patient insurance claims (medical necessity, pre-certification, authorization, level of care): contacts payers or patients, resubmits corrected claims, writes appeal letters with medical records, follows up on appeals, spots denial trends and sends a monthly Managed Care Denial Report to department leaders.
@@ -3284,7 +3286,7 @@ Warrenville · **Listed on job board** · Card `stretch-Q25` · Now Stretch jobs
 
 ### Horizon OMS of Chicago — Oral Surgery Treatment Coordinator
 
-Lombard · 6 E. St. Charles Rd. · on-site · **Listed on job board** · Card `stretch-Q26` · Now Stretch jobs, long shots (C6)
+Lombard · 6 E. St. Charles Rd. · on-site · **Listed on job board** · Card `stretch-Q26` · Now Stretch jobs, long shots (C4)
 
 - **Qualifications**  Previous dental office experience required; experience with treatment plan presentation and insurance verification; knowledge of dental insurance billing and claim submission; strong attention to detail and financial accuracy; excellent communication and multitasking.
 - **Preferred or worth confirming**  Oral surgery or dental specialty practice experience; medical insurance billing with CPT and ICD-10 codes; DSN practice management software.
@@ -3299,7 +3301,7 @@ Lombard · 6 E. St. Charles Rd. · on-site · **Listed on job board** · Card `s
 
 ### ABOC (American Bank of Commerce) — Credit Analyst
 
-Chicago · hybrid · **Listed on job board** · Card `stretch-Q11` · Now Stretch jobs, long shots (C7)
+Chicago · hybrid · **Listed on job board** · Card `stretch-Q11` · Now Stretch jobs, worth a look (B12)
 
 - **Qualifications**  3-5 years of experience in commercial banking or credit analysis; strong financial analysis, organizational and communication skills; proficiency in Excel and Microsoft 365.
 - **Preferred or worth confirming**  Bachelor's degree in finance, accounting, business or a related field preferred.
@@ -3314,7 +3316,7 @@ Chicago · hybrid · **Listed on job board** · Card `stretch-Q11` · Now Stretc
 
 ### Alter Domus — Loan Agency Services, Associate II
 
-Chicago · hybrid · **Open on employer site** · Card `stretch-Q9` · Now Stretch jobs, long shots (C8)
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q9` · Now Stretch jobs, worth a look (B13)
 
 - **Qualifications**  Bachelor's degree in accounting, finance, economics or a related field, or commensurate work experience; 2+ years of experience in bank loan agency, syndication or investment management operations; deadline-driven, organized and detail-oriented; working knowledge of financial, accounting and operations concepts.
 - **Preferred or worth confirming**  High proficiency in Microsoft Excel; experience with Bloomberg and other loan research tools is a plus.
@@ -3329,7 +3331,7 @@ Chicago · hybrid · **Open on employer site** · Card `stretch-Q9` · Now Stret
 
 ### Samsara — Contract and Billing Specialist
 
-Remote (United States) · Chicago listed · **Listed on job board** · Card `stretch-Q10` · Now Stretch jobs, long shots (C12)
+Remote (United States) · Chicago listed · **Listed on job board** · Card `stretch-Q10` · Now Stretch jobs, long shots (C8)
 
 - **Qualifications**  4+ years in billing operations, order to cash, revenue operations, deal desk, contracts or a similar finance and operations role; investigative skills across CRM, billing and contract systems; sound judgment on credits, concessions, reprocessing and refunds; familiarity with order forms, amendments and terms.
 - **Preferred or worth confirming**  Escalated or high-dollar billing dispute experience; Salesforce, NetSuite or similar ERP and CPQ tools; Zendesk and Gainsight; customer success or support background; subscription billing exposure.
@@ -3344,7 +3346,7 @@ Remote (United States) · Chicago listed · **Listed on job board** · Card `str
 
 ### Foley & Lardner LLP — Electronic Billing Analyst
 
-Chicago · hybrid · **Open on employer site** · Card `stretch-Q15` · Now Stretch jobs, long shots (C13)
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q15` · Now Stretch jobs, long shots (C9)
 
 - **Qualifications**  High school diploma or equivalent; minimum of 3 years of law-firm e-billing or billing experience; strong Excel (VLOOKUP, pivot tables); ability to take ownership of tasks and projects.
 - **Preferred or worth confirming**  Associate's or bachelor's degree in a related field; e-billing systems such as eBillingHub, Legal Tracker, CounselLink, Brightflag or InTapp; AP/AR, collections or cash application experience.
@@ -3359,7 +3361,7 @@ Chicago · hybrid · **Open on employer site** · Card `stretch-Q15` · Now Stre
 
 ### Hightower Advisors — Senior Billing Analyst
 
-Chicago · hybrid · **Open on employer site** · Card `stretch-Q16` · Now Stretch jobs, long shots (C14)
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q16` · Now Stretch jobs, long shots (C10)
 
 - **Qualifications**  Bachelor's degree in finance, accounting, business administration or a related field; 5+ years as a Billing Analyst or in a similar role; strong grasp of billing principles; Excel (pivot tables, VLOOKUP).
 - **Preferred or worth confirming**  Financial services and RIA experience; billing software such as Envestnet Wealth Management and Black Diamond.
@@ -3374,7 +3376,7 @@ Chicago · hybrid · **Open on employer site** · Card `stretch-Q16` · Now Stre
 
 ### Motorola Solutions — Revenue Analyst
 
-Chicago · hybrid · **Open on employer site** · Card `stretch-Q17` · Now Stretch jobs, long shots (C15)
+Chicago · hybrid · **Open on employer site** · Card `stretch-Q17` · Now Stretch jobs, long shots (C11)
 
 - **Qualifications**  Bachelor's degree in accounting, finance, business or a related field, or equivalent professional experience; 3+ years in billing, accounting, finance or revenue operations; B2B SaaS or subscription billing experience; hands-on Salesforce; basic ASC 606; Excel including reconciliations.
 - **Preferred or worth confirming**  Salesforce CPQ and ERP integration (Sage Intacct) strongly preferred.
@@ -3389,7 +3391,7 @@ Chicago · hybrid · **Open on employer site** · Card `stretch-Q17` · Now Stre
 
 ### BMO — Specialist II, IC Special Account Management
 
-Chicago · **Open on employer site** · Card `stretch-Q12` · Now Stretch jobs, long shots (C16)
+Chicago · **Open on employer site** · Card `stretch-Q12` · Now Stretch jobs, long shots (C12)
 
 - **Qualifications**  Typically 4–6 years of relevant experience and a post-secondary degree in a related field, or an equivalent combination of education and experience; credit qualifications to the bank's standards; in-depth knowledge of banking products, credit portfolio management policies and financing guidelines.
 - **Work and responsibilities**  Manages a defined portfolio of high-risk borrowing accounts to reduce the bank's loss exposure: monitors financial and risk performance, documents credit decisions with terms, conditions and collateral, applies knowledge of foreclosure and bankruptcy, and works with legal and insolvency professionals. Also builds regular and ad hoc reports and dashboards.
@@ -3403,7 +3405,7 @@ Chicago · **Open on employer site** · Card `stretch-Q12` · Now Stretch jobs, 
 
 ### Bank of America — Syndicated/Agented Fulfillment Consultant
 
-Chicago · **Open on employer site** · Card `stretch-Q13` · Now Stretch jobs, long shots (C17)
+Chicago · **Open on employer site** · Card `stretch-Q13` · Now Stretch jobs, long shots (C13)
 
 - **Qualifications**  2+ years of quality assurance, quality control operations or related experience; experience in a lead support role or point of contact with knowledge of commercial lending or commercial terminology; proficient knowledge of LIQ (LoanIQ).
 - **Preferred or worth confirming**  Syndicated loan experience; legal, finance, accounting or mathematical background; bachelor's degree or equivalent loan administration experience.
@@ -3418,7 +3420,7 @@ Chicago · **Open on employer site** · Card `stretch-Q13` · Now Stretch jobs, 
 
 ### CIBC — Senior Operations Collateral Specialist
 
-Chicago · **Open on employer site** · Card `stretch-Q14` · Now Stretch jobs, long shots (C18)
+Chicago · **Open on employer site** · Card `stretch-Q14` · Now Stretch jobs, long shots (C14)
 
 - **Qualifications**  Minimum 5+ years of banking or financial experience; strong analytical skills with a focus on accuracy and detail; strong knowledge or experience with borrowing base certificates, secured loans, A/R agings, sales journals, credit memo journals, cash receipt journals and inventory reports; strong PC skills (PowerPoint, Excel, Word, Outlook, Access).
 - **Preferred or worth confirming**  Experience with an ABL collateral monitoring system; knowledge of proprietary systems; working knowledge of CIBC operations.
@@ -3433,7 +3435,7 @@ Chicago · **Open on employer site** · Card `stretch-Q14` · Now Stretch jobs, 
 
 ### RXO — Customer Operations Representative
 
-Chicago · **Open on employer site** · Card `stretch-Q20` · Now Stretch jobs, long shots (C19)
+Chicago · **Open on employer site** · Card `stretch-Q20` · Now Stretch jobs, long shots (C15)
 
 - **Qualifications**  Excellent verbal and written communication skills; self-motivated with the capacity to work with minimal supervision or in a team; ability to work in a fast-paced environment.
 - **Preferred or worth confirming**  1 year of sales or customer service experience; 1 year of related experience or training with a general understanding of the transportation industry; attention to detail and follow-up skills.
@@ -3448,7 +3450,7 @@ Chicago · **Open on employer site** · Card `stretch-Q20` · Now Stretch jobs, 
 
 ### Ritchie Bros. — Customer Operations Specialist
 
-Remote · Chicago listed · **Open on employer site** · Card `stretch-Q23` · Now Stretch jobs, long shots (C20)
+Remote · Chicago listed · **Open on employer site** · Card `stretch-Q23` · Now Stretch jobs, long shots (C16)
 
 - **Qualifications**  Four-year college degree; at least 2 years of experience in a freight brokerage that moves flatbed freight; exceptional written and verbal communication with professional phone and email etiquette; strong attention to detail; proficiency in Microsoft Office, Outlook and Excel and the ability to learn transportation management systems.
 - **Preferred or worth confirming**  Familiarity with heavy equipment; strong problem-solving and conflict-resolution skills; ability to work independently and as part of a team.
@@ -3463,7 +3465,7 @@ Remote · Chicago listed · **Open on employer site** · Card `stretch-Q23` · N
 
 ### Vizient — Service Representative
 
-Chicago · on-site · **Open on employer site** · Card `stretch-Q21` · Now Stretch jobs, long shots (C21)
+Chicago · on-site · **Open on employer site** · Card `stretch-Q21` · Now Stretch jobs, worth a look (B8)
 
 - **Qualifications**  2 or more years of experience in a client services position or related field; superior communication skills; ability to react positively to shifting priorities for multiple projects and to perform under pressure with tight deadlines.
 - **Preferred or worth confirming**  Relevant degree; strong collaboration, analytical, problem-solving and organizational skills; a passion for healthcare.
@@ -3478,7 +3480,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-Q21` · Now Str
 
 ### Pinterest — Payroll Analyst II, Americas
 
-Remote · Chicago listed · **Open on employer site** · Card `stretch-Q22` · Now Stretch jobs, long shots (C22)
+Remote · Chicago listed · **Open on employer site** · Card `stretch-Q22` · Now Stretch jobs, long shots (C17)
 
 - **Qualifications**  Minimum 4 years of hands-on payroll operations experience, ideally supporting Americas payrolls; bachelor's degree in a related field or equivalent experience; proficiency in Excel (vlookup, pivot tables) with large data sets; knowledge of multi-state and local payroll tax compliance and of final pay and overtime rules by state; strong written and verbal communication.
 - **Preferred or worth confirming**  Payroll certification such as CPP (equivalent practical experience may be considered); Workday and ADP SmartCompliance a plus; knowledge of payroll in Argentina, Brazil, Canada and Mexico and of payroll reporting for equity transactions.
@@ -3493,7 +3495,7 @@ Remote · Chicago listed · **Open on employer site** · Card `stretch-Q22` · N
 
 ### Markel — Senior Claims Examiner, Lawyers and Financial Advisor Claims
 
-Rosemont · 10275 W. Higgins Rd. · **Listed on job board** · Card `stretch-Q27` · Now Stretch jobs, long shots (C23)
+Rosemont · 10275 W. Higgins Rd. · **Listed on job board** · Card `stretch-Q27` · Now Stretch jobs, long shots (C18)
 
 - **Qualifications**  College degree and/or professional designation required (JD preferred); 3+ years of professional liability claims or litigation experience preferred; sound comprehension of professional liability coverage; able to manage complex litigation, set loss and expense reserves and evaluate settlement values; excellent written and oral communication; about 10% travel; US work authorization, no visa sponsorship.
 - **Preferred or worth confirming**  Excess liability (quota share, first layer and high layer) claims or litigation experience; insurance coverage litigation experience.
@@ -3508,7 +3510,7 @@ Rosemont · 10275 W. Higgins Rd. · **Listed on job board** · Card `stretch-Q27
 
 ### Sedgwick — Litigation Consultant, Liability (GL and BI)
 
-Remote · Downers Grove listed · **Listed on job board** · Card `stretch-Q28` · Now Stretch jobs, long shots (C24)
+Remote · Downers Grove listed · **Listed on job board** · Card `stretch-Q28` · Now Stretch jobs, long shots (C19)
 
 - **Qualifications**  High school diploma or GED required (bachelor's degree, professional certification and JD preferred); ten years of experience handling litigation including five years of claims management, or an equivalent combination of education and experience; home-state licensing is named in the title.
 - **Preferred or worth confirming**  Bachelor's degree; professional certification for the line of business; Juris Doctorate.
@@ -3523,7 +3525,7 @@ Remote · Downers Grove listed · **Listed on job board** · Card `stretch-Q28` 
 
 ### Privia Health — Medical Claims Billing Specialist (Connecticut)
 
-Remote (United States) · **Open on employer site** · Card `stretch-Q34` · Now Stretch jobs, long shots (C25)
+Remote (United States) · **Open on employer site** · Card `stretch-Q34` · Now Stretch jobs, long shots (C20)
 
 - **Qualifications**  High school graduate and 3+ years of experience in a medical billing office or equivalent claims experience; must understand the drivers of revenue cycle performance and be able to investigate and resolve complex claims; must comply with HIPAA rules and regulations.
 - **Preferred or worth confirming**  Experience with Connecticut payers and providers; Microsoft Excel skills (pivot tables, VLOOKUP, sort/filtering, formulas); experience with athenaHealth and/or athenaOne. To confirm: the description's first paragraph calls the job "Accounts Receivable (AR) Manager" although the title says Specialist and the duties are individual claim work.
@@ -3538,7 +3540,7 @@ Remote (United States) · **Open on employer site** · Card `stretch-Q34` · Now
 
 ### Realty of America — Accounts Payable/Receivable Specialist
 
-Berwyn · on-site · **Listed on job board** · Card `bridge-Q1` · Now Degree bridge, strong alternatives (A3)
+Berwyn · on-site · **Listed on job board** · Card `bridge-Q1` · Now Degree bridge, strong alternatives (A5)
 
 - **Qualifications**  
 - **Work and responsibilities**  Handles vendor payables (bills, reimbursements, ACH and e-check payments, 1099 prep) and agent billbacks and receivables (billing agents back for MLS fees, applying payments, keeping agent account balances and open-balance reports), and answers agents' billing questions.
@@ -3552,7 +3554,7 @@ Berwyn · on-site · **Listed on job board** · Card `bridge-Q1` · Now Degree b
 
 ### Carl Buddig & Company — Staff Accountant (3469)
 
-Tinley Park · corporate office · on-site · **Open on employer site** · Card `bridge-Q8` · Now Degree bridge, strong alternatives (A4)
+Tinley Park · corporate office · on-site · **Open on employer site** · Card `bridge-Q8` · Now Degree bridge, strong alternatives (A2)
 
 - **Qualifications**  Bachelor's degree in Accounting required; working knowledge of GAAP, general ledger accounting, account reconciliations and month-end close; proficiency in Microsoft Excel required.
 - **Preferred or worth confirming**  CPA eligibility or interest in pursuing the CPA; entry-level accounting experience (internships, entry-level roles or about 1–2 years); experience preparing journal entries, reconciliations and schedules; Microsoft D365, Power BI or other ERP/reporting tools.
@@ -3567,7 +3569,7 @@ Tinley Park · corporate office · on-site · **Open on employer site** · Card 
 
 ### Calisota Parts LLC — Bookkeeper
 
-Frankfort · 285 Industry Ave · on-site · **Listed on job board** · Card `bridge-Q9` · Now Degree bridge, strong alternatives (A5)
+Frankfort · 285 Industry Ave · on-site · **Listed on job board** · Card `bridge-Q9` · Now Degree bridge, strong alternatives (A1)
 
 - **Qualifications**  Minimum of 5 years of professional bookkeeping or accounting experience; QuickBooks experience; previous bookkeeping or accounting experience in a manufacturing environment; strong working knowledge of AP, AR, bank reconciliations and general ledger activity; proficiency with Microsoft Office, particularly Excel and Outlook.
 - **Preferred or worth confirming**  JobBOSS ERP experience strongly preferred; manufacturing ERP and job-costing environments; familiarity with inventory, purchasing, work orders and manufacturing cost flow; month-end close and management reports; payroll processing, sales tax or routine compliance work.
@@ -3597,7 +3599,7 @@ Chicago · hybrid · **Open on employer site** · Card `bridge-Q2` · Now Degree
 
 ### Will County Health Department — Staff Accountant (ADM/017)
 
-Joliet · **Open on employer site** · Card `bridge-Q7` · Now Degree bridge, worth a look (B3)
+Joliet · **Open on employer site** · Card `bridge-Q7` · Now Degree bridge, strong alternatives (A3)
 
 - **Qualifications**  Accredited bachelor's degree in accounting, finance or business; one year of experience in accounting, finance, grants or business; valid Illinois driver's license with minimum auto liability insurance; legally authorized to work in the United States.
 - **Preferred or worth confirming**  Strong organizational and project management skills with the ability to independently manage multiple grants; handling deadlines and reporting obligations, detail orientation, analytical reasoning and time management.
@@ -3612,7 +3614,7 @@ Joliet · **Open on employer site** · Card `bridge-Q7` · Now Degree bridge, wo
 
 ### Illinois Department of Corrections — Accountant, Stateville Business Office (Req. 60423)
 
-Crest Hill · Stateville, 16830 S Broadway St · on-site · **Open on employer site** · Card `bridge-Q6` · Now Degree bridge, worth a look (B5)
+Crest Hill · Stateville, 16830 S Broadway St · on-site · **Open on employer site** · Card `bridge-Q6` · Now Degree bridge, worth a look (B3)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to completion of four years of college with accounting and business administration coursework, or four years in a technical accounting role (state employees in the Upward Mobility Program can qualify through a proficiency certificate instead); clear an IDOC/IDJJ background check and drug screening.
 - **Preferred or worth confirming**  A business-focused degree or related field; two or more years of professional accounting or auditing work; two years working with state or non-state accounting and auditing laws and rules; two years creating accounting and control records for contracts.
@@ -3627,7 +3629,7 @@ Crest Hill · Stateville, 16830 S Broadway St · on-site · **Open on employer s
 
 ### Performance Foodservice — Buyer
 
-Montgomery · **Listed on job board** · Card `bridge-Q4` · Now Degree bridge, long shots (C2)
+Montgomery · **Listed on job board** · Card `bridge-Q4` · Now Degree bridge, worth a look (B5)
 
 - **Qualifications**  High school diploma/GED or equivalent experience; 1–2 years of purchasing or a related area.
 - **Preferred or worth confirming**  Bachelor's degree in business, supply chain or a related area; Foodstar or other buying-system experience and Microsoft Office, especially Excel for analysis and planning; 2–4 years of purchasing in the foodservice industry.
@@ -3642,7 +3644,7 @@ Montgomery · **Listed on job board** · Card `bridge-Q4` · Now Degree bridge, 
 
 ### VOA Illinois — Staff Accountant
 
-Chicago · South Loop (60605) · on-site, hybrid after 90 days · **Listed on job board** · Card `bridge-Q5` · Now Degree bridge, long shots (C3)
+Chicago · South Loop (60605) · on-site, hybrid after 90 days · **Listed on job board** · Card `bridge-Q5` · Now Degree bridge, long shots (C1)
 
 - **Qualifications**  Bachelor's degree from an accredited college in accounting, finance or business; at least 3 years of related professional experience; thorough understanding of Generally Accepted Accounting Principles.
 - **Work and responsibilities**  Supports month-end and year-end close, prepares monthly journal entries, reconciles bank statements to the GL and balance sheet accounts, oversees check/ACH processing and corporate card transactions, oversees the payroll process, works with auditors and grantors, and helps with budgets and grant reporting.
@@ -3656,7 +3658,7 @@ Chicago · South Loop (60605) · on-site, hybrid after 90 days · **Listed on jo
 
 ### Kraft Heinz — Buyer, Ingredients (Eggs & Alcohol)
 
-Chicago · Aon Center · hybrid, 3 office days · **Listed on job board** · Card `bridge-Q3` · Now Degree bridge, long shots (C4)
+Chicago · Aon Center · hybrid, 3 office days · **Listed on job board** · Card `bridge-Q3` · Now Degree bridge, worth a look (B6)
 
 - **Qualifications**  Bachelor's degree in supply chain, operations management, finance or a related field (equivalent related experience considered instead of a degree); 2+ years in direct procurement, purchasing, strategic sourcing or a related field; strong written, verbal and analytical skills; advanced Microsoft Office; understanding of source-to-pay tools (SAP, Ariba).
 - **Preferred or worth confirming**  Commodity and price risk management experience is highly beneficial.
