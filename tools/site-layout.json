@@ -2,7 +2,7 @@
  "version": "2026-12-06a",
  "about": "Which job card sits in which list and tier, in display order. Edit and run tools/build_site.py. Card ids never change.",
  "hero": "Built around two and a half years of B2B credit and accounts receivable experience, not a degree. A bilingual candidate’s guide to credit, collections, receivables and customer account jobs, with accounting and banking paths for a business degree now in progress.",
- "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7 and 8, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more and the lists were reranked again. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
+ "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7, 8 and 10, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more and the lists were reranked again. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
  "headings": {
   "strong": [
    "Strong-fit openings",
@@ -211,7 +211,6 @@
    "strong-N5",
    "strong-Q12",
    "strong-P1",
-   "strong-N14",
    "strong-P6",
    "strong-N32",
    "strong-N17",
@@ -239,13 +238,13 @@
    "strong-S1",
    "stretch-A6",
    "strong-R4",
-   "strong-R3"
+   "strong-R3",
+   "strong-N14"
   ],
   "stretch-S": [
    "stretch-P1",
    "stretch-R2",
    "stretch-N15",
-   "strong-A1",
    "stretch-S4",
    "stretch-R5",
    "stretch-N5",
@@ -287,7 +286,6 @@
    "stretch-R8",
    "stretch-Q24",
    "stretch-Q8",
-   "stretch-Q21",
    "stretch-P9",
    "stretch-P4",
    "stretch-P11",
@@ -348,7 +346,9 @@
    "strong-N23",
    "stretch-N6",
    "stretch-R7",
-   "stretch-A3"
+   "stretch-A3",
+   "stretch-Q21",
+   "strong-A1"
   ],
   "bridge-S": [
    "bridge-N2",
@@ -408,7 +408,6 @@
    "near-Q1",
    "near-P4",
    "near-Q3",
-   "near-Q7",
    "near-Q10",
    "near-Q4",
    "near-Q29",
@@ -476,7 +475,8 @@
   "near-closed": [
    "near-R21",
    "near-R25",
-   "near-P5"
+   "near-P5",
+   "near-Q7"
   ]
  },
  "views": {

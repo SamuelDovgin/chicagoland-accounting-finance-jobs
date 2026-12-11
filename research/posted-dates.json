@@ -1,6 +1,6 @@
 {
  "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–8, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
- "checked": "2026-12-08",
+ "checked": "2026-12-10",
  "new_days": 7,
  "method": "on: the posting date, to the day (a date on the posting, or a count such as “14 days ago” or “6 days ago”). between: the earliest and latest possible dates when the source was coarser (LinkedIn’s “1 week ago” means 7 to 13 days and “2 weeks ago” 14 to 20; Indeed’s “within 7 days” filter gives only the earliest date); where two checks gave different coarse ages, the range is where both agree. by: posted on or before this date (Workday’s “30+ days ago”). repost: the date is when the listing was reposted or refreshed, so the job itself is older; reposts never get the New badge. Where an employer’s own page and a job board disagreed, the employer’s page was used.",
  "cards": {
