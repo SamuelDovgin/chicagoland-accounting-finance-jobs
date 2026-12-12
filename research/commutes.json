@@ -1,15 +1,20 @@
 {
  "about": "How far each place named on a card is from Tinley Park, and the usual weekday morning drive. tools/build_site.py reads this and writes a (~N mi) note after each place in a card’s location line; hovering over or tapping the note shows the drive time. One entry per place; Chicago addresses outside downtown have their own entries.",
  "from": "Tinley Park, IL",
- "checked": "2026-12-08",
- "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
+ "checked": "2026-12-12",
+ "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026; the places added on December 12 were looked up the same way for 7:30 AM on Wednesday, December 16, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
  "chicago_spots": {
   "8430 W Bryn Mawr": "Chicago (O’Hare)",
   "53rd and Pulaski": "Chicago (53rd and Pulaski)",
   "New City": "Chicago (New City)",
   "3920 W Ogden": "Chicago (Ogden Ave)",
   "60638": "Chicago (60638)",
-  "2753 W North": "Chicago (Humboldt Park)"
+  "2753 W North": "Chicago (Humboldt Park)",
+  "10858 S Michigan": "Chicago (Roseland)",
+  "8420 W Bryn Mawr": "Chicago (O’Hare)",
+  "4545 W Augusta": "Chicago (Augusta Blvd)",
+  "1607 W 18th": "Chicago (Pilsen)",
+  "1969 W Ogden": "Chicago (Medical District)"
  },
  "places": {
   "Addison": {
@@ -31,6 +36,16 @@
    "drive_range": "16–24 min",
    "drive_miles": 14.5,
    "via": "I-57 N"
+  },
+  "Arlington Heights": {
+   "google_place": "Arlington Heights, Illinois",
+   "lat": 42.0883603,
+   "lng": -87.9806265,
+   "miles": 36.9,
+   "drive_min": 90,
+   "drive_range": "1 hr 10 min to 2 hr",
+   "drive_miles": 53.2,
+   "via": "I-294 N"
   },
   "Aurora": {
    "google_place": "Aurora, Illinois",
@@ -183,6 +198,16 @@
    "drive_miles": 16.9,
    "via": "S Harlem Ave"
   },
+  "Chicago (Augusta Blvd)": {
+   "google_place": "4545 W Augusta Blvd, Chicago, IL 60651",
+   "lat": 41.8979584,
+   "lng": -87.7401936,
+   "miles": 22.6,
+   "drive_min": 80,
+   "drive_range": "1 hr 5 min to 2 hr",
+   "drive_miles": 36.3,
+   "via": "I-57 N"
+  },
   "Chicago (Humboldt Park)": {
    "google_place": "2753 W North Ave, Chicago, IL 60647",
    "lat": 41.910079,
@@ -191,6 +216,16 @@
    "drive_min": 80,
    "drive_range": "1 hr to 1 hr 50 min",
    "drive_miles": 34.2,
+   "via": "I-57 N"
+  },
+  "Chicago (Medical District)": {
+   "google_place": "1969 W Ogden Ave, Chicago, IL 60612",
+   "lat": 41.87211,
+   "lng": -87.6761156,
+   "miles": 21.5,
+   "drive_min": 70,
+   "drive_range": "55 min to 1 hr 40 min",
+   "drive_miles": 31.5,
    "via": "I-57 N"
   },
   "Chicago (New City)": {
@@ -222,6 +257,26 @@
    "drive_range": "1 hr to 1 hr 40 min",
    "drive_miles": 44.5,
    "via": "I-294 N"
+  },
+  "Chicago (Pilsen)": {
+   "google_place": "1607 W 18th St, Chicago, IL 60608",
+   "lat": 41.8576854,
+   "lng": -87.6665692,
+   "miles": 20.7,
+   "drive_min": 70,
+   "drive_range": "55 min to 1 hr 40 min",
+   "drive_miles": 30.0,
+   "via": "I-57 N"
+  },
+  "Chicago (Roseland)": {
+   "google_place": "10858 S Michigan Ave, Chicago, IL 60628",
+   "lat": 41.696529,
+   "lng": -87.6211871,
+   "miles": 12.3,
+   "drive_min": 26,
+   "drive_range": "22–35 min",
+   "drive_miles": 17.5,
+   "via": "I-57 N"
   },
   "Chicago Heights": {
    "google_place": "Chicago Heights, Illinois",
@@ -273,6 +328,16 @@
    "drive_miles": 34.9,
    "via": "I-355 N"
   },
+  "Dyer": {
+   "google_place": "Dyer, Indiana",
+   "lat": 41.4942021,
+   "lng": -87.5217068,
+   "miles": 15.1,
+   "drive_min": 28,
+   "drive_range": "24–35 min",
+   "drive_miles": 22.1,
+   "via": "I-80 E"
+  },
   "East Chicago": {
    "google_place": "East Chicago, Indiana",
    "lat": 41.6392024,
@@ -313,6 +378,16 @@
    "drive_miles": 28.1,
    "via": "S Harlem Ave and I-294 N"
   },
+  "Evanston": {
+   "google_place": "Evanston, Illinois",
+   "lat": 42.0568276,
+   "lng": -87.6872172,
+   "miles": 33.9,
+   "drive_min": 110,
+   "drive_range": "1 hr 20 min to 2 hr 30 min",
+   "drive_miles": 44.9,
+   "via": "I-57 N"
+  },
   "Flossmoor": {
    "google_place": "Flossmoor, Illinois",
    "lat": 41.5428123,
@@ -333,6 +408,16 @@
    "drive_miles": 8.8,
    "via": "IL-43 S/S Harlem Ave"
   },
+  "Franklin Park": {
+   "google_place": "Franklin Park, Illinois",
+   "lat": 41.9348537,
+   "lng": -87.879523,
+   "miles": 25.4,
+   "drive_min": 65,
+   "drive_range": "50 min to 1 hr 40 min",
+   "drive_miles": 32.1,
+   "via": "S Harlem Ave and I-294 N"
+  },
   "Glen Ellyn": {
    "google_place": "Glen Ellyn, Illinois",
    "lat": 41.8775293,
@@ -342,6 +427,16 @@
    "drive_range": "45 min to 1 hr 15 min",
    "drive_miles": 37.6,
    "via": "I-355 N"
+  },
+  "Hammond": {
+   "google_place": "Hammond, Indiana",
+   "lat": 41.5833688,
+   "lng": -87.5000412,
+   "miles": 15.2,
+   "drive_min": 24,
+   "drive_range": "20–28 min",
+   "drive_miles": 18.6,
+   "via": "I-80 E"
   },
   "Harvey": {
    "google_place": "Harvey, Illinois",
@@ -363,6 +458,16 @@
    "drive_miles": 12.0,
    "via": "S Harlem Ave"
   },
+  "Hillside": {
+   "google_place": "Hillside, Illinois 60162",
+   "lat": 41.8778084,
+   "lng": -87.9028398,
+   "miles": 21.8,
+   "drive_min": 60,
+   "drive_range": "45 min to 1 hr 30 min",
+   "drive_miles": 27.3,
+   "via": "S Harlem Ave and I-294 N"
+  },
   "Hines": {
    "google_place": "Hines, Proviso Township, IL",
    "lat": 41.8579519,
@@ -372,6 +477,16 @@
    "drive_range": "50 min to 1 hr 20 min",
    "drive_miles": 38.1,
    "via": "I-294 N"
+  },
+  "Hinsdale": {
+   "google_place": "Hinsdale, Illinois",
+   "lat": 41.8008642,
+   "lng": -87.9370052,
+   "miles": 17.4,
+   "drive_min": 50,
+   "drive_range": "40 min to 1 hr 5 min",
+   "drive_miles": 32.5,
+   "via": "I-355 N"
   },
   "Hodgkins": {
    "google_place": "Hodgkins, Illinois",
@@ -452,6 +567,16 @@
    "drive_range": "45 min to 1 hr 15 min",
    "drive_miles": 38.0,
    "via": "I-355 N"
+  },
+  "Lynwood": {
+   "google_place": "Lynwood, Illinois 60411",
+   "lat": 41.5234885,
+   "lng": -87.558379,
+   "miles": 12.6,
+   "drive_min": 22,
+   "drive_range": "18–28 min",
+   "drive_miles": 17.9,
+   "via": "I-80 E"
   },
   "Manteno": {
    "google_place": "Manteno, Illinois 60950",
@@ -542,6 +667,16 @@
    "drive_range": "55 min to 1 hr 30 min",
    "drive_miles": 45.1,
    "via": "I-355 N"
+  },
+  "Mount Prospect": {
+   "google_place": "Mt Prospect, Illinois",
+   "lat": 42.0664167,
+   "lng": -87.9372908,
+   "miles": 34.9,
+   "drive_min": 85,
+   "drive_range": "1 hr 5 min to 2 hr",
+   "drive_miles": 50.6,
+   "via": "I-294 N"
   },
   "Naperville": {
    "google_place": "Naperville, Illinois",
@@ -643,6 +778,16 @@
    "drive_miles": 7.1,
    "via": "IL-43 N/S Harlem Ave and W 143rd St"
   },
+  "Oswego": {
+   "google_place": "Oswego, Illinois",
+   "lat": 41.6828074,
+   "lng": -88.3514596,
+   "miles": 29.8,
+   "drive_min": 60,
+   "drive_range": "50 min to 1 hr 10 min",
+   "drive_miles": 43.6,
+   "via": "I-355 N"
+  },
   "Palatine": {
    "google_place": "Palatine, Illinois",
    "lat": 42.1103041,
@@ -682,6 +827,16 @@
    "drive_range": "18–28 min",
    "drive_miles": 13.0,
    "via": "I-57 S"
+  },
+  "River Grove": {
+   "google_place": "River Grove, Illinois",
+   "lat": 41.9258642,
+   "lng": -87.8358943,
+   "miles": 24.5,
+   "drive_min": 70,
+   "drive_range": "55 min to 1 hr 40 min",
+   "drive_miles": 41.3,
+   "via": "I-294 N"
   },
   "Riverside": {
    "google_place": "Riverside, Illinois 60546",
@@ -830,6 +985,26 @@
    "drive_range": "45 min to 1 hr 20 min",
    "drive_miles": 38.9,
    "via": "I-355 N"
+  },
+  "Wheeling": {
+   "google_place": "Chevy Chase Country Club, 1000 N Milwaukee Ave, Wheeling, IL 60090",
+   "lat": 42.1577414,
+   "lng": -87.9190303,
+   "miles": 40.9,
+   "drive_min": 100,
+   "drive_range": "1 hr 15 min to 2 hr 10 min",
+   "drive_miles": 57.7,
+   "via": "I-294 N"
+  },
+  "Winnetka": {
+   "google_place": "Winnetka, Illinois 60093",
+   "lat": 42.1080834,
+   "lng": -87.735895,
+   "miles": 37.1,
+   "drive_min": 110,
+   "drive_range": "1 hr 20 min to 2 hr 20 min",
+   "drive_miles": 58.3,
+   "via": "I-294 N"
   },
   "Wood Dale": {
    "google_place": "Wood Dale, Illinois",
