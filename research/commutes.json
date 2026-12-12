@@ -14,7 +14,10 @@
   "8420 W Bryn Mawr": "Chicago (O’Hare)",
   "4545 W Augusta": "Chicago (Augusta Blvd)",
   "1607 W 18th": "Chicago (Pilsen)",
-  "1969 W Ogden": "Chicago (Medical District)"
+  "1969 W Ogden": "Chicago (Medical District)",
+  "60615": "Chicago (Hyde Park)",
+  "60659": "Chicago (West Ridge)",
+  "60647": "Chicago (Logan Square)"
  },
  "places": {
   "Addison": {
@@ -25,6 +28,16 @@
    "drive_min": 60,
    "drive_range": "50 min to 1 hr 20 min",
    "drive_miles": 42.8,
+   "via": "I-355 N"
+  },
+  "Algonquin": {
+   "google_place": "Algonquin, Illinois",
+   "lat": 42.1655801,
+   "lng": -88.2942493,
+   "miles": 48.4,
+   "drive_min": 100,
+   "drive_range": "1 hr 20 min to 2 hr 10 min",
+   "drive_miles": 70.1,
    "via": "I-355 N"
   },
   "Alsip": {
@@ -56,6 +69,16 @@
    "drive_range": "55 min to 1 hr 25 min",
    "drive_miles": 47.8,
    "via": "I-355 N and I-88 W"
+  },
+  "Barrington": {
+   "google_place": "Barrington, Illinois",
+   "lat": 42.1539141,
+   "lng": -88.1361888,
+   "miles": 43.8,
+   "drive_min": 90,
+   "drive_range": "1 hr 15 min to 2 hr",
+   "drive_miles": 61.6,
+   "via": "I-355 N"
   },
   "Batavia": {
    "google_place": "Batavia, Illinois",
@@ -137,6 +160,16 @@
    "drive_miles": 27.1,
    "via": "I-80 W and I-355 N"
   },
+  "Bourbonnais": {
+   "google_place": "Bourbonnais, Illinois",
+   "lat": 41.1760108,
+   "lng": -87.879523,
+   "miles": 27.8,
+   "drive_min": 40,
+   "drive_range": "35–45 min",
+   "drive_miles": 33.4,
+   "via": "I-57 S"
+  },
   "Bridgeview": {
    "google_place": "Bridgeview, Illinois",
    "lat": 41.7500323,
@@ -146,6 +179,16 @@
    "drive_range": "22–50 min",
    "drive_miles": 12.5,
    "via": "S Harlem Ave"
+  },
+  "Buffalo Grove": {
+   "google_place": "Buffalo Grove, Illinois",
+   "lat": 42.1662831,
+   "lng": -87.9631308,
+   "miles": 41.9,
+   "drive_min": 100,
+   "drive_range": "1 hr 15 min to 2 hr 10 min",
+   "drive_miles": 60.5,
+   "via": "I-355 N"
   },
   "Burr Ridge": {
    "google_place": "Burr Ridge, Illinois",
@@ -157,6 +200,16 @@
    "drive_miles": 18.0,
    "via": "S Harlem Ave"
   },
+  "Calumet City": {
+   "google_place": "Calumet City, Illinois",
+   "lat": 41.6155909,
+   "lng": -87.5294871,
+   "miles": 13.9,
+   "drive_min": 26,
+   "drive_range": "22–35 min",
+   "drive_miles": 19.2,
+   "via": "I-80 E"
+  },
   "Carol Stream": {
    "google_place": "Carol Stream, Illinois",
    "lat": 41.9125286,
@@ -166,6 +219,16 @@
    "drive_range": "55 min to 1 hr 30 min",
    "drive_miles": 43.9,
    "via": "I-355 N"
+  },
+  "Cedar Lake": {
+   "google_place": "Cedar Lake, Indiana",
+   "lat": 41.3647578,
+   "lng": -87.4411473,
+   "miles": 23.2,
+   "drive_min": 50,
+   "drive_range": "45 min to 1 hr",
+   "drive_miles": 35.4,
+   "via": "I-80 E"
   },
   "Chicago": {
    "google_place": "Chicago, Illinois",
@@ -216,6 +279,26 @@
    "drive_min": 80,
    "drive_range": "1 hr to 1 hr 50 min",
    "drive_miles": 34.2,
+   "via": "I-57 N"
+  },
+  "Chicago (Hyde Park)": {
+   "google_place": "Chicago, IL 60615",
+   "lat": 41.8003921,
+   "lng": -87.603826,
+   "miles": 18.5,
+   "drive_min": 50,
+   "drive_range": "40 min to 1 hr 10 min",
+   "drive_miles": 25.7,
+   "via": "I-57 N"
+  },
+  "Chicago (Logan Square)": {
+   "google_place": "Chicago, IL 60647",
+   "lat": 41.9215421,
+   "lng": -87.7024817,
+   "miles": 24.5,
+   "drive_min": 80,
+   "drive_range": "1 hr to 1 hr 50 min",
+   "drive_miles": 35.1,
    "via": "I-57 N"
   },
   "Chicago (Medical District)": {
@@ -278,6 +361,16 @@
    "drive_miles": 17.5,
    "via": "I-57 N"
   },
+  "Chicago (West Ridge)": {
+   "google_place": "Chicago, IL 60659",
+   "lat": 41.9909198,
+   "lng": -87.7024817,
+   "miles": 29.2,
+   "drive_min": 90,
+   "drive_range": "1 hr 10 min to 2 hr 10 min",
+   "drive_miles": 41.1,
+   "via": "I-57 N"
+  },
   "Chicago Heights": {
    "google_place": "Chicago Heights, Illinois",
    "lat": 41.506146,
@@ -307,6 +400,16 @@
    "drive_range": "14–24 min",
    "drive_miles": 8.3,
    "via": "IL-43 N/S Harlem Ave"
+  },
+  "Crete": {
+   "google_place": "Crete, Illinois",
+   "lat": 41.4444791,
+   "lng": -87.6314312,
+   "miles": 12.2,
+   "drive_min": 30,
+   "drive_range": "26–40 min",
+   "drive_miles": 19.4,
+   "via": "I-57 S"
   },
   "Des Plaines": {
    "google_place": "Des Plaines, Illinois",
@@ -428,6 +531,16 @@
    "drive_miles": 37.6,
    "via": "I-355 N"
   },
+  "Glencoe": {
+   "google_place": "Glencoe, Illinois",
+   "lat": 42.1350268,
+   "lng": -87.7581188,
+   "miles": 38.9,
+   "drive_min": 110,
+   "drive_range": "1 hr 25 min to 2 hr 20 min",
+   "drive_miles": 59.0,
+   "via": "I-294 N"
+  },
   "Hammond": {
    "google_place": "Hammond, Indiana",
    "lat": 41.5833688,
@@ -457,6 +570,26 @@
    "drive_range": "20–45 min",
    "drive_miles": 12.0,
    "via": "S Harlem Ave"
+  },
+  "Highland": {
+   "google_place": "Highland, Indiana",
+   "lat": 41.5536468,
+   "lng": -87.451984,
+   "miles": 17.7,
+   "drive_min": 26,
+   "drive_range": "22–35 min",
+   "drive_miles": 21.2,
+   "via": "I-80 E"
+  },
+  "Highland Park": {
+   "google_place": "Highland Park, Illinois",
+   "lat": 42.1816918,
+   "lng": -87.8003437,
+   "miles": 42.0,
+   "drive_min": 100,
+   "drive_range": "1 hr 20 min to 2 hr 10 min",
+   "drive_miles": 60.4,
+   "via": "I-294 N"
   },
   "Hillside": {
    "google_place": "Hillside, Illinois 60162",
@@ -528,6 +661,36 @@
    "drive_miles": 18.1,
    "via": "I-80 W"
   },
+  "La Grange": {
+   "google_place": "La Grange, Illinois",
+   "lat": 41.8050314,
+   "lng": -87.8692254,
+   "miles": 16.5,
+   "drive_min": 40,
+   "drive_range": "30 min to 1 hr 5 min",
+   "drive_miles": 19.5,
+   "via": "S Harlem Ave and US-45 N/LaGrange Rd"
+  },
+  "Lake Forest": {
+   "google_place": "Lake Forest, Illinois",
+   "lat": 42.2586342,
+   "lng": -87.840625,
+   "miles": 47.4,
+   "drive_min": 110,
+   "drive_range": "1 hr 25 min to 2 hr 20 min",
+   "drive_miles": 65.3,
+   "via": "I-294 N"
+  },
+  "Lake Zurich": {
+   "google_place": "Lake Zurich, Illinois",
+   "lat": 42.1969689,
+   "lng": -88.0934108,
+   "miles": 45.8,
+   "drive_min": 100,
+   "drive_range": "1 hr 20 min to 2 hr 10 min",
+   "drive_miles": 62.0,
+   "via": "I-355 N"
+  },
   "Lemont": {
    "google_place": "Lemont, Illinois",
    "lat": 41.673642,
@@ -537,6 +700,26 @@
    "drive_range": "22–30 min",
    "drive_miles": 21.2,
    "via": "I-80 W and I-355 N"
+  },
+  "Libertyville": {
+   "google_place": "Libertyville, Illinois",
+   "lat": 42.2830786,
+   "lng": -87.9531303,
+   "miles": 49.7,
+   "drive_min": 100,
+   "drive_range": "1 hr 20 min to 2 hr 10 min",
+   "drive_miles": 66.6,
+   "via": "I-294 N"
+  },
+  "Lincolnshire": {
+   "google_place": "Lincolnshire, Illinois",
+   "lat": 42.1976016,
+   "lng": -87.9317683,
+   "miles": 43.7,
+   "drive_min": 100,
+   "drive_range": "1 hr 15 min to 2 hr 10 min",
+   "drive_miles": 60.7,
+   "via": "I-294 N"
   },
   "Lisle": {
    "google_place": "Lisle, Illinois",
@@ -628,6 +811,26 @@
    "drive_miles": 38.6,
    "via": "I-294 N"
   },
+  "Merrillville": {
+   "google_place": "Merrillville, Indiana",
+   "lat": 41.4746157,
+   "lng": -87.3359394,
+   "miles": 24.6,
+   "drive_min": 40,
+   "drive_range": "35–50 min",
+   "drive_miles": 35.1,
+   "via": "I-80 E"
+  },
+  "Michigan City": {
+   "google_place": "Michigan City, Indiana",
+   "lat": 41.7075394,
+   "lng": -86.8950297,
+   "miles": 47.3,
+   "drive_min": 65,
+   "drive_range": "55 min to 1 hr 15 min",
+   "drive_miles": 53.1,
+   "via": "I-80 E"
+  },
   "Mokena": {
    "google_place": "Mokena, Illinois",
    "lat": 41.5261437,
@@ -668,6 +871,16 @@
    "drive_miles": 45.1,
    "via": "I-355 N"
   },
+  "Morris": {
+   "google_place": "Morris, Illinois",
+   "lat": 41.357254,
+   "lng": -88.4211785,
+   "miles": 35.8,
+   "drive_min": 50,
+   "drive_range": "40 min to 1 hr",
+   "drive_miles": 40.4,
+   "via": "I-80 W"
+  },
   "Mount Prospect": {
    "google_place": "Mt Prospect, Illinois",
    "lat": 42.0664167,
@@ -698,6 +911,26 @@
    "drive_miles": 14.5,
    "via": "I-80 W"
   },
+  "Niles": {
+   "google_place": "Niles, Illinois",
+   "lat": 42.0189191,
+   "lng": -87.8028402,
+   "miles": 30.8,
+   "drive_min": 85,
+   "drive_range": "1 hr 10 min to 2 hr",
+   "drive_miles": 48.0,
+   "via": "I-294 N"
+  },
+  "Norridge": {
+   "google_place": "Norridge, Illinois",
+   "lat": 41.9668532,
+   "lng": -87.8231518,
+   "miles": 27.2,
+   "drive_min": 80,
+   "drive_range": "1 hr to 1 hr 50 min",
+   "drive_miles": 44.9,
+   "via": "I-294 N"
+  },
   "North Aurora": {
    "google_place": "North Aurora, Illinois",
    "lat": 41.8061399,
@@ -707,6 +940,16 @@
    "drive_range": "50 min to 1 hr 15 min",
    "drive_miles": 46.0,
    "via": "I-355 N and I-88 W"
+  },
+  "Northbrook": {
+   "google_place": "Northbrook, Illinois",
+   "lat": 42.1275267,
+   "lng": -87.8289548,
+   "miles": 38.3,
+   "drive_min": 100,
+   "drive_range": "1 hr 15 min to 2 hr 10 min",
+   "drive_miles": 54.5,
+   "via": "I-294 N"
   },
   "Northlake": {
    "google_place": "Northlake, Illinois",
@@ -737,6 +980,16 @@
    "drive_range": "8–14 min",
    "drive_miles": 4.6,
    "via": "Oak Park Ave and US-6 E/W 159th St"
+  },
+  "Oak Lawn": {
+   "google_place": "Oak Lawn, Illinois",
+   "lat": 41.719978,
+   "lng": -87.7479528,
+   "miles": 10.4,
+   "drive_min": 30,
+   "drive_range": "20–50 min",
+   "drive_miles": 12.2,
+   "via": "S Harlem Ave"
   },
   "Oak Park": {
    "google_place": "Oak Park, Illinois",
@@ -807,6 +1060,16 @@
    "drive_range": "16–40 min",
    "drive_miles": 9.6,
    "via": "S Harlem Ave"
+  },
+  "Park Ridge": {
+   "google_place": "Park Ridge, Illinois",
+   "lat": 42.0111412,
+   "lng": -87.8406192,
+   "miles": 30.4,
+   "drive_min": 80,
+   "drive_range": "1 hr to 1 hr 50 min",
+   "drive_miles": 45.6,
+   "via": "I-294 N"
   },
   "Plainfield": {
    "google_place": "Plainfield, Illinois",
@@ -898,6 +1161,16 @@
    "drive_miles": 49.7,
    "via": "I-355 N"
   },
+  "Skokie": {
+   "google_place": "Skokie, Illinois",
+   "lat": 42.0324025,
+   "lng": -87.7416246,
+   "miles": 31.8,
+   "drive_min": 100,
+   "drive_range": "1 hr 15 min to 2 hr 10 min",
+   "drive_miles": 43.5,
+   "via": "I-57 N"
+  },
   "South Holland": {
    "google_place": "South Holland, Illinois",
    "lat": 41.6008681,
@@ -907,6 +1180,16 @@
    "drive_range": "16–28 min",
    "drive_miles": 14.0,
    "via": "I-80 E"
+  },
+  "St. Charles": {
+   "google_place": "St. Charles, Illinois",
+   "lat": 41.9141945,
+   "lng": -88.3086867,
+   "miles": 35.5,
+   "drive_min": 75,
+   "drive_range": "1 hr to 1 hr 40 min",
+   "drive_miles": 51.9,
+   "via": "I-355 N"
   },
   "Thornton": {
    "google_place": "Thornton, Illinois",
@@ -936,6 +1219,16 @@
    "drive_miles": 14.7,
    "via": "S Harlem Ave"
   },
+  "Vernon Hills": {
+   "google_place": "Vernon Hills, Illinois",
+   "lat": 42.2393323,
+   "lng": -87.9653565,
+   "miles": 46.9,
+   "drive_min": 100,
+   "drive_range": "1 hr 20 min to 2 hr 20 min",
+   "drive_miles": 64.6,
+   "via": "I-294 N"
+  },
   "Warrenville": {
    "google_place": "Warrenville, Illinois",
    "lat": 41.817807,
@@ -954,6 +1247,16 @@
    "drive_min": 65,
    "drive_range": "50 min to 1 hr 30 min",
    "drive_miles": 44.4,
+   "via": "I-355 N"
+  },
+  "West Dundee": {
+   "google_place": "West Dundee, Illinois",
+   "lat": 42.0980812,
+   "lng": -88.2828581,
+   "miles": 44.2,
+   "drive_min": 90,
+   "drive_range": "1 hr 15 min to 2 hr",
+   "drive_miles": 65.3,
    "via": "I-355 N"
   },
   "Westchester": {
@@ -976,6 +1279,16 @@
    "drive_miles": 31.0,
    "via": "I-80 W and I-355 N"
   },
+  "Westville": {
+   "google_place": "Westville, Indiana",
+   "lat": 41.5414297,
+   "lng": -86.9005825,
+   "miles": 46.2,
+   "drive_min": 65,
+   "drive_range": "55 min to 1 hr 15 min",
+   "drive_miles": 52.4,
+   "via": "I-80 E"
+  },
   "Wheaton": {
    "google_place": "Wheaton, Illinois",
    "lat": 41.8661403,
@@ -995,6 +1308,16 @@
    "drive_range": "1 hr 15 min to 2 hr 10 min",
    "drive_miles": 57.7,
    "via": "I-294 N"
+  },
+  "Willowbrook": {
+   "google_place": "Willowbrook, Illinois",
+   "lat": 41.7697533,
+   "lng": -87.9358931,
+   "miles": 15.4,
+   "drive_min": 40,
+   "drive_range": "30 min to 1 hr 5 min",
+   "drive_miles": 20.4,
+   "via": "S Harlem Ave and I-294 N"
   },
   "Winnetka": {
    "google_place": "Winnetka, Illinois 60093",
@@ -1025,6 +1348,16 @@
    "drive_range": "28–40 min",
    "drive_miles": 26.6,
    "via": "I-80 W and I-355 N"
+  },
+  "Yorkville": {
+   "google_place": "Yorkville, Illinois",
+   "lat": 41.6390943,
+   "lng": -88.4473517,
+   "miles": 34.1,
+   "drive_min": 60,
+   "drive_range": "50 min to 1 hr 10 min",
+   "drive_miles": 48.2,
+   "via": "I-80 W"
   }
  }
 }

@@ -13,7 +13,7 @@ Add software, language proficiency, workload or outcomes to a résumé only when
 
 **Added December 8, 2026.** A new search of LinkedIn, Indeed, public-sector job boards and smaller job sites added 91 cards. Their entries are under [Added December 8, 2026](#added-december-8-2026) at the end, in the site’s order that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
 
-**Added December 12, 2026.** A new search of LinkedIn, Indeed, public-sector job boards, employer career pages and smaller job sites added 119 cards. Their entries are under [Added December 12, 2026](#added-december-12-2026) at the end, in the site’s order; each first line gives the place the card took that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
+**Added December 12, 2026.** A new search of LinkedIn, Indeed, public-sector job boards, employer career pages and smaller job sites added 326 cards. Their entries are under [Added December 12, 2026](#added-december-12-2026) at the end, in the site’s order; each first line gives the place the card took that day. The **Résumé match** and **Résumé evidence to use** lines come from each card’s tailored résumé, written the same day.
 
 **Reranked December 8, 2026.** Later that day every open card’s tier and rank were set again, with the work the candidate confirmed on December 7 and the morning drive times in hand ([what moved and why](retier-2026-12-08.md)). Each entry’s first line gives the card’s place after that rerank; the entries themselves stay in the order they had.
 
@@ -4176,6 +4176,21 @@ Remote (Illinois eligible; the ADP header shows Lakeville, MN) · **Open on empl
 
 **Sources**  [Job description](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=293ebbc2-72a4-4413-bd7b-e06ac6d58a7e&ccId=19000101_000001&lang=en_US&jobId=600424>) · [HiringCafe listing](<https://hiringcafe.com/job/credit-and-collections-associate-midwest-veterinary-supply-alabama-wajqthbduxf3fdo5>)
 
+### Forward Financing — Account Specialist II
+
+Remote (United States) · **Listed on job board** · Card `strong-T29` · Now Strong fit, apply first (S14)
+
+- **Qualifications**  Bachelor's degree; 2+ years of professional customer service experience; 1+ years of collections experience; ability to listen to customer needs, communicate effectively, respond empathetically and recover monthly targets of past-due customer balances; takes initiative to suggest improvements to processes and systems.
+- **Preferred or worth confirming**  Bilingual (Spanish/English).
+- **Work and responsibilities**  Services a portfolio of small and medium-sized business customer accounts and sets payment plans when revenues fluctuate; negotiates plans with customers in default to bring them back into good standing; follows up by calling, texting and emailing customers who do not respond; documents account status and next steps in Salesforce CRM; works toward monthly goals of recovered payments. This is a phone-based role.
+- **Pay, schedule and availability**  Remote (United States), full-time, phone-based; hourly rate $28.29–$30.29 plus up to $1,750 a month in performance-based variable pay; benefits: medical, dental, vision, commuter benefits, flexible time off, paid parental leave, 401(k) match for U.S. employees, wellness reimbursement, volunteering days, professional development budget, charitable match; no closing date shown.
+- **Résumé match**  Direct (the same line of work). Remote, phone-based and full-time. Pay of $28.29–$30.29 an hour plus variable pay sits inside the $23–30 target, and he is bilingual, as preferred. Past-due calls, payment commitments and documentation match. The posting asks 1+ years of collections and a bachelor's degree, and payment plans, negotiation and Salesforce are new.
+- **Résumé evidence to use**  Lead with phone calls on past-due balances, payment commitments, follow-up by phone and email, accurate documentation and Spanish with customers. Do not claim payment plans, negotiation, texting, Salesforce, monthly recovery targets or a full year of collections unless true.
+- **Advertised pay and source**  $28.29–$30.29/hr, plus up to $1,750/month variable pay · full-time, remote, phone-based. Found December 12: LinkedIn search on December 12 (account specialist II, Forward Financing, United States remote), then the job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t29)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500480905/>)
+
 ### The University of Chicago — Lock Box Coordinator
 
 Remote · Chicago listed · **Open on employer site** · Card `strong-T3` · Now Strong fit, strong alternatives (A3)
@@ -4191,9 +4206,39 @@ Remote · Chicago listed · **Open on employer site** · Card `strong-T3` · Now
 
 **Sources**  [Job description](<https://uchicago.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Lock-Box-Coordinator_JR36080>)
 
+### Law Firm of Chicago IL — Accounts Receivable – Billing Specialist
+
+Chicago · downtown · on-site · **Listed on job board** · Card `strong-T50` · Now Strong fit, strong alternatives (A5)
+
+- **Qualifications**  Experience in accounts receivable or billing; strong attention to detail, organizational skills and follow-through; clear written and verbal communication; proficiency with Microsoft Excel and accounting or billing software; ability to manage deadlines and protect confidential client information
+- **Preferred or worth confirming**  Law firm experience preferred; familiarity with legal billing software and electronic billing systems is a plus
+- **Work and responsibilities**  Prepare and send accurate client invoices; review attorney time entries and expenses for billing accuracy; process payments, apply receipts and reconcile client balances; monitor outstanding invoices and follow up on past-due accounts; respond to billing questions and resolve discrepancies; maintain billing records and accounts receivable reports; prepare bank deposits and internal reporting.
+- **Pay, schedule and availability**  Full-time, onsite; salary $50,000 to $55,000 a year plus bonus potential; benefits: paid holidays, paid vacation, health, dental, vision, life insurance and 401(k); no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Downtown Chicago, on-site, a 70-minute drive from Tinley Park. $50,000–$55,000 a year plus bonus potential (about $24–$26 an hour) is inside the $23–30 target. Payments applied, reconciled balances, past-due follow-up and billing dispute research match the receivables half. Invoice preparation, time-entry review and law-firm billing software are new; law firm experience is preferred.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciled client balances, past-due follow-up, billing dispute and discrepancy research, accurate records and confidential account information. Do not claim invoice preparation, attorney time entries, legal billing software, bank deposits or reports unless true.
+- **Advertised pay and source**  $50k–$55k/year plus bonus potential · full-time, on-site. Found December 12: Lead boards:128 (also boards:312), HiringCafe search for billing specialist (Tinley Park, 50 miles), job page read in Chrome on December 12; one WebSearch found no copy on the firm's own site (a WayUp Legal Billing Coordinator listing by the firm has a different title and pay, not opened).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t50)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-billing-specialist-law-firm-of-chicago-il-chicago-bi4bqtcne036wwmv>)
+
+### O'Hagan Meyer — Law Firm Billing Specialist
+
+Chicago · Loop · hybrid (on-site first 60 days) · **Listed on job board** · Card `strong-T44` · Now Strong fit, strong alternatives (A7)
+
+- **Qualifications**  Complete complex billing cycles and provide analysis on client accounts and balances; distribute and process prebills for assigned attorneys to firm and client billing guidelines; prepare, review and finalize invoices and back-up; distribute invoices, including eBilling platforms; monitor invoice submissions; maintain records including deductible and SIR amounts; communicate professionally with billing parties to resolve billing discrepancies; proficiency in Microsoft Office Suite (Excel, Outlook, Word); strong attention to detail and excellent organizational skills; excellent analytical and problem-solving skills; clear, professional communication and a team-player mindset; ability to meet strict deadlines in a fast-paced setting
+- **Preferred or worth confirming**  Bachelor's degree (an equivalent combination of education and experience may be considered); prior billing experience in a law firm (highly preferred); prior billing experience in a professional environment; familiarity with legal billing software (Juris, Aderant, BillBlast, or similar)
+- **Work and responsibilities**  Complete complex billing cycles, process prebills for assigned attorneys, prepare and finalize invoices, submit invoices through eBilling platforms, follow up on submissions, maintain records for assigned billing attorneys, and resolve billing discrepancies with billing parties, attorneys, clients and claim handlers.
+- **Pay, schedule and availability**  Full-time, Monday through Friday; on-site for the first sixty days, then hybrid with three office days a week with manager approval; overtime available; salary based on experience; E-Verify; benefits: medical, dental and vision, 401(k), life insurance, PTO, family leave, short- and long-term disability, training, commuter benefits.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago Loop, a 70-minute drive from Tinley Park, on-site for sixty days and then hybrid. $24–$34 an hour starts inside the $23–30 target. Billing dispute and discrepancy resolution, account balance review, accurate records and Excel, Outlook and Word match. Prebills, eBilling platforms and law firm billing experience (highly preferred) are new.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy resolution, account balance review, accurate records and documentation, deadlines, and Excel, Outlook and Word. Do not claim prebills, invoice preparation, eBilling platforms, SIR or deductible amounts, legal billing software or law firm experience unless true.
+- **Advertised pay and source**  $49,920–$70,720/year ($24–$34/hr) · full-time, hybrid after 60 days. Found December 12: LinkedIn search for the law firm billing role (lead linkedin:78), then the LinkedIn job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t44)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4490888872/>)
+
 ### Glanbia — Sr. Order Management Specialist
 
-Chicago · Loop (60606) · work mode not stated · **Listed on job board** · Card `strong-T4` · Now Strong fit, strong alternatives (A7)
+Chicago · Loop (60606) · work mode not stated · **Listed on job board** · Card `strong-T4` · Now Strong fit, strong alternatives (A9)
 
 - **Qualifications**  Associate's degree (Bachelor's preferred) and/or a minimum of 4 years' experience directly in industry or an equivalent escalation support role; fluency in Spanish and English with excellent verbal and written communication skills (bi-lingual required); ability to compute rate, ratio and percent and to create and interpret bar graphs; must be able to work flexible hours, including overtime when needed; infrequent domestic travel up to 10%.
 - **Preferred or worth confirming**  Previous experience in a service-related field (strongly preferred); familiarity with ERP/MRP order processing systems, SAP preferred; familiarity with a CRM system such as Salesforce or SAP CRM preferred.
@@ -4206,9 +4251,39 @@ Chicago · Loop (60606) · work mode not stated · **Listed on job board** · Ca
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=55de1deca6c6a2ac>)
 
+### Arrow Electronics — Customer Support Associate II
+
+Downers Grove · hybrid (3 days in office) · **Listed on job board** · Card `strong-T30` · Now Strong fit, strong alternatives (A11)
+
+- **Qualifications**  Typically requires 2–4 years of experience in customer service, supply chain, operations, sales support, logistics or a related environment; bachelor's degree, technical degree, or equivalent combination of education and relevant experience; strong written, verbal and listening communication skills; collaborative mindset; intermediate to advanced Microsoft Excel and data-analysis skills; demonstrated experience managing priorities, escalations and multiple customer requirements; working knowledge of supply-chain and Order-to-Invoice processes; strong analytical, problem-solving and decision-making skills; ability to work independently while coordinating across teams; eligible for an export license or a U.S. person (ITAR work).
+- **Preferred or worth confirming**  Experience with ERP, CRM, reporting tools or customer portals (strongly preferred).
+- **Work and responsibilities**  Manages customer support through the Order-to-Invoice process: owns the backlog of overdue, unconfirmed, shortage and delivery risks; analyzes customer and order data to find exceptions; manages customer reporting and order status; coordinates expedites, order adjustments, cancellations and shipping changes; escalation point for order, delivery and post-delivery issues; works with Sales, planning, warehouse and quality teams.
+- **Pay, schedule and availability**  Full-time; hybrid, 3 days in office (Monday, Tuesday, Friday); hiring range $29–$33 an hour (may vary by location, experience, education and skill level); medical, dental, vision, disability, HSA or HRA, 401(k) with match, PTO, tuition reimbursement; ITAR export-license or U.S.-person requirement; LinkedIn shows 'Promoted by hirer' and 'Responses managed off LinkedIn'.
+- **Résumé match**  Adjacent (the same skills in a different function). Downers Grove, hybrid three days a week, a 50-minute drive from Tinley Park. $29–$33 an hour starts at the top of the $23–30 target. Customer calls and email, credit holds, order release and discrepancy research match the order flow. Gaps: 2–4 years in customer service or supply chain, and ERP and reporting tools.
+- **Résumé evidence to use**  Lead with customer calls about balances, payments and orders, phone and email service, credit holds and order release, account discrepancy research, work with internal teams and Excel. Do not claim supply chain, expedites, shipping, ERP, CRM, customer portals, reporting tools or data analysis unless true.
+- **Advertised pay and source**  $29–$33/hr (hiring range) · full-time, hybrid. Found December 12: LinkedIn job view from the December 12 board search (customer service), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t30)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4490194314/>)
+
+### FirmaPak (packaging manufacturer) — Customer Care Representative
+
+Chicago · exact address not shown · hybrid, onsite three days a week · **Listed on job board** · Card `strong-T41` · Now Strong fit, strong alternatives (A12)
+
+- **Qualifications**  Bachelor's degree strongly preferred or equivalent experience (the job poster lists a bachelor's degree as a requirement); 2+ years in an account support role, with a customer centric mindset; demonstrated project management skills, highly organized and detail oriented; ability to complete tasks and solve problems with limited guidance; strong interpersonal and communication skills, written, verbal and active listening; technologically savvy with CRM software, ERP systems, Excel, Word and PowerPoint
+- **Preferred or worth confirming**  Experience in packaging, and specifically mainline distribution, is a plus; strong business acumen; strong time management skills; sense of urgency
+- **Work and responsibilities**  Serves accounts with an emphasis on general line packaging distributors as liaison between FirmaPak and customers; manages activity from order placement through delivery; onboarding and maintenance of accounts; updates CRM records; works with sales on pricing, quotes, samples and small orders; checks pricing, item availability and shipping; makes customer wellness calls
+- **Pay, schedule and availability**  Hybrid, onsite three days a week, near Metra and CTA; full-time; $30–$35 an hour plus bonus; medical insurance with HSA option, dental, vision, 401(k) with match, short- and long-term disability, life insurance, PTO and holidays, profit-based bonuses, annual raises; work authorization not stated; closing date not shown
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago, hybrid, three onsite days, a 70-minute drive from Tinley Park. $30–$35 an hour plus bonus starts at the top of the $23–30 target. Account support, customer calls, order releases and accurate records match. Quotes, pricing and CRM are new; the poster lists a bachelor's degree, but his 2+ years count as equivalent.
+- **Résumé evidence to use**  Lead with B2B account support, customer calls and email, order releases and credit holds, account maintenance and accurate records, and organized, detail oriented follow-up. Do not claim CRM or ERP, quotes, pricing, project management, shipping checks, PowerPoint or packaging experience unless true.
+- **Advertised pay and source**  $30–$35/hr plus bonus · full-time, hybrid. Found December 12: LinkedIn search lead (linkedin:84) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t41)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4488571540/>)
+
 ### Xylem — Customer Support Specialist
 
-Mokena · hybrid · **Open on employer site** · Card `strong-T5` · Now Strong fit, strong alternatives (A10)
+Mokena · hybrid · **Open on employer site** · Card `strong-T5` · Now Strong fit, strong alternatives (A14)
 
 - **Qualifications**  High school diploma or equivalent; minimum 1 year of experience in customer service, order management or sales support; prior experience preparing customer quotations required; strong technical aptitude to read product specifications, catalogs, price books and technical documentation; strong analytical and problem-solving skills; strong written and verbal communication; Microsoft Office
 - **Preferred or worth confirming**  Experience with order entry, order management and customer support; mechanical aptitude or experience with pumps, industrial equipment or related products; experience supporting a sales team; Salesforce CRM, AS 400, Select Configure Price Quote (SCPQ) tools, SAP S/4HANA
@@ -4223,7 +4298,7 @@ Mokena · hybrid · **Open on employer site** · Card `strong-T5` · Now Strong 
 
 ### Atkore — Customer Service Representative
 
-Harvey · on-site · **Open on employer site** · Card `strong-T23` · Now Strong fit, strong alternatives (A11)
+Harvey · on-site · **Open on employer site** · Card `strong-T23` · Now Strong fit, strong alternatives (A15)
 
 - **Qualifications**  At least 5 years of customer service experience where the customer is served from order entry to post-delivery; proficiency in Excel and Microsoft Word; strong oral and written communication; strong mathematical skills; ability to work independently or with little supervision; ability to negotiate in stressful situations; ability to handle multiple projects and meet deadlines; positive attitude
 - **Preferred or worth confirming**  Bachelor's degree preferred; experience with AS400 and SAP systems strongly preferred
@@ -4238,7 +4313,7 @@ Harvey · on-site · **Open on employer site** · Card `strong-T23` · Now Stron
 
 ### Ropes & Gray LLP — Billing Coordinator
 
-Chicago · hybrid (on-site presence required) · **Listed on job board** · Card `strong-T19` · Now Strong fit, strong alternatives (A15)
+Chicago · hybrid (on-site presence required) · **Listed on job board** · Card `strong-T19` · Now Strong fit, strong alternatives (A19)
 
 - **Qualifications**  Minimum of two years experience in a professional services environment using time and billing software such as 3E, Elite or Aderant; strong analytical and critical thinking skills; team player with strong interpersonal skills; excellent oral and written communication; superior customer service; self-directed, capable of working independently with limited supervision; ability to occasionally work outside established business hours
 - **Preferred or worth confirming**  Bachelor's degree preferred
@@ -4251,9 +4326,39 @@ Chicago · hybrid (on-site presence required) · **Listed on job board** · Card
 
 **Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499718563/>)
 
+### Jackson Lewis P.C. — Billing Coordinator
+
+Chicago · hybrid (office days not stated) · **Listed on job board** · Card `strong-T52` · Now Strong fit, strong alternatives (A20)
+
+- **Qualifications**  Knowledge of Windows environment including Microsoft Word, Outlook and Excel; excellent communication skills, both verbal and written, and the ability to provide professional customer service by phone and e-mail (required); well organized, positive attitude and a team player.
+- **Preferred or worth confirming**  Degree in Business Administration, Management or Accounting preferred; 2 year minimum law firm experience strongly preferred; knowledge of Aderant, Bill Blast and E-Billing a plus.
+- **Work and responsibilities**  Own, distribute and process monthly prebills; enter changes to prebills in the accounting program; track invoice status and follow up on prebills not returned and matters not billed; prepare invoices for clients or a third-party billing vendor; detailed invoice review; respond to billing inquiries from attorneys, clients and billing management; post electronic invoices once accepted for payment; prepare non-insured client appeals for electronic invoices; generate reports and bill and payment history.
+- **Pay, schedule and availability**  Chicago, hybrid (office days not stated); full-time; Illinois wage range $29.50 to $33.00 an hour, based on experience; reports to the Billing & Collections Manager; benefits: medical, dental, vision, life and disability insurance, 401(k), flexible spending and health savings account, firm-paid holidays, vacation and sick time, employee assistance program; work authorization and closing date not stated.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, hybrid, a 70-minute drive from Tinley Park. $29.50–$33.00 an hour starts at the top of the $23–30 target. Customer service by phone and email, client and internal inquiries, and Word, Outlook and Excel match. Gaps: prebills, invoice review, Aderant and law firm experience (two years strongly preferred); offer his 2+ years and apply.
+- **Résumé evidence to use**  Lead with customer service by phone and e-mail, inquiries from clients and internal teams, follow-up on payments and open invoices, billing dispute research, detailed records and Word, Outlook and Excel. Do not claim prebills, invoice review, Aderant, Bill Blast or law firm experience unless true.
+- **Advertised pay and source**  $29.50–$33.00/hr (Illinois range posted) · full-time, hybrid. Found December 12: Lead linkedin:72 (LinkedIn job view 4467932178, December 12): read the LinkedIn job view directly; the same job was archived as wider on 2026-12-06 (LinkedIn search).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t52)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4467932178/>)
+
+### Thornton Tomasetti — Billing Coordinator
+
+Chicago · on-site · **Open on employer site** · Card `strong-T53` · Now Strong fit, strong alternatives (A21)
+
+- **Qualifications**  2 - 8 years plus of billing experience, preferably in the engineering, architectural, or construction industry; associate or bachelor's degree in accounting/finance or a similar field; proficient in MS Excel; excellent analytical and problem-solving skills; strong written and verbal communication skills
+- **Preferred or worth confirming**  Familiarity with Government Agency Billing & Audits (WAWF/DCAA/PANYNJ/FAR/GSA); knowledge of Dynamics software is ideal
+- **Work and responsibilities**  Sets up and maintains project accounts in the accounting system, prepares and revises client invoices (a high volume each month), reviews weekly timesheets before invoicing, works with project managers on contract changes, investigates billing errors and reconciles accounts, and supports collections efforts.
+- **Pay, schedule and availability**  On-site in Chicago; full-time (LinkedIn). Benefits: medical, dental, vision, life, AD&D and disability; flexible spending accounts; paid time off and family leave; tuition reimbursement; commuter transit where available; 401(k) with company match; fitness reimbursement. Pay rate $26–$32 on the employer's copy and $30–$35 on the LinkedIn repost; the unit is not stated on either. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, on-site, a 70-minute drive from Tinley Park. The $26–$32 rate (LinkedIn says $30–$35; unit not stated) reaches the $23–30 target. Researching billing errors, reconciling accounts and supporting collections match his work. Gaps: invoice preparation, 2–8 years of billing and an accounting degree; offer his 2+ years of credit work and apply.
+- **Résumé evidence to use**  Lead with billing dispute and short payment research, reconciled accounts, collection calls with documented payment commitments, analytical problem-solving and Excel. Do not claim invoice preparation, timesheet review, project accounts, government agency billing, Dynamics or construction industry experience unless true.
+- **Advertised pay and source**  Rate $26–$32 on the employer's copy (LinkedIn repost says $30–$35; unit not stated) · full-time, on-site. Found December 12: LinkedIn lead (Billing Coordinator, Chicago) read in Chrome on December 12; employer's careers search then opened job R7423, which has the same text.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t53)
+
+**Sources**  [Job description](<https://careers.thorntontomasetti.com/us/en/job/TTWTTZUSR7423EXTERNALENUS/Billing-Coordinator>) · [LinkedIn listing (reposted 2 days ago)](<https://www.linkedin.com/jobs/view/4469666116/>)
+
 ### Sidley Austin LLP — Billing Specialist
 
-Chicago · hybrid · **Listed on job board** · Card `strong-T24` · Now Strong fit, strong alternatives (A16)
+Chicago · hybrid · **Listed on job board** · Card `strong-T24` · Now Strong fit, strong alternatives (A22)
 
 - **Qualifications**  Bachelor's degree required; a minimum of two years of billing, accounting or related professional services experience; proficiency in MS Word and Excel; understanding of general accounting principles as they apply to billings and A/R; excellent math aptitude; strong organizational, attention-to-detail and analytical skills
 - **Preferred or worth confirming**  Previous law firm experience; implementation of or exposure to client billing agreements; experience with 3E or other legal billing systems and electronic billing vendor sites
@@ -4268,7 +4373,7 @@ Chicago · hybrid · **Listed on job board** · Card `strong-T24` · Now Strong 
 
 ### Duggan Bertsch, LLC — Legal Billing Specialist
 
-Chicago · in office, hybrid preferred · **Listed on job board** · Card `strong-T27` · Now Strong fit, strong alternatives (A17)
+Chicago · in office, hybrid preferred · **Listed on job board** · Card `strong-T27` · Now Strong fit, strong alternatives (A23)
 
 - **Qualifications**  4+ years of legal billing experience in a law firm or professional services environment; proficiency with Elite 3E legal billing software; excellent written and verbal communication skills; strong problem-solving skills and attention to detail; ability to handle a high volume of invoices with accuracy and efficiency; ability to work both independently and collaboratively with attorneys and other staff
 - **Preferred or worth confirming**  College degree preferred
@@ -4283,7 +4388,7 @@ Chicago · in office, hybrid preferred · **Listed on job board** · Card `stron
 
 ### Optimas Solutions — Accounts Receivable Analyst
 
-Wood Dale · on-site or hybrid not stated · **Open on employer site** · Card `strong-T9` · Now Strong fit, strong alternatives (A20)
+Wood Dale · on-site or hybrid not stated · **Open on employer site** · Card `strong-T9` · Now Strong fit, strong alternatives (A26)
 
 - **Qualifications**  Associate's degree in accounting, finance or equivalent experience; minimum of 4 years of accounts receivable experience in the manufacturing industry; proficiency with Microsoft Excel including pivot tables and lookups; experience in credit, collections and accounts receivable; ability to manage multiple deadlines in a fast-paced environment; well-developed written and verbal communication skills
 - **Preferred or worth confirming**  Experience in NetSuite and/or Epicor ERP systems; Sum-Ifs in Excel a plus
@@ -4296,9 +4401,39 @@ Wood Dale · on-site or hybrid not stated · **Open on employer site** · Card `
 
 **Sources**  [Job description](<https://jobs.jobvite.com/optimas/job/oqIcBfwF>) · [LinkedIn copy](<https://www.linkedin.com/jobs/view/4501378305/>)
 
+### HSG Tech Inc. (HSG Laser subsidiary) — Regional Finance & Accounts Receivable Specialist
+
+Addison · on-site · **Listed on job board** · Card `strong-T51` · Now Strong fit, strong alternatives (A27)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, or a related field; 3 to 5 years of hands-on experience in Accounts Receivable, Accounting, Finance, or a closely related function; demonstrated experience with accounts receivable administration, collections, cash application and account reconciliations; working knowledge of cash management principles and cash flow forecasting; strong Microsoft Excel skills, including financial analysis and data management; experience using ERP systems; strong analytical and problem-solving skills with attention to detail; ability to manage multiple priorities and independently follow issues through resolution; effective verbal and written communication; authorization to work in the United States.
+- **Preferred or worth confirming**  Dynamics 365 experience preferred.
+- **Work and responsibilities**  Manage customer invoicing, payment application, account reconciliations, collections and AR aging to support timely collections and healthy cash flow; follow up on past-due accounts with Sales and other internal stakeholders; maintain customer payment terms and credit limits in Dynamics 365; track DSO and overdue receivables; support daily cash management (receipt tracking, cash application, bank reconciliations, cash forecasting); coordinate customer and dealer financing with banks and leasing partners; support Canadian AR and intercompany reconciliations.
+- **Pay, schedule and availability**  Addison, IL, onsite; full-time; $77,000.00–$84,000.00 per year; benefits: 401(k) matching, performance bonus, dental, health and vision insurance, paid time off; pre-employment drug testing and background checks; E-Verify employer; authorization to work in the United States required; posted 2 months ago on HiringCafe; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Addison, on-site, a 60-minute drive from Tinley Park. $77,000–$84,000 a year (about $37–$40 an hour) is above the $23–30 target. Accounts receivable administration, collections, cash application and account reconciliation are his own work. Gaps: 3 to 5 years, a bachelor's degree, Dynamics 365 and the bank and cash-forecasting duties. Apply with his 2+ years.
+- **Résumé evidence to use**  Lead with collections and past-due follow-up, cash application, account reconciliations, credit limits and payment terms, short payment and billing dispute research, and Excel. Do not claim invoicing, aging reports, DSO, bank reconciliations, cash forecasting, financing, Canadian AR, intercompany work or Dynamics 365 unless true.
+- **Advertised pay and source**  $77,000–$84,000/year · full-time, on-site. Found December 12: Lead boards:311 (HiringCafe accounts receivable search, Tinley Park 50 miles, December 12): found the card, then read its HiringCafe job page in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t51)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/regional-finance-and-accounts-receivable-specialist-hsg-tech-inc-ydteje3asvknkzwi>)
+
+### Topco Associates — A/R Specialist
+
+Itasca · hybrid · **Open on employer site** · Card `strong-T28` · Now Strong fit, strong alternatives (A29)
+
+- **Qualifications**  Technical skills: A/R-A/P background; knowledge of Excel and Word; organized, self starter, independent; excellent written and oral communication; previous experience: 2 years A/R-A/P customer service experience
+- **Preferred or worth confirming**  4 year college degree preferred; some SAP experience preferred but not required
+- **Work and responsibilities**  A/R Customer Service Representative: phone and written communication with Topco members to research and resolve inquiries about billed and unbilled orders; substitutes for senior A/R associates; does research, cash application, file maintenance and report preparation.
+- **Pay, schedule and availability**  Hybrid: three days a week in the Itasca office and two virtual; salary range $50,000–$55,000 a year; medical (BCBS PPO and HDHP), HSA, dental, vision, flexible spending accounts, tuition reimbursement, 401(k) match, generous PTO; schedule type, closing date and work authorization not shown.
+- **Résumé match**  Direct (the same line of work). Itasca, hybrid with three office days, a 65-minute drive from Tinley Park. $50,000–$55,000 a year (about $24–$26 an hour) is inside the $23–30 target. Phone and email inquiry research, cash application, accurate records and Excel and Word match the A/R half. The A/P side, billed and unbilled order inquiries and SAP are new.
+- **Résumé evidence to use**  Lead with phone and email customer service, research of inquiries and discrepancies, short payment and billing dispute research, payments applied to open invoices, accurate account records, and Excel and Word. Do not claim accounts payable, billed or unbilled order work, report preparation or SAP unless true.
+- **Advertised pay and source**  $50,000–$55,000/year · hybrid (Itasca three days a week, virtual two); schedule type not stated. Found December 12: Topco iCIMS live job list on December 12 (lead task task:topco), then read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t28)
+
+**Sources**  [Job description](<https://careers-topco.icims.com/jobs/4446/a-r-specialist/job>)
+
 ### KEYENCE Corporation — Entry-Level Credit Risk Analyst
 
-Itasca · KEYENCE U.S. headquarters · on-site · **Listed on job board** · Card `strong-T22` · Now Strong fit, strong alternatives (A22)
+Itasca · KEYENCE U.S. headquarters · on-site · **Listed on job board** · Card `strong-T22` · Now Strong fit, strong alternatives (A30)
 
 - **Qualifications**  Bachelor's degree in business administration, finance, accounting or related field; 1-3 years in risk analysis or related experience; proficient in Excel; knowledge of Windows-based applications; proficient in business writing and oral communication; strong attention to detail; goal oriented; ability to prioritize, multitask and organize daily workload; commitment to excellent customer service
 - **Preferred or worth confirming**  None stated.
@@ -4313,7 +4448,7 @@ Itasca · KEYENCE U.S. headquarters · on-site · **Listed on job board** · Car
 
 ### Edward Don & Company (Sysco) — Credit and Collections Representative
 
-Woodridge · on-site · **Open on employer site** · Card `strong-T7` · Now Strong fit, strong alternatives (A26)
+Woodridge · on-site · **Open on employer site** · Card `strong-T7` · Now Strong fit, strong alternatives (A34)
 
 - **Qualifications**  Degree in Business, Finance, Accounting or a related field, or equivalent industry experience; 3-5 years' related credit and collections experience; excellent verbal and written communication; ability to plan and prioritize multiple tasks in a fast-paced environment; proficient with Microsoft Office (Outlook, Excel, Word); knowledge of ERP systems (e.g. Oracle PeopleSoft) and credit reporting systems (Dun & Bradstreet, Creditsafe)
 - **Preferred or worth confirming**  None stated.
@@ -4328,7 +4463,7 @@ Woodridge · on-site · **Open on employer site** · Card `strong-T7` · Now Str
 
 ### Stampede Culinary Partners — Sales Support Coordinator
 
-Bridgeview · on-site · **Open on employer site** · Card `strong-T6` · Now Strong fit, strong alternatives (A29)
+Bridgeview · on-site · **Open on employer site** · Card `strong-T6` · Now Strong fit, strong alternatives (A37)
 
 - **Qualifications**  Bachelor's degree; proficiency with computers, basic office equipment, contact management systems, order processing systems, and Microsoft Office (Word, Excel, Outlook and PowerPoint); excellent written and verbal communication skills; phone etiquette with an ability to speak pleasantly and professionally; attention to detail and organizational skills; willingness to travel up to 20%, potentially over the weekends
 - **Preferred or worth confirming**  None stated.
@@ -4343,7 +4478,7 @@ Bridgeview · on-site · **Open on employer site** · Card `strong-T6` · Now St
 
 ### Hormann North America — Credit Collections Specialist
 
-Montgomery · on-site · **Listed on job board** · Card `strong-T8` · Now Strong fit, strong alternatives (A31)
+Montgomery · on-site · **Listed on job board** · Card `strong-T8` · Now Strong fit, strong alternatives (A39)
 
 - **Qualifications**  Associate degree and/or related experience; minimum 2 years of accounts receivable experience; minimum 2 years of collections experience; SAP or comparable ERP knowledge; strong Excel and Microsoft Office skills; knowledge of fair credit practices and collection regulations; customer service and negotiation skills; high attention to detail; English fluency required; able to climb stairs and lift or carry at least 30 pounds.
 - **Preferred or worth confirming**  Second-language ability, especially Spanish or German, is given additional consideration (English fluency still required).
@@ -4358,7 +4493,7 @@ Montgomery · on-site · **Listed on job board** · Card `strong-T8` · Now Stro
 
 ### Katten Muchin Rosenman LLP — Collections Specialist
 
-Chicago · hybrid (KattenFlex) · **Listed on job board** · Card `strong-T25` · Now Strong fit, strong alternatives (A39)
+Chicago · hybrid (KattenFlex) · **Listed on job board** · Card `strong-T25` · Now Strong fit, strong alternatives (A47)
 
 - **Qualifications**  Bachelor's degree in accounting, finance or equivalent, or four or more years of accounts receivable or collections experience (preferably in a large legal or professional services firm); excellent interpersonal, verbal and written communication; analytical skills and attention to detail for complex billing and payment analysis; passes a business communications writing sample
 - **Preferred or worth confirming**  Computer proficiency with Aderant, ARCS, Excel, Outlook, Word and e-billing platforms (highly preferred)
@@ -4373,7 +4508,7 @@ Chicago · hybrid (KattenFlex) · **Listed on job board** · Card `strong-T25` �
 
 ### FuseMail — Accounts Receivable Specialist
 
-Chicago · in-office · **Listed on job board** · Card `strong-T26` · Now Strong fit, strong alternatives (A40)
+Chicago · in-office · **Listed on job board** · Card `strong-T26` · Now Strong fit, strong alternatives (A48)
 
 - **Qualifications**  1-3 years of experience in accounting, bookkeeping, or accounts receivable; practical knowledge of reviewing commercial contracts to identify payment terms, invoice schedules and tax requirements; strong analytical mindset for complex billing issues; attention to detail; ability to work independently; clear written and verbal communication; proficiency with Microsoft Excel or Google Sheets (VLOOKUP, pivot tables); ERP software such as Oracle Fusion, NetSuite, SAP or similar
 - **Preferred or worth confirming**  Associate or bachelor's degree in accounting, finance or business administration; Salesforce experience; experience with tax withholdings, sales tax certificates or withholding documentation
@@ -4385,6 +4520,111 @@ Chicago · in-office · **Listed on job board** · Card `strong-T26` · Now Stro
 - **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t26)
 
 **Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-receivable-specialist/12916968>)
+
+### Go2 Logistics — Accounts Receivable (AR) Assistant
+
+River Grove · on-site (5 days a week) · **Listed on job board** · Card `strong-T31` · Now Strong fit, strong alternatives (A52)
+
+- **Qualifications**  3+ years of experience in an accounts receivable or general accounting role (stated minimum); proficient in Microsoft Office, particularly Word and Excel; knowledge of corporate financial concepts and account analysis techniques; strong attention to detail and accuracy in data entry and record-keeping; ability to perform credit analysis on customers; excellent communication and interpersonal skills; ability to prioritize, meet quotas and manage multiple tasks in a fast-paced environment; confidentiality with sensitive information; works independently and collaboratively within a team.
+- **Preferred or worth confirming**  Associate's or bachelor's degree in accounting, finance or a related field.
+- **Work and responsibilities**  Monitors customer accounts for delayed or missed payments and overdue invoices; processes and applies customer payments to accounts while meeting quotas; researches billing inconsistencies such as overcharges and duplicate payments; generates customer account statements; resolves account inquiries with sales, customer service and finance; keeps invoice, payment and credit-memo records; supports reconciliation and period-end reporting.
+- **Pay, schedule and availability**  Monday to Friday, 8am–5pm; five days onsite (in person); pay from $50,000 a year; benefits: health, dental, vision, legal, STD, LTD, pet insurance, 401(k), HSA, life insurance, referral program and PTO (company-paid dental, vision and life for employees); no closing date shown.
+- **Résumé match**  Direct (the same line of work). River Grove, on-site five days a week, a 70-minute drive from Tinley Park. From $50,000 a year (about $24 an hour) is inside the $23–30 target. Past-due follow-up, applied payments, billing error research and reconciliation match his work. The stated minimum is 3+ years in AR or general accounting; offer his 2+ years and apply.
+- **Résumé evidence to use**  Lead with calls on past-due balances, payments applied to open invoices, short payment and billing dispute research, reconciled accounts, accurate data entry and records, and confidentiality. Do not claim quotas, credit memos, period-end reporting, new-customer credit analysis or statement generation unless true.
+- **Advertised pay and source**  From $50,000/year · full-time, Monday to Friday, on-site. Found December 12: Indeed lead from the December 12 board search (accounts receivable, Tinley Park 35 miles), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t31)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=92d363d3539c7af8>)
+
+### Go2 Logistics (Go To Logistics, Inc.) — Billing and Driver Pay Assistant
+
+River Grove · on-site · **Listed on job board** · Card `strong-T48` · Now Strong fit, strong alternatives (A53)
+
+- **Qualifications**  2+ years of experience in billing, accounts payable, or payroll roles; proficiency in Microsoft Office, particularly Excel and Word; strong attention to detail and commitment to accuracy; excellent communication and interpersonal skills; ability to prioritize and manage multiple tasks in a dynamic environment; demonstrated discretion in handling sensitive information; ability to work both independently and collaboratively
+- **Preferred or worth confirming**  Associate's or Bachelor's degree in Accounting, Finance, or a related field
+- **Work and responsibilities**  Verify and process client invoices based on service agreements; ensure billing data accuracy and revise invoices; answer client and accounts receivable team questions about billing discrepancies; verify and process driver compensation (mileage, hours, bonuses, reimbursements, pay changes); assist the supervisor with payroll cycles, statement reports and checks; answer driver pay stub, direct deposit and time questions; recommend process improvements, including automation.
+- **Pay, schedule and availability**  Monday to Friday, 8am to 5pm; five days on-site in River Grove (in person); full-time; $52,000 to $57,200 a year; benefits: 401(k), health, dental, vision, life, legal, STD, LTD, pet insurance, health savings account, PTO, referral program, retirement plan and employee assistance program; company-paid dental, vision and life insurance for employees; no closing date or work authorization shown.
+- **Résumé match**  Adjacent (the same skills in a different function). River Grove, five days on-site, a 70-minute drive from Tinley Park. $52,000–$57,200 a year (about $25–$27.50 an hour) is inside the $23–30 target. Billing dispute research, reconciliation, accurate records and confidential information match the billing half. The ask is 2+ years in billing, payables or payroll; driver pay and payroll are new.
+- **Résumé evidence to use**  Lead with billing dispute, short payment and deduction research, reconciled accounts, accurate documentation, confidential credit information and Excel and Word. Do not claim billing, invoice processing, accounts payable, payroll, driver pay or process automation unless true.
+- **Advertised pay and source**  $52,000–$57,200/year · full-time, on-site. Found December 12: Lead indeed-part1:77, Indeed listing read in Chrome on December 12; one WebSearch found no employer copy, only an older Go To Logistics listing of the same title (not opened).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t48)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5bd7841cccbde3e5>)
+
+### School Association for Special Education in DuPage County (SASED) — Accounts Receivable
+
+Lisle · SASED Administration Building, 2900 Ogden Ave. · on-site · **Open on employer site** · Card `strong-T34` · Now Strong fit, strong alternatives (A54)
+
+- **Qualifications**  Knowledge of Medicaid school reimbursement; knowledge of accounting software systems in accounts payable and purchasing; general office skills including computer, word processing and financial software; core competencies of organizational skills, Google proficiency, excellent interpersonal and verbal and written communication, collaborative problem-solving and an independent work ethic
+- **Preferred or worth confirming**  Associate's degree (preferred but not required); experience in a school district business office (desirable)
+- **Work and responsibilities**  Processes private-to-public contracts and bills for member districts; prepares Menus of Service; coordinates grant development; invoices programs; monitors the accounts receivable aging report and follows up; reviews monthly enrollment for billing and refunds; submits and oversees Medicaid reimbursement and reporting; enters transportation claims; reviews Health and Family Services payments; assists with the annual audit.
+- **Pay, schedule and availability**  Full-time, FLSA non-exempt; $50,000-$60,000 per year; 259-day work year at compensation set by the SASED Board of Directors; eligible for flex time; evaluated by the Assistant Director; no closing date shown. Benefit summary PDF not opened on the SASED copy; the HiringCafe copy shows 2026 medical (PPO/BCO, HDHP, HMO), dental, HSA, FSA and accident and critical illness options.
+- **Résumé match**  Adjacent (the same skills in a different function). Lisle, on-site, a 45-minute drive from Tinley Park. $50,000–$60,000 a year (about $24–$29 an hour) is inside the $23–30 target. Past-due follow-up, payments applied to open invoices, reconciliation and accurate records match. Medicaid school reimbursement, payables software and invoicing are new; the associate's degree is preferred, not required.
+- **Résumé evidence to use**  Lead with past-due calls and documented payment promises, payments applied to open invoices, reconciliation, accurate records, and verbal and written communication. Do not claim Medicaid reimbursement, payables or purchasing software, invoicing, aging reports, grants, audits or school business office experience unless true.
+- **Advertised pay and source**  $50,000–$60,000/year · full-time, 259-day work year, on-site. Found December 12: Lead boards:314 (titled School Associates): HiringCafe AR search card, then SASED's own job board listing (Red Rover, job RR-215249) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t34)
+
+**Sources**  [Job description](<https://jobs.redroverk12.com/org/SASED/opening/215249>) · [HiringCafe copy, titled Accounts Receivable and Medicaid Specialist](<https://hiringcafe.com/job/accounts-receivable-and-medicaid-specialist-school-association-for-lrx7zg8ukfv1r7d3>)
+
+### ATS Institute of Technology, Nursing School — Student Accounts Collections Specialist
+
+Chicago · hybrid (street address not shown) · **Open on employer site** · Card `strong-T35` · Now Strong fit, strong alternatives (A55)
+
+- **Qualifications**  Associate's degree in Business, Accounting, Finance, or related field required; strong communication and negotiation abilities; ability to manage sensitive financial matters with professionalism; detail-oriented with excellent organizational skills; proficiency in accounting software and CRM systems; problem-solving mindset focused on resolution and compliance
+- **Preferred or worth confirming**  2+ years in collections, accounts receivable, or student accounts
+- **Work and responsibilities**  Manages student account balances and past-due accounts by phone and email, sets up and follows payment plans, processes payments and resolves account discrepancies, works with Financial Aid, Admissions and Student Services on account issues, keeps collection records and supports account reporting and compliance.
+- **Pay, schedule and availability**  Full-time, hybrid, Bursar Office; anticipated annual salary $55,000-$60,000, subject to change; health, dental and vision coverage; 401(k) with employer match; tuition reimbursement and continuing education; paid time off, personal and sick days; paid holidays. No closing date shown. The benefits text mentions nursing and patient care, so it may come from a nursing template.
+- **Résumé match**  Direct (the same line of work). Chicago, hybrid, a 70-minute drive from Tinley Park. $55,000–$60,000 a year (about $26–$29 an hour) is inside the $23–30 target. Past-due calls and email, payments applied, discrepancy research and records match the duties. The associate's degree is listed as required and he is still working toward his; payment plans, negotiation and CRM are new.
+- **Résumé evidence to use**  Lead with calls and email on past-due balances with documented payment promises, payments applied to open invoices, discrepancy research, accurate records and confidential account information, plus current community college enrollment. Do not claim payment plans, negotiation, CRM, student accounts or reporting unless true.
+- **Advertised pay and source**  $55,000–$60,000/year (anticipated salary range) · full-time, hybrid. Found December 12: Lead boards:321 (name cut off on the card): HiringCafe collections search card, then the employer's Workable posting found by one WebSearch and read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t35)
+
+**Sources**  [Job description](<https://apply.workable.com/ats-institute/j/ED856560C5/>) · [HiringCafe copy](<https://hiringcafe.com/job/student-accounts-collections-specialist-ats-institute-of-technology-9o9nvshx2d1nbsv8>)
+
+### Tollefsen Steel & Fabrication, LLC. — Billing Specialist
+
+Carol Stream · on-site · **Listed on job board** · Card `strong-T39` · Now Strong fit, strong alternatives (A56)
+
+- **Qualifications**  High school diploma or equivalent required; strong attention to detail, numerical accuracy, and understanding of invoicing and basic accounting principles; proficiency in Microsoft Excel, including pivot tables, lookups, and data reconciliation; ability to interpret customer purchase orders, billing terms, and project documentation; strong organizational, communication, and problem-solving skills; ability to work independently and maintain confidentiality
+- **Preferred or worth confirming**  Associate degree in Accounting or Business; two to four years of customer billing, accounting support, or business reporting experience; experience with QuickBooks Online and project-based invoicing; experience in manufacturing, steel fabrication, or construction billing
+- **Work and responsibilities**  Prepares and issues customer invoices for completed work, shipments and progress billings, verifying pricing, purchase orders and change orders before invoicing. Resolves customer billing discrepancies, prepares recurring sales, billing and backlog reports, and supports the monthly close and AR reporting.
+- **Pay, schedule and availability**  Full-time, in person (Carol Stream); $25.00–$30.00 per hour; health and dental insurance, life insurance, 401(k) matching and paid time off; no closing date shown; work authorization and travel not stated
+- **Résumé match**  Adjacent (the same skills in a different function). Carol Stream, a 65-minute drive from Tinley Park, at $25–$30 an hour, inside the $23–30 target. Billing dispute research, reconciliation, accuracy and Excel match, and the high school diploma is met. Invoice preparation, pivot tables, QuickBooks Online and steel or construction billing are new; two to four years of billing are preferred.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy research, reconciled accounts, payments applied to open invoices, accurate records, confidentiality and Excel. Do not claim invoicing, pivot tables, lookups, QuickBooks, purchase orders, change orders, reports or month-end close unless true.
+- **Advertised pay and source**  $25–$30/hr · full-time, on-site. Found December 12: Lead indeed-part1:29 (Indeed listing), read in Chrome on December 12; one search for an employer copy found none.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t39)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=d70374d3b72fd498>)
+
+### Consolidated Electrical Distributors — Credit and Collections Specialist
+
+Roselle · on-site · **Listed on job board** · Card `strong-T47` · Now Strong fit, strong alternatives (A57)
+
+- **Qualifications**  Proficiency with MS Excel and Outlook; excellent math skills; experience in credit and collections; strong communication and customer service skills
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Managing accounts receivable, processing payments and resolving account issues.
+- **Pay, schedule and availability**  Full-time, on-site in Roselle, Illinois; pay $55k to $60k a year; no benefits, closing date or work authorization shown on the page.
+- **Résumé match**  Direct (the same line of work). Roselle, on-site, a 70-minute drive from Tinley Park. $55,000–$60,000 a year (about $26–$29 an hour) is inside the $23–30 target. Managing receivables, processing payments and resolving account issues match his credit and collections work, and no years or degree are asked. The drive is the main catch.
+- **Résumé evidence to use**  Lead with credit holds and order release, calls on past-due balances with payment promises, payments applied to open invoices, discrepancy research, and phone and email service. Do not claim collection results, aging reports or Excel functions beyond what he used unless true.
+- **Advertised pay and source**  $55k–$60k/year · full-time, on-site. Found December 12: Lead boards:328, HiringCafe search for collections specialist (Tinley Park, 50 miles), job page read in Chrome on December 12; one WebSearch found no employer copy, and the page's Apply button (cedist.com) was not followed.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t47)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/credit-and-collections-specialist-consolidated-electrical-lbwcmztdvbxnwgza>)
+
+### Mack & Associates, Ltd. — Billing Assistant
+
+Chicago · on-site · **Listed on job board** · Card `strong-T49` · Now Strong fit, strong alternatives (A58)
+
+- **Qualifications**  Strong understanding of project-based accounting practices, including project budgets, billing procedures and financial records; excellent organizational skills and attention to detail, with a focus on accuracy when handling financial information; proficiency in Microsoft Office, particularly Excel; ability to prioritize multiple projects and manage recurring deadlines; a dependable, self-directed approach with follow-through
+- **Preferred or worth confirming**  Bachelor's degree in Accounting, Finance, or a related field; 2+ years of relevant experience in accounting, billing or financial administration, ideally in architecture, engineering, construction (AEC) or a professional services environment; Deltek experience
+- **Work and responsibilities**  Prepare and process monthly client invoices against agreements, project budgets and billing schedules; work with project personnel to review financial activity, resolve discrepancies and coordinate invoice approvals; set up new projects financially; maintain project financial records and labor allocations; examine employee timesheets; compile project financial reports; respond to internal and external billing inquiries.
+- **Pay, schedule and availability**  Full-time, fully on-site in Chicago; salary $55,000 to $80,000 depending on experience; medical and dental insurance and generous PTO; Easy Apply on LinkedIn (not used); no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, on-site, a 70-minute drive from Tinley Park. $55,000–$80,000 a year starts at about $26 an hour, inside the $23–30 target, and reaches above it. Inquiries, discrepancy research, accurate records and Excel match. Invoicing, project accounting, timesheets and Deltek are new, and 2+ years in billing or accounting is preferred.
+- **Résumé evidence to use**  Lead with customer and internal inquiries by phone and email, discrepancy and billing dispute research, reconciliation, accurate records, timely decisions and Excel. Do not claim invoicing, project budgets, timesheets, labor allocations, project reports or Deltek unless true.
+- **Advertised pay and source**  $55K–$80K/year · full-time, on-site. Found December 12: Lead linkedin:73, LinkedIn job view read in Chrome on December 12; one WebSearch found no employer copy of this posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t49)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500190961/>)
 
 ### Shook, Hardy & Bacon L.L.P. — Billing & Collections Coordinator
 
@@ -4491,6 +4731,81 @@ Oak Brook · 2001 Hub Group Way · work mode not stated · **Open on employer si
 
 **Sources**  [Job description](<https://hdat.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12588/>)
 
+### LRS — Specialist, Collections
+
+Rosemont · work mode not stated · **Listed on job board** · Card `strong-T32` · Now Strong fit, worth a look (B27)
+
+- **Qualifications**  High school diploma or equivalent required; minimum of 2 years in Business-to-Business (B2B) collections; proficiency in Microsoft Office Suite (Excel, Word, Outlook) required; excellent time-management and effective written and verbal communication skills; strong analytical, negotiation, problem-solving and customer service skills; able to work in a team environment as well as independently
+- **Preferred or worth confirming**  Associate or bachelor's degree in finance, accounting or a related field; waste management and/or construction collections experience; NACM or similar credential; Business-to-Consumer (B2C) experience as a plus; familiarity with ERP systems, order to cash tools and reporting tools (e.g. Power BI); fluent in Spanish is a plus
+- **Work and responsibilities**  Manage a portfolio of commercial, residential and specialized accounts to reduce past-due balances, bad debt and DSO; conduct proactive customer outreach to resolve invoices and disputes and secure payment commitments; manage payments, reconcile accounts, resolve disputes and handle chargebacks and returned payments; negotiate payment arrangements; report on collections and aging.
+- **Pay, schedule and availability**  Work mode and schedule not stated; Rosemont, IL location; reports to the Supervisor, Collections; some regional travel may be required; benefits not listed on the page; no closing date shown.
+- **Résumé match**  Direct (the same line of work). Rosemont, an 80-minute drive from Tinley Park, at $23–$29 an hour, inside the $23–30 target. Past-due outreach with payment commitments, disputes, reconciliation and Spanish match. The ask is 2 years of B2B collections; he offers 2+ years of B2B credit and receivables work, and negotiation, DSO and chargebacks are new.
+- **Résumé evidence to use**  Lead with calls on past-due balances and payment commitments, short payment and dispute research, payments applied, reconciliation, the high-value B2B portfolio and bilingual English and Spanish. Do not claim negotiating payment arrangements, bad debt or DSO results, chargebacks, aging reports, Power BI or NACM unless true.
+- **Advertised pay and source**  $23–$29/hour · schedule not stated. Found December 12: HiringCafe search for collections specialist, Tinley Park 50 miles, on December 12 (lead boards:317), then read on HiringCafe.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t32)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/specialist-collections-lrs-rosemont-illinois-bm9cqhwvs2rwvz9t>)
+
+### Smalley Steel Ring Company — Accounts Receivable Specialist
+
+Lake Zurich · on-site · **Listed on job board** · Card `strong-T36` · Now Strong fit, worth a look (B28)
+
+- **Qualifications**  High school diploma or general education degree (GED), or one to three years related experience and/or training, or an equivalent combination of education and experience; working knowledge of invoicing and cash application; familiar with customer portals and bank reporting for data processing; intermediate MS Excel
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Applies customer check, ACH and wire payments from bank reports to customer accounts, works with the bank on errors, resolves billing and credit issues and returned-goods or short-shipment credits, and handles customer calls and emails about payment; also evaluates credit applications for new customers, posts invoicing, cash and adjustments to the general ledger, and processes credit card payments through an online portal.
+- **Pay, schedule and availability**  Full-time, on-site in Lake Zurich, Illinois. Benefits on the posting: medical, dental, vision, 401k match, life insurance, tuition reimbursement, PTO, paid holidays, parental leave, employee assistance program, accident and disability. Pay: card shows $50k-$62k/yr; description gives $55,000-$62,000 as an estimated range. Work authorization and closing date not shown.
+- **Résumé match**  Direct (the same line of work). Lake Zurich, on-site, a 100-minute drive from Tinley Park. $50K–$62K a year (the description says $55,000–$62,000) starts at about $24 an hour, inside the $23–30 target. Cash application, customer calls and email on payments and billing dispute research match. Invoicing, bank reports, ACH and wires, credit applications and ledger posting are new.
+- **Résumé evidence to use**  Lead with cash application, payments applied to open invoices, billing dispute and short payment research, customer calls and email about payments, credit holds and limits, and reconciliation. Do not claim invoicing, bank reports, ACH or wires, card payments, credit applications or ledger posting unless true.
+- **Advertised pay and source**  $50K–$62K/year on the card; description gives $55,000–$62,000 · full-time, on-site. Found December 12: HiringCafe classic search (cash application, Tinley Park 50 miles) on December 12, then the HiringCafe job page; a WebSearch for the employer's own careers page found no posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t36)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-smalley-steel-ring-company-lake-zurich-9xnrpptofba6qwvf>) · [Audit Friendly copy (older text, shows CLOSED July 29, 2026)](<https://jobs.auditfriendly.co/jobs/accounts-receivable-specialist-smalley-steel-ring-company-45adb10a1ea7>)
+
+### ECHO Incorporated — Accounts Receivable Specialist
+
+Lake Zurich · hybrid · **Listed on job board** · Card `strong-T45` · Now Strong fit, worth a look (B29)
+
+- **Qualifications**  3-5 years of prior experience in accounts receivable with direct exposure to large retail customers required; solid understanding of basic accounting principles and practices; competent with formulas, data manipulation and spreadsheet organization using Microsoft Excel; strong attention to detail and ability to manage high-volume transactions efficiently; excellent organizational skills, with the ability to track multiple open disputes and deadlines at once; strong analytical, problem-solving and clear communication abilities, including professional written communication with customer contacts; familiarity with processing EDI invoices and resolving chargebacks; experience navigating customer vendor portals to retrieve remittances and submit disputes; knowledge of ACH, wire, check and lockbox payment processes and deduction management; High School Diploma required
+- **Preferred or worth confirming**  Prior exposure to Microsoft Business Central; Associate's degree
+- **Work and responsibilities**  Dedicated point of contact for the largest customer, owning the full receivables cycle from cash application through deduction resolution: applying daily payments from portals, EDI and lockbox, researching and disputing deductions, applying A/R payments and adjustments in the ERP, monthly aging and deduction reports, and reconciling unapplied cash.
+- **Pay, schedule and availability**  Hybrid: work from home and on-site at the Lake Zurich facility; salary range $26-$28/hour based on experience and qualifications; 11 paid holidays; medical, dental and vision; PTO; yearly bonus potential; 5% 401K match; tuition reimbursement; E-Verify; full-time not stated.
+- **Résumé match**  Direct (the same line of work). Hybrid at ECHO's Lake Zurich facility, a 100-minute drive from Tinley Park, at $26–$28 an hour, inside the $23–30 target. Cash application, deductions, disputes and reconciliation match closely. The ask is 3–5 years of AR with large retail customers; he has 2+ years of credit and receivables work, and EDI and lockbox are new.
+- **Résumé evidence to use**  Lead with cash application, short payment and deduction research, dispute research, reconciliation and written customer contact by email. Do not claim retail customer experience, EDI, chargebacks, lockbox or ACH, Business Central, aging or deduction reports, or error rates unless true.
+- **Advertised pay and source**  $26–$28/hr (as posted) · hybrid; full-time not stated. Found December 12: HiringCafe accounts receivable search on December 12 (lead boards:302), then the HiringCafe job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t45)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-echo-incorporated-lake-zurich-illinois-60ky6gk6yy8k2imw>)
+
+### Young Innovations — Accounts Receivable Specialist
+
+Algonquin · hybrid · **Listed on job board** · Card `strong-T40` · Now Strong fit, worth a look (B30)
+
+- **Qualifications**  1-2 years of prior successful experience in effectively managing collections for a large portfolio of B2B customers; high volume data entry experience; high school diploma, with some college or an Associate's degree a plus, or an equivalent combination of education and experience
+- **Preferred or worth confirming**  Some college or an Associate's degree
+- **Work and responsibilities**  Manages B2B accounts receivable and collections for an assigned territory by phone and email; processes on-hold orders; reconciles customer accounts and cash application; takes customer credit card payments by phone; recommends credit limits and payment terms; researches discrepancies and prepares refunds; supports month-end close.
+- **Pay, schedule and availability**  Hybrid: office days on a set schedule, the rest remote (days not stated on the page); travel up to 5%; compensation range $29–$31.50/hr; benefits include full medical, dental, vision, 401k, parental leave, paid holidays, PTO, short and long term disability and EAP; reports to the Accounts Receivable Supervisor; no closing date shown
+- **Résumé match**  Direct (the same line of work). Algonquin, a 100-minute drive from Tinley Park, hybrid with the office days not stated. Pay of $29–$31.50 an hour starts inside the $23–30 target. Collections by phone and email, credit holds, reconciliation, cash application and discrepancy research match; card payments, refunds and month-end close are new. A degree is not required.
+- **Résumé evidence to use**  Lead with phone and email collections on past-due balances with documented payment commitments, credit holds and on-hold orders, cash application, reconciliation and discrepancy research. Do not claim card payments, refunds, month-end close, high-volume data entry or an assigned territory unless true.
+- **Advertised pay and source**  $29–$31.50/hr · hybrid, office days not stated. Found December 12: HiringCafe accounts receivable search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:306).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t40)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-young-innovations-algonquin-illinois-6qk0bg70flt5wzuz>) · [Built In Chicago copy](<https://www.builtinchicago.org/job/accounts-receivable-specialist-40556/10317526>)
+
+### Zonatherm Products, Inc. — Billing Specialist
+
+Buffalo Grove · on-site · **Listed on job board** · Card `strong-T46` · Now Strong fit, worth a look (B31)
+
+- **Qualifications**  Associate's degree in accounting or equivalent field; 2 years of experience in accounts receivable, collections, or accounts payable; understanding of basic principles of finance, accounting, and bookkeeping; experience uploading customer invoices to third-party portals and processing payment in various forms (checks, e-payments, credit cards); ability to analyze and manage data in spreadsheets and reports; effective verbal and written communication skills; ability to use Microsoft Office suite and experience with accounting software; ability to handle multiple tasks, deadlines, and projects at once
+- **Preferred or worth confirming**  NetSuite and Avalara experience preferred.
+- **Work and responsibilities**  Processes and validates customer invoices, resolves billing discrepancies, and ensures timely submissions through manufacturer portals. Coordinates with sales, service coordinators, and project managers on billable work, prepares WIP and other reports, and is the primary contact for customer billing issues.
+- **Pay, schedule and availability**  Hourly, full-time, Monday to Friday with a one-hour lunch, per the description; in-office in Buffalo Grove; range shown as 55K-65K; reports to the Accounts Receivable Manager; no benefits, closing date or travel shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Buffalo Grove, a 100-minute drive from Tinley Park, on-site. The $55K–$65K range (about $26–$31 an hour) starts inside the $23–30 target. Billing dispute research, customer contact, applied payments and 2+ years of receivables match; invoice processing, portals and accounting software are new, and the associate's degree in accounting is in progress.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy research, payments applied to open invoices, customer contact on account problems, 2+ years of receivables and accurate records. Do not claim invoicing, portal submissions, card or e-payments, WIP reports, bookkeeping, NetSuite or Avalara unless true.
+- **Advertised pay and source**  55K-65K (as shown) · full-time, in-office. Found December 12: HiringCafe card from the December 12 billing search (lead boards:120), then the Built In Chicago copy found by one WebSearch and read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t46)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/billing-specialist/11192165>)
+
 ### Zurn Elkay Water Solutions — Customer Care Representative
 
 Downers Grove · on-site · **Open on employer site** · Card `strong-T15` · Now Strong fit, long shots (C6)
@@ -4536,6 +4851,36 @@ Wood Dale · 1001 Mittel Dr · on-site · **Listed on job board** · Card `stron
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5c7a7942fd4f4c32>)
 
+### O'Hagan Meyer — Law Firm Billing Clerk
+
+Chicago · Loop · hybrid (on-site for the first 60 days) · **Open on employer site** · Card `strong-T33` · Now Strong fit, long shots (C11)
+
+- **Qualifications**  Accurate typing skills; proficiency in Microsoft Office Suite (Excel, Outlook, Word) and Adobe (PDFs); strong attention to detail and excellent organizational skills; proficiency in data and task management; clear, professional communication skills and a team-player mindset; ability to prioritize tasks and meet strict deadlines in a fast-paced setting; discretion and professionalism; prolonged sitting at a desk; lift up to 15 pounds at times
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Monitor the general billing inbox; help the billing team edit attorneys' time at the prebill stage; review finalized work for errors or duplicate entries before it goes out; prepare emails to clients with approved invoices under deductibles; other tasks as assigned.
+- **Pay, schedule and availability**  Full-time, Monday through Friday; on-site for the first sixty days, then hybrid with three office days a week; overtime available; salary based on experience, $41,600 to $52,000 ($20 to $25 per hour); benefits include health, dental and vision, 401(k), life insurance, paid time off, family leave, short- and long-term disability, training, commuter benefits and wellness resources; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago Loop, a 70-minute drive from Tinley Park; on-site for 60 days, then hybrid three days a week. Pay of $20–$25 an hour starts under the $23–30 target and tops out inside it. A shared inbox, accurate records, deadlines and Excel, Word and Outlook match; prebills, attorney time and invoice emails are new.
+- **Résumé evidence to use**  Lead with the shared department inbox, accurate records, discrepancy research, timely order-release decisions, discretion with confidential credit information and Excel, Word and Outlook. Do not claim prebills, attorney time, invoicing, Adobe, typing speed or law firm experience unless true.
+- **Advertised pay and source**  $41,600–$52,000/year ($20–$25/hr) · full-time, Monday to Friday, overtime available. Found December 12: LinkedIn search lead (linkedin:77); one search found O'Hagan Meyer's own Workable posting, read on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t33)
+
+**Sources**  [Job description](<https://apply.workable.com/ohagan-meyer/j/1858806A24/>)
+
+### Renishaw Inc (parent listed on the London Stock Exchange) — Accounts Receivable Specialist
+
+West Dundee · on-site · **Listed on job board** · Card `strong-T37` · Now Strong fit, long shots (C12)
+
+- **Qualifications**  Proficient in Microsoft Office including Excel, Word and Outlook; experience in accounts receivable or collections; ability to work in a team environment; ability to multitask and work independently; verbal, written and conflict-management interpersonal skills
+- **Preferred or worth confirming**  Associate’s degree preferred, but not required; 1–2 years relevant A/R or accounting experience; experience with Dynamics 365 a plus
+- **Work and responsibilities**  Supports the accounts receivable functions of Renishaw Inc and parts of the Americas region: contacts U.S. customers for cash collections, sets up new customer accounts, reviews the daily credit hold report, processes bank transactions, creates and reviews credit notes, reviews old or disputed sales-ledger items, flags potential credit problems, works in customer portals, and supports monthly close.
+- **Pay, schedule and availability**  Full-time, regular position at the Americas HQ in West Dundee, IL. Hourly, with an estimated annual range of $45,000–$53,000 depending on level and location. Benefits: health, dental and vision; 401(k) with company match; flexible spending accounts; life insurance; short- and long-term disability; vacation and personal time; paid company holidays; employee assistance program. Requisition R10304, shown as (Open) on the page. No closing date or work authorization shown.
+- **Résumé match**  Direct (the same line of work). West Dundee, a 90-minute drive from Tinley Park, on-site. The estimate of $45,000–$53,000 a year (about $22–$25 an hour) starts just under the $23–30 target. Collections calls, credit holds, dispute research, applied payments and Excel, Word and Outlook match; new-account setup, bank transactions, credit notes and Dynamics 365 are new.
+- **Résumé evidence to use**  Lead with collections calls on past-due balances, credit holds, dispute and discrepancy research, payments applied to open invoices, reconciliation and Excel, Word and Outlook. Do not claim new-account setup, bank transactions, credit notes, customer portals, month-end close or Dynamics 365 unless true.
+- **Advertised pay and source**  Hourly; estimated $45,000–$53,000/year (depending on level and location) · full-time, on-site. Found December 12: Lead boards:300: HiringCafe classic search (accounts receivable, Tinley Park 50 miles) on December 12, then the HiringCafe job page read in Chrome; a WebSearch found no Renishaw employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t37)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-renishaw-west-dundee-illinois-szjn1xa9jpe8602p>)
+
 ### Village of Woodridge — Utility Billing Specialist
 
 Woodridge · 5 Plaza Dr · on-site · **Open on employer site** · Card `stretch-T1` · Now Stretch, apply first (S2)
@@ -4551,9 +4896,39 @@ Woodridge · 5 Plaza Dr · on-site · **Open on employer site** · Card `stretch
 
 **Sources**  [Job description](<https://www.governmentjobs.com/careers/woodridgeil/jobs/5572219/utility-billing-specialist>) · [ILCMA Job Mart listing](<https://www.ilcma.org/jobs/village-of-woodridge-utility-billing-specialist/>)
 
+### Consolidated High School District 230 — Anticipated Executive Asst. to the Asst. Superintendent of Business Services
+
+Orland Park · District 230 administration center (the posting names no town) · on-site · **Open on employer site** · Card `stretch-T52` · Now Stretch, apply first (S11)
+
+- **Qualifications**  Not shown: the JOB DESCRIPTION and BENEFITS sections are empty on the copy that loaded
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Executive assistant to the assistant superintendent of business services at the district office; the duties are not shown on the copy that loaded
+- **Pay, schedule and availability**  Full-time, 8 hours a day; salary compensation $64,000.00–$66,000.00; start date 01/11/2027; deadline until filled; no benefits text on the copy
+- **Résumé match**  Adjacent (the same skills in a different function). District office in Orland Park, a 16-minute drive from Tinley Park. $64,000–$66,000 a year, about $31 an hour, is above the $23–30 target. The duties did not load, so this is built from the title: Excel, Word, written communication, confidential account information and reconciliation fit a business office. A school district office is new.
+- **Résumé evidence to use**  The duties are not shown, so this version rests on the title. Lead with written and verbal communication, the shared inbox, confidential account information, accurate records, reconciliation and Excel, Word and Outlook. Do not claim scheduling, board materials, budgets, payroll or district systems unless true.
+- **Advertised pay and source**  $64,000–$66,000/year (salary compensation) · full-time, 8 hours a day, start 01/11/2027. Found December 12: Task task:d230: district HR page link to the Skyward job board (20 postings), then this posting's Details and full page read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t52)
+
+**Sources**  [Job description](<https://skyward.iscorp.com/ConsolidatedHSILSky/ApplicantTracking/JobBoard/ViewAll/668>) · [Skyward job board list (ViewJobPostings)](<https://skyward.iscorp.com/ConsolidatedHSILSky/ApplicantTracking/JobBoard/ViewJobPostings>)
+
+### International Financial Corporation (HiringCafe lists it as Navistar; hiring unit of International Motors, LLC) — Senior Accounts Receivable Analyst
+
+Lisle · on-site (per the HiringCafe card; not restated on the page) · **Listed on job board** · Card `stretch-T62` · Now Stretch, strong alternatives (A3)
+
+- **Qualifications**  Bachelor's degree and at least 1 year of credit or collections experience, OR Master's degree and no experience, OR at least 3 years of credit or collections experience; qualified candidates must be legally authorized on an unrestricted basis (US citizen, legal permanent resident, refugee or asylee); no work sponsorship
+- **Preferred or worth confirming**  Strong analytical skills, business writing skills and proficiency with Microsoft Office; ability to communicate via phone and email with customers; ability to work independently and within a team; ability to manage multiple projects at the same time
+- **Work and responsibilities**  Processes loan and lease payments and bank deposits, handles returned items, balances daily cash against the bank summary, reconciles unapplied cash and customer payment histories, supports month-end reconciliations and audits, and answers account inquiries from internal teams and customers in the Financial Service Center
+- **Pay, schedule and availability**  On-site in Lisle per the card; schedule not stated; 'competitive market-based compensation' and a benefits package (linked on the employer site); work authorization: unrestricted US authorization, no sponsorship; closing date not shown; the finance company finances International trucks, buses and tractors for dealers and customers
+- **Résumé match**  Adjacent (the same skills in a different function). Lisle, a 45-minute drive from Tinley Park, on-site. The $59,000–$89,000 range starts near $28 an hour, inside the $23–30 target. Payments applied to accounts, reconciliation, account research and phone and email inquiries match. It asks 3 years of credit or collections, or a bachelor's plus 1 year; he has about two and a half.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, account reconciliation and research, collections calls on past-due balances, inquiries by phone and email, and accurate records. Do not claim loan or lease payments, deposits, returned items, daily cash balancing, unapplied cash, month-end work or audits unless true.
+- **Advertised pay and source**  $59,000–$89,000/year (HiringCafe card; the page text gives only 'the stated range') · schedule not stated, on-site. Found December 12: HiringCafe search on December 12 (credit analyst, Tinley Park 50 miles), lead read on the HiringCafe job page in Chrome; employer URL from a search checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t62)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/senior-accounts-receivable-analyst-navistar-lisle-illinois-43k76g99g5wk2q2t>) · [Employer URL from a search snippet (returned a 'no longer exists' page on December 12)](<https://careers.international.com/jobs/58045?lang=en-us>)
+
 ### Automatiq — Senior Accounts Receivable & Collections Analyst
 
-Remote (Illinois is among the hiring states) · **Open on employer site** · Card `strong-T11` · Now Stretch, strong alternatives (A3)
+Remote (Illinois is among the hiring states) · **Open on employer site** · Card `strong-T11` · Now Stretch, strong alternatives (A4)
 
 - **Qualifications**  5+ years of progressive experience in accounts receivable, collections or a related finance role; strong understanding of AR processes, cash application and collections strategies; strong Excel skills (pivot tables, VLOOKUP/XLOOKUP, advanced formulas, data analysis) and MS Office; excellent communication, negotiation and problem-solving skills; ability to work independently and manage multiple projects in a remote-first environment; BA/BS in accounting, finance or business administration or equivalent relevant work experience
 - **Preferred or worth confirming**  Experience in the sports and entertainment ticketing industry, a marketplace technology company or a startup; NetSuite and HighRadius experience is a strong plus
@@ -4566,9 +4941,144 @@ Remote (Illinois is among the hiring states) · **Open on employer site** · Car
 
 **Sources**  [Job description](<https://jobs.lever.co/automatiq/b43d1757-72ba-42b9-ad14-a4bfe73c0718>) · [Built In Chicago listing](<https://www.builtinchicago.org/job/senior-accounts-receivable-collections-analyst/13184589>)
 
+### Robinhood — Accounts Receivable Operations Analyst
+
+Chicago · hybrid (in person at least 3 days a week) · **Listed on job board** · Card `stretch-T40` · Now Stretch, strong alternatives (A5)
+
+- **Qualifications**  Bachelor's degree in accounting, finance or a related field; minimum 2–3 years of relevant AR experience in the tech industry or a comparable fast-paced, complex environment; hands-on experience with Oracle ERP (or a comparable system); highly organized and deadline-driven, able to process a high volume of transactions with strict accuracy; able to work independently with minimal supervision; intermediate Excel skills (v-lookups, pivot tables, basic data analysis); familiarity with or strong eagerness to adopt AI-driven financial tools; collaborative team player.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Full-cycle billing operations: generates invoices and customer statements; end-to-end management of outstanding balances through reconciliations, variance analysis, cash application and proof-of-delivery validation; drives collections and resolution plans for delinquent accounts; resolves billing inquiries and payment discrepancies for customers; develops AR processes and tools; identifies AI-driven automation for cash application and invoice matching.
+- **Pay, schedule and availability**  Chicago office (the posting also names Menlo Park, CA and New York, NY); in-person attendance expected at least 3 days a week; $85,000–$100,000 a year; benefits: 100% paid employee health coverage (90% for dependents), 401(k) match, bonus and equity programs, PTO, sick time, parental leave, employer-paid life and disability insurance, fertility and mental health benefits, employee investment fund for eligible US employees; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago, hybrid (3+ days in person), a 70-minute drive from Tinley Park. Pay starts at $85,000 a year (about $41 an hour), above the $23–30 target. Cash application, collections, reconciliation and discrepancy research match; invoicing, variance analysis and Oracle ERP are new, and it asks a bachelor's degree and 2–3 years of tech AR.
+- **Résumé evidence to use**  Lead with cash application, reconciliation of customer accounts, collections on past-due balances, payment discrepancy and billing dispute research, and accurate records. Do not claim invoice generation, variance analysis, proof-of-delivery validation, Oracle ERP, pivot tables, v-lookups or AI tools unless true.
+- **Advertised pay and source**  $85,000–$100,000/year · schedule not stated, hybrid. Found December 12: SimplyHired lead from the December 12 board search (accounts receivable, Tinley Park), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t40)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/Q68MchmUYn7GpX1hVThIKZL5J9VI___FjzXvi27GeHzdqIgErqFv9g>) · [Index Ventures copy (same title; location not shown in the search snippet)](<https://www.indexventures.com/startup-jobs/robinhood/accounts-receivable-operations-analyst/>)
+
+### Sierra Interactive — Billing & Revenue Analyst
+
+Remote (United States) · **Listed on job board** · Card `stretch-T41` · Now Stretch, strong alternatives (A6)
+
+- **Qualifications**  3–5 years of owning end-to-end subscription billing experience in a SaaS or recurring-revenue business; direct experience administering a billing system (Chargebee, Recurly, Zuora, Maxio/Chargify or Stripe Billing); working knowledge of accounting fundamentals for subscription revenue (deferred revenue, credits, write-offs, revenue recognition); experience with accounts receivable and collections; strong attention to detail and comfort with billing math (proration, credits, multi-line invoices); ability to investigate and solve complex billing problems independently; highly proficient in Excel (pivot tables, lookups, Power Query); required: subscription billing platform, Excel and a ticketing or CRM tool such as HubSpot; must be located in the U.S. Central or Eastern time zone with availability for core business hours.
+- **Preferred or worth confirming**  Bachelor's degree in accounting, finance or a related field (equivalent experience considered); Chargebee certification; ERP or GL experience (Sage Intacct, NetSuite or QuickBooks); Stripe; Avalara or other sales-tax tools; BI or reporting tools (e.g., Metabase).
+- **Work and responsibilities**  Owns daily subscription billing administration: new subscriptions, plan and user-tier changes, credits, voids, write-offs and one-time charges; processes cancellations and pauses; monitors AR aging and owns collections on past-due invoices; handles failed payments, refunds and chargebacks or disputes; supports the monthly revenue close and reconciles billing to the general ledger; documents billing procedures.
+- **Pay, schedule and availability**  Full-time, remote; must be in the U.S. Central or Eastern time zone; medical, dental and vision (full employee cost covered for the employee); 401(k) with up to 4% match; 15 days PTO and 10 paid holidays; 12 weeks paid parental leave; LinkedIn lists Chicago, IL as the company location; over 100 applicants.
+- **Résumé match**  Reach (a level up or a new field). Remote, U.S. Central or Eastern time zone, so Illinois works. Pay starts at $65,000 a year (about $31 an hour), just above the $23–30 target. Collections on past-due balances, billing dispute research, applied payments and reconciliation match. It asks 3–5 years of subscription billing, a billing platform and deferred revenue, all new to him.
+- **Résumé evidence to use**  Lead with collections calls on past-due balances, billing dispute research, payments applied to open invoices, reconciled accounts and accurate records, plus Excel. Do not claim subscription billing, Chargebee or Stripe, refunds, chargebacks, write-offs, deferred revenue, general ledger work, aging reports or HubSpot unless true.
+- **Advertised pay and source**  $65K/year–$75K/year · full-time, remote. Found December 12: LinkedIn job view from the December 12 board search (billing and revenue), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t41)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500491425/>) · [Indeed copy (same employer and title; archived as wider on 2026-12-12)](<https://www.indeed.com/viewjob?jk=96eb16be90edcc88>) · [Remotive copy (search snippet only, not opened)](<https://remotive.com/remote/jobs/finance/billing-revenue-analyst-6875488>)
+
+### Simpson Thacher & Bartlett LLP — Senior Billing Coordinator
+
+Chicago · hybrid (street not shown) · **Listed on job board** · Card `stretch-T60` · Now Stretch, strong alternatives (A7)
+
+- **Qualifications**  3 to 5 years of billing experience in a large law firm required; high school diploma or GED equivalent; high level of proficiency with 3E or comparable billing program; proficiency in MS Office Suite, particularly in Excel; ability to present information verbally and in writing and to use an accounting calculator; ability to work independently with minimum supervision; strong attention to detail; excellent analytical and problem solving skills; ability to meet deadlines in a high pressure environment and work varied hours
+- **Preferred or worth confirming**  5 plus years of billing experience preferred; familiarity with E-billing Hub and multi currency preferred; bachelor's degree from a four-year college or university preferred, or an equivalent combination of education and experience
+- **Work and responsibilities**  Compiles, manages and executes attorney billing: processes a high volume of monthly attorney bills, reviews pre-bills, applies retainer and on-account funds, processes write-offs, submits electronic invoices and resolves bill issues. Also prepares monthly partner reports and works with Collections staff on accounts receivable issues to minimize credit balances.
+- **Pay, schedule and availability**  Hybrid, Chicago; full-time; non-exempt and overtime eligible; IL estimated base $90,000–$110,000; varied hours; no visa sponsorship for this position; benefits not listed on the page; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, a 70-minute drive from Tinley Park. The estimate starts at $90,000 a year (about $43 an hour), above the $23–30 target. Applied payments, past-due follow-up, billing dispute research, Excel and a high school diploma match. It asks 3 to 5 years of law firm billing, 3E and write-offs, all new to him.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, billing dispute and short-payment research, account reconciliation, accurate records, timely decisions and Excel. Do not claim law firm billing, 3E, prebills, write-offs, e-billing, retainers, multi-currency, partner reports or an accounting calculator unless true.
+- **Advertised pay and source**  $90,000–$110,000/year (IL estimate) · full-time, hybrid, non-exempt. Found December 12: Lead linkedin:81 (LinkedIn job view), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t60)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4476792275/>)
+
+### Banner Witcoff (intellectual property law firm) — Senior Billing Specialist
+
+Chicago · hybrid (in office at least two days a week) · **Listed on job board** · Card `stretch-T63` · Now Stretch, strong alternatives (A8)
+
+- **Qualifications**  Experience with legal billing and electronic billing required; Proficiency in Microsoft Office required with proven Excel skills; High school diploma required; Basic knowledge of accounting principles; Strong written and oral communication skills; Detail oriented, strong organizational skills, and ability to balance multiple tasks with proven strong time management skills; Ability to work independently and collaboratively in a fast-paced environment; Experience maintaining confidentiality of financial data
+- **Preferred or worth confirming**  Experience with Aderant Expert accounting software strongly preferred; Experience with Pre-bill Manager and Expert Image preferred; Bachelor's degree in Accounting, Finance or related field preferred
+- **Work and responsibilities**  Manages the billing process start to finish for assigned attorneys and clients: pre-bills, rate sets, e-billing and invoice submissions in BillBlast, invoice disputes and rejections; assists the collections team with outstanding and short-paid invoices; prepares client accruals and reports; trains billing attorneys on billing systems
+- **Pay, schedule and availability**  Hybrid: in the office at least two days a week or more, depending on business needs; full-time, non-exempt; salary range $80,000–$110,000 applies to Chicago only; paid time off, medical, dental and vision insurance, 401(k), 35-hour workweek, annual merit increase and bonus pay eligibility; work authorization not stated
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid with at least two office days a week, a 70-minute drive from Tinley Park. Pay of $80,000–$110,000 a year starts near $38 an hour, above the $23–30 target. Invoice disputes, short payments and past-due follow-up match; legal and electronic billing experience is required and would be new, as would Aderant.
+- **Résumé evidence to use**  Lead with invoice and billing dispute research, short payments and deductions, past-due follow-up with documented payment commitments, payments applied to open invoices, confidential account information and Excel. Do not claim legal billing, pre-bills, rate sets, BillBlast, Aderant, accruals, reports or training attorneys unless true.
+- **Advertised pay and source**  $80,000–$110,000/year (salary range for Chicago, non-exempt) · full-time, hybrid. Found December 12: HiringCafe search on December 12 (billing specialist, Tinley Park 50 miles), lead read on the HiringCafe job page in Chrome; employer careers page checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t63)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/senior-billing-specialist-banner-witcoff-chicago-illinois-j7y2mfhdrgrdum6e>)
+
+### Faegre Drinker Biddle & Reath — Senior Billing Specialist
+
+Chicago · hybrid (multi-location posting also lists Indianapolis, Minneapolis, Dallas, Philadelphia and Washington, D.C.) · **Listed on job board** · Card `stretch-T81` · Now Stretch, strong alternatives (A9)
+
+- **Qualifications**  6 years of experience in law firm billing with advanced eBilling experience; Proficiency in Microsoft Office and time and billing software (3E, Billstream, Legal Tracker, ELM/Tymetrix, Collaborati, CounselLink, E-Billing Hub, Bill Blast)
+- **Preferred or worth confirming**  Two-year college or university degree in accounting, finance, information technology or other qualitative field of study; applicable work experience will be considered in lieu of a degree
+- **Work and responsibilities**  Manage and coordinate all billing functions for a portfolio of assigned timekeepers: standard and advanced billing (proformas, time and cost entries, alternate fee arrangements, split billing, retainers), finalize and balance invoices in 3E, and manage the electronic invoice submission process, including rejected invoices, with the eBilling team.
+- **Pay, schedule and availability**  Hybrid work environment; 37.5 hours a week, non-exempt, paid hourly; anticipated initial rate $36.00–$41.00 per the posting; benefits include a discretionary bonus, health, dental and vision plans, life, accident and disability insurance, 401(k) contributions, generous paid time off and paid time for firm volunteer events; E-Verify participant; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, a 70-minute drive from Tinley Park; the posting also lists five other offices. Pay of $36–$41 an hour is above the $23–30 target. Billing dispute research, payments applied to open invoices, reconciliation and client service match; six years of law-firm billing, eBilling and 3E are the asks to address.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy research, payments applied to open invoices, reconciliation, customer inquiries by phone and email, confidential account information, deadlines and Excel. Do not claim law-firm billing, proformas, split billing, retainers, 3E, eBilling vendor sites or accruals unless true.
+- **Advertised pay and source**  $36.00–$41.00/hr · 37.5 hours a week, hybrid. Found December 12: HiringCafe lead (Tinley Park, 50 miles, billing specialist search) opened in Chrome on December 12; find for 'no longer active' returned nothing; employer ops-jobs page checked, no senior billing posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t81)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/senior-billing-specialist-faegre-drinker-biddle-and-reath-4x1b6npdv6xlqe1d>)
+
+### Honigman LLP — Senior Legal Billing Specialist
+
+Chicago · work mode not stated (posting also lists Detroit office) · **Listed on job board** · Card `stretch-T82` · Now Stretch, strong alternatives (A10)
+
+- **Qualifications**  Bachelor's degree or equivalent experience; 5+ years of experience in legal billing; Proficiency in legal billing software (e.g., Aderant, Elite, BillBlast, Ebill Hub); Intermediate + Excel and Word Skills; Strong understanding of legal billing and E-billing procedures and ethical guidelines; Review and Implement Client Outside Guidelines (OCG's); Excellent communication, interpersonal, and organizational skills; Strong attention to detail and accuracy; Ability to work independently and as part of a team
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Prepares and reviews detailed invoices for legal services, troubleshoots LEDES files and submits e-bill invoices to client vendors, reviews time entries, expenses and disbursements, and is the primary client contact for billing inquiries and issues. Supervising and mentoring junior billing specialists is listed as 'if applicable'.
+- **Pay, schedule and availability**  Work mode and schedule not stated. Pay range $70,000 to $75,000 (non-exempt), with health, life and disability insurance, 401(k) and profit sharing, a bonus program, Generous All Purpose Leave, and well-being and learning programs. Must be authorized to work in the United States without employer sponsorship; not eligible for visa sponsorship. Closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, work mode not stated, a 70-minute drive from Tinley Park. Pay of $70,000–$75,000 a year starts near $34 an hour, above the $23–30 target. Billing disputes, customer inquiries and accurate records match; five years of legal billing, e-billing and billing software would be new. Equivalent experience counts for the bachelor's degree.
+- **Résumé evidence to use**  Lead with billing dispute and discrepancy research, customer inquiries by phone and email, accurate records, confidential account information, credit policies and procedures, Excel and Word. Do not claim legal billing, LEDES files, e-billing portals, outside guidelines, time entry review, audits or mentoring unless true.
+- **Advertised pay and source**  $70,000–$75,000/year · non-exempt, schedule not stated. Found December 12: HiringCafe lead (Detroit or Chicago legal billing search) opened in Chrome on December 12; find for 'no longer active' returned nothing; one WebSearch and the employer careers page gave no readable copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t82)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/senior-legal-billing-specialist-honigman-llp-detroit-michigan-iibr5za733s2b70l>)
+
+### DLA Piper — Client Accounts Administrator
+
+Chicago · Greater Chicago Area listed · hybrid · **Listed on job board** · Card `strong-T38` · Now Stretch, strong alternatives (A11)
+
+- **Qualifications**  Minimum education: High School Diploma or GED; minimum 5 years of successfully managing high volume billing portfolios in a fast-paced environment; expert level of knowledge and experience with direct billing or client accounts (domestic, global, and e-Billing) for a law or professional services organization required; advanced proficiency in Excel and accounting systems such as Aderant; proficiency in e-billing applications such as Bill Blast or e-Billing Hub; strong communication and interpersonal skills; accurate proofreader with strong attention to detail; ability to troubleshoot and resolve complex problems; proven analytical skills; ability to work independently
+- **Preferred or worth confirming**  Bachelor's Degree in Accounting, Finance, or similar field highly preferred; experience as a team lead preferred
+- **Work and responsibilities**  Manages the firm's top-tier billing portfolios, including the most complex domestic and global billing clients: reviews and edits prebills, finalizes and submits monthly invoices, handles billing inquiries and tickets, and generates global client LEDES files. Also coordinates accrual and forecasting data with international counterparts and trains other staff on billing procedures.
+- **Pay, schedule and availability**  Hybrid (remote and in-office, set with the hiring manager); can sit in any US office; full-time; hiring range $41.20–$65.51 an hour by geographic market; non-exempt with overtime pay; not eligible for immigration sponsorship or support; agency applications not considered; apply online; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, a 70-minute drive from Tinley Park. The $41.20–$65.51 an hour range is above the $23–30 target. Billing dispute research, reconciliation and a high-value account portfolio carry over. The main gap is the 5-year minimum managing high-volume billing portfolios, plus Aderant and e-billing; offer his 2+ years of credit work and apply.
+- **Résumé evidence to use**  Lead with the high-value account portfolio, billing dispute and discrepancy research, reconciled accounts, accurate documentation and client calls and email. Do not claim prebills, invoicing, LEDES files, Aderant, Bill Blast or e-Billing Hub, accrual or forecasting data, or training others unless true.
+- **Advertised pay and source**  $41.20–$65.51/hr hiring range by market · full-time, hybrid, non-exempt. Found December 12: Lead linkedin:82 (LinkedIn job view), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t38)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4492078234/>)
+
+### ASC Engineered Solutions — Accounts Payable Specialist
+
+Oak Brook · work mode not stated · **Listed on job board** · Card `stretch-T69` · Now Stretch, strong alternatives (A13)
+
+- **Qualifications**  2-4 years of Accounts Payable experience, preferably in a manufacturing, distribution or supply chain environment; minimum 2 years of experience and familiarity with 3-way match (order, proof of delivery, invoice); experience with ERP systems (M3, D365, Oracle, JD Edwards, SAP); knowledge of and experience working with AP full cycle; strong analytical, organizational and communication skills; proven ability to work independently and collaboratively in a fast-paced, deadline-driven environment
+- **Preferred or worth confirming**  Medius experience is a plus
+- **Work and responsibilities**  Processes invoices accurately and on time against daily and weekly productivity targets; communicates invoice discrepancies and works with purchasing, receiving and business partners to resolve them; prioritizes workload by payment terms; follows AP processes, internal controls and approval workflows; keeps audit-ready records; responds to vendor inquiries.
+- **Pay, schedule and availability**  Base salary $50,000-$60,000 a year (as posted); schedule, work mode, benefits and closing date not stated; the compensation paragraph names Reliable Safety and Flow Corporation.
+- **Résumé match**  Adjacent (the same skills in a different function). Oak Brook, a 55-minute drive from Tinley Park; work mode not stated. Pay of $50,000–$60,000 a year (about $24–$29 an hour) is inside the $23–30 target. Discrepancy research, reconciliation, payment terms and customer inquiries at a wholesale distributor match; 2–4 years of accounts payable, three-way match and ERP experience would be new.
+- **Résumé evidence to use**  Lead with discrepancy research and resolution, account reconciliation, payment terms, accurate documentation, policies and procedures, the shared inbox with internal teams, and the wholesale distribution setting. Do not claim accounts payable, invoice processing, three-way match, ERP systems, vendor inquiries or purchasing unless true.
+- **Advertised pay and source**  $50,000–$60,000/year (about $24–$29/hr, as posted) · schedule not stated. Found December 12: HiringCafe accounts payable search on December 12 (lead boards:245), then the HiringCafe job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t69)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-asc-engineered-solutions-oak-brook-offaymg3oy98bv5x>)
+
+### Chicago Tube and Iron Company — Account Representative
+
+Romeoville · on-site · **Open on employer site** · Card `stretch-T38` · Now Stretch, strong alternatives (A17)
+
+- **Qualifications**  Self-starter who can generate sales and profit. Inside sales and/or customer service experience is required; candidates with experience in the steel industry are highly preferred; industrial sales experience is necessary. The position also requires good communication and organizational skills, professional telephone skills, and solid computer skills, with experience in the use of Microsoft Word and Excel.
+- **Preferred or worth confirming**  A Bachelor's Degree is preferred. Experience in steel distribution or a related industry highly preferred.
+- **Work and responsibilities**  Day-to-day handling of customer accounts: handle customer calls and place orders for the company's entire line of products, manage pricing and expediting of orders, schedule deliveries, develop formal quotes, and handle returns, credits, and adjustments. Works closely with Account Managers to acquire new business.
+- **Pay, schedule and availability**  1st shift, Mon – Fri 8:00am – 5:00pm; On-Site 100%, Romeoville, Illinois; salary range $55,000.00 to $58,000.00 annually, pay rate $55K to $58K (DOE), plus commissions; benefits at www.CTIBenefits.com (not read); Requisition ID 1887; no closing date shown; work authorization not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Romeoville, on-site on first shift, a 35-minute drive from Tinley Park. Pay of $55,000–$58,000 a year plus commissions (about $26–$28 an hour) is inside the $23–30 target. Customer service, phone calls about orders and balances, and Word and Excel match; industrial sales experience, quotes and pricing would be new.
+- **Résumé evidence to use**  Lead with customer calls about balances, payments and orders, B2B account service, order release, accurate records, and Word and Excel. Do not claim sales, quoting, pricing, expediting, scheduling deliveries, returns, credits, steel industry knowledge or new business development unless true.
+- **Advertised pay and source**  $55,000–$58,000/year (DOE), plus commissions · full-time, on-site, 1st shift. Found December 12: Chicago Tube and Iron careers page (chicagotube.com/careers), which links to its ADP WorkforceNow career center; the list, then the posting, read in Chrome on December 12 (lead task:cti).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t38)
+
+**Sources**  [Job description](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e61775f-96da-4a3d-867b-554e53f4e3a7&ccId=19000101_000001&type=MP&lang=en_US&jobId=609654>)
+
 ### Illinois Department of Children and Family Services — Case Assignment & Placement Unit Input Associate (Office Associate)
 
-Chicago · 1911 S Indiana Ave · hybrid · **Open on employer site** · Card `stretch-T3` · Now Stretch, strong alternatives (A12)
+Chicago · 1911 S Indiana Ave · hybrid · **Open on employer site** · Card `stretch-T3` · Now Stretch, strong alternatives (A22)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to completion of high school; two years of office experience; ability to keyboard accurately at 45 wpm; ability to pass a background check.
 - **Preferred or worth confirming**  None stated.
@@ -4583,7 +5093,7 @@ Chicago · 1911 S Indiana Ave · hybrid · **Open on employer site** · Card `st
 
 ### County of DuPage — Administrative Specialist
 
-Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T4` · Now Stretch, strong alternatives (A13)
+Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T4` · Now Stretch, strong alternatives (A23)
 
 - **Qualifications**  High school diploma or GED equivalent, or an equivalent combination of training and experience; four years of administrative support experience that includes an environment exposed to public contact; passing score on Basic Word and Basic Excel; pre-employment background check
 - **Preferred or worth confirming**  An associate's or college degree; proficiency with MS Office
@@ -4596,9 +5106,24 @@ Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card 
 
 **Sources**  [Job description](<https://www.governmentjobs.com/jobs/5563878-0/administrative-specialist>)
 
+### County of DuPage (Treasurer's Office) — Tax Collection Specialist
+
+Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T34` · Now Stretch, strong alternatives (A24)
+
+- **Qualifications**  Completion of a High School Diploma, or G.E.D., and three years in fiscal record keeping and/or collections including three years working within the DuPage County Treasurer's Office, or an equivalent combination of education and experience; knowledge of accounting principles and practices including their application to billings and collections; practices relating to documentation of accounts receivable; data processing as applied to financial recordkeeping; skill in maintaining comprehensive financial records; ability to manage projects and multiple priorities simultaneously; convey excellent oral and written communication; work effectively under high volume conditions
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Coordinates tax collection including cashiering, payment collection by county banks, remittance and electronic processing, and daily bank deposits. Audits daily receipts, resolves collection problems and balancing discrepancies with collecting banks, and explains tax bills to taxpayers and mortgage companies.
+- **Pay, schedule and availability**  On-site at 421 N County Farm Rd, Wheaton (Treasurer's Office); salary range $52,000–$56,000; FLSA non-exempt; hours not stated; benefits include medical, dental and vision, flexible spending accounts, life insurance, pension, deferred compensation, credit union, paid holidays, vacation, sick time and paid leave; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Wheaton, on-site, a 60-minute drive from Tinley Park. Salary of $52,000–$56,000 (about $25–$27 an hour) is inside the $23–30 target. Payments applied to open invoices, reconciliation and balance questions match. The minimum is three years in records or collections, including the Treasurer's Office, or an equivalent combination; cashiering, deposits and tax work are new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciled accounts, discrepancy research, past-due follow-up, answers on balances and payment terms, accurate records and Excel. Do not claim cashiering, deposits, tax work, refunds, audits, county experience or high-volume processing unless true.
+- **Advertised pay and source**  $52,000–$56,000/year salary range · hours not stated, on-site (FLSA non-exempt). Found December 12: Lead boards:323 (HiringCafe search on December 12, collections specialist, Tinley Park 50 miles); HiringCafe job page read in Chrome; the county's own posting read in Chrome (linked from its full job list).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t34)
+
+**Sources**  [Job description](<https://www.dupagecounty.gov/job_detail_T10_R488.php>) · [HiringCafe listing](<https://hiringcafe.com/job/tax-collection-specialist-dupage-county-wheaton-illinois-500j32fz7nt4x8q2>)
+
 ### Worldpac — Credit Analyst
 
-Oak Brook · on-site · **Open on employer site** · Card `strong-T1` · Now Stretch, strong alternatives (A15)
+Oak Brook · on-site · **Open on employer site** · Card `strong-T1` · Now Stretch, strong alternatives (A26)
 
 - **Qualifications**  Minimum of five years relevant, applicable and transferable experience in a corporate and/or shared services environment or equivalent; BBA/BS in a business-related field preferred, or equivalent experience in lieu of degree; able to read and interpret complex financial statements and complex contractual agreements; knowledge of transactional processes and systems; strong analytical capabilities and attention to detail; excellent communicator with all levels; exceptional interpersonal and customer service skills; excellent negotiation and problem-solving skills; handles confidential information; strong working knowledge of Microsoft Excel, Word and Outlook; available to work Saturdays.
 - **Preferred or worth confirming**  Exposure to AS400 accounts receivable systems or a large ERP; NACM CBA or CBF designation desirable.
@@ -4611,9 +5136,84 @@ Oak Brook · on-site · **Open on employer site** · Card `strong-T1` · Now Str
 
 **Sources**  [Job description](<https://worldpac.wd108.myworkdayjobs.com/en-US/Worldpac_careers/job/Credit-Analyst_R-0003113>)
 
+### Molex (Koch) — Global Risk Analyst
+
+Lisle · hybrid (3 days in Chicago, 2 in Lisle) · **Listed on job board** · Card `stretch-T58` · Now Stretch, strong alternatives (A27)
+
+- **Qualifications**  Bachelor’s degree or higher in Finance, Accounting, Economics, Statistics or Business or related field; strong experience with Excel (spreadsheet creation and editing, pivot tables, data manipulation and analysis, formula creation), Word and PowerPoint; strong written and verbal communication skills; ability to proactively engage in a rapidly changing business environment with transparency, accountability and collaboration; detail-oriented and self-motivated, with the ability to define problems, multi-task and meet deadlines
+- **Preferred or worth confirming**  One or more years of relevant experience (financial statement analysis, risk analysis, economic modelling and research, portfolio management, credit, treasury); experience with Power BI, Tableau, Alteryx or other data visualization tools; proficient with SAP; process transformation, automation or implementation experience; language skills in addition to English
+- **Work and responsibilities**  Completes financial analyses and reviews to understand counterparty risk and set credit limits and terms for new and existing customers, owns a portfolio of assigned customer accounts to monitor credit risk exposures, and gives commercial teams input on portfolio performance and risk to support business decisions.
+- **Pay, schedule and availability**  Lisle, IL with flexibility to work from the Chicago office; hybrid schedule of 3 days a week in Chicago and 2 days in Lisle; full-time; $75,000–$80,000 a year plus variable pay (bonus or other form); benefits include medical, dental, vision, FSA and HSA, life, AD&D, disability, retirement, paid time off and educational assistance; E-Verify employer; some offers conditioned on a drug test; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Lisle, a 45-minute drive from Tinley Park, hybrid with three days a week in the Chicago office. Pay of $75,000–$80,000 plus variable pay starts near $36 an hour, above the $23–30 target. His customer account portfolio, credit limits and terms match; the bachelor's degree, financial analysis and SAP are the asks to address.
+- **Résumé evidence to use**  Lead with the high-value account portfolio, credit limits and increase requests, credit exposure review before order release, past-due follow-up, reconciliation and confidential account information. Do not claim counterparty risk analysis, financial statement analysis, new-customer credit limits, SAP, Power BI or any degree unless true.
+- **Advertised pay and source**  $75,000–$80,000/year, plus variable pay · full-time, hybrid. Found December 12: Lead linkedin:45 (LinkedIn job view), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t58)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4474837434/>) · [LinkedIn listing, Chicago location, same title (not opened)](<https://www.linkedin.com/jobs/view/4474837431/>)
+
+### Republic Bank of Chicago — Commercial Credit Analyst II
+
+Oak Brook · on-site · **Listed on job board** · Card `stretch-T54` · Now Stretch, strong alternatives (A28)
+
+- **Qualifications**  Completed Bachelor's degree in Business, preferably Accounting or Finance; qualitative analytical skills; excellent oral and written communication skills; knowledge of MS Suite of Products (Word, Excel, and Outlook); strong organizational skills; internet skills; Sageworks; knowledge of finance, accounting, and credit analysis concepts
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Underwrites commercial real estate and commercial and industrial loan requests for middle-market clients: prepares financial analysis with cash flow models and collateral evaluations, spreads financial statements for credit reviews, recommends risk-minimizing actions, monitors working capital draws, and maintains month-end Board of Directors reports.
+- **Pay, schedule and availability**  Normal office environment; may participate in on-site client meetings. The page does not state hybrid or remote. Salary range estimated at $78,000–$85,000 annually; benefits include PTO, health, dental and vision, FSA and HSA, 401(k) with discretionary match, childcare assistance, parental leave, disability, life insurance, and wellness benefits. Must be able to drive or have transportation. Closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Oak Brook, on-site, a 55-minute drive from Tinley Park. Pay of $78,000–$85,000 a year starts near $37.50 an hour, above the $23–30 target. His credit-hold, credit limit and order-release work on customer accounts matches; loan underwriting, financial statement spreading and Sageworks would be new, and a completed bachelor's degree is listed.
+- **Résumé evidence to use**  Lead with credit-hold and order-release review, credit limits and increase requests, review of balances and credit information, policy compliance, accurate documentation, and Excel, Word and Outlook. Do not claim loan underwriting, financial statement spreading, cash flow models, collateral review, Sageworks or Board reports unless true.
+- **Advertised pay and source**  $78,000–$85,000/year (stated range) · schedule not shown. Found December 12: HiringCafe credit analyst search for Tinley Park (50 miles) on December 12 (lead boards:207), then the HiringCafe job page read in Chrome; a quick web search found only older or aggregator copies.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t54)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/commercial-credit-analyst-ii-republic-bank-of-chicago-oak-brook-zyi7jrzownx8eh50>)
+
+### First American Bank — Commercial Credit Analyst
+
+Elk Grove Village · hybrid · **Listed on job board** · Card `stretch-T75` · Now Stretch, strong alternatives (A29)
+
+- **Qualifications**  Bachelor's degree required; at least one year of relevant professional, internship or directly relevant experience in banking, credit, lending, financial analysis, accounting, underwriting or commercial banking; foundational knowledge of financial accounting or financial statement analysis; working knowledge of Microsoft Excel and Microsoft 365; professional written and verbal communication
+- **Preferred or worth confirming**  A focus on accounting, business, economics or finance for the degree
+- **Work and responsibilities**  Provide credit analysis for current and prospective commercial relationships: detailed credit memos with financial assessment, risk management and loan structuring; spread and analyze balance sheets and profit and loss statements; research third-party industry reports; work with senior commercial analysts, portfolio managers, relationship managers, loan operations and collateral management; answer commercial customers' credit and loan requests.
+- **Pay, schedule and availability**  Full-time, hybrid per the HiringCafe copy; Elk Grove Village office; pay $68k to $72k a year; regular travel within Illinois and Wisconsin; no closing date or benefits shown on the copy read.
+- **Résumé match**  Reach (a level up or a new field). Elk Grove Village, hybrid, a 70-minute drive from Tinley Park. Pay of $68,000–$72,000 a year starts near $33 an hour, above the $23–30 target. One year of credit experience is asked and his 2+ years of credit work match; credit memos, financial statement spreading and the required bachelor's degree are the asks to address.
+- **Résumé evidence to use**  Lead with credit limit increase requests and credit terms, review of account and credit information, credit-hold decisions, reconciliation, accurate documentation, work with internal teams and Excel. Do not claim credit memos, loan structuring, financial statement spreading, commercial lending, collateral work or any degree unless true.
+- **Advertised pay and source**  $68k–$72k/year · full-time, hybrid. Found December 12: Lead boards:206, HiringCafe search for credit analyst (Tinley Park, 50 miles), job page read in Chrome on December 12; one WebSearch found Built In and Talentify copies, not the bank's own careers page.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t75)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/commercial-credit-analyst-first-american-bank-elk-grove-village-f0qcb8k25quatieq>) · [Built In Chicago copy](<https://www.builtinchicago.org/job/commercial-credit-analyst/12808958>) · [Talentify copy (found by WebSearch; shows a November 19, 2026 posting date; not opened)](<https://www.talentify.io/commercial-credit-analyst-elk-grove-village-illinois-us-first-american-bank>)
+
+### American Commercial Bank & Trust — Credit Analyst
+
+Yorkville · on-site · **Listed on job board** · Card `stretch-T42` · Now Stretch, strong alternatives (A30)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, economics or business; solid understanding of accounting, statistics and economics; knowledge of commercial credit analysis, market trends and loan procedures; attention to detail; strong analytical, critical-thinking and quantitative skills; ability to multi-task, meet deadlines and manage time; ability to research financial topics and present findings to varied audiences.
+- **Preferred or worth confirming**  2+ years of previous credit experience (listed as desirable).
+- **Work and responsibilities**  Analyzes and spreads financial statements for new and potential clients in the LoanVantage system; performs cash flow analysis, debt coverage calculations, risk modeling and collateral review to determine creditworthiness; writes credit write-ups and presentations for the Loan Committee; works with commercial lenders and credit administration to verify client and loan information; assists with internal and external audits and examinations.
+- **Pay, schedule and availability**  On-site in the Yorkville, IL office; benefits listed for full-time positions: medical, dental and vision; life, STD and LTD; FSA and HSA; 401(k) with company match; ESOP; paid vacation, sick time and holidays; no closing date shown; the salary figure is from the HiringCafe card, not the posting text.
+- **Résumé match**  Reach (a level up or a new field). Yorkville, on-site, a 60-minute drive from Tinley Park. A job-board card, not the posting text, shows $70,000–$85,000, starting near $34 an hour, above the $23–30 target. His 2+ years of credit work match the desirable 2+ years; financial statement spreading, cash flow analysis and the bachelor's degree are the asks to address.
+- **Résumé evidence to use**  Lead with 2+ years of credit work: credit holds, credit limits and increase requests, review of balances and credit information, reconciliation, discrepancy research, accurate documentation and policy compliance. Do not claim financial statement spreading, cash flow or debt coverage analysis, LoanVantage, Loan Committee write-ups or any degree unless true.
+- **Advertised pay and source**  $70,000–$85,000/year (HiringCafe card only; not in the posting text) · on-site, full-time. Found December 12: HiringCafe search on December 12 (credit analyst, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t42)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/credit-analyst-american-commercial-bank-and-trust-yorkville-illinois-vw0u220qpz35czk2>)
+
+### Byline Bank — Credit Analyst – Rotational (Hybrid, Chicago, IL)
+
+Chicago · hybrid · **Listed on job board** · Card `stretch-T47` · Now Stretch, strong alternatives (A31)
+
+- **Qualifications**  Bachelor's degree (Accounting, Finance, Business or Economics preferred); targeted minimum GPA of 3.5; strong analytical, multi-tasking, interpersonal, and written/verbal communication skills; ability to work both independently and collaboratively; excellent relationship-building and client-interaction skills; currently pursuing an undergraduate degree with target graduation from April 2027 to June 2027; demonstrated involvement in extracurricular activities, student organizations, or prior internship experience
+- **Preferred or worth confirming**  Technical credit skills can be developed through training (the posting says so)
+- **Work and responsibilities**  A 24-month commercial banking rotational credit analyst program: 5 to 6 weeks of classroom training, then rotations across lending groups (commercial and industrial, commercial real estate, sponsor finance, business banking, treasury management, special assets). Duties include underwriting credit transactions, spreading and analyzing financial statements, monitoring credit risk, preparing annual financial reviews and credit memos, and supporting relationship managers.
+- **Pay, schedule and availability**  Full-time salaried, hybrid in Chicago with travel to Byline locations across Illinois; target start August 2027; $68,000 annual salary plus incentive and $3,000 sign-on; benefits include a comprehensive package, incentive programs, equity stock purchase and 401(k); no visa sponsorship; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, a 70-minute drive from Tinley Park. $68,000 a year (about $32.69 an hour) plus incentive and a $3,000 sign-on is above the $23–30 target. Credit monitoring and client communication match. It asks for a bachelor's degree finishing April to June 2027 and a 3.5 GPA target; he is in community college.
+- **Résumé evidence to use**  Lead with monitoring balances, payment activity and credit limits on a high-value portfolio, credit-hold and order-release reviews, support for Credit Representatives, and written and verbal communication. Do not claim underwriting, spreading financial statements, credit memos, a bachelor's degree or a GPA unless true.
+- **Advertised pay and source**  $68,000/year salary + incentive + $3,000 sign-on · full-time, hybrid. Found December 12: LinkedIn search for Credit Analyst Rotational Byline Bank (lead older:7), then read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t47)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4495710402/>)
+
 ### Advyzon — Billing Operations Specialist – Financial Technology
 
-Lisle · in-office (the Chicago headquarters in River West is also listed) · **Listed on job board** · Card `stretch-T29` · Now Stretch, strong alternatives (A17)
+Lisle · in-office (the Chicago headquarters in River West is also listed) · **Listed on job board** · Card `stretch-T29` · Now Stretch, strong alternatives (A33)
 
 - **Qualifications**  Bachelor's degree with a minimum of 2 years in investment operations, billing operations, portfolio accounting, financial operations, or a related financial services role; experience processing advisory fee billing, financial reconciliations, payment processing, or other high-volume operational workflows within the investment management industry; strong analytical and problem-solving skills with exceptional attention to detail; advanced proficiency in Microsoft Excel and experience with custodial platforms, portfolio accounting systems, investment management technology, or similar financial systems; excellent organizational, communication and time management skills; ability to collaborate across business and technology teams
 - **Preferred or worth confirming**  None stated.
@@ -4626,9 +5226,69 @@ Lisle · in-office (the Chicago headquarters in River West is also listed) · **
 
 **Sources**  [Job description](<https://www.builtinchicago.org/job/billing-operations-specialist-financial-technology/13086617>)
 
+### BMO (BMO U.S.) — Corporate Lending Specialist
+
+Chicago · work mode not stated · **Listed on job board** · Card `stretch-T46` · Now Stretch, strong alternatives (A35)
+
+- **Qualifications**  Typically 4 to 6 years of relevant experience and a post-secondary degree in a related field, or an equivalent combination of education and experience; in-depth knowledge of the business unit's products, processes and controls; in-depth knowledge of Excel and department systems such as LoanIQ; in-depth understanding of risk and regulatory requirements; accurate data entry skills; in-depth verbal and written communication, collaboration, analytical and problem-solving skills; influence skills; data driven decision making
+- **Preferred or worth confirming**  Experienced in closing highly syndicated loan transactions and the primary syndication settlement process; experience in LoanIQ, ClearPar and S&P Loan Platform highly desired
+- **Work and responsibilities**  Manage highly syndicated loan transactions in LoanIQ and ClearPar: set up deals at closing, execute the primary syndication settlement, maintain lender positions and book refinancings and other corporate actions; analyze credit documentation against approval and structure loan parameters; track credit, legal and compliance documentation and collateral; gather documents from customers and stakeholders; resolve discrepancies and customer service issues.
+- **Pay, schedule and availability**  Full-time, salaried; Chicago, IL (work mode not stated); pay range $55,000.00 to $120,000.00, which varies by location, skills and experience; benefits named: health insurance, tuition reimbursement, accident and life insurance and retirement savings; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park; work mode not stated. The $55,000 bottom of the range is about $26.44 an hour, inside the $23–30 target. Data entry accuracy, documentation and discrepancy resolution carry over; syndicated loans and LoanIQ are new, 4 to 6 years are asked, and equivalent experience can replace the degree.
+- **Résumé evidence to use**  Lead with accurate account data and documentation, discrepancy research, reviews of balances and credit information against credit policy, customer service by phone and email, and Excel. Do not claim syndicated loans, closings, LoanIQ, ClearPar, collateral or compliance documentation work unless true.
+- **Advertised pay and source**  $55,000–$120,000/year, salaried · full-time. Found December 12: LinkedIn lead (older:21), read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t46)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491769199/>)
+
+### Antares Capital LP — Analyst, Private Credit – Portfolio & Account Management
+
+Chicago · 500 W Monroe St · hybrid · **Listed on job board** · Card `stretch-T59` · Now Stretch, strong alternatives (A36)
+
+- **Qualifications**  Bachelor’s degree, with a preferred concentration in finance, accounting, business, or economics; 3+ years related experience, including private credit, commercial corporate lending, corporate credit ratings, valuations, or accounting; knowledge and proven experience with financial statement analysis and the ability to independently monitor and identify variances in financial performance; high proficiency with Excel, Microsoft Word, PowerPoint and financial spreading software; must have unrestricted authorization to work in the United States; must be willing to work from the Chicago or Atlanta office
+- **Preferred or worth confirming**  Portfolio management experience preferred; a preferred concentration in finance, accounting, business or economics
+- **Work and responsibilities**  Monitors a portfolio of cash-flow loans, including spreading financial statements and tracking compliance with loan agreements, and builds borrower and lender relationships. Prepares approval memos and portfolio reports, supports amendments, refinancings and closings, and builds industry dashboards.
+- **Pay, schedule and availability**  Hybrid; Chicago (500 W Monroe) or Atlanta office; discretionary annual bonus; medical, dental and vision; employer-paid disability and life insurance; 401(k) with profit sharing; paid time off; parental, adoption and fertility benefits; pre-employment screening; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Hybrid in Chicago (500 W Monroe), a 70-minute drive from Tinley Park. $90,000 at the bottom of the base range is about $43.27 an hour, above the $23–30 target. Portfolio monitoring and discrepancy research carry over; it asks for a bachelor's degree, 3+ years in private credit or lending, and financial spreading.
+- **Résumé evidence to use**  Lead with monitoring balances, payment activity and credit limits on a high-value portfolio, discrepancy research, reconciliation, customer calls and email, and Excel and Word. Do not claim financial statement analysis, spreading software, PowerPoint, approval memos, amendments or closings unless true.
+- **Advertised pay and source**  $90,000–$110,000/year base · schedule not stated, hybrid. Found December 12: Lead boards:13 (Built In Chicago), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t59)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/analyst-private-credit-portfolio-account-management/13019507>) · [LinkedIn listing, same title, Greater Chicago Area (not opened)](<https://www.linkedin.com/jobs/view/4497498693/>)
+
+### Monroe Capital LLC — Associate, Loan Operations
+
+Chicago · hybrid · **Listed on job board** · Card `stretch-T74` · Now Stretch, strong alternatives (A37)
+
+- **Qualifications**  Strong work ethic; works well independently and in a team; good written and verbal communication skills; ability to interface with numerous constituents at various levels; self-starter with a positive attitude; proficiency with Microsoft Office products; ability to multi-task
+- **Preferred or worth confirming**  1+ years of experience in banking or the financial field; Bachelor's degree in Accounting, Finance or Business Administration; familiarity with the Wall Street Office loan system is a plus
+- **Work and responsibilities**  Manage a portfolio of loan transactions; review legal loan documents and extract key information; post customer advances, payments and loan contract continuations; enter wires to settle with participants and funding partners; invoice clients; respond to inquiries about loan balances, interest, fees and expenses; perform daily cash reconciliation and help accounting reconcile cash and loan position activity; assist with closing, funding and booking new deals.
+- **Pay, schedule and availability**  Full-time, hybrid: three to four days a week from the Chicago office; base salary range $65,000 to $85,000; benefits: medical and other benefits, 401(k) eligibility and paid time off (per the posting); at-will; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, hybrid three to four days a week, a 70-minute drive from Tinley Park. $65,000 at the bottom of the base range is about $31.25 an hour, above the $23–30 target. Payment posting, reconciliation and balance inquiries match; loan documents, wires and loan systems are new, and the degree and banking years are preferred.
+- **Résumé evidence to use**  Lead with posting customer payments to open invoices, account reconciliation, answering balance and payment inquiries, the high-value portfolio and Microsoft Office. Do not claim loan documents, wires, client invoicing, Wall Street Office, closings or funding, or banking experience unless true.
+- **Advertised pay and source**  $65,000–$85,000/year base · full-time, hybrid (3–4 days a week in the Chicago office). Found December 12: Lead older:18, LinkedIn job view (same LinkedIn ID as the known archive row) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t74)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4484491766/>)
+
+### Huntington National Bank — Portfolio/Risk Specialist – Regional Banking
+
+Chicago · office · **Listed on job board** · Card `stretch-T86` · Now Stretch, strong alternatives (A38)
+
+- **Qualifications**  High school diploma or equivalent; 4+ years of related experience (basic qualifications); no visa sponsorship, so must be currently authorized to work in the US full-time
+- **Preferred or worth confirming**  Bachelor's in Finance, Statistics, Business Management, Economics or similar (Master's a plus); experience in credit administration, risk management, statistical analysis or another risk or analytics area; understanding of commercial and consumer lending and common credit metrics; Excel and pivot tables; SQL and relational database design (Tableau or Power BI a plus)
+- **Work and responsibilities**  Evaluates and monitors assigned portfolios for credit quality and risk; builds, evaluates and monitors portfolio risk metrics for Regional Banking, the Private Bank and Auto Finance; prepares management reports including the Credit Risk Summary slides, loss forecast and Credit Administration monitoring reporting; writes ad hoc emerging-risk assessments; performs data validation and reconciliation and documents reporting processes, data sources and controls; works with line-of-business, segment risk, IT, compliance and legal partners.
+- **Pay, schedule and availability**  Full-time, exempt; office workplace type in Chicago; $57,000–$113,000 annual base range; applications accepted through at least 12/25/2026 (may continue until filled); medical and disability insurance, retirement savings, paid leave, PTO and paid holidays; eligible for an incentive compensation plan; Huntington will not sponsor work authorization.
+- **Résumé match**  Reach (a level up or a new field). Chicago, in the office, a 70-minute drive from Tinley Park. The posted $57,000–$113,000 starts at about $27.40 an hour, inside the $23–30 target. Credit holds, limit monitoring, reconciliation and documentation match, and the high school diploma is met; 4+ years, SQL and loss forecasting are the gaps.
+- **Résumé evidence to use**  Lead with monitoring balances, payment activity and credit limits on a high-value portfolio, credit-hold reviews, reconciliation and discrepancy research, accurate documentation and Excel. Do not claim reporting, loss forecasts, statistical analysis, SQL, pivot tables, Tableau, Power BI or lending metrics unless true.
+- **Advertised pay and source**  $57,000–$113,000/year (posted range, about $27.40–$54.33/hr) · full-time, exempt, office. Found December 12: LinkedIn lead (archived as lead on 2026-12-12) read in Chrome on December 12 on the LinkedIn view page; the posting is Huntington's own ('Promoted by hirer'; responses managed off LinkedIn); Huntington's careers site was not opened; no WebSearch copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t86)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500472711/>)
+
 ### Crash Champions — Accounts Payable Specialist
 
-Westmont · on-site · **Listed on job board** · Card `stretch-T2` · Now Stretch, strong alternatives (A20)
+Westmont · on-site · **Listed on job board** · Card `stretch-T2` · Now Stretch, strong alternatives (A40)
 
 - **Qualifications**  Minimum of 2–3 years of experience in accounts payable or a similar role; general knowledge of internal processes, statement reconciliation, invoice posting, payment journals, payment scheduling and remittance statements; Microsoft Excel including pivot tables and VLOOKUP; strong attention to detail and ability to analyze financial data; excellent verbal and written communication; strong organizational skills and ability to prioritize; high-volume workload
 - **Preferred or worth confirming**  Associate's degree in accounting, finance or a related field
@@ -4643,7 +5303,7 @@ Westmont · on-site · **Listed on job board** · Card `stretch-T2` · Now Stret
 
 ### FirstCall Mechanical Group — Accounts Payable Specialist
 
-Bensenville · in-office (the posting body says Chicago) · **Listed on job board** · Card `stretch-T30` · Now Stretch, strong alternatives (A21)
+Bensenville · in-office (the posting body says Chicago) · **Listed on job board** · Card `stretch-T30` · Now Stretch, strong alternatives (A41)
 
 - **Qualifications**  3+ years' Accounts Payable experience; Microsoft Excel experience; detail-oriented with excellent organizational and strong problem-solving skills; excellent verbal communication skills; ability to multitask and meet deadlines in a fast-paced office setting
 - **Preferred or worth confirming**  Associate's degree; BuildOps experience helpful but not required
@@ -4654,11 +5314,131 @@ Bensenville · in-office (the posting body says Chicago) · **Listed on job boar
 - **Advertised pay and source**  $25–$35/hr · mid level, in-office; weekly pay. Found December 12: Built In Chicago search (accounts payable, past 7 days) on December 12; claimed in claims.txt; read in Chrome.
 - **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t30)
 
-**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-payable-specialist/13131207>)
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-payable-specialist/13131207>) · [HiringCafe copy (listed under Comfort Indoor Solutions)](<https://hiringcafe.com/job/accounts-payable-specialist-comfort-indoor-solutions-cis-bensenville-27jcmbdotxpiw7bm>)
+
+### Silver Birch Living — Accounts Payable Specialist
+
+Chicago · street not shown · on-site · **Listed on job board** · Card `stretch-T48` · Now Stretch, strong alternatives (A42)
+
+- **Qualifications**  At least five years of accounts payable experience, including at least two years managing AP across multiple legal entities; associate or bachelor's degree in Accounting or Finance, or equivalent experience; working knowledge of payment controls, including Positive Pay, ACH debit blocks, vendor banking verification and segregation of duties; experience preparing 1099s and reconciling vendor statements; strong attention to detail and dependable follow-through; confidence working with vendors to resolve discrepancies and request credits or refunds; clear, professional communication; proficiency with Microsoft Office and web-based applications
+- **Preferred or worth confirming**  Hands-on experience with AvidXchange or a comparable AP automation platform and NetSuite or a comparable multi-entity ERP system strongly preferred
+- **Work and responsibilities**  Manage invoice processing in AvidXchange and post bills and payments to the correct legal entity in NetSuite; run and review payment batches; maintain vendor records and verify banking changes; resolve vendor questions, reconcile statements and billing disputes; manage utility accounts; lead the monthly AP close, including AP aging and bank reconciliations; prepare year-end 1099s; set up AP workflows for newly opening communities.
+- **Pay, schedule and availability**  Full-time, on-site in Chicago, reporting to the Controller; supports 13 operating communities; benefits: medical, dental and vision through BlueCross BlueShield, life insurance, 401(k), generous paid time off, On-Demand Pay and career development; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). On-site in Chicago, a 70-minute drive from Tinley Park. $65,000 at the bottom of the range is about $31.25 an hour, above the $23–30 target. Reconciliation, billing dispute and discrepancy research, attention to detail and Microsoft Office carry over from receivables; five years of AP, multi-entity work, 1099s and payment controls are new.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy and billing dispute research, account statement follow-up, payments applied to open invoices, accurate records, follow-through and Microsoft Office. Do not claim accounts payable, vendor work, payment controls, 1099s, AvidXchange, NetSuite or month-end close unless true.
+- **Advertised pay and source**  $65,000–$75,000/year · full-time, on-site. Found December 12: HiringCafe lead boards:244 (also linkedin:119), read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t48)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4501537720/>)
+
+### DV Trading LLC (DV Group; proprietary trading firm headquartered in Chicago) — Accounts Payable Specialist
+
+Chicago · on-site 4–5 days a week · **Listed on job board** · Card `stretch-T64` · Now Stretch, strong alternatives (A43)
+
+- **Qualifications**  Proficiency in Microsoft Excel, Word and Outlook; a solid understanding of basic accounting principles, including debits and credits and accruals; working knowledge of AP workflows and approval processes; the ability to handle high-volume invoicing in a fast-paced environment; excellent organizational skills and attention to detail; hands-on experience using AI tools or automation to improve routine AP work; reliability and trustworthiness with confidential information
+- **Preferred or worth confirming**  A bachelor's degree in accounting or finance (preferred); Excel VLOOKUP and pivot tables (preferred)
+- **Work and responsibilities**  Receives, reviews and processes vendor invoices, checking approvals and GL coding; resolves vendor discrepancies; prepares and runs weekly payments across multiple entities and currencies; maintains vendor records including W-9s and banking details; supports month-end close with AP aging reports and accruals; keeps audit-ready digital filing; looks for AI-enabled tools to speed invoice work
+- **Pay, schedule and availability**  Full-time, on-site 4–5 days a week in Chicago; base $65K–$75K plus discretionary bonus; benefits listed: medical, dental and vision, HSA and FSA, dependent care, employer-paid group term life and AD&D, voluntary LTD and life, flexible vacation, retirement plan with employer match, paid parental leave, wellness programs; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). On-site four to five days a week in Chicago, a 70-minute drive from Tinley Park. $65,000 at the bottom of the base range is about $31.25 an hour, above the $23–30 target. Excel, Word, Outlook, attention to detail and confidential information match; AP workflows, invoice coding, accruals and AI tools are new.
+- **Résumé evidence to use**  Lead with Excel, Word and Outlook, attention to detail, organization, confidential account information, reconciliation and discrepancy research, and payments applied to open invoices. Do not claim AP workflows, invoice coding, payment runs, accruals, month-end close, aging reports or AI tools unless true.
+- **Advertised pay and source**  $65,000–$75,000 base plus discretionary bonus eligibility · full-time. Found December 12: LinkedIn job 4492509915 (the linkedin:111 lead; boards:251 lists the same job) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t64)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4492509915/>)
+
+### Cognesense (A/P for L&J Technologies and Varec Inc.) — Accounts Payable Partner
+
+Hillside · on-site, full-time (about 21 miles straight-line from Tinley Park) · **Listed on job board** · Card `stretch-T65` · Now Stretch, strong alternatives (A44)
+
+- **Qualifications**  High school diploma or equivalent; 2+ years of accounts payable or general accounting clerical experience (the job poster also added 2+ years of AP experience); experience processing invoices against purchase orders and receipts (two-way and three-way match); strong attention to detail and accuracy with high volumes of data entry; working knowledge of Excel (sorting, filtering, basic formulas, lookups); handles confidential vendor and payment information with discretion
+- **Preferred or worth confirming**  Associate degree in accounting or business, or progress toward one; Microsoft Dynamics 365 Business Central (or NAV) purchasing and payables; A/P experience in a manufacturing, distribution or engineering setting, including more than one entity; basic 1099 and sales and use tax knowledge
+- **Work and responsibilities**  Owns day-to-day AP for two related entities: logs and enters invoices with G/L coding, runs two- and three-way matching and resolves exceptions; prepares the weekly payment proposal (check, ACH and wire), prints and mails checks and sends remittances; sets up vendors and collects W-9s, with call-back checks on bank changes; answers vendor status questions; reconciles vendor statements; supports month-end close, accruals and A/P aging; maintains 1099 data; flags sales-tax gaps; cleans up records left from a PACS migration
+- **Pay, schedule and availability**  Full-time, on-site in Hillside, IL; $50K–$65K a year; benefits listed: medical, dental, vision, 401(k), paid maternity and paternity leave, disability insurance; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Hillside, a 60-minute drive from Tinley Park. $50,000 at the bottom of the range is about $24 an hour, inside the $23–30 target. He has the high school diploma, 2+ years of reconciliation and accurate data entry, and Excel; the AP years asked, invoice matching and Business Central are new.
+- **Résumé evidence to use**  Lead with accurate data entry and account records, reconciliation, discrepancy research, payments applied to open invoices, confidential account information and Excel. Mention community college enrollment. Do not claim accounts payable, invoice matching, payment proposals, vendor setup, 1099s or Business Central unless true.
+- **Advertised pay and source**  $50,000–$65,000/year (about $24–$31/hr) · full-time. Found December 12: LinkedIn job 4498308107 (linkedin:110) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t65)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498308107/>)
+
+### National Association of REALTORS — Accounts Payable Specialist
+
+Chicago · hybrid · **Open on employer site** · Card `stretch-T77` · Now Stretch, strong alternatives (A45)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, business administration, or a related field; two or more years of corporate-card, expense-reporting, reimbursement, accounts payable, disbursement, or closely related finance operations experience; experience using an ERP or financial system and intermediate spreadsheet skills.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Administer the corporate card program, including card issuance, transaction monitoring and cardholder support; support expense reporting and process member reimbursements; perform reconciliations and resolve exceptions; provide backup coverage for invoice and payment processing, including ACH, check or wire support.
+- **Pay, schedule and availability**  Chicago; hybrid schedule, in the office 3 days a week; compensation $50,000 to $70,000; health, dental and vision insurance; full-time not stated; closing date not shown; work authorization not stated.
+- **Résumé match**  Adjacent (the same skills in a different function). Hybrid in Chicago, in the office three days a week, a 70-minute drive from Tinley Park. $50,000 at the bottom of the range is about $24 an hour, inside the $23–30 target. Reconciliations, payment inquiries and following policy match; card programs, expense reports and the bachelor's degree are the gaps.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy research, payments applied to open invoices, payment inquiries, following credit policies, accurate records and Excel. Do not claim corporate card, expense reports, reimbursements, ACH, check or wire support, NetSuite or XM unless true.
+- **Advertised pay and source**  $50,000–$70,000 · hybrid, in office 3 days a week; full-time not stated. Found December 12: Lead boards:241 (HiringCafe accounts payable search, Tinley Park, 50 miles): opened the HiringCafe card, then found the employer's posting on NAR's openings list (realtors.applicantstack.com) and read it in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t77)
+
+**Sources**  [Job description](<https://realtors.applicantstack.com/x/detail/a2yfvt4htjko>) · [HiringCafe copy (posted 1mo ago)](<https://hiringcafe.com/job/accounts-payable-specialist-national-association-of-realtors-chicago-8bo0pa6ethbyq655>)
+
+### AB Controls (Automatic Building Controls, Inc. / FIX Consulting, LLC) — Accounts Payable Specialist
+
+Chicago · on-site · **Listed on job board** · Card `stretch-T83` · Now Stretch, strong alternatives (A46)
+
+- **Qualifications**  Strong understanding of accounts payable best practices and general accounting principles; familiarity with construction or building automation industry terms and billing workflows; proficient in accounting software such as Foundation, Sage, or similar ERP systems; skilled in Microsoft Excel (v-lookups, pivot tables) and document management systems; excellent organizational and time management skills
+- **Preferred or worth confirming**  Payroll experience, which is highly desirable, with the ability to assist with payroll processing as needed
+- **Work and responsibilities**  Processes and verifies high volumes of invoices for coding and alignment with purchase orders and contracts; 3-way matching of invoice, PO and receiving for materials and subcontractor payments; reconciles vendor statements and resolves discrepancies; manages weekly payment runs (checks, ACH and credit cards); works with project managers on job-costing accuracy and invoice approvals; maintains vendor records including W-9s; prepares AP aging reports; assists with month-end accruals and closing; sales and use tax reporting; employee expense reimbursements.
+- **Pay, schedule and availability**  Onsite in Chicago, full-time; compensation range $50,000–$60,000; health, dental, life, long-term disability and Section 125 benefits; relevant education paid for in full; vacation and holiday pay; company cell phone and laptop; closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Chicago, a 70-minute drive from Tinley Park. $50,000 at the bottom of the range is about $24 an hour, inside the $23–30 target, and relevant education is paid in full. Reconciliation, discrepancy resolution and Excel carry over; AP practice, three-way matching and construction billing are new.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy and billing dispute research, account statement follow-up, payments applied to open invoices, Excel and organization. Mention community college enrollment. Do not claim accounts payable, payroll, Foundation or Sage, construction billing, aging reports or payment runs unless true.
+- **Advertised pay and source**  $50,000–$60,000/year · full-time, on-site. Found December 12: HiringCafe lead (accounts payable search, 50 miles of Tinley Park) read in Chrome on December 12 from the card and its detail page; one WebSearch found no employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t83)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-ab-controls-chicago-illinois-ibbssrvjzp1lm58g>)
+
+### Ubiquiti Inc. — Accounts Payable Clerk
+
+Chicago · on-site (in-office, 3+ days a week) · **Listed on job board** · Card `stretch-T84` · Now Stretch, strong alternatives (A47)
+
+- **Qualifications**  Ability to work on-site in Chicago a minimum of three days per week; proficiency in Microsoft Excel and MS Office; strong critical thinking and problem-solving; detail-oriented, self-motivated and accountable; strong communication, collaboration and organizational skills
+- **Preferred or worth confirming**  Previous accounts payable experience and a basic understanding of accounting principles; NetSuite, Corpay, Zendesk and Expensify or similar platforms; three-way matching, vendor onboarding, W-9 and W-8BEN, 1099 reporting and AP accruals; 5 years in an accounting role; associate's degree
+- **Work and responsibilities**  Processes domestic and international vendor invoices for multiple entities using three-way matching against purchase orders and receiving documents; investigates duplicate invoices, missing documentation and payment discrepancies; supports vendor onboarding and W-9 and W-8BEN collection; processes employee expense reports; assists with month-end close, AP accruals and account reconciliations; monitors AP aging and follows up on overdue invoices; supports SOX compliance and annual 1099 reporting.
+- **Pay, schedule and availability**  On-site in Chicago at least three days a week; posted pay $60,000–$70,000 a year; schedule, benefits and closing date not shown on the Built In page; Built In shows a 'Be an Early Applicant' banner.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, a 70-minute drive from Tinley Park, on-site at least three days a week. $60,000–$70,000 a year, about $29 an hour at the bottom, is inside the $23–30 target. Reconciliations, payment discrepancy research, overdue follow-up and Excel match; vendor invoices, three-way matching and payables experience (preferred) are new.
+- **Résumé evidence to use**  Lead with account reconciliations, payment discrepancy research (short payments, deductions, billing disputes), follow-up on overdue customer invoices, accurate records and Excel. Do not claim vendor invoices, three-way matching, vendor onboarding, expense reports, AP aging, month-end close, SOX, 1099 work or NetSuite unless true.
+- **Advertised pay and source**  $60,000–$70,000/year (posted range) · schedule not shown, on-site. Found December 12: Built In Chicago lead, read in Chrome on December 12; archived as lead on 2026-12-12 and now read in full; one WebSearch found no employer copy (a FreeFellow aggregator shows the same pay range).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t84)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-payable-clerk/12959042>)
+
+### Prince Industries LLC — Accounting Generalist – AP & AR
+
+Carol Stream · on-site (745 N Gary Ave, Carol Stream, IL 60188) · **Open on employer site** · Card `stretch-T85` · Now Stretch, strong alternatives (A48)
+
+- **Qualifications**  Associate's or Bachelor's degree in Accounting, Finance, or related field (or equivalent experience); 2+ years of experience in Accounts Payable and/or Accounts Receivable, preferably in a manufacturing or multi-entity environment; hands-on experience with invoice processing, three-way matching, and payment runs; proficiency in ERP systems and Microsoft Excel (pivot tables, lookups, basic formulas); strong attention to detail with the ability to manage multiple priorities and deadlines; clear and professional communication skills, both written and verbal
+- **Preferred or worth confirming**  Experience working in a multi-site or shared services accounting model; familiarity with manufacturing concepts such as PO receiving, freight terms, inventory accruals, or vendor rebates; experience partnering with Purchasing and Operations teams; exposure to audit support and internal controls
+- **Work and responsibilities**  Core accounts payable across multiple manufacturing locations: vendor invoice processing, three-way matching, vendor payments, vendor reconciliations, AP aging and month-end AP accruals, with supporting duties in customer invoicing, cash application, short-pay research and collections outreach on past-due balances.
+- **Pay, schedule and availability**  On-site, full-time. Starting at $65,000; final rate set by experience and interview. Benefits: 9 paid vacation and holidays per year, medical, dental and vision, short and long-term disability, 401(k) with strong employer match, company-paid life and AD&D, 100% tuition reimbursement for job-related classes, PPE reimbursement. ITAR: only U.S. persons (citizens, green card holders, nationals) are eligible. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Carol Stream, a 65-minute drive from Tinley Park, on-site. From $65,000 a year, about $31 an hour, is above the $23–30 target. His 2+ years of receivables work meets the AP or AR minimum; payments applied, short-pay research and collections calls match the AR duties. Invoice processing, three-way matching and payment runs are new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, short payment and deduction research, collections calls on past-due balances with documented payment commitments, reconciliations and Excel. Do not claim vendor invoices, three-way matching, payment runs, customer invoicing, unapplied cash, ERP names or manufacturing unless true.
+- **Advertised pay and source**  From $65,000/year · full-time, on-site. Found December 12: Indeed lead (Accounting Generalist - AP & AR, Carol Stream) read in Chrome on December 12; employer's Workable copy read at apply.workable.com/prince-industries-llc.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t85)
+
+**Sources**  [Job description](<https://apply.workable.com/prince-industries-llc/j/B33FD846E3/>) · [Indeed listing](<https://www.indeed.com/viewjob?jk=eb6118e7e8993ef2>)
+
+### Healthcare Linen Services Group — Accounts Payable Specialist
+
+St. Charles · work mode not stated on the page · **Listed on job board** · Card `near-T82` · Now Stretch, strong alternatives (A49)
+
+- **Qualifications**  Minimum of 2-3 years of accounts payable or related accounting experience; strong understanding of accounts payable processes and accounting principles; high level of accuracy and attention to detail; proficiency with Microsoft Office, particularly Excel; advanced Excel skills, including PivotTables and VLOOKUP/XLOOKUP
+- **Preferred or worth confirming**  Bachelor's degree in Accounting, Finance, or a related field; experience in a multi-location or multi-entity environment; NetSuite, Tipalti, Concur, Ramp or similar platforms
+- **Work and responsibilities**  Processes AP transactions and codes and verifies invoices; prepares scheduled payment runs; maintains vendor accounts and answers vendor inquiries; reconciles vendor statements and account balances; supports month-end close, audits and Controller-directed projects.
+- **Pay, schedule and availability**  Base salary $55,000–$65,000 a year based on experience; benefits include medical, dental, vision, 401(k), paid time off and tuition reimbursement; work mode and hours not stated; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). St. Charles, a 75-minute drive from Tinley Park; work mode is not stated. $55,000–$65,000 a year, about $26 an hour at the bottom, is inside the $23–30 target. Account balance reconciliation, discrepancy research and Excel match; invoice coding, payment runs and NetSuite are new. His 2+ years of receivables work is the related accounting experience.
+- **Résumé evidence to use**  Lead with account balance reconciliation, payment discrepancy research, accurate records, customer inquiries by phone and email and Excel. Do not claim invoice coding, payment runs, vendor accounts, vendor statements, month-end close, PivotTables, XLOOKUP or NetSuite unless true.
+- **Advertised pay and source**  $55,000–$65,000/year, based on experience · schedule not stated. Found December 12: HiringCafe accounts payable search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:237); one WebSearch found no employer or other copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t82)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-healthcare-linen-services-group-st-r20d0dbdhufox3v5>)
 
 ### Ingredion — Order Coordinator Associate, NA
 
-Westchester · hybrid · **Listed on job board** · Card `stretch-T5` · Now Stretch, strong alternatives (A25)
+Westchester · hybrid · **Listed on job board** · Card `stretch-T5` · Now Stretch, strong alternatives (A53)
 
 - **Qualifications**  Experience and knowledge of supply chain operations; understanding of the order-to-delivery process; proficiency with SAP and Microsoft Office; strong attention to detail and accuracy; ability to manage priorities across several product lines; problem-solving and decision-making; works well across supply chain teams
 - **Preferred or worth confirming**  Bachelor's degree in Business or a related field; experience with logistics, transportation, warehouse management systems or rail operations
@@ -4673,7 +5453,7 @@ Westchester · hybrid · **Listed on job board** · Card `stretch-T5` · Now Str
 
 ### Miguel Terrazas Farmers Insurance — Commercial Insurance Customer Service Representative
 
-Palos Hills · on-site (agency office) · **Listed on job board** · Card `stretch-T6` · Now Stretch, strong alternatives (A26)
+Palos Hills · on-site (agency office) · **Listed on job board** · Card `stretch-T6` · Now Stretch, strong alternatives (A54)
 
 - **Qualifications**  Commercial insurance experience required (posting header); minimum of 3 years of customer service experience in insurance; excellent communication and interpersonal skills; ability to multitask and thrive in a fast-paced environment; strong organizational, problem-solving and time-management skills; goal-oriented, proactive, dependable team player
 - **Preferred or worth confirming**  Commercial insurance experience highly desirable; Property & Casualty insurance license preferred
@@ -4688,7 +5468,7 @@ Palos Hills · on-site (agency office) · **Listed on job board** · Card `stret
 
 ### First Chicago Insurance — Claims Administrative Assistant
 
-Bedford Park · work mode not stated · **Open on employer site** · Card `stretch-T7` · Now Stretch, strong alternatives (A28)
+Bedford Park · work mode not stated · **Open on employer site** · Card `stretch-T7` · Now Stretch, strong alternatives (A56)
 
 - **Qualifications**  2+ years working in a mid/high-level executive environment; strong time management skills, sound judgment and the ability to prioritize tasks effectively; team-oriented mindset; clear and effective verbal and written communication; strong organizational skills; proficient typing and data entry skills (minimum 30 words per minute); familiarity with standard office equipment; proficiency in MS Word, Excel, PowerPoint, Teams and Outlook
 - **Preferred or worth confirming**  Some college coursework, particularly in business, communications or a related field; previous experience working in or with the insurance industry; prior experience in customer service; basic legal knowledge
@@ -4703,7 +5483,7 @@ Bedford Park · work mode not stated · **Open on employer site** · Card `stret
 
 ### Michaelson & Messinger Insurance Specialists, LLC — Restoration – Claims Collections Assistant
 
-Hinsdale · on-site · **Listed on job board** · Card `stretch-T8` · Now Stretch, strong alternatives (A29)
+Hinsdale · on-site · **Listed on job board** · Card `stretch-T8` · Now Stretch, strong alternatives (A57)
 
 - **Qualifications**  Minimum 2 years of experience in a mid to high level executive or professional office environment; excellent organizational, communication and time management skills; strong attention to detail and multitasking; minimum typing speed of 30 WPM; proficiency in Microsoft Word, Excel, Teams, Outlook, Buildertrend and QuickBooks; professional attitude, sound judgement and team-oriented mindset
 - **Preferred or worth confirming**  Insurance or restoration industry experience; some college coursework; customer service experience; basic legal knowledge
@@ -4718,7 +5498,7 @@ Hinsdale · on-site · **Listed on job board** · Card `stretch-T8` · Now Stret
 
 ### Wintrust — Relationship Banker – Mokena, IL
 
-Mokena · on-site · **Open on employer site** · Card `stretch-T9` · Now Stretch, strong alternatives (A31)
+Mokena · on-site · **Open on employer site** · Card `stretch-T9` · Now Stretch, strong alternatives (A59)
 
 - **Qualifications**  High School diploma or GED required; 1-3 years of experience in a customer service, financial service, or sales role; intermediate computer skills; must be able to lift up to 50 lbs.
 - **Preferred or worth confirming**  None stated.
@@ -4729,11 +5509,11 @@ Mokena · on-site · **Open on employer site** · Card `stretch-T9` · Now Stret
 - **Advertised pay and source**  $22.00–$28.00/hr plus annual discretionary bonus · full-time, on-site. Found December 12: Wintrust Workday careers board on December 12 (newest postings first), then read in Chrome.
 - **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t9)
 
-**Sources**  [Job description](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Relationship-Banker---Mokena--IL_262192>)
+**Sources**  [Job description](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Relationship-Banker---Mokena--IL_262192>) · [Same job at the Crown Point, IN branch](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Crown-Point-IN/Relationship-Banker---Crown-Point--IN_262302>) · [Same job at the Beverly (Chicago) branch](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Chicago-IL/Relationship-Banker----Beverly--Chicago--IL_262044>) · [Same job at the Norridge branch (Polish preferred)](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Norridge-IL/Relationship-Banker---Norridge--IL----Bilingual-Polish-Preferred-_262247>) · [Same job at the Winnetka branch](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Winnetka-IL/Relationship-Banker---Winnetka--IL_262307>)
 
 ### City of Chicago (Department of Procurement Services) — Senior Administrative Assistant (Req 421504)
 
-Chicago · 121 N LaSalle St (City Hall) · on-site · **Open on employer site** · Card `stretch-T10` · Now Stretch, strong alternatives (A33)
+Chicago · 121 N LaSalle St (City Hall) · on-site · **Open on employer site** · Card `stretch-T10` · Now Stretch, strong alternatives (A61)
 
 - **Qualifications**  Three years of administrative, office assistant or secretarial experience; alternatives are a diploma or certificate from a vocational or business education program in Office Administration plus two years of such experience, or an Associate's degree from an accredited college plus one year; interview with a written exercise and/or skills assessment test.
 - **Preferred or worth confirming**  None stated.
@@ -4748,7 +5528,7 @@ Chicago · 121 N LaSalle St (City Hall) · on-site · **Open on employer site** 
 
 ### City of Chicago (Community Commission for Public Safety and Accountability) — Senior Administrative Assistant (Req 421384)
 
-Chicago · 2 N LaSalle St, Suite 960 · on-site · **Open on employer site** · Card `stretch-T11` · Now Stretch, strong alternatives (A34)
+Chicago · 2 N LaSalle St, Suite 960 · on-site · **Open on employer site** · Card `stretch-T11` · Now Stretch, strong alternatives (A62)
 
 - **Qualifications**  Three years of administrative, office assistant or secretarial experience; alternatives are a diploma or certificate from a vocational or business education program in Office Administration plus two years of such experience, or an Associate's degree from an accredited college plus one year; applicants complete a universal assessment and an interview that includes a skills assessment.
 - **Preferred or worth confirming**  None stated.
@@ -4761,9 +5541,69 @@ Chicago · 2 N LaSalle St, Suite 960 · on-site · **Open on employer site** · 
 
 **Sources**  [Job description](<https://chicago.taleo.net/careersection/100/jobdetail.ftl?job=421384&lang=en>)
 
+### Affirm — Client Success Support Specialist II
+
+Remote (United States; listed as Chicago, IL) · **Listed on job board** · Card `stretch-T43` · Now Stretch, strong alternatives (A66)
+
+- **Qualifications**  At least 2 years of experience in account management, client success or a related client-facing role; bachelor's degree or equivalent practical experience; clear written and verbal communication; ability to use data and client feedback to explain performance and recommend next steps; comfort managing multiple priorities and working within established processes; experience with CRM software such as Salesforce and productivity tools such as Google Workspace.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Engages merchants through proactive outreach and responsive support; identifies opportunities for merchants to expand their use of Affirm; responds to merchant questions and coordinates internal teams to resolve issues; reviews merchant performance and feedback and conducts merchant business reviews; suggests improvements to client-facing processes.
+- **Pay, schedule and availability**  Remote-first: most roles can be done from almost anywhere in the country, with occasional in-office work for some roles; full-time; USA base pay $89,000–$109,000 a year (outside CA, WA, NY, NJ and CT); 100% of medical premiums covered for employee and dependents, monthly wellness and tech stipends, flexible time off, ESPP; visa sponsorship not available; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote, with the $89,000–$109,000 range covering Illinois: about $43 an hour at the bottom, well above the $23–30 target. His 2+ years of client-facing credit work, with a high-value B2B portfolio, outreach by phone and email and internal teams, match client success; merchant growth goals and Salesforce are new.
+- **Résumé evidence to use**  Lead with account management of a high-value B2B portfolio, outbound and inbound contact by phone and email, resolving account concerns with internal teams, account reviews and clear written and verbal communication. Do not claim merchant growth or upsell goals, business reviews, Salesforce or Google Workspace unless true.
+- **Advertised pay and source**  $89,000–$109,000/year (USA range outside CA, WA, NY, NJ and CT) · full-time, remote-first. Found December 12: LinkedIn search on December 12 (client success support specialist II, Affirm), then the job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t43)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500520037/>)
+
+### Skyway Behavioral Health — Medical Billing Specialist (remote – Illinois residents only)
+
+Remote (Illinois) · **Listed on job board** · Card `stretch-T53` · Now Stretch, strong alternatives (A67)
+
+- **Qualifications**  2 or more years of experience in a clinical or medical setting; high school/GED or higher, medical billing/coding or equivalent experience, training/certification; exceptional organization skills, reliable and timely; excellent interpersonal and communication skills; fluent in reading, writing and speaking English; strong computer skills and able to learn billing software quickly; able to work on a computer for extended periods; reliable transportation to work; proficiency in Microsoft Word, Outlook and Excel, and familiarity with EHR systems; basic understanding of CPT4, HCPCS, modifiers and ICD-10; clear understanding of HIPAA regulations
+- **Preferred or worth confirming**  IOP/PHP billing knowledge and experience with BCBS UPP payments; problem-solving orientation; ability to work independently and manage multiple priorities; interest in coaching and mentorship
+- **Work and responsibilities**  Submits insurance claims accurately and on time, encodes payments on transmittal forms for batching, corrects and resubmits rejected claims, answers patients' routine payment questions, works with insurance companies on billing problems, and orders itemized bills. Reports to the Director of Revenue.
+- **Pay, schedule and availability**  Full-time, remote for Illinois residents (listed as Chicago, IL · Remote). Pay $55K–$60K/yr. Benefits: medical, dental and vision through Blue Cross Blue Shield of Illinois, short and long-term disability, 401(k) safe harbor match, PTO, paid holidays, floating holidays, paid sick time, wellness days, regular clinical supervision. Closing date and work authorization not shown.
+- **Résumé match**  Reach (a level up or a new field). Remote for Illinois residents. $55,000–$60,000 a year, about $26 an hour at the bottom, is inside the $23–30 target. Word, Outlook and Excel, payment questions, discrepancy research and accurate records match; claim submission, CPT and ICD-10 coding, HIPAA and the 2+ years in a clinical or medical setting are new.
+- **Résumé evidence to use**  Lead with payments posted to open invoices, payment questions answered by phone and email, short payment and billing dispute research, accurate records and Word, Outlook and Excel. Do not claim medical billing, claims, coding, HIPAA training, EHR systems or clinical settings unless true.
+- **Advertised pay and source**  $55K–$60K/year · full-time, remote for Illinois residents. Found December 12: ZipRecruiter search (accounts receivable, Tinley Park, past 7 days) on December 12, then the ZipRecruiter job page read in Chrome; WebSearch found no other copy of this role.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t53)
+
+**Sources**  [Job description](<https://www.ziprecruiter.com/c/skyway-behavioral-health/Job/Medical-Billing-Specialist-(remote-Illinois-residents-only)/-in-Chicago,IL?jid=d1ca42a0515faba4>)
+
+### CNA Insurance (CNA Surety) — Underwriting Trainee – Surety
+
+Downers Grove · hybrid · **Listed on job board** · Card `stretch-T61` · Now Stretch, strong alternatives (A68)
+
+- **Qualifications**  BA/BS in Finance, Accounting, Business Administration or similar program; must possess excellent communication and analysis skills
+- **Preferred or worth confirming**  Prior work or internship experience in a related discipline (finance, credit, accounting) strongly preferred; minor in Marketing or Communication Studies a plus
+- **Work and responsibilities**  Learns surety underwriting in a one-year trainee program: reviews bond applications and financial documentation to decide whether an applicant is an acceptable risk, asks for more evidence of financial standing, recommends risks, writes adverse-decision and rate-appeal letters; may travel 1 to 1 1/2 days a week to agent locations with senior underwriters.
+- **Pay, schedule and availability**  Full-time; hybrid in Downers Grove; posting says this role will start in June 2027; one-year trainee program, then promotion to Underwriter; Illinois base pay $65,000-$75,000 per the posting, with a separate legal note of $35,000-$65,000 for the job level; benefits per cnabenefits.com; no closing date shown; responses managed off LinkedIn
+- **Résumé match**  Reach (a level up or a new field). Downers Grove, a 50-minute drive from Tinley Park, hybrid. Illinois base $65,000–$75,000 a year, about $31 an hour at the bottom, is above the $23–30 target. Credit holds, order-release eligibility, credit limit requests and customer communication match; surety underwriting is new and a BA/BS is listed as required. Role starts June 2027.
+- **Résumé evidence to use**  Lead with credit holds and order-release eligibility, credit limit increase requests, balance and credit information reviews, accurate documentation and customer communication. Do not claim underwriting, bond or financial statement review, adverse-decision letters, a degree or surety experience unless true.
+- **Advertised pay and source**  $65,000–$75,000/year base for Illinois, per the posting (a separate legal note gives $35,000–$65,000) · full-time, hybrid. Found December 12: LinkedIn search for Underwriting Trainee Surety CNA Insurance, on December 12, then the job view (lead linkedin:32).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t61)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491306785/>)
+
+### Northern Trust — Mortgage Loan Post Closer
+
+Chicago · on-site · **Listed on job board** · Card `stretch-T70` · Now Stretch, worth a look (B2)
+
+- **Qualifications**  Extreme attention to detail; strong written and verbal communication skills; good time management skills; must be authorized to work in the U.S. without employment-based visa sponsorship now or in the future
+- **Preferred or worth confirming**  Familiarity with TRID (TILA-RESPA Integrated Disclosures) and other regulation and compliance rules; knowledge of residential mortgage processing, closing and post-closing functions; knowledge of bank policy, procedures and compliance regulations; Word, Excel and Adobe; three years in the mortgage banking field or related experience
+- **Work and responsibilities**  Reviews residential mortgage closing files for completeness and signatures; verifies the promissory note, deed of trust and closing disclosure; resolves document errors and trailing-document deficiencies with title companies, closing agents and loan originators; validates loan onboarding to the servicing system and balances the general ledger; assists borrowers with post-closing questions.
+- **Pay, schedule and availability**  Full-time, on-site; base salary $52,800-$79,200 USD (a good-faith estimate) plus a discretionary bonus program that may include equity; 401(k) and pension, medical, dental, vision, spending accounts and disability, paid time off, parental and caregiver leave, life and accident insurance; no employment-based visa sponsorship; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, a 70-minute drive from Tinley Park, on-site. $52,800–$79,200 a year is about $25 an hour at the bottom, inside the $23–30 target. Attention to detail, reconciliation, discrepancy research, customer questions, Word and Excel match; mortgage closing files, TRID and loan servicing systems are new, and three years of mortgage experience is preferred.
+- **Résumé evidence to use**  Lead with attention to detail, account reconciliation, discrepancy research, accurate documentation, following credit policies and procedures, customer questions by phone and email, and Word and Excel. Do not claim mortgage, closing file or legal document review, TRID, general ledger work, FIS or Adobe unless true.
+- **Advertised pay and source**  $52,800–$79,200/year (about $25.38–$38.08/hr; base salary range as posted) · full-time, on-site. Found December 12: LinkedIn job view for Northern Trust Mortgage Loan Post Closer (lead linkedin:151), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t70)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491663094/>)
+
 ### Cook County Health — Pre-Registration Specialist
 
-Matteson · 600 Holiday Plaza Dr · on-site · **Open on employer site** · Card `stretch-T33` · Now Stretch, worth a look (B6)
+Matteson · 600 Holiday Plaza Dr · on-site · **Open on employer site** · Card `stretch-T33` · Now Stretch, worth a look (B7)
 
 - **Qualifications**  High School diploma or GED equivalent is required (must provide proof at time of interview); three (3) years of experience in patient access or patient registration in a health care setting is required; one (1) year of data entry experience is required; must meet all required qualifications at time of application filing
 - **Preferred or worth confirming**  Prior call center experience is preferred
@@ -4778,7 +5618,7 @@ Matteson · 600 Holiday Plaza Dr · on-site · **Open on employer site** · Card
 
 ### Marcotte Medical Group S C — Biller
 
-Dyer, Indiana · 15900 W 101st Ave · on-site · **Listed on job board** · Card `stretch-T12` · Now Stretch, worth a look (B8)
+Dyer, Indiana · 15900 W 101st Ave · on-site · **Listed on job board** · Card `stretch-T12` · Now Stretch, worth a look (B9)
 
 - **Qualifications**  High school diploma or equivalent; 1+ years of experience in medical billing or a related field; certification in medical billing codes and terminology; knowledge of eClinicalWorks software; excellent attention to detail and organizational skills
 - **Preferred or worth confirming**  3+ years of experience in medical billing in family practice or internal medicine; strong communication and interpersonal skills; ability to work independently and as part of a team
@@ -4791,9 +5631,39 @@ Dyer, Indiana · 15900 W 101st Ave · on-site · **Listed on job board** · Card
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1cf2bbd92f7ba422>)
 
+### Access Anesthesia (mobile anesthesia practice for dental offices) — Biller and Treatment Coordinator
+
+Chicago · Logan Square (60647) · on-site (work location: in person) · **Listed on job board** · Card `stretch-T66` · Now Stretch, worth a look (B10)
+
+- **Qualifications**  Fluent in both English and Spanish (required); 1 year of medical billing experience (required on the listing); strong communication and interpersonal skills; highly organized and detail-oriented, able to manage multiple schedules; positive attitude and problem-solving mindset; ability to commute daily to the 60647 area of Chicago
+- **Preferred or worth confirming**  Previous experience in healthcare, dental or anesthesia billing or coordination; proficiency with email, spreadsheets and scheduling software (QuickBooks Time, Google Workspace or similar)
+- **Work and responsibilities**  Splits time between billing (assisting the billing manager with claims, pre-authorizations and appeals) and treatment coordination (daily anesthesia schedules, liaison with dental office staff, confirming patient readiness, occasionally calling Spanish-speaking patients or parents to review medical history)
+- **Pay, schedule and availability**  Full-time, 40 hours a week, Monday to Friday, 8:00 AM–4:00 PM Central; 1099 contractor; in person in Chicago; pay $25 an hour; benefits listed as 10 days PTO, 3 paid sick days, 7 paid holidays and 10 days work from home; work authorization not stated; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Logan Square in Chicago, about an 80-minute drive from Tinley Park, on-site Monday to Friday, 8 to 4. $25 an hour is inside the $23–30 target, as a 1099 contractor. Spanish with customers, phone calls, dispute research, documentation, email and Excel match; the year of medical billing, claims and scheduling are new.
+- **Résumé evidence to use**  Lead with Spanish used with customers, support of the Credit Representatives' daily operations, short payment and billing dispute research, accurate documentation, and email and Excel. Do not claim medical billing, claims, pre-authorizations, appeals, scheduling, anesthesia or dental office work, written Spanish or QuickBooks Time unless true.
+- **Advertised pay and source**  $25/hr · full-time, 40 hours a week, Monday to Friday, 8:00 AM–4:00 PM Central (1099 contractor). Found December 12: Indeed search lead (indeed-part1:53) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t66)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=c3aca0285e8c3227>)
+
+### Iclaim — Revenue Cycle (RCM) Client Representative
+
+Aurora · in person to start · **Listed on job board** · Card `stretch-T78` · Now Stretch, worth a look (B12)
+
+- **Qualifications**  2+ years of hands-on revenue cycle work (AR follow-up, denials, payment posting or full-cycle billing); medical billing: 2 years (required on the Indeed listing); fluent spoken and written English; working knowledge of CPT, ICD-10, modifiers, EOBs and remits; experience with at least one PM/EHR system such as eClinicalWorks, Experity, DrChrono, Tebra or Epic; able to manage many accounts at once.
+- **Preferred or worth confirming**  3+ years of revenue cycle experience; urgent care, specialty or hospital billing experience; CPC, CPB or CRCR certification.
+- **Work and responsibilities**  Serve as the day-to-day contact for assigned provider clients by phone, email and check-ins; work unpaid and underpaid claims with commercial payers, Medicare and Medicaid; find the root cause of denials, correct and resubmit claims, and file appeals; post and reconcile payments from ERAs/835s and EOBs; escalate payer trends; keep account notes and follow-up dates.
+- **Pay, schedule and availability**  Full-time; starts in person at the Aurora office and can move to hybrid once fully trained; benefits: 401(k) with company match; English required; ability to commute to Aurora required; closing date not shown; work authorization not stated.
+- **Résumé match**  Reach (a level up or a new field). Aurora, a 65-minute drive from Tinley Park, in person to start, hybrid after training. From $25 an hour is inside the $23–30 target. AR follow-up, payment posting, discrepancy research and phone and email contact match; medical billing, CPT and ICD-10 codes and PM/EHR systems are new; Indeed marks 2 years of medical billing required.
+- **Résumé evidence to use**  Lead with AR follow-up on past-due balances with documented payment commitments, payments applied to open invoices, short payment, deduction and billing dispute research, reconciliation, and a portfolio of high-value accounts. Do not claim medical billing, claims, denials, appeals, payers, CPT or ICD-10, or PM and EHR systems unless true.
+- **Advertised pay and source**  From $25/hr · full-time; 401(k) with company match. Found December 12: Lead indeed-part1:47 (Indeed job page, read in Chrome on December 12); one WebSearch for the employer and title found no employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t78)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1b930f793f0bcfb4>)
+
 ### The University of Chicago — Accounts Receivable Representative Government
 
-Remote · Chicago listed; occasional on-site meetings, so applicants must live in or near Illinois · **Open on employer site** · Card `stretch-T13` · Now Stretch, worth a look (B10)
+Remote · Chicago listed; occasional on-site meetings, so applicants must live in or near Illinois · **Open on employer site** · Card `stretch-T13` · Now Stretch, worth a look (B13)
 
 - **Qualifications**  High school diploma or GED required; previous experience with physician billing required; diagnosis and CPT coding terminology required; third-party payor rules, procedures and policies in physician billing required; physician AR follow-up experience required; experience with UB04 and/or CMS 1500 required; proficiency with Microsoft Office; working knowledge of federal and state reimbursement regulations
 - **Preferred or worth confirming**  Experience with electronic medical records systems; Epic EMR experience; experience with government payors (Medicare, Medicare Advantage, Medicaid and Medicaid MCOs); medical terminology and CPT certifications
@@ -4808,7 +5678,7 @@ Remote · Chicago listed; occasional on-site meetings, so applicants must live i
 
 ### Mynt Dental — Dental RCM Specialist – Spanish Speaking
 
-Franklin Park · on-site (dental office) · **Listed on job board** · Card `stretch-T14` · Now Stretch, worth a look (B11)
+Franklin Park · on-site (dental office) · **Listed on job board** · Card `stretch-T14` · Now Stretch, worth a look (B14)
 
 - **Qualifications**  At least 6 months of recent dental office experience involving billing, claims, insurance verification, payment posting or accounts receivable (A/R); the resume must list recent employment in a dental practice; fluency in Spanish; strong attention to detail, accurate data entry and consistent follow-through; able to start at 8:45 a.m., stay until 5 p.m. on weekdays and work every other Saturday until 3:30 p.m.; authorized to work in the United States
 - **Preferred or worth confirming**  Familiarity with Dentrix Ascend; cross-trained as a Dental Assistant
@@ -4823,7 +5693,7 @@ Franklin Park · on-site (dental office) · **Listed on job board** · Card `str
 
 ### Credico USA — Associate Account Manager
 
-Chicago · 125 S Clark St · hybrid · **Listed on job board** · Card `stretch-T15` · Now Stretch, worth a look (B16)
+Chicago · 125 S Clark St · hybrid · **Listed on job board** · Card `stretch-T15` · Now Stretch, worth a look (B19)
 
 - **Qualifications**  Intermediate proficiency in Microsoft Excel; independent problem solving; ability to adjust communication for employees, managers and clients; working with internal and external teams in a fast-paced setting; managing high volumes of inbound and outbound communication; self-management, time management and multitasking; professional written and verbal communication; strong attention to detail and accuracy; adaptable to different campaign types.
 - **Preferred or worth confirming**  Client services, project management or call center experience (desirable, not required).
@@ -4838,7 +5708,7 @@ Chicago · 125 S Clark St · hybrid · **Listed on job board** · Card `stretch-
 
 ### Bank of America — Credit Support Associate II/III
 
-Chicago · in office, first shift · **Listed on job board** · Card `stretch-T23` · Now Stretch, worth a look (B18)
+Chicago · in office, first shift · **Listed on job board** · Card `stretch-T23` · Now Stretch, worth a look (B21)
 
 - **Qualifications**  Credit guidelines and lending procedures; underwriting systems; credit documentation verification; commercial lending and commercial products; high school diploma, GED or equivalent
 - **Preferred or worth confirming**  Time management; organization; portfolio monitoring
@@ -4853,7 +5723,7 @@ Chicago · in office, first shift · **Listed on job board** · Card `stretch-T2
 
 ### Windsor Advantage, LLC — Special Assets Associate
 
-Chicago · hybrid (in office Tuesday to Thursday) · **Listed on job board** · Card `stretch-T25` · Now Stretch, worth a look (B20)
+Chicago · hybrid (in office Tuesday to Thursday) · **Listed on job board** · Card `stretch-T25` · Now Stretch, worth a look (B23)
 
 - **Qualifications**  Bachelor's degree in finance, accounting or a related field preferred, or equivalent related work experience required; minimum of 3 years of experience in administration, finance or a similar industry; experience in a fast-paced environment with increased responsibilities; experience with all forms of closing documentation and closing requirements; knowledge of loan projects and basic accounting; strong verbal and written communication skills; organized and detail-oriented
 - **Preferred or worth confirming**  Experience with SBA product offerings; knowledge of SBA/USDA government guaranteed lending
@@ -4868,7 +5738,7 @@ Chicago · hybrid (in office Tuesday to Thursday) · **Listed on job board** · 
 
 ### Byline Bank — Customer Solutions Specialist (Hybrid-Chicago, IL)
 
-Chicago · hybrid (in-office days set at interview) · **Listed on job board** · Card `stretch-T27` · Now Stretch, worth a look (B22)
+Chicago · hybrid (in-office days set at interview) · **Listed on job board** · Card `stretch-T27` · Now Stretch, worth a look (B25)
 
 - **Qualifications**  High School or equivalent education required; 1+ years of customer service experience required; excellent customer service skills and ability to work in a fast-paced environment; well-developed written and oral communication skills; ability to multitask and manage time; strong analytical and problem-solving skills; ability to maintain confidentiality
 - **Preferred or worth confirming**  Associate's degree; call center experience; 1+ years banking experience; MS Office (Word and Excel); bilingual in Spanish
@@ -4883,7 +5753,7 @@ Chicago · hybrid (in-office days set at interview) · **Listed on job board** �
 
 ### Windsor Advantage, LLC — Loan Processing Associate
 
-Chicago · hybrid (in office Monday, Wednesday and Thursday) · **Listed on job board** · Card `stretch-T26` · Now Stretch, worth a look (B31)
+Chicago · hybrid (in office Monday, Wednesday and Thursday) · **Listed on job board** · Card `stretch-T26` · Now Stretch, worth a look (B34)
 
 - **Qualifications**  Bachelor's degree in finance, business administration or a related field required; 1-2 years of experience in administration, finance or a similar industry; experience managing multiple tasks with minimal supervision; experience with loan processing and loan closings; knowledge of commercial loan products and/or basic accounting; Microsoft Office (Word, Excel, Outlook); excellent verbal and written communication; strong analytical and problem-solving skills
 - **Preferred or worth confirming**  Experience with SBA rules and regulations; working knowledge of commercial credit principles and pertinent laws
@@ -4898,7 +5768,7 @@ Chicago · hybrid (in office Monday, Wednesday and Thursday) · **Listed on job 
 
 ### Illinois Attorney General (Crime Victims Compensation) — Claims Analyst 26-38
 
-Chicago · on-site · **Open on employer site** · Card `stretch-T16` · Now Stretch, worth a look (B33)
+Chicago · on-site · **Open on employer site** · Card `stretch-T16` · Now Stretch, worth a look (B36)
 
 - **Qualifications**  One year of professional work experience or an equivalent combination of education and experience; extensive written and verbal communication skills; attendance is an essential function of the position; ability to maintain satisfactory working relationships with other employees and the general public.
 - **Preferred or worth confirming**  Bachelor’s degree in Social Science, Legal Studies, Public Administration or related courses. Sister posting 25-40, with the same duties and still listed, adds: Spanish speaking preferred.
@@ -4913,7 +5783,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-T16` · Now Str
 
 ### Illinois Attorney General (Consumer Fraud Bureau) — Citizens Advocate 26-37
 
-Chicago · on-site · **Open on employer site** · Card `stretch-T17` · Now Stretch, worth a look (B34)
+Chicago · on-site · **Open on employer site** · Card `stretch-T17` · Now Stretch, worth a look (B37)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to completion of 4 years of college (preferably with courses in Social Science, pre-legal studies, public administration or a related discipline) and 1-year professional experience in a social service agency, or an equivalent combination of training and experience; extensive written and verbal communication skills; attendance is an essential function; ability to maintain satisfactory working relationships with other employees and the general public; physical ability to file and duplicate information, including bending, stretching, stooping and lifting up to 15 lbs.
 - **Preferred or worth confirming**  None stated.
@@ -4928,7 +5798,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-T17` · Now Str
 
 ### County of DuPage — Information and Referral Specialist
 
-Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T31` · Now Stretch, worth a look (B35)
+Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T31` · Now Stretch, worth a look (B38)
 
 - **Qualifications**  Completion of an Associate's Degree; two (2) years of experience in call center, customer service, crisis intervention, information and referral or social services role; must obtain an Inform USA (formerly AIRS) Certification, timeframe depends on education and prior I&R experience; pre-employment background check required
 - **Preferred or worth confirming**  None stated.
@@ -4943,7 +5813,7 @@ Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card 
 
 ### Illinois Attorney General — Administrative Clerk 24-12
 
-Chicago · on-site · **Open on employer site** · Card `stretch-T18` · Now Stretch, worth a look (B37)
+Chicago · on-site · **Open on employer site** · Card `stretch-T18` · Now Stretch, worth a look (B40)
 
 - **Qualifications**  Associate's degree in management, business or public administration, administrative services or a related discipline and two years of professional administrative clerical experience, or a clerical training program and three years of related experience; analytical ability to interpret rules and regulations; ability to exercise independent judgment; ability to maintain satisfactory working relationships with employees and the general public; attendance is an essential function
 - **Preferred or worth confirming**  None stated.
@@ -4956,9 +5826,174 @@ Chicago · on-site · **Open on employer site** · Card `stretch-T18` · Now Str
 
 **Sources**  [Job description](<https://www.governmentjobs.com/jobs/4956251-0/administrative-clerk-24-12>)
 
+### PNC — Bilingual Spanish Regional Client Experience Associate
+
+Berwyn · on-site · **Listed on job board** · Card `stretch-T76` · Now Stretch, worth a look (B46)
+
+- **Qualifications**  Spanish speaking (required); customer service and accuracy; managing multiple priorities; basic product and procedural knowledge; no degree required (the posting says roles at this level typically need under one year of related experience)
+- **Preferred or worth confirming**  Competencies listed include proactive sales, digital awareness, fraud detection and prevention, and effective communications
+- **Work and responsibilities**  Deliver a customer experience in the lobby and branches; process customer interactions and refer customers to branch staff; educate customers on banking options; support proactive sales conversations; ensure teller and branch daily operations are completed accurately; support multiple branches in the Berwyn region.
+- **Pay, schedule and availability**  Full-time, on-site in Berwyn, IL, supporting multiple branches in the region; base salary $37,125.00 to $61,875.00, incentive eligible; benefits include medical, dental and vision, 401(k) with match, pension, life and disability insurance, up to 11 paid holidays and 15 to 25 vacation days; the posting says PNC will not sponsor visas for this role.
+- **Résumé match**  Adjacent (the same skills in a different function). Berwyn, a 55-minute drive from Tinley Park, on-site. Base $37,125–$61,875 a year runs from about $18 an hour, under the $23 floor, to about $30, the top of the target. Spanish with customers, customer service, accuracy and procedures match; lobby and teller duties, sales conversations and fraud awareness are new.
+- **Résumé evidence to use**  Lead with Spanish used with customers, customer service on balances and account status, accuracy with balances and transactions, following policies and procedures, and Excel, Word and Outlook. Do not claim teller or branch work, cash handling, sales or referrals, or fraud detection unless true.
+- **Advertised pay and source**  $37,125–$61,875/year base · full-time, on-site. Found December 12: Lead linkedin:127, LinkedIn job view read in Chrome on December 12 (PNC job profile R242760).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t76)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4501732168/>)
+
+### NOW Foods — Inbound Sales Representative – 1st Shift
+
+Bloomingdale · full-time, 1st shift, on-site · **Open on employer site** · Card `stretch-T37` · Now Stretch, worth a look (B51)
+
+- **Qualifications**  High school diploma or GED and one to three years of sales or call-center experience; excellent verbal and written communication; good data entry and computer skills
+- **Preferred or worth confirming**  Associate degree and prior sales experience in the natural foods industry, or practitioner experience, strongly preferred
+- **Work and responsibilities**  Processes orders and provides sales support for wholesale customers: enters or confirms orders, sets up newly qualified customers in the computer system after required documents, handles calls, emails and faxes, including complaints; has sales targets; administrative duties.
+- **Pay, schedule and availability**  Full-time, 1st shift, Bloomingdale, IL; pay $21.39 to $27.24 an hour; safety and GMP requirements; no benefits detail read on this page.
+- **Résumé match**  Adjacent (the same skills in a different function). Bloomingdale, a 65-minute drive from Tinley Park, full-time first shift. Pay of $21.39–$27.24 an hour starts under the $23–30 target and reaches it in the upper part. Inbound calls with wholesale customers, order-release work, account records and the diploma carry over. Sales targets and order entry are new.
+- **Résumé evidence to use**  Lead with inbound and outbound customer calls, order-release decisions on B2B accounts, accurate account records, the shared inbox and Spanish used with customers. Do not claim sales experience, sales targets, order entry, new-customer setup or faxing unless true.
+- **Advertised pay and source**  $21.39–$27.24/hr. Found December 12: NOW Foods careers page to its Paylocity job list (129 postings), read on December 12 (lead task:nowfoods).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t37)
+
+**Sources**  [Job description](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686892>)
+
+### City of West Chicago — Business Support Specialist
+
+West Chicago · City Hall, 475 Main Street · on-site · **Open on employer site** · Card `stretch-T36` · Now Stretch, worth a look (B54)
+
+- **Qualifications**  At least three years of experience in economic development, municipal operations, business services, customer service, program administration, or a related field; bachelor's degree in urban planning, business, economics, public administration, or related field, or equivalent experience; valid Illinois driver's license; ability to work occasional evenings or weekends; knowledge of economic development practices and business services, municipal licensing and regulatory processes, and administrative procedures, purchasing, invoicing and records management; skilled in database and website content management, professional writing and communication, and accurate records management
+- **Preferred or worth confirming**  Experience assisting businesses, administering municipal programs, processing financial documentation, or maintaining economic development data; experience with economic development data platforms; bilingual in English and Spanish strongly preferred
+- **Work and responsibilities**  Serve as the initial point of contact for businesses, property owners, prospective investors and entrepreneurs, and coordinate the City's business registration and licensing processes, business outreach and incentive programs. Also provides meeting and administrative support to the Economic Development Commission and coordinates departmental invoices, purchase orders and reimbursements.
+- **Pay, schedule and availability**  Full-time; salary $79,899.00–$111,858.00 annually; City Hall, 475 Main Street, West Chicago (work mode not stated); occasional evenings or weekends and after-hours events; opening date 11/16/2026, closing 12/21/2026 11:59 PM Central; Job Number 202300020; benefits tab not shown in the page text; no work-authorization terms shown.
+- **Résumé match**  Reach (a level up or a new field). West Chicago City Hall, a 65-minute drive from Tinley Park. Pay of $79,899–$111,858 a year is well above his $23–30 target. Customer service for business accounts, accurate records and Spanish used with customers relate, and equivalent experience can stand in for the degree. The three years asked, licensing and economic development are new.
+- **Résumé evidence to use**  Lead with inbound calls and email from business customers in English and Spanish, accurate records, policies and procedures, confidential information and documented follow-up. Do not claim licensing, permits, economic development, website content management, purchasing, reimbursements or municipal work unless true.
+- **Advertised pay and source**  $79,899–$111,858/year · full-time; work mode not stated (City Hall). Found December 12: Lead public2:61 (ILCMA listing from the December 12 search), read in Chrome; then the city's own GovernmentJobs posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t36)
+
+**Sources**  [Job description](<https://www.governmentjobs.com/careers/westchicago/jobs/5551314/business-support-specialist>) · [ILCMA listing (posted November 18, 2026)](<https://www.ilcma.org/jobs/city-of-west-chicago-business-support-specialist-2/>)
+
+### Chicago Tube and Iron Company — Scheduling Clerk
+
+Romeoville · on-site not stated (office and warehouse environments) · **Open on employer site** · Card `stretch-T39` · Now Stretch, worth a look (B55)
+
+- **Qualifications**  High school diploma or equivalent required. Under What We're Looking For, not labeled as required: proficiency in Microsoft Office, including Word, Excel, and email; familiarity with CAD/SolidWorks and the ability to read and interpret technical drawings; strong organizational skills and attention to detail; excellent problem-solving skills; ability to manage multiple priorities while maintaining accuracy; team-oriented attitude with strong communication skills.
+- **Preferred or worth confirming**  College degree preferred. 3–5 years of manufacturing experience preferred. Experience using an MRP/ERP system is a plus.
+- **Work and responsibilities**  Supports production operations: enters and closes sales orders, creates production jobs and job travelers, manages backorders and job splits, processes transfer orders and buybacks tied to quality, coordinates vendor returns, and tracks raw material and finished goods transfers.
+- **Pay, schedule and availability**  Regular Full-Time; hours not stated; Romeoville, IL; combination of office and warehouse environments; about 2 to 3 hours of standing and walking a day; lift up to 50 pounds; PPE required in designated areas; salary range $50,000.00 to $55,000.00 annually; benefits not stated; closing date and work authorization not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Romeoville, a 35-minute drive from Tinley Park. Pay of $50,000–$55,000 a year is about $24–$26 an hour, inside the $23–30 target. Order-release decisions, reconciliation, accurate records and Excel carry over, and the diploma is the education asked. Production scheduling, manufacturing, CAD and an MRP or ERP system are new.
+- **Résumé evidence to use**  Lead with order-release decisions on credit holds, reconciliation and discrepancy research, accurate records, a portfolio of accounts with deadlines, and Excel, Word and Outlook. Do not claim sales order entry, production jobs, backorders, transfer orders, vendor returns, manufacturing, MRP or ERP, or CAD unless true.
+- **Advertised pay and source**  $50,000–$55,000/year · full-time, hours not stated. Found December 12: Chicago Tube and Iron careers page, then the ADP WorkforceNow career center list, read in Chrome on December 12 (lead task:cti).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t39)
+
+**Sources**  [Job description](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e61775f-96da-4a3d-867b-554e53f4e3a7&ccId=19000101_000001&type=MP&lang=en_US&jobId=607563>)
+
+### Guidehouse — Revenue Integrity Coding Billing Specialist
+
+Remote (United States) · **Listed on job board** · Card `stretch-T49` · Now Stretch, worth a look (B56)
+
+- **Qualifications**  High school diploma (relevant experience may be substituted); 5+ years of Revenue Integrity experience; AAPC or AHIMA coding certification; experience in ICD-10, CPT and HCPCS Level II coding; expertise in determining medical necessity; knowledge of Medicare, Medicaid and third-party payer UB-04 billing requirements, including resolution of CCI, MUE and medical necessity edits; proficiency in outpatient coding under Medicare OPPS and Medicaid or commercial EAPG; knowledge of code bundling rules and of charge description master systems; strong verbal, written and interpersonal communication; ability to produce accurate work within specified time frames
+- **Preferred or worth confirming**  5 years' experience in Revenue Integrity Coding and Billing; hospital medical billing and auditing experience; associate's degree
+- **Work and responsibilities**  Resolve assigned Medicare and third-party payer claims held by pre-bill claim edits, hospital billing scrubber hold codes and denials; apply ICD-10, CPT and HCPCS codes and modifiers from clinical documentation; resolve revenue integrity denials in the Guidehouse METRIX system; keep coding and billing compliant with federal and state guidelines.
+- **Pay, schedule and availability**  100% remote; hiring remotely in USA; salary range $59,000.00 to $98,000.00 a year; may be eligible for a discretionary variable incentive bonus; benefits include medical, Rx, dental and vision, 401(k), sick time and holidays, parental leave, life and disability insurance, tuition reimbursement and skills development; no travel; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring across the United States. The $59,000 bottom of the range is about $28 an hour, inside his $23–30 target. Resolving holds, discrepancies and disputes with accurate documentation and deadlines carries over. The coding certification, 5+ years of revenue integrity and ICD-10, CPT and HCPCS coding are new; address each plainly.
+- **Résumé evidence to use**  Lead with credit holds reviewed against policy, short-payment, deduction and billing dispute research, accurate documentation, timely decisions and clear communication. Do not claim medical coding, ICD-10, CPT or HCPCS, payer billing, Medicare knowledge, a coding certification or revenue integrity experience unless true.
+- **Advertised pay and source**  $59,000–$98,000/year · schedule not stated, remote. Found December 12: Built In Chicago lead (boards:28), read on Built In on December 12; one search for the employer's own posting found only aggregator and Built In copies.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t49)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/revenue-integrity-coding-billing-specialist/13199476>) · [Built In Chicago copy](<https://www.builtinchicago.org/job/revenue-integrity-coding-billing-specialist/13183099>)
+
+### Shriners Children's — Professional Billing Specialist (Anesthesia)
+
+Remote (United States) · **Listed on job board** · Card `stretch-T87` · Now Stretch, worth a look (B57)
+
+- **Qualifications**  Epic PB Resolute experience; 3 years of related Anesthesia experience; 5 years' experience in a Healthcare/Hospital Revenue Cycle Environment including Third Party Collection/AR Receivables; Healthcare Revenue Cycle revenue management EDI Transaction sets including 837P; Knowledge of insurance contract rates and terms; Understanding of Registration and Collections; Understanding of Government and Managed Care billing, coverage and payment rules; Ability to comprehend payor 835 and paper EOB responses; Understanding of CCI edits, CPT, HCPCS, ICD-10 and Revenue Codes; Intermediate Excel skills; Certification in Epic PB Resolute, or agree to obtain within 12 months after hire; Bachelor's Degree or equivalent combination of education and experience
+- **Preferred or worth confirming**  Knowledge of SQL or Crystal Reports; HFMA's CRCR credential
+- **Work and responsibilities**  Manages all professional billing requirements and accounts receivable tasks: coordinates payor denial and appeal follow-up, reviews denial accounts for categorization and appeal level, tracks denials in a database, monitors claim edit and denial work queues, and maintains the healthcare tracking application.
+- **Pay, schedule and availability**  Remote; the posting says hiring remotely in United States. Pay range $24.16 - $36.24, set by years of relevant experience and departmental equity. Schedule and benefits not shown on the Built In page; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring in the United States. Pay of $24.16–$36.24 an hour starts inside his $23–30 target. Past-due follow-up, dispute research, applied payments and reconciliation overlap his receivables work, and equivalent experience can stand in for the degree. Epic PB Resolute, 3 years of anesthesia billing and 5 of healthcare revenue cycle are new.
+- **Résumé evidence to use**  Lead with past-due follow-up calls and documented payment promises, short-payment, deduction and billing dispute research, payments applied to open invoices, reconciliation and accurate records. Do not claim anesthesia or professional billing, Epic, 837P, EOB or payer work, claim edits, denials, appeals or coding unless true.
+- **Advertised pay and source**  $24.16–$36.24/hr · schedule not shown, remote. Found December 12: Built In Chicago lead, read in Chrome on December 12; one WebSearch for the employer copy, whose iCIMS link returned Site Not Found.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t87)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/professional-billing-specialist-anesthesia/13108066>)
+
+### Grow Therapy — Specialist II, RCM Collections
+
+Remote (United States) · **Open on employer site** · Card `stretch-T88` · Now Stretch, worth a look (B58)
+
+- **Qualifications**  3 years of medical billing experience; technically proficient and able to handle multitasking across different systems; process-driven and able to learn new processes quickly; strong team player; experience at a start-up in mental health or in billing and collections; knowledge of CMS 1500 forms
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Works claim denials: researches denied claims, runs portal inquiries and outbound calls to insurance representatives, resubmits claims with errors, drafts appeals under each carrier's medical policies, prioritizes denials with an internal claim priority model, flags upstream root causes, and makes bulk corrections for denials of the same type across clients.
+- **Pay, schedule and availability**  Remote, fully within the United States (travel 2–3 times a year for offsites). Full-time, non-exempt. Pay: $28.85/hr flat on the Menlo Ventures copy plus equity; the LinkedIn lead shows $26–$29/hr; base pay varies by experience, qualifications and working location. Benefits: medical, dental, vision, life and disability; retirement savings; flexible time off; up to 18 weeks paid parental leave; wellness stipend; home office support; winter break. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote within the United States. Pay of $26.44–$28.85 an hour plus equity is inside his $23–30 target. Denial research and outbound calls echo his short-payment and dispute research and past-due calls on business accounts. The 3 years of medical billing, insurer portals and CMS 1500 forms are new.
+- **Résumé evidence to use**  Lead with past-due calls and documented payment promises, short-payment, deduction and billing dispute research, process-following under credit policies, accurate documentation and teamwork. Do not claim medical billing, claim denials, appeals, CMS 1500, insurance portals, payer calls or start-up experience unless true.
+- **Advertised pay and source**  $26.44–$28.85/hr plus equity (employer posting) · full-time, remote within the United States. Found December 12: LinkedIn lead (Specialist II, RCM Collections, US remote) on December 12; LinkedIn search did not show the listing; Menlo Ventures job board copy read in Chrome; one WebSearch; the employer's Greenhouse board returns 'no longer active'.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t88)
+
+**Sources**  [Job description](<https://jobs.ashbyhq.com/grow-therapy/06d0691c-6839-4aa4-8b80-526d04ec7121>) · [Menlo Ventures job board copy](<https://jobs.menlovc.com/companies/grow-therapy/jobs/98483048-specialist-ii-rcm-collections>)
+
+### Deloitte (Deloitte Consulting LLP) — Accounts Receivable Coordinator
+
+Remote · onsite or remote by project (77 posted locations, Chicago among them) · **Listed on job board** · Card `strong-T42` · Now Stretch, worth a look (B59)
+
+- **Qualifications**  Bachelor's degree in information technology, business, healthcare, or a related field, or equivalent experience; 2+ years of experience in hospital accounts receivable follow-up operations or related revenue cycle functional area; experience working in claims clearinghouse systems; experience using Epic Resolute Hospital Billing and Epic Analytics and Reporting applications; ability to travel 10%, on average
+- **Preferred or worth confirming**  Experience using Microsoft Word, Excel, and PowerPoint; experience supporting clinical or healthcare business operations; experience managing multiple projects or workstreams; experience analyzing billing workflows, claim issues, or operational data
+- **Work and responsibilities**  Reviews AR aging reports and work queues for unpaid and delayed claims; follows up with commercial and government payers on balances and claim status; analyzes remittances and EOBs for root causes of non-payment; rebills corrected claims; reviews payments, contractual adjustments, denials and patient balances for health care provider clients
+- **Pay, schedule and availability**  Project Delivery Talent Model, long-term, onsite and/or remote; about 10% travel on average; Deloitte's remote compensation estimate $53,000–$62,700; the page states limited immigration sponsorship may be available; benefits described in general terms
+- **Résumé match**  Reach (a level up or a new field). Remote, with about 10% travel; $53,000–$62,700 a year (Deloitte's remote estimate) is inside the $23–30 target. Past-due follow-up on balances, payments applied and discrepancy research match the receivables core, and the degree is met by experience. Hospital claims, payers, Epic Resolute and a clearinghouse are new.
+- **Résumé evidence to use**  Lead with past-due follow-up on outstanding balances, payments applied to open invoices, short payment, deduction and dispute research, reconciliation, and Word and Excel. Do not claim hospital billing, claims, payer work, Epic, a clearinghouse, aging reports or PowerPoint unless true.
+- **Advertised pay and source**  $53,000–$62,700/year (Deloitte's remote compensation estimate) · schedule not stated. Found December 12: SimplyHired search on December 12 (accounts receivable, Tinley Park), then The Muse copy read in Chrome; Deloitte's own apply page not reached.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t42)
+
+**Sources**  [Job description](<https://www.themuse.com/jobs/deloitte/accounts-receivable-coordinator>)
+
+### ESPO Corporation (technical staffing firm; direct hire for this role) — Permit Assistant / Billing Assistant
+
+Willowbrook · on-site · **Listed on job board** · Card `stretch-T55` · Now Stretch, worth a look (B60)
+
+- **Qualifications**  High school diploma or GED; strong problem-solving skills; detail-oriented team player comfortable in a fast-paced, high-volume environment; ability to meet reporting deadlines and to self-start with minimal supervision; ability to communicate effectively and concisely, verbally and in writing; advanced computer proficiency, particularly spreadsheet software; follow directions from a manager; interact well with co-workers; accept constructive feedback
+- **Preferred or worth confirming**  technical construction project management experience; Microsoft suite, AutoCAD and QuickBooks experience (each listed as a plus)
+- **Work and responsibilities**  Coordinates permit and plan billing: prepares and submits permit applications to municipalities, obtains approvals and tracks them, maintains permit files and schedules, prepares check requests and invoice payment documentation with accounting, and compiles and calculates hours for billing.
+- **Pay, schedule and availability**  Direct hire, on-site in Willowbrook, IL 60527, with ESPO Corporation named as the hirer. Pay $25–$33.65/hr. Benefits: group health and dental insurance after waiting periods. Closing date and work authorization not shown. LinkedIn shows Easy Apply, which was not used.
+- **Résumé match**  Adjacent (the same skills in a different function). Willowbrook, on-site, a 40-minute drive from Tinley Park. Pay of $25–$33.65 an hour starts inside his $23–30 target. Accurate records, Excel, deadlines and follow-up with customers and internal teams carry over, and he has the diploma. Municipal permit applications and approvals are new and make up most of the job.
+- **Résumé evidence to use**  Lead with accurate records and documentation, reconciliation, Excel, deadline-driven order-release decisions, follow-up with customers and internal teams, and payments applied to open invoices. Do not claim permit applications, municipal liaison, check requests, billing hours, construction, AutoCAD or QuickBooks unless true.
+- **Advertised pay and source**  $25/hr–$33.65/hr (LinkedIn header; the description says 25–30+/hr) · direct hire, on-site. Found December 12: Lead linkedin:75 (LinkedIn search for the title and ESPO, December 12), then the LinkedIn job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t55)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499886743/>)
+
+### Northwestern Medicine — Financial Counselor
+
+Chicago · street not shown · on-site · **Listed on job board** · Card `stretch-T56` · Now Stretch, worth a look (B61)
+
+- **Qualifications**  High School Diploma or equivalent; 2-3 years customer service or medical office experience; excellent interpersonal, verbal, and written communication skills; proficiency in computer data-entry/typing; ability to read, write, and communicate effectively in English; basic computer skills; ability to type 40 wpm; ability to multi-task; customer service oriented; excellent organizational, time management, analytical, and problem solving skills
+- **Preferred or worth confirming**  Bachelor's Degree; additional language skills; healthcare finance and/or healthcare insurance experience; knowledge and experience in a healthcare setting, especially patient scheduling and/or registration
+- **Work and responsibilities**  Counsels unsecured patients on payment options and financial assistance programs, completes financial assessment applications and eligibility determinations, collects patient deposits, arranges payment plans, resolves patient account and insurance coverage issues with other departments, provides price estimates, and documents patient interactions in the billing system.
+- **Pay, schedule and availability**  On-site, full-time, Chicago (street not shown). Pay $19.78 to $27.69 an hour. Benefits include tuition reimbursement, loan forgiveness, 401(k) matching and lifecycle benefits. Background check includes criminal history under the Illinois Health Care Worker Background Check Act. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, on-site, a 70-minute drive from Tinley Park to the Loop. Pay of $19.78–$27.69 an hour starts under the $23–30 target and reaches it past the midpoint, about $23.74. Customer service by phone, past-due calls with payment promises, Spanish with customers and accurate records match. Healthcare insurance and financial assistance are new.
+- **Résumé evidence to use**  Lead with phone and email customer service, past-due calls and documented payment promises, Spanish used with customers, accurate documentation and data entry, and work with internal teams. Do not claim healthcare, insurance, registration, patient financial assistance, payment plans, deposits, cash handling or typing speed unless true.
+- **Advertised pay and source**  $19.78–$27.69/hr · full-time, on-site. Found December 12: LinkedIn job view read in Chrome on December 12 (lead linkedin:26, also linkedin:27); the posting offers LinkedIn Easy Apply, which was not used.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t56)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4496432007/>)
+
+### Serenity Home Health Care — AR Recovery Specialist
+
+Niles · 6640 W Touhy Ave · on-site (work mode not stated) · **Listed on job board** · Card `strong-T43` · Now Stretch, long shots (C4)
+
+- **Qualifications**  3+ years of hands-on healthcare collections, denials management, or AR recovery experience specifically with Medicare and state Medicaid; proven track record of overturning government payer denials, reconciling monthly AR and reducing aged backlogs (90+ and 120+ days); thorough understanding of Explanation of Benefits (EOBs), Electronic Remittance Advice (ERA), CARC/RARC codes and appeal levels; strong attention to detail and spreadsheet accuracy; strong Excel skills (pivot tables, VLOOKUP/XLOOKUP, data modeling); collaborative team player with strong analytical problem-solving skills
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Works prioritized queues of aging Medicare and Medicaid unpaid claims, runs daily claim follow-ups through payer portals, writes appeals, redeterminations and corrected claims, documents and reconciles AR monthly against payments, adjustments, denials and pending balances, and escalates payer issues to the Revenue Integrity Analyst
+- **Pay, schedule and availability**  Full-time, Monday to Friday, 9am–5pm, occasional on-call; the page shows '80hrs-2weeks'; pay $23–$25 an hour; no benefits listed; work authorization not stated; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). Niles, an 85-minute drive from Tinley Park, Monday to Friday, 9 to 5. Pay of $23–$25 an hour sits at the bottom of the $23–30 target. Collections follow-up, reconciliation and discrepancy research carry over; Medicare and Medicaid claims, payer portals and appeals are new, and it asks 3+ years of healthcare collections.
+- **Résumé evidence to use**  Lead with collections follow-up on past-due balances, short payment and billing dispute research, account reconciliation across both jobs, accurate documentation and attention to detail. Do not claim healthcare, Medicare or Medicaid work, denials, appeals, payer portals, EOB or ERA codes, or pivot tables and lookups unless true.
+- **Advertised pay and source**  $23–$25/hr · full-time, Monday to Friday, 9am–5pm, occasional on-call. Found December 12: HiringCafe search on December 12 (collections specialist, Tinley Park 50 miles) card 'Home Care Services' (name cut off), matched by title and address to this Indeed copy, read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#strong-t43)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=085bfa4dd3139af5>)
+
 ### Huntington National Bank — Sr Financial Recovery Rep (SBA)
 
-Chicago · office · **Listed on job board** · Card `stretch-T24` · Now Stretch, long shots (C8)
+Chicago · office · **Listed on job board** · Card `stretch-T24` · Now Stretch, long shots (C9)
 
 - **Qualifications**  Bachelor's degree in business, finance or accounting or equivalent relevant work experience; minimum of 3 years of experience in commercial/business banking underwriting, lending, or credit
 - **Preferred or worth confirming**  Excellent written and verbal communication skills; strong goal achievement orientation; strong attention to detail and sense of urgency; ability to work independently in a deadline-driven team; basic working knowledge of PC applications
@@ -4973,7 +6008,7 @@ Chicago · office · **Listed on job board** · Card `stretch-T24` · Now Stretc
 
 ### Lennar Title — Title – Escrow Officer
 
-Oswego · on-site · **Listed on job board** · Card `stretch-T19` · Now Stretch, long shots (C9)
+Oswego · on-site · **Listed on job board** · Card `stretch-T19` · Now Stretch, long shots (C10)
 
 - **Qualifications**  High school diploma or equivalent; at least 3 years of escrow officer experience; notary license required; valid driver's license and reliable transportation required; regular in-person attendance at company job sites and offices, with job-site physical demands listed (long days in a construction trailer, lifting or carrying equipment over 50 pounds).
 - **Preferred or worth confirming**  Supervisory experience.
@@ -4988,7 +6023,7 @@ Oswego · on-site · **Listed on job board** · Card `stretch-T19` · Now Stretc
 
 ### Vedder Price P.C. — Senior Billing Specialist
 
-Chicago · hybrid · **Listed on job board** · Card `stretch-T28` · Now Stretch, long shots (C13)
+Chicago · hybrid · **Listed on job board** · Card `stretch-T28` · Now Stretch, long shots (C14)
 
 - **Qualifications**  5+ years billing experience in a law firm environment required; proficiency in billing software (e.g., Elite, 3E, E-Billing Hub) and Microsoft Office; ability to manage large and complex billing arrangements; good analytical and problem-solving skills and understanding of accounting best practices; ability to work under pressure to meet strict deadlines; strong attention to detail
 - **Preferred or worth confirming**  Bachelor's degree; Elite/3E experience; knowledge of E-Billing Hub and e-billing platforms; mentoring other billers; MS Word and Excel
@@ -5001,9 +6036,24 @@ Chicago · hybrid · **Listed on job board** · Card `stretch-T28` · Now Stretc
 
 **Sources**  [Job description](<https://www.linkedin.com/jobs/view/4481807659/>)
 
+### Insurance Healthcare Company — Long-Term Care Billing Specialist
+
+Chicago · West Ridge (60659) · work mode not stated · **Listed on job board** · Card `stretch-T79` · Now Stretch, long shots (C23)
+
+- **Qualifications**  3+ years of medical billing experience, preferably in long-term care/skilled nursing; direct experience with Long-Term Care Medicaid billing; hands-on experience with Illinois Medicaid; experience making income adjustments through MEDI; experience working with ABE, RFMS and PCC; strong understanding of Medicaid billing in a skilled nursing/long-term care environment; experience researching and resolving Medicaid billing discrepancies; strong attention to detail and accuracy; ability to work independently and manage multiple accounts.
+- **Preferred or worth confirming**  Experience working with multiple skilled nursing or long-term care facilities; experience with Medicaid eligibility and redeterminations; experience with resident income changes and financial adjustments; knowledge of Illinois LTC Medicaid processes; experience with Medicaid denials, corrections, claims and reimbursement; experience working with facility business offices or resident accounts.
+- **Work and responsibilities**  Manage and maintain Medicaid billing for long-term care and skilled nursing residents; process Medicaid billing adjustments, corrections and account changes; make and manage resident income adjustments through the Illinois MEDI system; research and resolve Medicaid billing discrepancies, rejections and payment issues; follow up on outstanding Medicaid balances and unresolved accounts; communicate with facility personnel to resolve account issues; manage multiple accounts while meeting deadlines.
+- **Pay, schedule and availability**  Full-time; $50,000 to $80,000 a year with competitive compensation based on experience; work mode and office address beyond the 60659 ZIP not stated; no closing date, benefits or work authorization stated; the posting says it is not an entry-level medical billing position.
+- **Résumé match**  Reach (a level up or a new field). West Ridge, Chicago, a 90-minute drive from Tinley Park; work mode not stated. Pay of $50,000–$80,000 a year starts at about $24 an hour, inside the $23–30 target. Balance follow-up, discrepancy research and a portfolio of accounts match. The 3+ years of medical billing, Illinois Medicaid and MEDI are new.
+- **Résumé evidence to use**  Lead with follow-up on past-due balances, short-payment, deduction and billing dispute research, reconciliation, accurate documentation, a portfolio of accounts and communication with customers and internal teams. Do not claim medical or Medicaid billing, long-term care, MEDI, ABE, RFMS, PCC or resident income adjustments unless true.
+- **Advertised pay and source**  $50,000–$80,000/year · full-time. Found December 12: Lead indeed-part1:54 (Indeed search, December 12): opened the Indeed job page directly and read it in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t79)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=1b614092e629b616>)
+
 ### Illinois Attorney General — Executive Secretary 26-E-14
 
-Chicago · on-site · **Open on employer site** · Card `stretch-T20` · Now Stretch, long shots (C22)
+Chicago · on-site · **Open on employer site** · Card `stretch-T20` · Now Stretch, long shots (C24)
 
 - **Qualifications**  High school diploma or GED plus 4 years of professional secretarial experience, or completion of 2 years of secretarial or business college plus 3 years of secretarial experience; thorough knowledge of English, secretarial practices and procedures and office management techniques; knowledge of composition, grammar, spelling, punctuation and word-processing applications; attendance and the ability to maintain satisfactory working relationships with other employees and the general public.
 - **Preferred or worth confirming**  Familiarity with database applications may be required.
@@ -5018,7 +6068,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-T20` · Now Str
 
 ### Illinois Attorney General — Forensic Financial Analyst, Medicaid Fraud, Chicago, 23-E-08
 
-Chicago · on-site · **Open on employer site** · Card `stretch-T21` · Now Stretch, long shots (C25)
+Chicago · on-site · **Open on employer site** · Card `stretch-T21` · Now Stretch, long shots (C27)
 
 - **Qualifications**  Bachelor's or an advanced degree in accounting, criminal justice, finance, economics, applied statistics or related field; three years of related work experience in a law enforcement setting, financial analysis, and/or auditing; working knowledge of i2 Analyst's Notebook, Bank Scan and Microsoft products; ability to demonstrate criminal intelligence analysis; strong leadership, judgment and problem-solving skills; attendance, flexibility, outstanding written and communication skills
 - **Preferred or worth confirming**  Certified Fraud Examiner (CFE) certification or studying toward it; knowledge of the health care industry and medical coding concepts (CPT, ICD-9/10, DRGs, HCPCS) and/or experience analyzing health care claims data
@@ -5033,7 +6083,7 @@ Chicago · on-site · **Open on employer site** · Card `stretch-T21` · Now Str
 
 ### Illinois Attorney General — Forensic Financial Analyst 24-E-18
 
-Chicago · work mode not stated · **Open on employer site** · Card `stretch-T22` · Now Stretch, long shots (C26)
+Chicago · work mode not stated · **Open on employer site** · Card `stretch-T22` · Now Stretch, long shots (C28)
 
 - **Qualifications**  Bachelor's or an advanced degree in accounting, finance, economics, applied statistics or related field; three years of related work experience in a law enforcement setting, financial analysis, and/or auditing; working knowledge of i2 Analyst's Notebook, Bank Scan and Microsoft products; ability to demonstrate criminal intelligence analysis; strong leadership, judgment and problem-solving skills; attendance, flexibility, outstanding written and communication skills; ability to build and maintain working relationships with other agencies and OAG employees
 - **Preferred or worth confirming**  Certified Fraud Examiner (CFE) certification or studying toward it
@@ -5048,7 +6098,7 @@ Chicago · work mode not stated · **Open on employer site** · Card `stretch-T2
 
 ### County of DuPage — Senior Information and Referral Specialist
 
-Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T32` · Now Stretch, long shots (C27)
+Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `stretch-T32` · Now Stretch, long shots (C29)
 
 - **Qualifications**  Completion of an Associate's Degree in Human Services, Psychology, or a related field; five years of experience in Information and Referral or Social Services; valid Illinois Driver's License; completion of mandated Senior Health Insurance Program (SHIP) training within one year; Inform USA (formerly AIRS) Certification; pre-employment background check required
 - **Preferred or worth confirming**  None stated.
@@ -5060,6 +6110,201 @@ Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card 
 - **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t32)
 
 **Sources**  [Job description](<https://www.governmentjobs.com/careers/dupageco/jobs/5556403/senior-information-and-referral-specialist>)
+
+### Village of Glencoe — Permit Technician
+
+Glencoe · on-site (Resident Services Counter) · **Listed on job board** · Card `stretch-T35` · Now Stretch, long shots (C31)
+
+- **Qualifications**  The posting text gives no minimum qualifications; it refers to the role's required knowledge, skills and abilities, which the board copy does not show.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Assist residents, contractors and architects with permit applications, permit status, inspections and general code inquiries; review permit applications and plans for completeness and enter information into the Village's permitting system. Process payments for permits, water bills, licenses and other Village services, and receive and release escrow accounts, bonds and deposits.
+- **Pay, schedule and availability**  Full-time, non-union; FLSA non-exempt, eligible for overtime; Salary Grade 2; on-site at the Resident Services Counter in Development Services; applications accepted on a rolling basis until the position is filled; ILCMA lists it expiring December 31, 2026; no Spanish, travel or work-authorization terms shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Glencoe Resident Services Counter, on-site, a 110-minute drive from Tinley Park. Pay of $67,286–$90,836 a year is well above his $23–30 target. The posting lists no minimum qualifications. Inbound inquiries, payments applied to invoices, accurate records and following procedures carry over; permit review, the permitting software and escrow handling are new.
+- **Résumé evidence to use**  Lead with inbound inquiries by phone and email, payments applied to open invoices, accurate records and data entry, following policies and procedures, and support of Credit Representatives. Do not claim permit or plan review, inspections, escrow or bond handling, counter payments, license checks or a permitting system unless true.
+- **Advertised pay and source**  $67,286–$90,836/year (Salary Grade 2) · full-time, non-exempt, on-site. Found December 12: Lead public2:46 (ILCMA job board listing from the December 12 search), read in Chrome; the village's application form and benefits page opened to look for its own copy; one WebSearch found no separate village posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t35)
+
+**Sources**  [Job description](<https://www.ilcma.org/jobs/village-of-glencoe-permit-technician-2/>) · [Village application form (Revize; no job description on it)](<https://glencoe.rja.revize.com/forms/11440>)
+
+### Northern Trust — Underwriter, Private Banking
+
+Chicago · on-site · **Listed on job board** · Card `stretch-T44` · Now Stretch, long shots (C32)
+
+- **Qualifications**  Knowledge of finance and accounting, usually acquired through formal education or experience, to analyze and evaluate financial statements and tax returns; knowledge of applicable industry laws and regulations, usually acquired through prior experience, to review credit risk; analytical and communication skills to determine credit risk and prepare credit presentations; personal computer skills to prepare financial spreadsheets; 2–5 years in personal, commercial or commercial real estate financial analysis; completion of a formal bank credit training program.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Evaluates and underwrites credit requests across personal, commercial and commercial real estate; partners with bankers and relationship managers through financial and credit analysis and risk identification; spreads and analyzes financial statements and tax returns; evaluates an entity's stability, management and creditworthiness; prepares written credit memoranda for approval; compiles client financial information and projections; completes special projects.
+- **Pay, schedule and availability**  On-site, full-time, Chicago, IL; salary range $61,500–$98,300 USD (good-faith estimate); discretionary bonus program that may include equity; benefits: 401(k) and pension, medical, dental, vision, spending accounts, disability, PTO, parental and caregiver leave, life and accident insurance; applicants must be authorized to work in the U.S. without sponsorship now or in the future; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, on-site, a 70-minute drive from Tinley Park. The $61,500 low end is about $29.57 an hour, inside his $23–30 target, and the range climbs above it. Credit limits, portfolio monitoring, credit policy and documentation carry over; spreading financial statements, writing credit memoranda and 2–5 years of financial analysis are the asks to address.
+- **Résumé evidence to use**  Lead with the high-value B2B portfolio and its credit limits, credit holds and order-release decisions under credit policies and procedures, accurate documentation, communication with internal teams, and Excel. Do not claim underwriting, financial statement or tax return analysis, credit memoranda or bank credit training unless true.
+- **Advertised pay and source**  $61,500–$98,300/year (good-faith salary range) · full-time, on-site. Found December 12: LinkedIn job view from the December 12 board search (lending and underwriting), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t44)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4490693407/>)
+
+### Northern Trust — Residential Mortgage Underwriter
+
+Chicago · on-site (National Mortgage Center) · **Listed on job board** · Card `stretch-T67` · Now Stretch, long shots (C33)
+
+- **Qualifications**  Knowledge of finance and accounting from formal education or experience to analyze financial statements and tax returns; 2-5 years in credit analysis and underwriting for private bank residential lending; experience with ultra-high net worth clients; knowledge of residential real estate industry standards, laws and regulations; analytical and communication skills to determine credit risk and prepare credit presentations; authorized to work in the U.S. without employer visa sponsorship now or later
+- **Preferred or worth confirming**  None listed
+- **Work and responsibilities**  Underwrites residential real estate credit requests for ultra-high net worth individuals, trusts, family offices and other sophisticated borrowers; spreads and analyzes financial statements and tax returns; prepares written credit memoranda for credit approval; completes client financial statement spreadsheets and projections; works with residential mortgage consultants, relationship managers and processing and closing teams; presents to internal approvers and the credit committee
+- **Pay, schedule and availability**  Full-time, on-site in Chicago; base $55,800–$89,400; discretionary bonus that may include equity; benefits: 401(k) and pension, medical, dental, vision, spending accounts, disability, paid time off, parental and caregiver leave, life and accident insurance, voluntary well-being benefits; no employment-based visa sponsorship; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Chicago, on-site at the National Mortgage Center, a 70-minute drive from Tinley Park. The $55,800 low end is about $26.83 an hour, inside his $23–30 target. High-value accounts, credit policy, documentation and internal teams carry over; residential underwriting, ultra-high net worth clients and 2–5 years of private-bank credit analysis are the asks to address.
+- **Résumé evidence to use**  Lead with the high-value portfolio and credit limits, credit holds and order-release decisions under credit policy, accurate documentation, and communication with customers and internal teams. Do not claim underwriting, mortgage or residential lending, ultra-high net worth clients, financial statement or tax return analysis, or credit memoranda unless true.
+- **Advertised pay and source**  $55,800–$89,400/year base · full-time; discretionary bonus that may include an equity component. Found December 12: LinkedIn job 4490899906 (linkedin:34) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t67)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4490899906/>)
+
+### Bank of America — Credit Underwriter I/II – Custom Lending – Global Wealth & Investment Management
+
+Chicago · work mode not shown (in-office culture) · **Listed on job board** · Card `stretch-T80` · Now Stretch, long shots (C34)
+
+- **Qualifications**  3+ years of private wealth management credit or commercial credit experience; strong financial analysis, accounting skills, and deal structuring for borrowers with complex balance sheets and income streams; proficiency in Word, Excel and PowerPoint; minimum education high school diploma, GED or equivalent
+- **Preferred or worth confirming**  Bachelor's degree in business administration, finance, accounting or economics; formal credit training and/or commercial or wealth management credit experience
+- **Work and responsibilities**  Lead credit analysis for new and existing clients with credit officers, relationship management and risk teams; monitor borrowers' operating performance and financial condition; assist with financial modeling, loan structure and industry analyses; review junior teammates' work and coach them on credit requirements; take part in loan structure conversations and loan documentation with legal partners.
+- **Pay, schedule and availability**  Full-time, 40 hours a week, 1st shift; in-office culture with flexibility by role per the posting; base pay shown as $89K to $119K a year; no closing date shown; 29 people had clicked apply on LinkedIn.
+- **Résumé match**  Reach (a level up or a new field). Chicago, in-office culture, a 70-minute drive from Tinley Park. Pay of $89K–$119K starts at about $42.79 an hour, above his $23–30 target. A high school diploma meets the education minimum. B2B credit, portfolio monitoring, documentation, Word and Excel carry over; 3+ years of commercial credit and deal structuring are the asks to address.
+- **Résumé evidence to use**  Lead with commercial B2B credit: the high-value portfolio, credit limits, credit holds and order-release decisions, account reviews, credit policy, documentation, and Word and Excel. The posting can be filled at level I or II by experience. Do not claim PowerPoint, financial analysis, deal structuring or coaching unless true.
+- **Advertised pay and source**  $89K–$119K/year · full-time, 1st shift. Found December 12: Lead linkedin:39, LinkedIn job view (posted by Bank of America on LinkedIn) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t80)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4493229313/>) · [Sister posting: Credit Underwriter II or Senior, Global Vendor Finance ($87K–$200K)](<https://www.linkedin.com/jobs/view/4484755647/>)
+
+### North (North American Bancard) — Enterprise Merchant Underwriter
+
+Remote (United States) · **Open on employer site** · Card `stretch-T89` · Now Stretch, long shots (C35)
+
+- **Qualifications**  Bachelor's degree in business, finance or accounting (or an equivalent combination of education and work experience); minimum 2 years of financial analysis in the payments industry or a similar financial services field; minimum 5 years in a commercial underwriting environment or analyzing financial data; comfortable handling a position of authority when making underwriting decisions; excellent conflict resolution and oral and written communication skills; critical thinking and data-driven problem solving; flexible schedule for peak periods
+- **Preferred or worth confirming**  Advanced underwriting experience in the payments industry (preferred consideration); 2 years of sales relationship management experience (highly preferred)
+- **Work and responsibilities**  Performs periodic credit reviews of an assigned high-exposure merchant portfolio and writes recommendations to management; prepares credit risk assessments with financial analysis; executes credit-policy collateral strategies (reserves, letters of credit, funding holds); communicates with merchants, sales partners and internal teams to obtain financial information; supports teammates' approval sign-offs; helps train and coach underwriting staff; monitors the phone queue; handles workouts for adversely rated merchants; up to 5% travel.
+- **Pay, schedule and availability**  United States remote, full-time; salary range $75,000–$81,000; medical, dental and vision; flexible PTO; 401(k) with match; mental health and well-being program; paid maternity and paternity leave; education assistance; lifestyle spending account; not eligible for current or future visa sponsorship; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Remote across the U.S., up to 5% travel. The $75,000 low end is about $36.06 an hour, above his $23–30 target. Portfolio monitoring, credit holds under credit policy, past-due calls and inbound customer calls match; 5 years of commercial underwriting or financial analysis and payments-industry experience are the asks to address.
+- **Résumé evidence to use**  Lead with the high-value portfolio, credit limits, credit holds and order-release decisions under credit policy, past-due calls with documented payment commitments, inbound and outbound customer calls, and resolving account concerns and billing disputes. Do not claim underwriting, financial analysis, payments-industry or collateral experience unless true.
+- **Advertised pay and source**  $75,000–$81,000/year (salary range as posted; varies by location and experience) · full-time, remote; travel up to 5%. Found December 12: LinkedIn lead (archived as lead on 2026-12-12) read on the Purpose job board copy of North American Bancard's posting; one WebSearch found the copy; the LinkedIn posting itself was not opened.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t89)
+
+**Sources**  [Job description](<https://nabancard.wd1.myworkdayjobs.com/nab/job/US---Remote/Enterprise-Merchant-Underwriter_JR102115>) · [Purpose job board copy](<https://www.purpose.jobs/discover/companies/north-american-bancard-2-c8390aaa-d198-4059-a4b4-98fe74cbf697/jobs/98359606-enterprise-merchant-underwriter>)
+
+### NewtekOne (Newtek Bank, N.A.) — Loan Workout Specialist
+
+Remote (United States) · **Listed on job board** · Card `stretch-T45` · Now Stretch, long shots (C36)
+
+- **Qualifications**  Minimum 5–7 years of experience in commercial credit, loan workout, special assets, SBA servicing, credit administration or related banking functions; experience working with distressed SBA 7(a), CRE and C&I loans (required); strong knowledge of commercial lending, credit analysis, loan servicing and workout practices; strong financial statement, tax return, cash flow and global debt service analysis skills; strong credit writing skills; proficiency in Microsoft Excel, Word, Outlook and the loan servicing systems PCFS Loan Manager and Fiserv Premiere.
+- **Preferred or worth confirming**  Bachelor's degree in finance, accounting, business administration, economics or a related field; experience preparing impairment analyses, reserve recommendations, criticized-asset reviews and workout strategies.
+- **Work and responsibilities**  Manages a portfolio of distressed, delinquent, criticized, classified and non-performing SBA 7(a), CRE and C&I loans; develops workout strategies; negotiates and administers loan modifications, restructures, deferred payment arrangements, forbearance agreements and settlements; analyzes borrower and guarantor financial statements, tax returns and cash flow; prepares credit analyses, workout memoranda and CECL impairment analyses; coordinates with credit administration, legal and loan servicing.
+- **Pay, schedule and availability**  Remote, United States; full-time; salary range $90,000–$125,000 a year; Community Reinvestment Act activities are a required duty; no benefits detail or closing date shown in the page text.
+- **Résumé match**  Reach (a level up or a new field). Remote across the U.S., full time. The $90,000 low end is about $43.27 an hour, above his $23–30 target. Collections on past-due balances with documented payment commitments, a high-value portfolio and credit administration on B2B accounts match the delinquent-account side; 5–7 years, SBA and CRE loans and impairment analysis are the asks to address.
+- **Résumé evidence to use**  Lead with collections on past-due balances with documented payment commitments, the high-value portfolio with its credit limits and credit holds, credit administration on B2B accounts, discrepancy research and Excel. Do not claim loan workout, SBA, CRE or C&I loans, negotiation, settlements, impairment analysis or credit writing unless true.
+- **Advertised pay and source**  $90,000–$125,000/year · full-time, remote. Found December 12: LinkedIn search on December 12 (loan workout specialist, NewtekOne, United States remote), then the job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t45)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4501063739/>)
+
+### Fifth Third Bank — CRE Underwriting Associate
+
+Chicago · on-site · **Listed on job board** · Card `stretch-T50` · Now Stretch, long shots (C37)
+
+- **Qualifications**  Bachelor's degree in Finance, Business Administration or a related field; minimum of 3 years of experience in commercial real estate underwriting and loan originations; experience underwriting large, complex borrowers, including national developers and REITs, and navigating the closing process; solid credit agreement and underwriting skills; attention to detail and excellent verbal and written communication; analytical capability, critical thinking and problem-solving; proficiency in Microsoft Excel and working knowledge of Word and Outlook
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Perform detailed due diligence on companies, industries and management teams; build financial projection models to analyze capital structures, performance trends and credit metrics; prepare underwriting memorandums with key credit risks, base and downside cases and terms; work with deal teams, Debt Capital Markets and Credit Risk; identify policy exceptions; train and coach Credit Analysts.
+- **Pay, schedule and availability**  Full-time, on-site, Chicago, IL 60606; no supervisory responsibility for this role; total base pay range $82,100 to $172,500 a year, with incentive plan eligibility and comprehensive benefits; the employer's page says Responses managed off LinkedIn; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, on-site, a 70-minute drive from Tinley Park. The $82,100 low end is about $39.47 an hour, above his $23–30 target. Excel, Word and Outlook, attention to detail, communication and credit policy match; a bachelor's degree, 3+ years of commercial real estate underwriting and loan originations, and large-borrower experience are the asks to address.
+- **Résumé evidence to use**  Lead with Excel, Word and Outlook, attention to detail, written and verbal communication, the high-value portfolio and credit limits, credit policies and procedures, and accurate documentation. Do not claim underwriting, loan originations, financial projection models, due diligence, credit agreements or large-borrower experience unless true.
+- **Advertised pay and source**  $82,100–$172,500/year base · full-time, on-site. Found December 12: LinkedIn lead (linkedin:42), read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t50)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4492121444/>)
+
+### Mercury — Senior Credit Analyst
+
+Remote (Canada or United States) · **Open on employer site** · Card `stretch-T51` · Now Stretch, long shots (C38)
+
+- **Qualifications**  Have experience at a fintech or bank working with highly regulated financial products; have a strong credit analysis toolbox including financial statement analysis and are comfortable working with cash and revenue based underwriting methods; apply sound judgment under uncertainty; have analytical curiosity
+- **Preferred or worth confirming**  Nice to have: experience working with data analysis tools including SQL and/or Python
+- **Work and responsibilities**  Operate the daily underwriting process for Mercury's commercial charge card program, including credit decisioning for new manual underwrites; own daily portfolio monitoring and re-underwriting for existing card customers; document underwriting and monitoring procedures; coordinate escalations; shape credit policy and procedure.
+- **Pay, schedule and availability**  Remote within Canada or United States (the same posting also lists San Francisco, New York and Portland, OR); US pay outside NYC, LA, Seattle and SF Bay Area $128,600 to $144,600; Canadian pay CAD 135,000 to 151,900; equity (stock options or RSUs) and benefits; schedule and closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Remote in the U.S. or Canada. The $128,600 low end for U.S. staff outside the high-cost metros is about $61.83 an hour, well above his $23–30 target. Portfolio monitoring, credit holds, credit policy and documentation carry over; fintech or bank experience, cash and revenue-based underwriting and statement analysis are the asks to address.
+- **Résumé evidence to use**  Lead with daily credit operations: the high-value portfolio's balances, payment activity and credit limits, credit holds and order-release decisions under credit policies and procedures, and accurate documentation. Do not claim underwriting, fintech or bank experience, financial statement analysis, cash or revenue-based methods, SQL or Python unless true.
+- **Advertised pay and source**  $128,600–$144,600/year (US, outside NYC, LA, Seattle and SF Bay Area; Canada CAD 135,000–151,900) · schedule not shown. Found December 12: LinkedIn search for Senior Credit Analyst Mercury (lead linkedin:251), then Mercury's Greenhouse board on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t51)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/mercury/jobs/6288891004>)
+
+### Busey — Commercial Underwriter II – CRE
+
+Willowbrook · on-site · **Listed on job board** · Card `stretch-T57` · Now Stretch, long shots (C39)
+
+- **Qualifications**  Requires Bachelor's degree with a concentration in Business or Finance; requires 5 or more years of Commercial Credit experience; requires 2 or more years of experience in the Commercial Underwriter role; knowledge of financial accounting; strong oral and written communication skills; proficiency in Microsoft Office; ability to multi-task and work independently; analyze and solve problems; perform duties under frequent time pressures
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Provides credit underwriting for commercial real estate relationships: financial statement spreading and analysis with debt service and fixed charge coverage ratios, commercial credit approval request memos, collateral and industry evaluation, covenant testing and borrowing base monitoring, portfolio reviews, and support for relationship managers on new business.
+- **Pay, schedule and availability**  On-site, full-time, Willowbrook. Base pay $90,000 to $116,000 a year, with possible bonus or incentives. Benefits include 401(k) match, profit sharing, employee stock purchase plan, PTO, medical, dental and vision, company-paid life and long-term disability, short-term disability, wellness incentives, an employee assistance program, and pre-tax HSA and FSA. Closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Willowbrook, on-site, a 40-minute drive from Tinley Park. The $90,000 low end is about $43.27 an hour, above his $23–30 target. Microsoft Office, oral and written communication, credit policy, portfolio monitoring and time-sensitive work match; a bachelor's degree, 5+ years of commercial credit and 2+ years as an underwriter are the asks to address.
+- **Résumé evidence to use**  Lead with commercial B2B credit: the high-value portfolio with balances, payment activity and credit limits, credit policies and procedures, accurate documentation, time-sensitive order-release decisions, and Microsoft Office. Do not claim underwriting, financial statement spreading, coverage ratios, covenants, borrowing base or nCino unless true.
+- **Advertised pay and source**  $90,000–$116,000/year base · full-time, on-site. Found December 12: LinkedIn job view read in Chrome on December 12 (lead linkedin:41, also linkedin:62); one web search found Busey careers pages for other underwriter requisitions.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t57)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500808457/>)
+
+### Windsor Advantage, LLC (affiliate of Capital Bank N.A.; SBA and USDA lender service provider) — SBA Underwriter II
+
+Remote USA · 100% remote · **Listed on job board** · Card `stretch-T68` · Now Stretch, long shots (C40)
+
+- **Qualifications**  Bachelor's degree in finance or accounting or related area, or equivalent relevant experience; minimum 3 years of commercial loan and/or SBA/USDA loan experience; understanding of SBA loan programs and eligible and ineligible requests; credit analysis (sources and uses, equity injection, collateral, repayment ability, pro-forma balance sheet, ratio benchmarks, working capital, affiliate cash flow); strong verbal and written communication; detail-oriented and organized; meets deadlines and follows projects through
+- **Preferred or worth confirming**  Recent underwriting experience in a high-volume environment; knowledge of conventional, SBA and USDA loan programs; working knowledge of Microsoft Office and commercial lending systems
+- **Work and responsibilities**  Prepares SBA eligibility pre-assessments, borrower and lender checklists and document collection; spreads historical and projected financial statements and tax returns to test a 1.15x debt service coverage; spreads personal and affiliate financials and a global cash flow; prepares collateral tables, RMA common-size comparisons, size-standard analysis, and CAIVRS and SAM checks; writes credit summaries for SBA eligibility under SOP and lender policy; hands files to the packaging and closing team
+- **Pay, schedule and availability**  100% remote in the US; base $65,000–$95,000 a year plus a yearly target bonus; benefits: medical, dental, vision, company-paid life, disability, 401(k) with company contributions, paid parental leave, tuition reimbursement, generous PTO and paid holidays; E-Verify employer; the application asks about US work authorization without sponsorship; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Remote. The $65,000 low end is about $31.25 an hour, just above his $23–30 target, plus a yearly bonus. His 2+ years count as equivalent experience for the degree line. Communication, detail, deadlines and credit policy carry over; 3 years of commercial or SBA loan experience and credit analysis are the asks to address.
+- **Résumé evidence to use**  Lead with verbal and written communication, attention to detail, deadlines, credit policies and procedures, accurate documentation, follow-through on discrepancies, and the high-value portfolio. Do not claim underwriting, SBA or USDA loans, spreading, collateral tables, eligibility checks or lending systems unless true.
+- **Advertised pay and source**  $65,000–$95,000/year base (about $31–$46/hr) plus/yearly target bonus based on performance. Found December 12: Windsor Advantage employer board (Greenhouse) job 4248408009, the posting the linkedin:206 lead named; read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t68)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/windsoradvantage/jobs/4248408009>)
+
+### U.S. Bank — Credit Analyst 6
+
+Naperville · work mode not stated · **Listed on job board** · Card `stretch-T71` · Now Stretch, long shots (C41)
+
+- **Qualifications**  Bachelor's degree, or equivalent work experience; typically six or more years of relevant experience
+- **Preferred or worth confirming**  Strong credit analysis and analytical skills; in-depth knowledge of credit analysis, credit administration, credit policy and procedures, and risk analysis; background in economics, accounting and/or finance; effective technical report writing skills; effective verbal and written communication skills; proficient computer navigation skills using a variety of software packages; master's degree or CPA certification preferred
+- **Work and responsibilities**  Approves the extension of credit, or recommends approval or denial, on new, renewal and extension loans; conducts a complete credit analysis of existing and prospective customers; reviews customer accounts and portfolios to identify credit quality issues and minimize risk and loss; uses software tools to evaluate credit.
+- **Pay, schedule and availability**  Full-time; work mode and schedule not stated; benefits include medical, dental and vision, life, short- and long-term disability, 401(k) with employer-funded retirement plan, two to five weeks paid vacation, up to 11 paid holidays and adoption assistance; E-Verify; the posting says it may close early due to high volume of applicants; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Naperville, a 50-minute drive from Tinley Park. The $101,150 low end is about $48.63 an hour, well above his $23–30 target. Account and portfolio review, credit policy and communication match, and his 2+ years count as the degree equivalent; six or more years and credit analysis are the asks to address.
+- **Résumé evidence to use**  Lead with account and portfolio review: balances, payment activity, credit limits and credit holds under credit policies and procedures, credit limit increase requests, accurate documentation and verbal and written communication. Do not claim credit analysis, approving credit, risk analysis, report writing, a master's degree or a CPA unless true.
+- **Advertised pay and source**  $101,150.00–$119,000.00/year (about $48.63–$57.21/hr; primary-location range as posted) · full-time, schedule not stated. Found December 12: LinkedIn job view for U.S. Bank Credit Analyst 6 (lead linkedin:29), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t71)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4492216124/>)
+
+### ICS Global Soft INC (client HCL) — Epic Professional Billing or Professional Billing
+
+Remote (no state shown) · **Listed on job board** · Card `stretch-T72` · Now Stretch, long shots (C42)
+
+- **Qualifications**  Hospital Billing or Professional Billing, or Refuel Managers experience and certification, with at least 3 years of experience; EPIC Professional Billing: 7 years (Required); EPIC Professional (Required); EPIC Professional Billing Certification (Required)
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Configure, maintain and optimize Epic professional billing; support hospital revenue cycle workflows including charge capture, claims processing, billing, payments and collections; troubleshoot application issues and resolve incidents and service requests; support Epic upgrades, system testing, workflow optimization and production deployments; collaborate with revenue cycle, finance and operational teams; maintain application documentation.
+- **Pay, schedule and availability**  Full-time, remote; $75.00 per hour; client HCL named; no benefits, closing date or state eligibility shown.
+- **Résumé match**  Reach (a level up or a new field). Remote, no state shown, so confirm Illinois eligibility. $75 an hour is well above the $23–30 target. Payments and collections in hospital revenue cycle work overlap his cash application and past-due follow-up. The main gap is Epic: seven years of Epic Professional Billing and the Epic certification are required.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, past-due calls with documented payment promises, billing dispute research, reconciliation and accurate documentation. Do not claim Epic, hospital or professional billing, charge capture, claims, system testing or any certification unless true.
+- **Advertised pay and source**  $75/hr · full-time, remote. Found December 12: Indeed collections search on December 12, past 7 days (lead indeed:161), then the Indeed job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t72)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=6d2e5e0e92c926e5>)
+
+### CIBC — Sr. Specialist-Operations Management II
+
+Chicago · 70 W. Madison St., Floor 9 · hybrid (2 days on-site) · **Open on employer site** · Card `stretch-T73` · Now Stretch, long shots (C43)
+
+- **Qualifications**  Bachelor's degree or equivalent experience, with 2–3 years of closing experience; closing experience in the commercial loan space (or similar) in a bank or financial institution; excellent written and verbal interpersonal skills; detail-oriented with the ability to multitask in a fast-paced environment; strong computer skills including Microsoft Excel; may be asked to complete an attribute-based assessment and skills tests (MS Office)
+- **Preferred or worth confirming**  Bachelor's degree (preferred)
+- **Work and responsibilities**  Back-office loan coordinator in the centralized Loan Operations Closing Team for commercial and commercial real estate loans: receives, reviews and approves loan documentation; checks that signed legal documents match the loan approval and Credit Policy; makes sure loan documents are received or waived before booking; tracks outside loan exceptions; reports to the Loan Closing Team Lead.
+- **Pay, schedule and availability**  Full-time, 40 hours a week; hybrid with 2 days a week on-site at 70 W. Madison St. and remote on other days; may include evenings and weekends to meet processing-center hours; expected salary $85,000-$95,000 based on experience and location; may be eligible for an incentive or discretionary bonus; medical, dental, vision, HSA, life, disability, PTO and 401(k); End Date December 15, 2026 (the page also shows an Expected End Date of 2026-11-06, which conflicts).
+- **Résumé match**  Reach (a level up or a new field). Loop office at 70 W. Madison, hybrid with two on-site days, a 70-minute drive from Tinley Park. $85,000–$95,000 a year (about $41–$46 an hour) is well above the $23–30 target. Policy-based review and accurate documentation overlap his account review and discrepancy research. The main gap is 2–3 years of commercial loan closing.
+- **Résumé evidence to use**  Lead with policy-based account review, accurate documentation, discrepancy research, written and verbal contact with customers and internal teams, and Excel. Add current community college enrollment for the degree-or-equivalent line. Do not claim loan closing, loan documents, legal document review, booking or exception tracking unless true.
+- **Advertised pay and source**  $85,000–$95,000/year (about $40.87–$45.67/hr; market range as posted) · full-time, hybrid; evenings and weekends possible. Found December 12: CIBC Workday search for Chicago on December 12 (lead employers-part1:24, req 2620709), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#stretch-t73)
+
+**Sources**  [Job description](<https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Chicago-IL/Sr-Specialist-Operations-Management-II_2620709-1?q=Chicago>)
 
 ### Intergovernmental Risk Management Agency (IRMA) — Financial Administrative Aide
 
@@ -5091,9 +6336,24 @@ Chicago Heights · Bloom Township High School District 206 (district-wide postin
 
 **Sources**  [Job description](<https://www.applitrack.com/bloom/onlineapp/jobpostings/view.asp?AppliTrackJobId=3326&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
 
+### Crete-Monee School District 201-U — Payroll Coordinator
+
+Crete · Central Office · on-site · **Open on employer site** · Card `bridge-T29` · Now Degree bridge, strong alternatives (A8)
+
+- **Qualifications**  Not stated on the posting page; the full job description is an attachment titled Payroll Coordinator, which was not opened so that nothing was downloaded
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Payroll Coordinator in the Central Office (AppliTrack position type: Accounting). Duties are only in the attachment. A WebSearch excerpt of that attachment described running the district's entire payroll cycle; that excerpt was not read in full.
+- **Pay, schedule and availability**  Salary range $70,000-$90,000 commensurate with experience; benefit information page linked (2026-2027 insurance rates); classified, non-union position; Central Office; posted 11/5/2026; no closing date shown on the list.
+- **Résumé match**  Reach (a level up or a new field). Central Office in Crete, a 30-minute drive from Tinley Park. $70,000–$90,000 a year (about $34 an hour at the low end) is above the $23–30 target. Duties are in an unopened attachment, so this version is built from the title. Reconciliation, accurate records and confidential account information are the nearest match; payroll is new.
+- **Résumé evidence to use**  The duties are in an attachment that was not opened, so this version is tailored from the title and terms only. Lead with reconciliation, accurate records, confidential account information and policies. Do not claim payroll, deductions, time records or payroll software unless true.
+- **Advertised pay and source**  $70,000–$90,000/year, commensurate with experience · schedule not posted. Found December 12: Lead boards:266: HiringCafe payroll search card, then the district's AppliTrack openings list read in Chrome on December 12 (Show/Hide details expanded for JobID 6339).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t29)
+
+**Sources**  [Job description](<https://www.applitrack.com/cm201u/onlineapp/jobpostings/view.asp?AppliTrackJobId=6339&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
 ### Arkenstone Defense — Payroll Specialist
 
-Burr Ridge · on-site or hybrid not stated · **Listed on job board** · Card `bridge-T1` · Now Degree bridge, strong alternatives (A9)
+Burr Ridge · on-site or hybrid not stated · **Listed on job board** · Card `bridge-T1` · Now Degree bridge, strong alternatives (A10)
 
 - **Qualifications**  3+ years of experience in payroll operations, implementation or an HRIS/PEO environment; working knowledge of multi-state payroll, wage and hour laws and federal compliance standards, including the basics of the Service Contract Act; experience with payroll/HRIS systems (PrismHR, Paylocity, ADP, Gusto or ProSoftware); strong attention to detail and ability to meet deadlines in compliance-driven environments; excellent communication and client service skills
 - **Preferred or worth confirming**  PEO or multi-client payroll experience; hands-on Service Contract Act payroll and defense contracting experience; FPC or CPP certification
@@ -5108,7 +6368,7 @@ Burr Ridge · on-site or hybrid not stated · **Listed on job board** · Card `b
 
 ### The University of Chicago — Finance & Accounting Coordinator
 
-Chicago · hybrid (at least three office days) · **Open on employer site** · Card `bridge-T2` · Now Degree bridge, strong alternatives (A14)
+Chicago · hybrid (at least three office days) · **Open on employer site** · Card `bridge-T2` · Now Degree bridge, strong alternatives (A15)
 
 - **Qualifications**  A college or university degree in a related field; knowledge and skills from less than 2 years of work experience in a related job discipline
 - **Preferred or worth confirming**  Bachelor's degree in accounting, business administration, economics or finance, or a minor or concentration in accounting; experience with core accounting functions, including reconciliations, journal entries and general ledger maintenance; experience with accounts payable/receivable and processing financial transactions in an accounting software system; experience submitting grant proposals and managing post-award activities; experience in higher education or nonprofit; prior GAAP experience; proficiency with Microsoft Word and Excel, advanced Excel preferred
@@ -5121,9 +6381,174 @@ Chicago · hybrid (at least three office days) · **Open on employer site** · C
 
 **Sources**  [Job description](<https://uchicago.wd5.myworkdayjobs.com/en-US/External/details/Finance---Accounting-Coordinator_JR35574>)
 
+### The University of Chicago (Library Administration) — Finance Specialist (JR34825)
+
+Chicago · hybrid (building not shown) · **Open on employer site** · Card `bridge-T32` · Now Degree bridge, strong alternatives (A16)
+
+- **Qualifications**  Minimum: a college or university degree in a related field; knowledge and skills from less than two years of work experience in a related discipline; resume/CV required
+- **Preferred or worth confirming**  Degree in accounting or finance highly preferred; two years of finance, accounting or financial auditing experience highly preferred; proficiency with spreadsheets, databases and financial, HR or payroll systems such as Oracle, AURA, Concur or Workday; knowledge of general accounting standards, budgets, invoices and payment tracking
+- **Work and responsibilities**  Works with Library departments to prepare, monitor and analyze budgets; prepares monthly forecast reports and departmental reporting; reviews purchase requests and chart of accounts; performs routine accounts receivable and payable activities; enters journal entries and expense transfers in Oracle; answers vendor and reimbursement inquiries; analyzes payables data.
+- **Pay, schedule and availability**  Full time, 37.5 scheduled hours a week, hourly, non-exempt; hybrid work schedule; pay range $28.21-$33.33 per hour; benefits eligible (health plan options, disability, educational assistance plans, retirement, paid time off and University holidays); reports to the Senior Director of Human Resources and Interim Head of Finance; closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, hybrid (building not shown), a 70-minute drive from Tinley Park. $28.21–$33.33 an hour starts inside the $23–30 target. Answering account inquiries, tracking payments and reconciling accounts match his credit work; budgets, forecasts and payables are new. The gap is the stated minimum of a related degree; he is in community college now.
+- **Résumé evidence to use**  Lead with reconciled accounts, payments tracked and applied to open invoices, customer and internal inquiries researched and answered, discrepancy research, accurate records and Excel. Add current community college enrollment. Do not claim budgets, forecasts, journal entries, Oracle, payables, purchase requests or vendor work unless true.
+- **Advertised pay and source**  $28.21–$33.33/hr · full-time, 37.5 hours a week, hybrid. Found December 12: Lead employers:37: UChicago Workday search (finance accounting coordinator) read in Chrome on December 12, then the Finance Specialist job page.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t32)
+
+**Sources**  [Job description](<https://uchicago.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Finance-Specialist_JR34825-1>)
+
+### Quinlan Security Systems — Bookkeeping & Office Support
+
+Mokena · on-site (in person) · **Listed on job board** · Card `bridge-T19` · Now Degree bridge, strong alternatives (A18)
+
+- **Qualifications**  Bookkeeping experience (the application asks for it as required); strong attention to detail and follow-through; comfort with Microsoft Excel, email and learning new software; friendly communication and a willingness to help others; honesty, discretion and care when handling confidential information
+- **Preferred or worth confirming**  QuickBooks experience preferred
+- **Work and responsibilities**  Day-to-day bookkeeping, including accounts payable and receivable; prepare invoices, record payments and follow up on outstanding balances; reconcile bank and credit card accounts; maintain financial records; answer phones; data entry, scheduling, purchasing and general office support.
+- **Pay, schedule and availability**  Part-time or full-time (both are listed), in person in Mokena; benefits: health insurance, 401(k) with matching, paid time off, vision, life insurance and a flexible schedule; the posting asks for a resume and a brief description of bookkeeping and QuickBooks experience; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Mokena, in person, an 18-minute drive from Tinley Park. $22–$28 an hour overlaps the $23–30 target, part time or full time. Following up on balances, posting payments, reconciling accounts, answering phones, data entry and Excel match much of the work. The main gap is bookkeeping experience (required); QuickBooks is preferred and payables are new.
+- **Résumé evidence to use**  Lead with following up on outstanding balances, applying customer payments to open invoices, reconciled accounts, answering phones and email, data entry, accurate records and discretion with confidential information. Do not claim bookkeeping, payables, invoice preparation, bank or credit card reconciliations, QuickBooks, scheduling or purchasing unless true.
+- **Advertised pay and source**  $22–$28/hr · part-time or full-time. Found December 12: SimplyHired lead boards:142 (accounts receivable, Tinley Park), read on SimplyHired on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t19)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/roVxjMoVfiGeBoP008R3ukxqxHPeU3haiO78P9l__oI0zfjwC0sIng>)
+
+### The Larko Group — Procurement & Operations Coordinator
+
+Chicago · hybrid, full-time · **Listed on job board** · Card `bridge-T20` · Now Degree bridge, strong alternatives (A19)
+
+- **Qualifications**  Bachelor's degree or equivalent combination of education and relevant professional experience; background in operations, purchasing, order processing, logistics, account management or a related business function; working knowledge of basic accounting principles, including account reconciliation, payment processing, credits, adjustments and resolving billing discrepancies; strong written and verbal communication skills; proficiency with data entry, business software and spreadsheets; ability to manage multiple priorities; willingness to travel periodically, up to 15%.
+- **Preferred or worth confirming**  Experience with inventory, product distribution, supply chain operations or a similar industry; fluency in both English and Spanish is a plus.
+- **Work and responsibilities**  Develops and executes purchasing and inventory strategies across customers, markets and distribution locations; oversees daily order management for key accounts; reviews operational data for trends and inconsistencies; manages order confirmations, transaction documents, customer requests and pricing updates; works with accounting to review transactions, reconcile accounts, research discrepancies and coordinate credits and adjustments; serves as a point of contact for customer and supplier inquiries.
+- **Pay, schedule and availability**  Chicago, IL; hybrid; full-time; $50K/yr–$65K/yr; occasional travel, up to 15%; LinkedIn Easy Apply; no closing date shown; posted 4 days ago; 'Actively reviewing applicants' and over 100 applicants on the page.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, hybrid, a 70-minute drive from Tinley Park. $50,000–$65,000 a year (about $24–$31 an hour) overlaps the $23–30 target. Account management on high-value accounts, order release, discrepancy research and reconciliation match the duties, and Spanish is a plus. The main gap is purchasing and order-processing experience, plus up to 15% travel.
+- **Résumé evidence to use**  Lead with high-value key accounts, credit holds and order release as the credit step of the order process, reconciled accounts, payments applied to open invoices, short payment, deduction and billing dispute research, and English and Spanish. Do not claim purchasing, inventory, pricing, credit memos or adjustments unless true.
+- **Advertised pay and source**  $50K/year–$65K/year (LinkedIn job view; about $24–$31/hr). Found December 12: LinkedIn search from the lead URL (keywords Procurement Operations Coordinator Larko Group), then the job view read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t20)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499420822/>)
+
+### LOTTE Hotels & Resorts — Accounting Clerk
+
+Chicago · on-site (listed as In-Office) · **Listed on job board** · Card `bridge-T26` · Now Degree bridge, strong alternatives (A20)
+
+- **Qualifications**  2+ years accounting experience; ability to read, analyze and interpret business periodicals, professional journals and governmental regulations; ability to write reports, business correspondence and procedure manuals; ability to present information to managers, clients and the public; ability to calculate discounts, interest, commissions and percentages; basic algebra and geometry skills; proficient in MS Office with emphasis on Excel and working knowledge of Oracle Fusion
+- **Preferred or worth confirming**  Bachelor's degree in Accounting preferred
+- **Work and responsibilities**  Staff accountant and accounting clerk (A/R) and paymaster for hotel finance: prepare, record and process accounts payable and cash disbursement, and accounts receivable and cash receipts; prepare payroll and deductions; reconcile hotel guest, city and package ledgers, OTA payments and group sales commissions; review direct-bill credit requests; generate and distribute monthly invoices and follow up on outstanding ones; assist with year-end audits and house bank counts.
+- **Pay, schedule and availability**  In office in Chicago, IL; schedule not stated; pay range $25.00 per hour; works under limited supervision and reports to the finance leader; no benefits or closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). In office in Chicago, a 70-minute drive from Tinley Park. $25 an hour is inside the $23–30 target. Receivables follow-up, reconciling accounts, assisting with credit limit requests and Excel match his credit work. The main gap is the 2+ years of accounting experience; payables, payroll and Oracle Fusion are new.
+- **Résumé evidence to use**  Lead with accounts receivable follow-up on outstanding balances, payments applied to open invoices, reconciled accounts, assisting with credit limit increase requests, accurate records and Excel. Do not claim accounts payable, payroll, ledgers, OTA payments, commissions, audits, bank counts, Oracle Fusion or invoice preparation unless true.
+- **Advertised pay and source**  $25/hr · schedule not stated, in office. Found December 12: Built In Chicago lead (boards:74), read on Built In on December 12; one search found no LOTTE accounting clerk posting elsewhere.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t26)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounting-clerk/12957894>)
+
+### Sage Hospitality (The Ritz-Carlton, Chicago) — General Accountant – The Ritz-Carlton
+
+Chicago · 160 E Pearson St (The Ritz-Carlton) · on-site (hotel; work mode not stated) · **Listed on job board** · Card `bridge-T39` · Now Degree bridge, strong alternatives (A21)
+
+- **Qualifications**  One to two years of post-high school education; one year of experience in a similar role; thorough knowledge of accounting and hospitality practices and procedures; ability to operate a computer and calculator; ability to communicate effectively in writing, by phone and in person; highly organized
+- **Preferred or worth confirming**  Accounting background (preferred, not required); intermediate Microsoft Office skills, Excel and Word
+- **Work and responsibilities**  Maintains the income audit, accounts receivable, accounts payable, payroll system and general cashier functions; balances and reconciles accounts; manages hotel A/R aging and group billing; processes payroll and daily revenue reports; investigates and resolves discrepancies; reports to the Controller and hotel executives.
+- **Pay, schedule and availability**  Full-time; pay $28-$30 an hour; AD&D, health, vision and dental insurance, 401(k) matching, paid time off, flexible spending account and employee assistance program; schedule, work mode and closing date not shown; lifting of 10-15 lbs of files.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site at the Chicago hotel, 160 E. Pearson St., a 70-minute drive from Tinley Park. $28–$30 an hour is inside the $23–30 target. His receivables follow-up, reconciliation and discrepancy research match the receivables and discrepancy duties. Income audit, payables, payroll and cashiering are new; an accounting background is preferred, not required.
+- **Résumé evidence to use**  Lead with reconciled accounts, discrepancy research, past-due follow-up by phone and email, payments applied to open invoices, accurate records, organization and Excel and Word. Mention current community college enrollment. Do not claim income audit, payables, payroll, cashiering, aging reports or hospitality experience unless true.
+- **Advertised pay and source**  $28–$30/hr · full-time (schedule not shown). Found December 12: Indeed job view for The Ritz-Carlton General Accountant (lead older:11, archived as wider on 2026-12-05), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t39)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=3cabf24b8ebf4728>)
+
+### Pyramid Global Hospitality (managing the David Rubenstein Forum, University of Chicago) — Accounting Clerk
+
+Chicago · 60615 (Hyde Park), David Rubenstein Forum · in-office · **Listed on job board** · Card `bridge-T45` · Now Degree bridge, strong alternatives (A22)
+
+- **Qualifications**  Four years' experience in a hotel environment; exceptional organizational skills; proficiency in Microsoft Office (Excel, Word, Outlook); great with numbers and customer focused.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Manage accounts receivable: create event billing records, collect deposits, process payments and monitor outstanding balances; prepare and distribute invoices to internal and external clients; research and resolve billing inquiries, discrepancies and payment issues; process accounts payable invoices, check preparation and vendor statement reconciliation; reconcile daily cash receipts and prepare deposits; process purchase order receipts and receiving; support monthly inventory counts.
+- **Pay, schedule and availability**  Chicago 60615, in-office; $25/hr; mid level; schedule not stated; Built In shows 'Be an Early Applicant'; benefits not listed in the text read; work authorization and closing date not stated.
+- **Résumé match**  Adjacent (the same skills in a different function). In-office in Hyde Park, a 50-minute drive from Tinley Park. $25 an hour is inside the $23–30 target. Receivables follow-up on balances, applying payments, researching billing and payment discrepancies and Excel, Word and Outlook match the receivables half. The main gap is four years in a hotel environment; payables and deposits are new.
+- **Résumé evidence to use**  Lead with receivables follow-up on outstanding balances, payments applied to open invoices, billing dispute and discrepancy research, reconciled accounts, accurate records and Excel, Word and Outlook. Do not claim hotel or event billing, deposits, payables, vendor statements, purchase orders, inventory counts or internal controls work unless true.
+- **Advertised pay and source**  $25/hr · schedule not stated, in-office. Found December 12: Lead boards:70 (Built In Chicago, December 12): read the Built In job page directly.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t45)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounting-clerk/13086139>)
+
+### Wheaton College — Accounts Payable Specialist
+
+Wheaton · on-site · **Listed on job board** · Card `bridge-T30` · Now Degree bridge, strong alternatives (A23)
+
+- **Qualifications**  Associate degree in Accounting, Finance, Business Administration, or related field required; minimum of two to three years of accounts payable or accounting experience with increasing responsibility; working knowledge of automated financial ERP systems; proficiency in Microsoft Excel and Office Suite; strong organizational skills, analytical ability and attention to detail; effective interpersonal, verbal and written communication skills; familiarity with GAAP, internal control procedures and IRS 1099 reporting; faith qualifications: affirm the Wheaton College Statement of Faith, the Community Covenant standards and the college's diversity and sexuality convictions
+- **Preferred or worth confirming**  Bachelor's degree; experience preferably in higher education or non-profit administration; Oracle or comparable ERP platform
+- **Work and responsibilities**  Processes accounts payable: reviews invoices for documentation and approval, enters and posts transactions into the college's ERP system, prepares weekly and off-cycle payment runs, resolves invoice discrepancies, and supports month-end close, audits, state agency filings and 1099 reporting.
+- **Pay, schedule and availability**  Full-time, on-site in Wheaton; $25-$27/hr; FLSA non-exempt; physical requirements: sit, talk, hear, repetitive hand motion, lift up to 10 pounds. No benefits, closing date or posted date shown on the HiringCafe copy.
+- **Résumé match**  Adjacent (the same skills in a different function). Wheaton, a 60-minute drive from Tinley Park, on-site. $25–$27 an hour is inside the $23–30 target. Applying customer payments, researching discrepancies, reconciling accounts and keeping accurate documentation match the payment and discrepancy duties. Accounts payable, ERP entry and 1099 work would be new, and the associate degree is in progress.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, discrepancy research, account reconciliation in both jobs, accurate documentation and reviewing balances before releasing orders. Add Excel, Word and Outlook. Do not claim accounts payable, payment runs, month-end close, 1099s, GAAP or ERP work unless true.
+- **Advertised pay and source**  $25–$27/hr · full-time, on-site. Found December 12: Lead boards:240: HiringCafe Tinley Park accounts payable search, then the listing's HiringCafe page read in Chrome on December 12; one WebSearch found no employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t30)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-wheaton-college-wheaton-illinois-5u0fuz743cpkysdp>)
+
+### Addison School District 4 — Accounts Payable
+
+Addison · District Office · on-site · **Listed on job board** · Card `bridge-T31` · Now Degree bridge, strong alternatives (A24)
+
+- **Qualifications**  Associate's or bachelor's degree in business or five years of related experience; excellent organizational skills; advanced typing, filing, and computer skills; excellent verbal and written communication skills; strong project management skills, including personal initiative and ability to coordinate with others
+- **Preferred or worth confirming**  Current technology skills for an educational setting
+- **Work and responsibilities**  Primary payable contact for the district: forwards invoices for approval, enters new vendors, runs payment batches and General Fund and Student Activities checks, enters district payments in Skyward for monthly Board approval, and keeps payable records and pCard and E-Rate documentation.
+- **Pay, schedule and availability**  Twelve-month year with salary to be established by the Board of Education (salary range $50,000-$60,000); evaluator is the Deputy Superintendent for Business; hours and benefits not stated on the copy; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). Addison, a 60-minute drive from Tinley Park, on-site at the district office. $50,000–$60,000 a year (about $24–$29 an hour) is inside the $23–30 target. Payments, reconciliation, accurate records and work with internal teams carry over. Payables, vendor set-up and Skyward are new, and the business degree or five years is the main gap.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciled accounts, accurate records and documentation, a shared inbox with internal teams, and Word, Excel and Outlook. Do not claim payables, vendor set-up, payment batches, checks, Skyward, pCard or E-Rate work, or typing speed, unless true.
+- **Advertised pay and source**  $50,000–$60,000/year (12-month year; salary set by the Board within that range) · full-time, hours not posted. Found December 12: Lead older:5 (Indeed jk=4fa8b3b066de1d99, JobID 3010): read in Chrome on December 12; known.txt holds it as ARCHIVE held on 2026-12-05.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t31)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=4fa8b3b066de1d99>)
+
+### Water Tower Realty Management — Bookkeeper
+
+Chicago · downtown · on-site only, no remote work · **Listed on job board** · Card `bridge-T40` · Now Degree bridge, strong alternatives (A25)
+
+- **Qualifications**  Two years and more of prior bookkeeping experience required; strong analytical and problem-solving skills; excellent verbal and written communication skills
+- **Preferred or worth confirming**  Accounting degree; Yardi Voyager experience; Associate degree (listed as preferred education)
+- **Work and responsibilities**  Day-to-day bookkeeping and office support for a downtown real estate property management firm: accounts payable and receivable processing, Excel analysis, vendor disputes, paper and e-filing, and miscellaneous accounting office tasks.
+- **Pay, schedule and availability**  Full-time; on-site only (no remote work); $55,000-$60,000 a year, employer provided; annual bonus opportunity; 401(k), health, dental, vision, life insurance and paid time off; background check and drug test required; applicants asked to send a resume and pay expectations; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Downtown Chicago, on-site only, a 70-minute drive from Tinley Park. $55,000–$60,000 a year (about $26–$29 an hour) is inside the $23–30 target. Receivables, payments applied to open invoices, dispute research and Excel match the receivable duties. Two years of bookkeeping, payables and Yardi are the gaps; offer his 2+ years of credit work.
+- **Résumé evidence to use**  Lead with receivables work, payments applied to open invoices, reconciled accounts, billing dispute research, accurate records and Excel. Do not claim bookkeeping, accounts payable, vendor disputes, Yardi, property management, ledger work or filing duties unless true.
+- **Advertised pay and source**  $55,000–$60,000/year (about $26–$29/hr, employer provided) · full-time, on-site. Found December 12: Glassdoor bookkeeper search for Chicago on December 12, 7-day filter (lead boards:155), then the Glassdoor job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t40)
+
+**Sources**  [Job description](<https://www.glassdoor.com/job-listing/bookkeeper-water-tower-realty-management-JV_IC1128808_KO0,10_KE11,40.htm?jl=1010155302392>) · [Glassdoor bookkeeper search (lead link, 7-day filter)](<https://www.glassdoor.com/Job/jobs.htm?sc.keyword=bookkeeper&locT=C&locId=1128808&fromAge=7&sortBy=date_desc>)
+
+### SPAAN Tech, Inc. — Accounting and Human Resources Assistant
+
+Chicago · Loop · in person · **Listed on job board** · Card `bridge-T44` · Now Degree bridge, strong alternatives (A26)
+
+- **Qualifications**  A bachelor's degree (or higher) in accounting, business or an HR-related field; Microsoft Office (Word, Excel, Outlook); 5 years of experience in a related role; experience with timesheets and ADP, Paylocity and Deltek Vision; exceptional organizational skills; confidentiality
+- **Preferred or worth confirming**  Experience in the A/E/C industry; experience in accounts payable and accounts receivable processing; working knowledge of accounting and HR principles
+- **Work and responsibilities**  A/P and A/R entry; payroll entry; weekly timesheet processing; time-off requests and vacation or sick accrual tracking; general finance support; onboarding, benefits enrollment and benefit changes; HR orientation materials; employment verification; background checks; personnel and finance files; research and correspondence for the President and CEO; internal control practices
+- **Pay, schedule and availability**  Full-time, Monday to Friday, in person in the Chicago Loop; $55,000 a year (employer provided); benefits listed: 401(k) with match, medical, dental, vision, life, short- and long-term disability, vacation pay, parental leave, flexible schedule; application questions ask about A/E/C experience and ADP software; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago Loop, in person, a 70-minute drive from Tinley Park. $55,000 a year (about $26 an hour) is inside the $23–30 target. Payments applied to open invoices, accurate records, confidentiality and Word, Excel and Outlook carry over. Payroll, timesheets and HR benefits are new, and the bachelor's degree and five years need addressing.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, accurate data entry and records, confidential account information, a shared inbox with internal teams, reconciliation and Word, Excel and Outlook. Do not claim payroll, timesheets, ADP, Paylocity, Deltek, HR, benefits or payables work unless true.
+- **Advertised pay and source**  $55,000/year (employer provided) · full-time, Monday to Friday. Found December 12: Lead boards:144 (SimplyHired/Glassdoor card); reached through the Glassdoor overview page for Spaan Tech and its listing on a Glassdoor HR assistant search, read in Chrome on December 12; HiringCafe and SimplyHired searches did not list it.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t44)
+
+**Sources**  [Job description](<https://www.glassdoor.com/Job/chicago-il-hr-assistant-jobs-SRCH_IL.0,10_IC1128808_KO11,23.htm?jl=1010286141169>)
+
+### Kirkland & Ellis LLP — Purchasing Coordinator
+
+Chicago · hybrid · **Listed on job board** · Card `bridge-T46` · Now Degree bridge, worth a look (B2)
+
+- **Qualifications**  A bachelor's degree in accounting or business, or equivalent experience, along with a Purchasing Certification, is required; 3+ years of purchasing or procurement experience required; relationship and customer service skills; strong attention to detail and the ability to manage deadlines and competing priorities; professional judgment and confidentiality; working knowledge of Microsoft Excel, Word, Outlook, web browsers and P2P software.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Review and approve purchase requisitions, PO changes and PO invoices; monitor automated reports and end-to-end P2P workflows for delays and noncompliance; confirm suppliers are set up and POs transmit correctly; resolve invoice matching discrepancies with Finance and suppliers; support supplier onboarding and records; manage the shared Purchasing inbox; process P-card and V-card orders; cover Purchasing Coordinators in other offices.
+- **Pay, schedule and availability**  Full-time; Chicago, hybrid; Chicago base salary range $58,000 to $72,000 (New York range $58,000 to $80,000 also listed); comprehensive healthcare, paid time off and retirement benefits described generally; overtime periodically as needed; closing date not shown; work authorization not stated.
+- **Résumé match**  Reach (a level up or a new field). Chicago, hybrid, a 70-minute drive from Tinley Park. $58,000–$72,000 a year (about $28–$35 an hour) starts inside the $23–30 target. The shared inbox, discrepancy resolution, customer service, confidentiality and Excel, Word and Outlook match. Purchasing, P2P software and the Purchasing Certification are new; equivalent experience can stand in for the degree.
+- **Résumé evidence to use**  Lead with the shared inbox with customers and internal teams, discrepancy research and resolution, order-release decisions, attention to detail and deadlines, confidential information, and Excel, Word and Outlook. Do not claim purchasing, requisitions, POs, P-cards, suppliers, P2P software or a certification unless true.
+- **Advertised pay and source**  $58,000–$72,000/year (Chicago range) · full-time, hybrid. Found December 12: Lead linkedin:121 (LinkedIn search for Purchasing Coordinator at Kirkland & Ellis, read in Chrome on December 12, then the job view 4492773852).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t46)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4492773852/>)
+
 ### Zhou Agency — Bookkeeping Lead
 
-Chicago · 60611 · hybrid · **Listed on job board** · Card `bridge-T3` · Now Degree bridge, worth a look (B3)
+Chicago · 60611 · hybrid · **Listed on job board** · Card `bridge-T3` · Now Degree bridge, worth a look (B4)
 
 - **Qualifications**  5+ years of bookkeeping experience with multiple small-business clients; strong QuickBooks Online skills; project management experience managing several bookkeeping projects at once and meeting every deadline; able to work independently with little supervision; detail-oriented with high accuracy; customer service oriented with clear, professional communication; proficient in using AI tools
 - **Preferred or worth confirming**  Associate's or bachelor's degree in accounting; QuickBooks Online ProAdvisor certification; experience with real estate investors, multi-entity clients and Salesforce
@@ -5138,7 +6563,7 @@ Chicago · 60611 · hybrid · **Listed on job board** · Card `bridge-T3` · Now
 
 ### City of Chicago (Department of Aviation, Payroll Section) — Clerk IV – Timekeeper
 
-Chicago · 8420 W Bryn Mawr, 6th floor · on-site · **Open on employer site** · Card `bridge-T4` · Now Degree bridge, worth a look (B6)
+Chicago · 8420 W Bryn Mawr, 6th floor · on-site · **Open on employer site** · Card `bridge-T4` · Now Degree bridge, worth a look (B7)
 
 - **Qualifications**  Two years of timekeeping, payroll or clerical work experience, or an equivalent combination of education, training and experience; must pass a skills assessment test and an interview; the selected candidate must pass an airport background check and a Security Threat Assessment (STA).
 - **Preferred or worth confirming**  None stated.
@@ -5153,7 +6578,7 @@ Chicago · 8420 W Bryn Mawr, 6th floor · on-site · **Open on employer site** �
 
 ### Triton College — Payroll Coordinator
 
-River Grove · Triton College main campus, 2000 Fifth Ave · **Open on employer site** · Card `bridge-T5` · Now Degree bridge, worth a look (B7)
+River Grove · Triton College main campus, 2000 Fifth Ave · **Open on employer site** · Card `bridge-T5` · Now Degree bridge, worth a look (B8)
 
 - **Qualifications**  Bachelor's degree or equivalent experience as determined by the Executive Director of Finance; 2-3 years payroll related experience; familiarity with payroll tax at the federal and state levels; working knowledge of computers, office equipment, financial and payroll applications; proficient in Office Suite; familiarity with the college setting and accounting practices and procedures
 - **Preferred or worth confirming**  None stated.
@@ -5168,7 +6593,7 @@ River Grove · Triton College main campus, 2000 Fifth Ave · **Open on employer 
 
 ### Village of Elk Grove Village — Payroll Coordinator – Finance Department
 
-Elk Grove Village · 901 Wellington Ave · on-site · **Open on employer site** · Card `bridge-T6` · Now Degree bridge, worth a look (B8)
+Elk Grove Village · 901 Wellington Ave · on-site · **Open on employer site** · Card `bridge-T6` · Now Degree bridge, worth a look (B9)
 
 - **Qualifications**  4–6 years of related payroll experience; knowledge of federal, state, local laws related to payroll operations; proficiency with Microsoft Excel, Word, Outlook; strong analytical skills to perform numerical calculations and validate complex data; ability to establish effective working relationships, work independently, and demonstrate professionalism at all times
 - **Preferred or worth confirming**  Associates degree or equivalent; previous municipal payroll experience highly preferred; Tyler Enterprise system and Executime experience highly preferred
@@ -5183,7 +6608,7 @@ Elk Grove Village · 901 Wellington Ave · on-site · **Open on employer site** 
 
 ### Village of Winnetka — Payroll Specialist
 
-Winnetka · Village Hall, 510 Green Bay Rd · on-site · **Open on employer site** · Card `bridge-T7` · Now Degree bridge, worth a look (B9)
+Winnetka · Village Hall, 510 Green Bay Rd · on-site · **Open on employer site** · Card `bridge-T7` · Now Degree bridge, worth a look (B10)
 
 - **Qualifications**  Bachelor's degree or higher in accounting, finance, business administration, public administration or related field, or an equivalent combination of education, training and experience; three or more years of progressively responsible payroll experience, including processing complete payroll cycles, account reconciliations, and quarterly and annual reporting; knowledge of federal, state and local payroll laws; advanced skill in Microsoft Excel, including complex formulas, pivot tables and financial databases; skill in gathering, organizing and analyzing complex financial and payroll data
 - **Preferred or worth confirming**  Certified Payroll Professional (CPP) or Fundamental Payroll Certification (FPC) strongly preferred; knowledge of governmental accounting principles and general ledger reconciliation; knowledge of municipal ERP and payroll systems
@@ -5198,7 +6623,7 @@ Winnetka · Village Hall, 510 Green Bay Rd · on-site · **Open on employer site
 
 ### Wheeling Park District — Bookkeeper
 
-Wheeling · Chevy Chase Country Club, 1000 N Milwaukee Ave · on-site (the posting says telecommuting eligible) · **Listed on job board** · Card `bridge-T16` · Now Degree bridge, worth a look (B10)
+Wheeling · Chevy Chase Country Club, 1000 N Milwaukee Ave · on-site (the posting says telecommuting eligible) · **Listed on job board** · Card `bridge-T16` · Now Degree bridge, worth a look (B11)
 
 - **Qualifications**  Knowledge, skill and mental development equivalent to the completion of a high school degree; experience in a computerized environment including spreadsheets and graphics, word processing, and application software is essential, or any equivalent combination of education, experience and training; analytical skills are necessary; valid Illinois driver's license is required; must be able to read, write and speak in English; must have CPR/AED certification or be able to earn it within 60 days
 - **Preferred or worth confirming**  None stated.
@@ -5213,7 +6638,7 @@ Wheeling · Chevy Chase Country Club, 1000 N Milwaukee Ave · on-site (the posti
 
 ### County of DuPage — Buyer I
 
-Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `bridge-T8` · Now Degree bridge, worth a look (B12)
+Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card `bridge-T8` · Now Degree bridge, worth a look (B13)
 
 - **Qualifications**  Associate's degree in Business or related field, or an equivalent combination of training and experience; three years of experience in purchasing supplies, equipment and services, or four years of experience in an entry-level purchasing position other than clerical; valid Illinois driver's license; pre-employment background check; passing score on a basic Excel and Word test
 - **Preferred or worth confirming**  Bachelor's degree in business or related field
@@ -5228,7 +6653,7 @@ Wheaton · 421 N County Farm Rd · on-site · **Open on employer site** · Card 
 
 ### Metra — Contracting Officer 1
 
-Chicago · on-site · **Open on employer site** · Card `bridge-T9` · Now Degree bridge, worth a look (B14)
+Chicago · on-site · **Open on employer site** · Card `bridge-T9` · Now Degree bridge, worth a look (B15)
 
 - **Qualifications**  Bachelor's degree preferably in Business or Public Administration, Supply Chain, Materials Management or Industrial Distribution, or in lieu of a degree any combination of education and experience equal to four years in procurement operations, contract administration or management, or as a senior buyer (preferably in government, railroad, public transportation or manufacturing); knowledge of basic contracting and procurement principles; familiarity with laws regulating contract and procurement activities; intermediate skills in Microsoft 365 (Word, Excel, PowerPoint); familiarity with ERP and procurement systems; good written and verbal communication; organization, analytical skills and attention to detail; ability to prioritize, multi-task and work under pressure.
 - **Preferred or worth confirming**  None stated.
@@ -5241,9 +6666,39 @@ Chicago · on-site · **Open on employer site** · Card `bridge-T9` · Now Degre
 
 **Sources**  [Job description](<https://cta.cadienttalent.com/index.jsp?POSTING_ID=107761246077&locale=en_US&SEQ=jobDetails&applicationName=MetraKTMDReqExt>)
 
+### CAGE Engineering — Project Accountant
+
+Lisle · on-site · **Listed on job board** · Card `bridge-T48` · Now Degree bridge, worth a look (B18)
+
+- **Qualifications**  Bachelor's degree in accounting, finance, business administration or a related field (equivalent relevant experience may be considered); 3+ years of project accounting, billing or related accounting experience; strong understanding of project-based accounting principles; strong Microsoft Excel skills; excellent analytical, organizational and problem-solving skills
+- **Preferred or worth confirming**  Deltek Vantagepoint (strongly preferred); accounting experience at an engineering, architecture, construction or professional services firm; engineering consulting contracts and project-based revenue recognition; consultant and subconsultant costs and reimbursable project expenses
+- **Work and responsibilities**  Sets up projects, phases, tasks and billing structures in Deltek Vantagepoint; supports the monthly project close, including WIP, unbilled amounts and revenue recognition; prepares project reconciliations; prepares client invoices under lump-sum, time-and-materials and not-to-exceed billing types; processes billing adjustments and write-offs; monitors outstanding AR and coordinates collections with Project Managers; reports to the Controller.
+- **Pay, schedule and availability**  On-site in Lisle (about 21 miles); compensation $68,000–$82,000, with final offer by experience and qualifications; bonus opportunities; medical, dental and vision with HSA options; mental wellness support; flexible time off; tuition reimbursement; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Lisle, a 45-minute drive from Tinley Park, on-site. $68,000–$82,000 a year (about $33–$39 an hour) is above the $23–30 target, and tuition reimbursement is offered. Past-due follow-up, reconciliation, discrepancy research and accurate documentation carry over. Project accounting, billing, WIP and Deltek are new, and equivalent experience may stand in for the degree.
+- **Résumé evidence to use**  Lead with monitoring receivable balances, past-due calls with documented payment promises, payments applied to open invoices, reconciled accounts, discrepancy research and accurate documentation. Do not claim project accounting, invoicing, write-offs, WIP, revenue recognition, training others or Deltek unless true.
+- **Advertised pay and source**  $68,000–$82,000/year (posted compensation range; final offer by experience) · schedule not shown, on-site. Found December 12: ZipRecruiter lead read in Chrome on December 12 from the results page's detail panel (View button); the posting's own URL is blocked in the tool; archived as lead on 2026-12-12; one WebSearch found no employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t48)
+
+**Sources**  [Job description](<https://www.ziprecruiter.com/c/Cage-Engineering-Inc/Job/Project-Accountant/-in-Lisle,IL?jid=8ab0c5d04e4de466>)
+
+### Northwestern University — Accounts Payable Specialist (Hybrid)
+
+Evanston · hybrid · **Listed on job board** · Card `bridge-T49` · Now Degree bridge, worth a look (B20)
+
+- **Qualifications**  Associate's degree in business, accounting, or related field, or an equivalent combination of education and experience; minimum of two years of experience in accounts payable or a similar financial role; strong analytical, organizational and problem-solving skills; strong interpersonal and communication skills; proficiency in Microsoft Office Suite; ability to manage multiple priorities and meet deadlines; ability to interpret and apply financial policies and procedures
+- **Preferred or worth confirming**  Experience in accounts payable in a higher education or similarly decentralized organization; PeopleSoft Financials (NUFinancials), Nimbello, Jaggaer, Blackline or OnBase; procurement, travel and reimbursement compliance in a nonprofit or university setting; supporting process improvement and technology adoption
+- **Work and responsibilities**  Reviews and approves payment requests against University policy and resolves discrepancies; analyzes and reconciles expense reports and cash advances, including follow-up on unused funds; processes manual Direct Payment Requests and initiates wire transfers; enters and reviews purchase-order vouchers; reconciles vendor statements; clears invoices in an invoice automation system and processes invoices outside it; maintains AP records and check disbursements; answers department and vendor payment questions; described as a cross-trained utility player on the AP team.
+- **Pay, schedule and availability**  Hybrid in Evanston; target hiring range $23.20–$27.81/hr, offer based on education, experience and internal equity; health, dental, vision, disability and life insurance; paid vacation and holidays; paid medical, sick and parental leave; tuition benefits for the employee and dependents; pre-tax commuter and dependent-care accounts; retirement savings; wellness programs; closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Evanston, hybrid, a 110-minute drive from Tinley Park. $23.20–$27.81 an hour is inside the $23–30 target, and tuition benefits cover the employee and dependents. Reconciling, resolving discrepancies, answering payment inquiries and Excel carry over, and his 2+ years count as a similar financial role. Accounts payable, vouchers and wire transfers are new.
+- **Résumé evidence to use**  Lead with reconciled accounts, discrepancy research, payments applied to open invoices, answering payment inquiries, policies and procedures, accurate records and Excel, Word and Outlook. Do not claim accounts payable, vouchers, wire transfers, expense reports, PeopleSoft, Nimbello or university experience unless true.
+- **Advertised pay and source**  $23.20–$27.81/hr (target hiring range, salary grade NEX/13) · full-time, hybrid. Found December 12: HiringCafe lead (accounts payable search, 50 miles of Tinley Park) read in Chrome on December 12 from the card and its detail page; archived as lead on 2026-12-12; one WebSearch found no employer copy (only temp and manager versions).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t49)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-hybrid-northwestern-university-evanston-1lkacx0qxf8rk3nr>)
+
 ### ProPayHR — Strategic Services Specialist
 
-Evanston · 2201 Main St · hybrid · **Listed on job board** · Card `bridge-T10` · Now Degree bridge, worth a look (B19)
+Evanston · 2201 Main St · hybrid · **Listed on job board** · Card `bridge-T10` · Now Degree bridge, worth a look (B22)
 
 - **Qualifications**  Hands-on payroll/HCM system experience (configuration, maintenance, implementation or advanced troubleshooting) beyond routine payroll processing; general ledger configuration experience (GL codes, account mappings, earnings and deduction mappings, department allocations); organizational structure and coding experience; accrual plan configuration experience (PTO, vacation, sick leave); strong Excel and data auditing skills (XLOOKUP, VLOOKUP, pivot tables, reconciling data across files); independent problem-solving and project management; attention to detail and client communication
 - **Preferred or worth confirming**  Experience with Paycor or another payroll/HCM platform; payroll data imports, custom reporting or third-party integrations; experience working directly with clients and vendors
@@ -5255,6 +6710,276 @@ Evanston · 2201 Main St · hybrid · **Listed on job board** · Card `bridge-T1
 - **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t10)
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=659f885a1dd7dfb9>)
+
+### TreeHouse Foods — Financial Analyst, Center of Excellence – Costing
+
+Oak Brook · hybrid · **Open on employer site** · Card `bridge-T18` · Now Degree bridge, worth a look (B23)
+
+- **Qualifications**  Bachelor's degree in Finance, Accounting, Business, or a related field required
+- **Preferred or worth confirming**  1-5 years of experience in accounting, financial analysis, or a related analytical role preferred; proficiency in Microsoft Office applications, particularly Excel; experience with finance, reporting, or ERP systems preferred; strong financial, analytical, and problem-solving skills; ability to communicate financial information clearly to finance and non-finance audiences; strong attention to detail, organization, and prioritization
+- **Work and responsibilities**  Develops standard cost estimates and analyzes cost reports; maintains bills of materials and routings; supports master data governance; contributes to variance analysis, data integrity audits and cost-related projects; partners with plant finance managers and cross-functional teams on commercialization handoffs to manufacturing.
+- **Pay, schedule and availability**  Full time, first-shift hybrid at the Oak Brook, IL office; anticipated pay $64,000.00-$96,000.00 a year; 401(k) with 5% employer match; four weeks vacation, five sick days and 11 holidays; paid training, tuition reimbursement and DevelopU courses; no closing date shown; travel not stated.
+- **Résumé match**  Reach (a level up or a new field). Oak Brook, hybrid first shift, a 55-minute drive from Tinley Park. $64,000–$96,000 a year (about $31–$46 an hour) is above the $23–30 target, and tuition reimbursement is offered. Reconciliation, discrepancy research, accurate account information, Excel and work with internal teams carry over. Costing, bills of materials and the bachelor's degree are the gaps to address.
+- **Résumé evidence to use**  Lead with reconciliation in both jobs, discrepancy research, accurate account information, reviewing balances and credit information, work with internal teams, and Excel, Word and Outlook. Do not claim costing, standard costs, bills of materials, variance analysis, ERP or report work unless true.
+- **Advertised pay and source**  $64,000–$96,000/year · full-time, hybrid, first shift. Found December 12: TreeHouse Foods Workday careers site, Oak Brook search and Billing search on December 12 (lead task task:treehouse), then read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t18)
+
+**Sources**  [Job description](<https://treehouse.wd1.myworkdayjobs.com/en-US/TreeHouseCareers/job/USA-IL-Oak-Brook/Financial-Analyst--Center-of-Excellence---Costing_R31348>) · [Sister posting: Financial Analyst (closes Dec 14)](<https://treehouse.wd1.myworkdayjobs.com/en-US/TreeHouseCareers/job/USA-IL-Oak-Brook/Financial-Analyst_R30954>) · [Sister posting: Procurement (closes Dec 14)](<https://treehouse.wd1.myworkdayjobs.com/en-US/TreeHouseCareers/job/USA-IL-Oak-Brook/Financial-Analyst---Procurement_R31223>) · [Sister posting: Supply Chain reporting](<https://treehouse.wd1.myworkdayjobs.com/en-US/TreeHouseCareers/job/USA-IL-Oak-Brook/Financial-Analyst---Supply-Chain-Center-of-Excellence--COE--Reporting_R31224>)
+
+### Signature Retail Services — Junior Accountant (Onsite)
+
+Aurora · on-site (100%) · **Listed on job board** · Card `bridge-T22` · Now Degree bridge, worth a look (B24)
+
+- **Qualifications**  Bachelor's degree in accounting, finance or a related field; 3+ years of hands-on accounting experience (stated minimum); solid understanding of GAAP and core accounting principles; strong Excel skills, including pivot tables, lookups and building reconciliations; high attention to detail and accuracy with numbers; ability to manage multiple deadlines, especially during month-end close; clear written and verbal communication; able to work on-site in Aurora, IL, full-time.
+- **Preferred or worth confirming**  Experience with Acumatica ERP (not required); other ERP or accounting systems; AR/AP experience in a retail, distribution or multi-location business.
+- **Work and responsibilities**  Corporate junior accountant reporting to the CFO: prepares and distributes customer invoices, records cash receipts, monitors AR aging and supports collections, and helps resolve billing and payment discrepancies; processes vendor invoices, expense reports and scheduled payments; supports budget, forecast and variance analysis; prepares journal entries, accruals and bank and balance-sheet reconciliations; supports month-end and year-end close and audits.
+- **Pay, schedule and availability**  Aurora, IL, 100% on-site, full-time, exempt; salary $65,000–$80,000 a year (DOE); benefits: health, dental and vision, 401(k) with employer match, PTO and sick leave, long-term disability, employee assistance program, growth opportunities; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Aurora, a 65-minute drive from Tinley Park, 100% on-site. $65,000–$80,000 a year (about $31–$38 an hour) is above the $23–30 target. The receivables half matches: payments applied, past-due follow-up, billing and payment discrepancies, distributor AR. GAAP, journal entries and month-end close are new, and the posting asks for three years and a bachelor's degree.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, past-due calls with documented payment promises, short payment and billing dispute research, reconciled accounts and wholesale distributor receivables. Do not claim invoicing, aging reports, journal entries, accruals, month-end close, GAAP, pivot tables or Acumatica unless true.
+- **Advertised pay and source**  $65,000–$80,000/year (salary range, DOE) · full-time, exempt, on-site. Found December 12: Indeed lead from the December 12 board search (accounts receivable, Tinley Park 35 miles), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t22)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5a55967f680e1edd>)
+
+### Votorantim Cimentos North America (VCNA), St Marys Cement — Payroll Coordinator III
+
+Bridgeview · hybrid · **Listed on job board** · Card `bridge-T27` · Now Degree bridge, worth a look (B25)
+
+- **Qualifications**  Post-secondary diploma or bachelor's degree in Payroll, Accounting, Finance, Business Administration, Human Resources or a related field; experience with Ceridian Dayforce, SAP and Kronos; 2+ years payroll processing experience
+- **Preferred or worth confirming**  Payroll certification or designation is considered an asset
+- **Work and responsibilities**  Process payroll on weekly, bi-weekly, semi-monthly or monthly cycles, including timesheet checks and wage calculations for salaried, hourly, overtime, bonus and commission pay; enter payroll changes and deductions; prepare payroll tax filings and year-end reports (W-2s, T4s); answer employee pay questions and resolve discrepancies; keep payroll records ready for audits; back up the Payroll Manager.
+- **Pay, schedule and availability**  Full-time; hybrid for certain positions (the page header says Hybrid); salary range $75,000 to $95,000; body says Location: Chicago; benefits include medical, dental, vision, disability and life insurance, 401(k) for U.S. staff, tuition reimbursement, training, paid maternity leave top-up and vacation and holiday time; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Bridgeview, a 30-minute drive from Tinley Park; hybrid per the page header. $75,000–$95,000 a year (about $36–$46 an hour) is above the $23–30 target, and tuition reimbursement is offered. Resolving discrepancies, answering inquiries, checking balances and accurate documentation carry over. Payroll processing, Dayforce, SAP, Kronos and a related post-secondary diploma or degree are the gaps.
+- **Résumé evidence to use**  Lead with discrepancy research and resolution, reconciled accounts, reviewing balances for accuracy, answering inquiries, confidential information, accurate documentation and Excel, Word and Outlook. Do not claim payroll, timesheets, Dayforce, SAP, Kronos, tax filings or W-2s unless true.
+- **Advertised pay and source**  $75,000–$95,000/year · full-time, hybrid for certain positions. Found December 12: LinkedIn lead (linkedin:168), read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t27)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4479436061/>)
+
+### Tonal — Senior Payroll Specialist
+
+Remote (United States) · **Listed on job board** · Card `bridge-T42` · Now Degree bridge, worth a look (B26)
+
+- **Qualifications**  Bachelor's degree in accounting, management, finance, business or a related field; 3+ years of payroll experience; work experience with Paylocity or comparable payroll systems, HRIS and time management systems; proficiency with Google and Microsoft Office; strong problem-solving skills; excellent oral, written and interpersonal skills; accuracy, thoroughness and attention to detail
+- **Preferred or worth confirming**  Hands-on experience administering travel and expense and corporate card programs, with Concur and Brex or comparable platforms, strongly preferred; familiarity with Canadian payroll is an asset
+- **Work and responsibilities**  Process multi-state and Canadian corporate payroll for over 150 employees; handle quarterly and year-end tax filings including W-2s; research IRS and state payroll tax notices; reconcile and pay 401(k) and flexible spending accounts; maintain HRIS access and reports; own the travel and expense policy and manage Concur and Brex, including corporate cards, expense reviews and GL coding.
+- **Pay, schedule and availability**  Remote, hiring remotely across the US (so open to Illinois residents, as the tag shows); $42 to $48 an hour; senior level; reports to the HR team; no benefits, closing date or work authorization shown in the description.
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring across the US, so open to Illinois. $42–$48 an hour is above the $23–30 target. Account reconciliation, discrepancy research, accuracy, oral and written communication, and Excel, Word and Outlook carry over. The main gaps are 3+ years of payroll, a bachelor's degree, payroll systems and the expense and corporate card duties.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy research, accuracy and attention to detail, oral and written communication with customers and internal teams, and Excel, Word and Outlook. Do not claim payroll, tax filings, Paylocity or other payroll systems, Concur, Brex, expense or corporate card work, or Google tools unless true.
+- **Advertised pay and source**  42–48/hr · full-time, remote. Found December 12: Lead boards:62, Built In Chicago listing read in Chrome on December 12; the Built In listing carries the employer's own remote hiring tag.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t42)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/senior-payroll-specialist/13063139>)
+
+### Central States Funds — Payroll Specialist
+
+Remote (HiringCafe card: Chicago, IL; aggregator copy: US-eligible) · **Listed on job board** · Card `bridge-T43` · Now Degree bridge, worth a look (B27)
+
+- **Qualifications**  3+ years of progressive payroll experience supporting union and non-union populations; strong knowledge of payroll regulations, wage and hour laws and collective bargaining agreements; hands-on experience with HRIS payroll platforms (Workday, UKG), including implementations or payroll process redesign; advanced Excel and payroll reporting; high attention to detail and confidentiality; excellent communication
+- **Preferred or worth confirming**  Associate's or bachelor's degree in HR, accounting, finance or business (or equivalent experience); CPP or FPC certification; multi-state payroll experience
+- **Work and responsibilities**  Process weekly payroll for union and non-union hourly and salaried staff, including overtime, shift differentials, retro pay and union dues; manage hires, terminations and status changes; apply collective bargaining agreements and wage-and-hour laws; run payroll audits and review registers and variance reports before submission; year-end payroll in Workday and UKG; support HRIS configuration and payroll procedures
+- **Pay, schedule and availability**  Full-time remote role; posted annual salary range $65K to $85K; the aggregator copy calls it telecommute with US as the eligible location; benefits not shown on the copy read; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Remote, open to US applicants. $65,000–$85,000 a year (about $31 an hour at the bottom) is just above the $23–30 target. Attention to detail, confidentiality, communication and Excel carry over; equivalent experience stands in for the degree. The main gap is 3+ years of union payroll with Workday or UKG.
+- **Résumé evidence to use**  Lead with attention to detail and confidentiality, accurate records, account reconciliation and discrepancy research, balance and credit reviews before order release, communication with customers and internal teams, and Excel. Do not claim payroll, union or bargaining agreement work, wage and hour rules, audits, Workday or UKG unless true.
+- **Advertised pay and source**  $65,000–$85,000/year · full-time, remote. Found December 12: Lead boards:289 (name cut off on the card; identified as Central States Funds on the HiringCafe payroll search), job page read in Chrome on December 12; one WebSearch found an aggregator copy that lists the telecommute role as open to US applicants.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t43)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-central-states-funds-chicago-illinois-ek156v0j62zyipxs>) · [Aggregator copy (found by WebSearch, not opened)](<https://freehire.me/jobs/payroll-specialist-central-states-funds-2dbob3yu>)
+
+### TireHub — Sr. Payroll Analyst
+
+La Grange · in-office or remote · **Listed on job board** · Card `bridge-T34` · Now Degree bridge, worth a look (B28)
+
+- **Qualifications**  5+ years of payroll experience, including at least 3 years processing high-volume, multi-state payroll; strong knowledge of payroll procedures and federal and multi-state wage-and-hour and tax rules, including reciprocity, local taxes and final pay; working knowledge of IRS Publication 15 (Circular E), federal withholding and taxable wage limits; working knowledge of IRS Section 125; familiarity with retirement plan calculations, unemployment insurance and workers compensation reporting; proven ability to research and analyze issues; advanced Excel; ability to protect highly confidential pay and personal data
+- **Preferred or worth confirming**  Bachelor’s degree in Business, Accounting, Finance or related field; APA Certified Payroll Professional or Fundamental Payroll Certification highly preferred; experience with an outsourced or managed payroll provider; distribution, logistics, retail or other hourly, multi-location workforce experience; working knowledge of UKG Pro; experience supporting payroll audits, year-end and non-discrimination testing
+- **Work and responsibilities**  The Senior Payroll Analyst manages high-volume, multi-state payroll operations, including timecard review, payroll processing, adjustments, incentive payments, reconciliations, tax compliance, garnishments, year-end activities and vendor coordination with UKG Managed Services. The role also trains field leaders, builds reports and documentation, and drives process improvements, controls and automation.
+- **Pay, schedule and availability**  In-office or remote; hiring remotely in La Grange, IL; $75,000–$95,000 a year; must be able to work flexible hours for critical system changes and emergency events; travel up to 10%; reports to the Sr. Leader, HRIS & Payroll; benefits not listed on the Built In copy; no closing date shown; work authorization not stated
+- **Résumé match**  Reach (a level up or a new field). La Grange, a 40-minute drive from Tinley Park, in-office or remote. $75,000–$95,000 a year (about $36 an hour at the bottom) is above the $23–30 target. Reconciliation, discrepancy research, confidential information, Excel and a wholesale distribution setting carry over. The main gap is 5+ years of payroll, 3+ of them multi-state.
+- **Résumé evidence to use**  Lead with reconciliation, research and resolution of discrepancies, review of balances and credit information, confidential account information, accurate documentation, a wholesale distribution setting and Excel. Do not claim payroll, multi-state tax rules, UKG, timecards, garnishments, reports, training field leaders or process automation unless true.
+- **Advertised pay and source**  $75,000–$95,000/year · schedule not stated, in-office or remote. Found December 12: Lead boards:47 (Built In Chicago), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t34)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/sr-payroll-analyst/13202906>)
+
+### SunCoke Energy — Senior Payroll Specialist
+
+Lisle · hybrid (in office Tuesday to Thursday) · **Listed on job board** · Card `bridge-T23` · Now Degree bridge, worth a look (B29)
+
+- **Qualifications**  5+ years of relevant multi-state payroll experience, including union payrolls (required; stated minimum); proficiency with Microsoft Excel and other Microsoft Office applications (required); advanced knowledge of end-to-end payroll processing, including regular, off-cycle, retroactive and termination payments; strong knowledge of federal, state and local wage and tax regulations; working knowledge of payroll best practices, FLSA, wage and hour requirements, payroll tax withholding and year-end reporting; strong analytical, oral and written communication skills; strong Excel skills including v-lookups and pivot tables; ability to research new issues, resolve payroll discrepancies and make recommendations; ability to handle confidential material sensitively.
+- **Preferred or worth confirming**  Bachelor of Science in a business-related field; UKG Pro experience (preferred); UKG WFM, Cognos Analytics or other payroll reporting, processing multiple pay groups at the corporate level, and Concur and Bank of America Works experience (each a plus).
+- **Work and responsibilities**  Oversees end-to-end multi-state payroll for hourly union and salaried employees, including cash and general-ledger reporting, pre-transmission register reconciliations and approved off-cycle payments; manages multi-state payroll taxes, garnishments and SOX-compliant documentation; assists with year-end balancing and W-2 and W-2c forms; audits new-hire data, tax and banking setups and PTO payouts; administers the corporate travel card and purchasing card programs; works across Payroll, HR and Benefits.
+- **Pay, schedule and availability**  Lisle, IL, hybrid (in office Tuesday through Thursday); travel: none; pay $75,000–$85,000 with a 10% annual performance bonus target; benefits: medical, dental, vision, 401(k), life and disability insurance, PTO, paid holidays, tuition reimbursement, telemedicine and an employee assistance program; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Lisle, a 45-minute drive from Tinley Park, hybrid with office days Tuesday to Thursday. $75,000–$85,000 a year (about $36 an hour at the bottom) is above the $23–30 target. Excel, Word and Outlook, discrepancy research and confidential material carry over; tuition reimbursement is listed. The main gap is 5+ years of multi-state union payroll.
+- **Résumé evidence to use**  Lead with Excel, Word and Outlook, research and resolution of discrepancies, reconciliations, confidential information, oral and written communication, accurate documentation and work with internal teams. Do not claim payroll, union payrolls, v-lookups, pivot tables, SOX, UKG, Concur or card programs unless true.
+- **Advertised pay and source**  $75,000–$85,000/year, plus 10% annual bonus target · schedule not stated, hybrid. Found December 12: Built In Chicago lead from the December 12 board search (payroll), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t23)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/senior-payroll-specialist/12975914>)
+
+### Clune Construction — Payroll Coordinator
+
+Chicago · work mode not stated · **Listed on job board** · Card `bridge-T24` · Now Degree bridge, worth a look (B30)
+
+- **Qualifications**  Bachelor of Arts (BA) or 1–3 years of payroll experience required; Fundamental Payroll Certification (FPC) or Certified Payroll Professional (CPP) certification.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Maintains payroll records by entering employee data and validating routine changes in the payroll system; assists with semimonthly, weekly and off-cycle payroll runs; monitors time entries and flags routine exceptions before processing; supports audit requests with payroll records; applies payroll policies and tax requirements; tracks 401(k) and FSA changes that affect deductions.
+- **Pay, schedule and availability**  Chicago, IL (work mode not stated); salary range $59,000–$85,000; benefits: 100% company-paid medical, dental and vision premiums for dependents from day one, Employee Stock Ownership Plan, 401(k) with company match, EAP, company-paid life and short- and long-term disability, voluntary life, FSA, dependent care and commuter plans, mentoring, learning and development, continuing education, fitness program, pet insurance; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park; work mode not stated. $59,000–$85,000 a year (about $28 an hour at the bottom) is inside the $23–30 target at the low end. Accurate data entry, record-keeping and policy compliance carry over. The gaps are a BA or 1–3 years of payroll, and a payroll certification.
+- **Résumé evidence to use**  Lead with accurate data entry and updates to account records, monitoring credit holds before orders release, reconciliation, discrepancy research, accurate documentation, following credit policies and procedures, and Excel. Do not claim payroll, timekeeping, tax or benefit deductions, 401(k) or FSA, audit support or a payroll system unless true.
+- **Advertised pay and source**  $59,000–$85,000/year (salary range in posting) · schedule not stated. Found December 12: HiringCafe search on December 12 (payroll, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t24)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-coordinator-clune-construction-chicago-illinois-ztmfcl3z5gtnpokf>)
+
+### Hogsalt - HQ — Payroll Specialist
+
+Chicago · on-site (HQ, five days a week) · **Listed on job board** · Card `bridge-T25` · Now Degree bridge, worth a look (B31)
+
+- **Qualifications**  2+ years of payroll experience (stated minimum); experience and knowledge of UKG Pro or a similar system (required); knowledge of payroll regulations and compliance, including federal, state and local law for NY, IL, NV and FL; strong commitment to confidentiality of employee information; analytical, solution-driven, with strong written and verbal communication; ability to develop and maintain reconciliations and to identify and resolve variances.
+- **Preferred or worth confirming**  Bachelor's degree in accounting, finance, business administration or a related field; experience with Evention, Toast and Concur.
+- **Work and responsibilities**  Verifies time-card accuracy and secures leadership approval before payroll deadlines; corrects timecard coding errors under DOL rules; combines store labor reports and processes manual adjustments; runs weekly and bi-weekly payroll for hourly, salaried and tipped employees; handles deductions, garnishments and unemployment inquiries; reviews quarterly and year-end tax filings (941s, 1095s, W-2s); reconciles cash and credit tips and resolves short or overpaid discrepancies; issues manual checks.
+- **Pay, schedule and availability**  Fully on-site at the Chicago headquarters, five days a week; pay $75,000–$80,000 a year; benefits: medical, dental, vision, life insurance, 401(k), commuter assistance and benefits, vested PTO, dining rewards, flexible schedule; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago headquarters, a 70-minute drive from Tinley Park, on-site five days a week. $75,000–$80,000 a year (about $36 an hour at the bottom) is above the $23–30 target. Reconciliations, resolving discrepancies and short payments, and confidentiality carry over. The main gaps are 2+ years of payroll, UKG Pro and multi-state payroll rules.
+- **Résumé evidence to use**  Lead with reconciliations and resolving discrepancies, short payment research, payments applied to open invoices, confidential account information, written and verbal communication and deadlines. Do not claim payroll, UKG Pro, tip or cash reconciliation, garnishments, tax filings, manual checks, or Toast, Evention or Concur unless true.
+- **Advertised pay and source**  $75,000–$80,000/year · full-time, on-site five days a week. Found December 12: Indeed lead from the December 6 board search (payroll), re-read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t25)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=f9c2418cc849b99d>)
+
+### Hogsalt — Payroll Coordinator – Hogsalt HQ
+
+Chicago · fully on-site, five days a week (HQ address not captured) · **Listed on job board** · Card `bridge-T35` · Now Degree bridge, worth a look (B32)
+
+- **Qualifications**  1+ years of payroll experience; experience and knowledge of UKG Pro or similar system required; knowledge of payroll regulations and compliance, including federal, state, and local law for NY, IL, NV and FL; ability to develop and maintain relevant reconciliations and resolve variances; strong commitment to confidentiality; analytical, solution-driven, with strong written and verbal communication
+- **Preferred or worth confirming**  Bachelor's Degree in Accounting, Finance, Business Administration, or a related field; Evention, Toast and Concur experience
+- **Work and responsibilities**  Checks time cards before payroll dates; processes centralized weekly and bi-weekly payroll for hourly and salaried staff; codes timecards and corrects errors under DOL rules; reviews quarterly and year-end tax filings (941s, 1095s, W2s); helps write payroll policies and an SOP library; trains store leaders in English and Spanish; cross-trained on all Hogsalt payrolls.
+- **Pay, schedule and availability**  Full-time, fully on-site at the Chicago headquarters five days a week; benefits include medical, dental, vision, life, 401(k), paid time off and commuter assistance; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Chicago headquarters, a 70-minute drive from Tinley Park, on-site five days a week. $60,000–$65,000 a year (about $29 an hour at the bottom) is inside the $23–30 target. Reconciliations, resolving discrepancies, confidentiality and English and Spanish with customers carry over. The main gaps are 1+ years of payroll and UKG Pro.
+- **Résumé evidence to use**  Lead with reconciliations and resolving discrepancies, confidential account information, accurate records and assisting Spanish-speaking customers in Spanish. Do not claim payroll, UKG Pro, DOL timecard rules, tax filings, writing payroll policies or an SOP library, or training store leaders unless true.
+- **Advertised pay and source**  $60,000–$65,000/year · full-time, on-site. Found December 12: Indeed listing from the December 6 search (lead older:9), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t35)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=78c0d86d214da996>)
+
+### Great Wolf Lodge — Payroll Administrator
+
+Chicago · on-site · **Listed on job board** · Card `bridge-T36` · Now Degree bridge, worth a look (B33)
+
+- **Qualifications**  3+ years of payroll experience in a high-volume, multi-state environment; demonstrated ability to execute accurate data entry in a high volume, fast paced and changing environment; strong attention to detail, accuracy, and integrity; strong customer service mindset and attitude; demonstrated intermediate Excel skills; excellent verbal and written communication skills; strong work ethic and desire for advancing the organization; ability and willingness to work flexible work hours to ensure payroll deadlines are met
+- **Preferred or worth confirming**  Experience with Ultimate Software (UKG/Ultipro); familiarity with workforce/labor management systems; strong team-oriented, collaborative mindset; open and direct communication style
+- **Work and responsibilities**  Timely, accurate multi-state, full-cycle payroll processing for assigned lodges (over 12,000 employees across multiple states), including importing and balancing timekeeping information, researching and resolving payroll discrepancies, and processing the payroll journal entry file, wage attachments and tax documents. Also ad hoc reports and audit support.
+- **Pay, schedule and availability**  Full-time, on-site, hourly non-exempt; estimated range $30–$34/hr; flexible work hours to meet payroll deadlines; annual bonuses, paid time off and other perks may apply; no closing date shown; street address not shown; work authorization not stated
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park, on-site; the street is not shown. $30–$34 an hour starts at the top of the $23–30 target. Accurate data entry, attention to detail, customer service, discrepancy research and Excel carry over. The main gap is 3+ years of high-volume, multi-state payroll.
+- **Résumé evidence to use**  Lead with accurate data entry and records, attention to detail, B2B customer service by phone and email, discrepancy research and resolution, time-sensitive work, teamwork and Excel. Do not claim payroll, timekeeping or wage attachments, journal entry files, audit support, UKG or high-volume work unless true.
+- **Advertised pay and source**  $30–$34/hr · full-time, on-site. Found December 12: HiringCafe payroll search on December 12 (lead boards:281), then the LinkedIn posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t36)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500605258/>)
+
+### Digs Dog Care (premium dog care company; Chicago HQ) — Payroll Specialist
+
+Chicago · headquarters (a multi-state company) · work mode not stated · **Listed on job board** · Card `bridge-T38` · Now Degree bridge, worth a look (B34)
+
+- **Qualifications**  3+ years of hands-on, full-cycle payroll experience (the page also says to adjust the years to the level being hired); experience with multi-state payroll and state and local payroll taxes; working knowledge of garnishments, benefit deductions, off-cycle processing and year-end W-2 and 1099 work; experience with an HRIS or payroll platform; strong Excel skills, including reconciling large data sets; highly organized and detail-oriented; clear communicator who explains pay issues kindly to frontline staff; able to manage payroll, quarter-end and year-end deadlines
+- **Preferred or worth confirming**  Rippling experience (listed as a plus)
+- **Work and responsibilities**  Owns full-cycle payroll for every Digs location and state: runs weekly and bi-weekly payroll from timecards through approval, processes bonuses, commissions and tip pools, handles garnishments, deductions and reimbursements, reconciles each payroll and makes sure tax deposits and filings go out on time; owns off-cycle payments and corrections; prepares 401(k), HSA/FSA and state wage and headcount reports; partners with Finance on accruals, journal entries and month-end close; completes year-end W-2 and 1099 work and state and local tax issues
+- **Pay, schedule and availability**  Chicago HQ; $50,000–$60,000 a year plus a 10% bonus and equity; benefits: dental and vision after start, 401(k) with up to 4% company match after 90 days, medical at 6 months for full-time staff, shared-ownership program after one year, discounted DayPlay at many locations; reports to the Head of HR; work mode and closing date not stated
+- **Résumé match**  Reach (a level up or a new field). Chicago HQ, a 70-minute drive from Tinley Park. $50,000–$60,000 a year (about $24 an hour at the bottom), plus bonus and equity, is inside the $23–30 target. Organized, detail-oriented reconciliation, clear explanations to customers and Excel carry over. The main gap is 3+ years of full-cycle, multi-state payroll, adjusted to the level hired.
+- **Résumé evidence to use**  Lead with organized, detail-oriented account reconciliation, clear and professional explanations of account issues to customers, deadlines, discrepancy research and Excel. Do not claim payroll, multi-state payroll tax, garnishments, W-2 or 1099 work, tip pools, Rippling, accruals, journal entries or month-end close unless true.
+- **Advertised pay and source**  $50,000–$60,000/year (Chicago HQ), plus a 10% bonus and equity. Found December 12: HiringCafe card from a Tinley Park payroll search (boards:269), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t38)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-digs-dog-care-chicago-illinois-3ucuzq81lhv9z5wb>)
+
+### Claire's (Claire's Essentials LLC) — Payroll Specialist
+
+Rosemont · work mode not stated · **Listed on job board** · Card `bridge-T28` · Now Degree bridge, worth a look (B35)
+
+- **Qualifications**  2+ years of payroll processing and/or HR administrative experience required; experience with HRIS and payroll systems required; strong knowledge of payroll regulations, wage and hour laws, payroll taxation and compliance requirements; ability to maintain strict confidentiality; exceptional attention to detail and commitment to accuracy; proficiency in Microsoft Office applications, including Excel, Word, Outlook and PowerPoint
+- **Preferred or worth confirming**  Associate degree in Accounting, Finance, Human Resources, Business Administration or a related field preferred; processing payroll in a multi-location or multi-state environment preferred; UKG Ready/Kronos experience preferred
+- **Work and responsibilities**  Process weekly multi-state payroll for exempt and non-exempt employees; handle payroll changes, direct deposits, deductions, garnishments and off-cycle payments; investigate and resolve payroll discrepancies; support payroll tax filings, reconciliations and audits; prepare payroll reports and follow SOX procedures.
+- **Pay, schedule and availability**  Work mode and schedule not stated; Rosemont, IL location; full-time benefits include medical, dental and vision, bonus plan eligibility, 401(k) match, vacation and sick time; part-time benefits include 401(k) match, vacation and sick time; pay depends on experience, education and location.
+- **Résumé match**  Reach (a level up or a new field). Rosemont, an 80-minute drive from Tinley Park; work mode not stated. $27 an hour on the HiringCafe card is inside the $23–30 target, though the posting text gives no pay figure. Accuracy, reconciliation, discrepancy research, confidentiality and Excel carry over. The main gap is 2+ years of payroll or HR administration and HRIS systems.
+- **Résumé evidence to use**  Lead with accuracy and attention to detail, account reconciliation, research and resolution of discrepancies, confidential account information, following policies and procedures, and Excel, Word and Outlook. Do not claim payroll, HR administration, HRIS or UKG Ready/Kronos, payroll tax, SOX, reports or PowerPoint unless true.
+- **Advertised pay and source**  $27/hr on the HiringCafe card (the posting text gives no pay figure) · schedule not stated. Found December 12: HiringCafe search for payroll, Tinley Park 50 miles, on December 12 (lead boards:275), then read on HiringCafe.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t28)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-claires-rosemont-illinois-atk10uhmw3hehwtc>)
+
+### Spotless Brands — Sr. Payroll Specialist
+
+Oakbrook Terrace · on-site · **Listed on job board** · Card `bridge-T50` · Now Degree bridge, worth a look (B36)
+
+- **Qualifications**  Bachelor's degree in business, accounting or related field; minimum of 5 years of payroll experience in a multi-state environment; strong knowledge of payroll regulations, tax compliance and wage and hour laws; experience with payroll systems such as ADP or UKG; proficiency in Microsoft Excel; ability to manage deadlines and handle confidential information
+- **Preferred or worth confirming**  CPP or FPC certification
+- **Work and responsibilities**  Processes and reviews end-to-end payroll cycles (regular, off-cycle and bonus) across multiple states; manages wage garnishments, from reviewing orders to setup, deductions and inquiries; performs detailed payroll audits and reconciliations; keeps payroll compliant with laws, tax rules and company policy; is the primary contact for payroll inquiries; works with HR on status changes and benefit corrections; reconciles quarterly and annual tax reporting for designated divisions.
+- **Pay, schedule and availability**  On-site in Oakbrook Terrace; full-time; travel under 10%; $74,000–$80,000/yr on the HiringCafe card (not in the detail text); E-Verify employer; closing date not shown; benefits not shown on the page.
+- **Résumé match**  Reach (a level up or a new field). Oakbrook Terrace, a 55-minute drive from Tinley Park, on-site. $74,000–$80,000 a year (about $36 an hour at the low end) is above his $23–30 target. Reconciliation, discrepancy research and Excel echo the audits and reconciliations asked for. Payroll itself, 5 years of multi-state work and the bachelor's degree are the gaps.
+- **Résumé evidence to use**  Lead with reconciliations and discrepancy research in both jobs (2+ years), point of contact work on inquiries, confidential account information, deadline-driven decisions and Excel. Do not claim payroll cycles, garnishments, tax reporting, payroll audits, ADP or UKG unless true.
+- **Advertised pay and source**  $74,000–$80,000/year (HiringCafe card; pay not in the detail text) · full-time, on-site; travel under 10%. Found December 12: HiringCafe lead (payroll search, 50 miles of Tinley Park) read in Chrome on December 12 from the card and detail page; archived as lead on 2026-12-12 (known.txt); the other Spotless lines were not read.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t50)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/sr-payroll-specialist-spotless-brands-oakbrook-terrace-illinois-mo51lggujtth5a79>) · [LinkedIn copy archived as wider on 2026-12-12 (not read in full)](<https://www.linkedin.com/jobs/view/4496809009/>)
+
+### JLL (Jones Lang LaSalle) — Professional, Payroll
+
+Chicago · on-site · **Listed on job board** · Card `bridge-T47` · Now Degree bridge, worth a look (B37)
+
+- **Qualifications**  Hands-on experience managing US payroll and related activities; understanding of US labor laws, tax regulations and compliance requirements; high proficiency in payroll processes; minimum of 7 to 8 years of progressive experience in payroll processing, with multi-state payroll administration; understanding of federal, state and local payroll tax regulations; proficiency in SAP GV ADP and Workday; excellent analytical skills; strong communication and interpersonal skills; MS Office (Excel, Word, Outlook).
+- **Preferred or worth confirming**  Bachelor's degree in accounting, finance or a related field; Certified Payroll Professional (CPP) certification is a plus.
+- **Work and responsibilities**  Lead end-to-end US payroll processes for multiple states, including data entry, calculations and deductions; validate payroll data and run payroll audits and risk-control tests; resolve escalations with HR, finance and legal; analyze payroll data and produce ad hoc and standard reports for senior management; coordinate payroll vendors and the payroll calendar; work with union representatives on dues and deductions.
+- **Pay, schedule and availability**  On-site in Chicago, IL; expected compensation $66,900 to $97,000 a year; personalized benefits (not detailed in the text read); no visa sponsorship, so candidates must be authorized to work in the United States without sponsorship; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park, on-site. $66,900–$97,000 a year (about $32 an hour at the low end) is above his $23–30 target. Reconciliation, discrepancy research and accurate records echo the data validation and audits asked for. Payroll itself, 7 to 8 years of multi-state work and SAP, ADP and Workday are new.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research in both jobs (2+ years), review of balances and credit information, accurate records, communication with customers and internal teams, and Excel, Word and Outlook. Do not claim payroll processing, tax rules, audits, reports, SAP, ADP or Workday unless true.
+- **Advertised pay and source**  $66,900–$97,000/year · on-site, Chicago. Found December 12: Lead boards:270 (HiringCafe payroll search, Tinley Park, 50 miles): opened the HiringCafe job page; one WebSearch found no JLL employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t47)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/professional-payroll-jll-chicago-illinois-aekh4c8szuryevyu>)
+
+### Tate & Lyle — Payroll Analyst
+
+Hoffman Estates · on-site · **Listed on job board** · Card `bridge-T52` · Now Degree bridge, worth a look (B38)
+
+- **Qualifications**  Must have permanent work authorization to be considered; advanced analytical expertise in payroll for the USA and Canada, including payroll processing, local, state and federal tax filing, payroll standards compliance, internal controls and reconciliation; strong analytical skills
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Builds working relationships with HR, Finance and plant administrators; prepares payroll records and sends data to a third-party provider on time; checks provider output and reviews and approves payroll, disbursements and garnishments; checks compliance with federal, state and local wage laws; maintains payroll process guides; supports audits; prepares earnings, tax and deduction summaries; balances payroll accounts with the general ledger; runs in-depth payroll analyses with recommendations to management; mentors junior team members.
+- **Pay, schedule and availability**  On-site in Hoffman Estates; full-time; salary range $57,000–$84,000, set by skillset, scope, experience, cost of living and market data; medical, dental and vision; PTO with 16 weeks of paid parental leave; 401(k) with match; company-paid life insurance; Lifestyle Spending Account; permanent work authorization required; closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Hoffman Estates, an 80-minute drive from Tinley Park, on-site. $57,000–$84,000 a year starts near $27 an hour, inside his $23–30 target. Reconciliation, accurate records and work with internal teams carry over. Advanced payroll expertise, ledger balancing and mentoring are the gaps; permanent work authorization is also required.
+- **Résumé evidence to use**  Lead with account reconciliation in both jobs (2+ years), accurate records and documentation, discrepancy research, credit policies and procedures, and work with internal teams. Do not claim payroll processing, garnishments, wage-law checks, general ledger work, mentoring or payroll analyses unless true.
+- **Advertised pay and source**  $57,000–$84,000/year (salary range as posted) · full-time, on-site. Found December 12: HiringCafe lead (payroll search, 50 miles of Tinley Park) read in Chrome on December 12 from the card and detail page; no known.txt or claim line for this employer; employer copy not checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t52)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-analyst-tate-and-lyle-hoffman-estates-illinois-t1gc3oe81d8fb7x3>)
+
+### Preferred Travel Group — Accountant, Payroll
+
+Chicago · hybrid (in office at least three days a week) · **Listed on job board** · Card `bridge-T51` · Now Degree bridge, worth a look (B39)
+
+- **Qualifications**  Bachelor's degree and 3–5 years of payroll and general accounting experience; payroll accounting knowledge, including journal entries, account reconciliations, payroll reporting and ADP payroll systems; strong attention to detail, accuracy and organization; intermediate Excel skills; ability to work with minimal supervision; in the office at least three days per week
+- **Preferred or worth confirming**  International payroll experience with coordination of foreign payroll providers; Microsoft Dynamics 365 Business Central or a comparable enterprise accounting platform; ADP Workforce Now and ADP Celergo; supporting external audits, payroll compliance reviews or year-end reporting
+- **Work and responsibilities**  Processes domestic and international payroll on schedule using ADP Comprehensive Services, ADP Celergo and foreign payroll providers; prepares and audits weekly, monthly, quarterly and year-end payroll reports; prepares payroll journal entries and reconciles payroll, benefit, insurance, vacation, sick leave and related liability accounts; reconciles payroll registers to the general ledger; administers deductions, tax codes, garnishments, retirement deductions, FSA funding and Form 5500 reporting; monitors timecard compliance and calculates accruals; answers payroll inquiries and coordinates with ADP and foreign providers.
+- **Pay, schedule and availability**  In office at least three days a week in Chicago (card says hybrid); salary 80,000 - 85,000, set by experience and expertise; full-time; benefits and closing date not shown on the detail page.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park, in the office at least three days a week. $80,000–$85,000 a year (about $38 an hour at the low end) is above his $23–30 target. Account reconciliations, accurate records and Excel carry over. Payroll, journal entries, ADP and the 3–5 years asked for are new.
+- **Résumé evidence to use**  Lead with account reconciliations in both jobs (2+ years), accurate records, attention to detail, inquiry handling, deadline-driven work and Excel. Do not claim payroll, journal entries, general ledger tie-outs, accruals, reports, garnishments, ADP or Dynamics unless true.
+- **Advertised pay and source**  $80,000–$85,000/year (posted range; actual pay set by experience and expertise) · full-time, hybrid. Found December 12: HiringCafe lead (payroll search, 50 miles of Tinley Park) read in Chrome on December 12 from the card and detail page; archived as lead on 2026-12-12; one WebSearch found the Built In copy with the same pay band.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t51)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accountant-payroll-preferred-travel-group-chicago-illinois-xt9g5dxsc53uhnrr>) · [Built In Chicago copy](<https://www.builtinchicago.org/job/accountant-payroll/11718972>)
+
+### Rincon Family Services (nonprofit counseling and community services, West Side of Chicago) — Entry-Level Accounts Payable & Accounts Receivable Specialist
+
+Chicago · address not shown · on-site, in-office · **Listed on job board** · Card `bridge-T37` · Now Degree bridge, worth a look (B40)
+
+- **Qualifications**  Working towards an Associate degree in Accounting, Finance, or a related field; strong data entry and organizational skills; accuracy and attention to detail; basic math and problem-solving; time management and prioritization; professional customer service and communication skills; intermediate knowledge of Microsoft Excel and Microsoft Office; ability to handle confidential financial information; willingness to learn accounting procedures and systems; speaks, reads and writes English
+- **Preferred or worth confirming**  Previous office, bookkeeping or accounting experience (a plus, not required)
+- **Work and responsibilities**  Processes vendor invoices, matches them to purchase orders and reconciles vendor statements; prepares customer invoices, posts customer payments, monitors outstanding balances and assists collections follow-up; researches and resolves billing and payment discrepancies; reconciles customer accounts and supports month-end procedures
+- **Pay, schedule and availability**  Full-time, 35 hours a week, 8-hour shift with 1-hour unpaid lunch; in office in Chicago, with travel between office locations as needed; benefits: health, dental and vision insurance, life insurance, short- and long-term disability, 403(b), PTO accruing up to 21 days in year 1, employee assistance program, Public Service Loan Forgiveness eligibility noted; work authorization not stated; closing date not shown
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago, in-office, a 70-minute drive from Tinley Park (to the Loop; address not shown). $45,000–$55,000 a year, about $21.60–$26.40 an hour: the low end is under his $23 floor, the top inside it. Payment posting, collections follow-up and discrepancy work match the receivables half; payables is new. Enrolled in community college, as asked.
+- **Résumé evidence to use**  Lead with customer payments posted to open invoices, outstanding balances and collections follow-up, billing dispute and payment discrepancy research, reconciled customer accounts and accurate records. Do not claim invoicing, vendor invoices, purchase order matching, vendor statements, ledger or month-end work unless true.
+- **Advertised pay and source**  $45,000–$55,000/year (about $21.60–$26.40/hr) · full-time, 35 hours a week, 8-hour shift with 1-hour unpaid lunch. Found December 12: Built In Chicago lead (older:3, named as unread in a December 8 search log), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t37)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/entry-level-accounts-payable-accounts-receivable-specialist/12354231>)
 
 ### Stampede Culinary Partners — Procurement and Sustainability Coordinator
 
@@ -5315,6 +7040,36 @@ River Grove · Triton College main campus, 2000 Fifth Ave (Business Office) · o
 - **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t14)
 
 **Sources**  [Job description](<https://jobopenings.triton.edu/postings/2609>)
+
+### Lisle Community Unit School District 202 — Accounts Payable/Payroll Assistant
+
+Lisle · Central Office · on-site · **Open on employer site** · Card `bridge-T33` · Now Degree bridge, long shots (C9)
+
+- **Qualifications**  Minimum high school diploma or equivalent; successful bookkeeping, accounts payable and payroll experience reflecting strong organizational skills; typing and computer skills related to bookkeeping and accounts payable, including knowledge of school financial software; good aptitude for math and problem-solving; strong interpersonal skills; excellent oral and written communication skills; valid Illinois driver's license
+- **Preferred or worth confirming**  Experience with Skyward Qmlative School Business Suite
+- **Work and responsibilities**  Processes accounts payable, prepares AP reports, maintains vendor and purchase order files, processes travel reimbursements and coordinates bid supply purchases; backs up the payroll specialist by reviewing time sheets, special pay requests and insurance issues.
+- **Pay, schedule and availability**  Salary range $19.23/hr to $28.53/hr, commensurate with experience; full benefits package, paid time off, 260-day calendar; full-time, non-exempt, non-union; date available 12/07/2026; Central Office. No closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Lisle, a 45-minute drive from Tinley Park, on-site, full-time. $19.23–$28.53 an hour by experience: the low end is under his $23 floor and the top is inside it. The high school diploma, reconciliation, accurate records and Excel carry over. Bookkeeping, payables and payroll experience and school financial software are new.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research in both jobs (2+ years), accurate records, data entry, oral and written communication, and Excel, Word and Outlook. Do not claim bookkeeping, payables, payroll, purchase orders, typing speed or school financial software unless true.
+- **Advertised pay and source**  $19.23–$28.53/hr, commensurate with experience · full-time, on-site, non-exempt. Found December 12: Lead boards:255: district AppliTrack list read in Chrome on December 12 (openings as of 12/12/2026), Show/Hide details expanded for JobID 1160.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t33)
+
+**Sources**  [Job description](<https://www.applitrack.com/lisle202/onlineapp/jobpostings/view.asp?AppliTrackJobId=1160&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+### Shirley Ryan AbilityLab — Accounts Payable Clerk
+
+Chicago · in-office (downtown; page also says hybrid schedule) · **Listed on job board** · Card `bridge-T41` · Now Degree bridge, long shots (C10)
+
+- **Qualifications**  High school diploma or equivalent required; minimum of 2 years of experience working on assignments that are moderately difficult, requiring judgment in resolving issues or making recommendations, including performing calculations, preparing various forms, maintaining records, and monitoring policy compliance; ability to work independently with little instruction; interpersonal skills to handle employee and vendor complaints and explain accounts payable policies and procedures; ability to use a personal computer and working knowledge of spreadsheet applications
+- **Preferred or worth confirming**  Associate's degree (AA) or equivalent from a two-year college or technical school
+- **Work and responsibilities**  Processes and verifies invoices, purchase orders, receipts, vouchers, checks and payment requests; investigates discrepancies and updates payment amounts in Workday; maintains logs and registers; reconciles vendor rebates; answers employee and vendor questions about payment policies; processes mail and confirms approvals.
+- **Pay, schedule and availability**  Junior; in-office tag in Chicago, with 'Hybrid work schedule' in the working conditions; reports to the Accounts Payable Manager; pay range $17.05-$29.62 per hour; comprehensive benefits (details at the employer link); no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, a 70-minute drive from Tinley Park, in-office (the page also says hybrid). $17.05–$29.62 an hour: the low end is under his $23 floor, the top inside his target. His 2+ years of credit work, payment-terms answers, discrepancy research and Excel match; invoice matching and vouchers are new.
+- **Résumé evidence to use**  Lead with answers on Net Terms, payment terms and credit policies, discrepancy and billing dispute research, accurate records, resolving account concerns and Excel. Do not claim invoice matching, purchase orders, vouchers, vendor questions, rebates or Workday unless true.
+- **Advertised pay and source**  $17.05–$29.62/hr (as posted) · hourly; schedule not stated. Found December 12: Built In Chicago listing from the December 12 search for accounts payable roles (lead boards:75, also linkedin:112), read in Chrome after a short wait for the page to load.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t41)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-payable-clerk/13183140>) · [LinkedIn listing (not opened; same employer and title)](<https://www.linkedin.com/jobs/view/4499774409/>)
 
 ### Cardiovascular Associates of America (CVAUSA) — Cash Application & Reconciliation Specialist
 
@@ -5556,6 +7311,21 @@ Chicago · work arrangement not stated · **Listed on job board** · Card `near-
 
 **Sources**  [Job description](<https://www.linkedin.com/jobs/view/4494424988/>)
 
+### Joliet Township High School District 204 — Office Professional II – Student Support Team (Anticipated)
+
+Joliet · Central Campus (high-needs school) · on-site · **Open on employer site** · Card `near-T67` · Now Near misses, details still to read
+
+- **Qualifications**  Not stated on the posting; the requirements are only in the attached Office Professional II Job Description.pdf, which was not opened (no downloads)
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Office professional work on the Student Support Team at the Central Campus, a high-needs school; the duties are only in the attached job description, which was not opened
+- **Pay, schedule and availability**  Position type Secretarial/Clerical/Secretary - 10-Month; Date Available TBD; closing Until Filled (no date); salary and benefits in accordance with the Clerical Union Contract, see www.jths.org (no figure on the posting); anticipated opening
+- **Résumé match**  Adjacent (the same skills in a different function). Joliet, a 24-minute drive from Tinley Park, on-site at the Central Campus, 10 months a year. Pay is not posted, only a pointer to the clerical union contract. Phone and email inquiries, data entry, accurate records, a shared inbox, Excel, Word and Spanish with customers carry over. The duties are only in an unopened attachment.
+- **Résumé evidence to use**  Lead with phone and email inquiries, Spanish with customers, data entry, accurate records, confidential information, the shared inbox and Excel, Word and Outlook. Keep credit specifics short. Do not claim school office work, student records, attendance or a student information system; the duties are in an attachment not read.
+- **Advertised pay and source**  Pay not posted (salary and benefits in accordance with the Clerical Union Contract, see jths.org) · 10-month. Found December 12: Lead public2:181 (JobID 5000): AppliTrack openings list for Joliet Township HSD 204, Show/Hide expanded for this JobID, read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t67)
+
+**Sources**  [Job description](<https://www.applitrack.com/jths/onlineapp/jobpostings/view.asp?AppliTrackJobId=5000&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>) · [Sister posting: West Campus (anticipated)](<https://www.applitrack.com/jths/onlineapp/jobpostings/view.asp?AppliTrackJobId=4994&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>) · [Sister posting: Media Center](<https://www.applitrack.com/jths/onlineapp/jobpostings/view.asp?AppliTrackJobId=4971&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
 ### Bloom Township High School District 206 — Secretary to the Principal
 
 Chicago Heights · Bloom Trail High School · on-site · **Open on employer site** · Card `near-T38` · Now Near misses, details still to read
@@ -5570,6 +7340,21 @@ Chicago Heights · Bloom Trail High School · on-site · **Open on employer site
 - **Online application**  Not walked through yet. [Entry](application-audit.md#near-t38)
 
 **Sources**  [Job description](<https://www.applitrack.com/bloom/onlineapp/jobpostings/view.asp?AppliTrackJobId=3333&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+### CrossCountry Mortgage, LLC — Loan Officer Assistant
+
+Mokena · on-site · **Listed on job board** · Card `near-T59` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; experience in mortgage lending, loan processing, banking, financial services or a related administrative role; skilled in reviewing documentation for accuracy, completeness and consistency; skilled in communicating professionally with borrowers and internal team members; excellent math and analytical skills; excellent prioritization and time management skills; proficiency with Microsoft Office applications, including Outlook, Word and Excel
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Review mortgage loan applications and documentation; prepare and distribute rate disclosure and re-disclosure packages; review loan files for discrepancies or missing information and coordinate fixes with the Loan Officer or Loan Processor; follow up with borrowers for documents; manage a pipeline of conventional, FHA, VA, USDA, 203K and reverse mortgage loans; track outstanding items on all loan files.
+- **Pay, schedule and availability**  Full-time, on-site, Mokena, IL; pay not posted; the company describes medical, dental, vision and 401(k) coverage, company-provided short-term disability, an employee assistance program and a wellness program; applications through careersatccm.com; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Mokena, an 18-minute drive from Tinley Park, on-site and full-time. Pay is not posted, so it cannot be checked against $23–30. Reviewing accounts for accuracy, discrepancy research, customer follow-up and Outlook, Word and Excel match. Disclosure packages and loan processing are new; the listing accepts a related administrative role, which his credit work fits.
+- **Résumé evidence to use**  Lead with reviewing balances and credit information for accuracy, discrepancy research, customer follow-up, accurate documentation, support for Credit Representatives and Outlook, Word and Excel. Do not claim mortgage lending, loan processing, disclosure packages, loan products, credit application review or a loan system unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 12: LinkedIn lead (linkedin:150), read on LinkedIn on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t59)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499251457/>)
 
 ### GM Financial (AmeriCredit) — AmeriCredit Sr Credit Analyst I
 
@@ -5601,6 +7386,471 @@ Chicago · main office · on-site · **Listed on job board** · Card `near-T28` 
 
 **Sources**  [Job description](<https://www.linkedin.com/jobs/view/4501058341/>)
 
+### Insurance Navy — Accounting Clerk (Chicagoland)
+
+Chicago · on-site · **Listed on job board** · Card `near-T43` · Now Near misses, details still to read
+
+- **Qualifications**  Familiarity with bookkeeping and basic accounting procedures; experience and knowledge on QuickBooks Desktop Version; hands-on experience with spreadsheets and financial reports; accuracy and attention to detail; aptitude for numbers; ability to perform filing and record keeping tasks; data entry and word processing skills; well organized; high school degree
+- **Preferred or worth confirming**  Associate's degree or relevant certification is a plus
+- **Work and responsibilities**  Provide accounting and clerical support to the accounting department: prepare bank deposits, general ledger postings and statements, reconcile accounts, and enter daily financial transactions in QuickBooks Desktop. Also processes accounts payable and receivable, disbursements and expense vouchers.
+- **Pay, schedule and availability**  Entry level; in-office, Chicago, IL, USA per Built In (the page also lists an office in Palos Hills, IL); schedule, hours, benefits, Spanish and work authorization not stated; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, about a 70-minute drive from Tinley Park to the Loop; the page also lists a Palos Hills office. Pay is not posted, so it cannot be checked against $23–30. Reconciling accounts, applied payments, data entry, accurate records and Excel match; QuickBooks Desktop, bank deposits and ledger postings are new.
+- **Résumé evidence to use**  Lead with reconciliation, payments applied to open invoices, accurate records and data entry, discrepancy research, accounts receivable work and Excel, Word and Outlook. Do not claim QuickBooks, bookkeeping, bank deposits, ledger postings, payables, disbursements, vouchers or financial reports unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated, in-office. Found December 12: Built In Chicago job page (lead boards:72 from the December 12 search), read in Chrome; one WebSearch for the employer and title found no employer-site copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t43)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounting-clerk-chicagoland/12992392>)
+
+### TriMark USA — National Accounts Specialist
+
+Bedford Park · hybrid · **Open on employer site** · Card `near-T47` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; 2 to 4 years in the foodservice, hospitality or restaurant industry with national accounts coordination or similar; excellent customer service; manage logistics; Outlook, Excel and Word; ability to learn database and quoting software; background check after offer
+- **Preferred or worth confirming**  CFSP certification preferred; CFSP test required within the first 3 years
+- **Work and responsibilities**  Supports National Accounts Coordinators and Sales Representatives: quoting, order entry and order management, issue resolution and customer support, logistics coordination for national account shipments and installations, data tracking and reporting
+- **Pay, schedule and availability**  Full-time, hybrid, Bedford Park, IL; pay not posted; benefits listed include medical, dental, vision, tuition reimbursement, 401(k) and PTO
+- **Résumé match**  Adjacent (the same skills in a different function). Bedford Park, hybrid, a 35-minute drive from Tinley Park. Pay is not posted, so it cannot be checked against $23–30. Customer support, issue resolution, order releases on B2B accounts and Outlook, Excel and Word match, with the high school diploma asked. Quoting, order entry, logistics and the foodservice industry are new.
+- **Résumé evidence to use**  Lead with customer support and issue resolution on B2B accounts, order-release reviews, account records, phone and email service, and Outlook, Excel and Word. Do not claim quoting, order entry, logistics, national accounts, foodservice experience, quoting software, reports or CFSP certification unless true.
+- **Advertised pay and source**  not posted. Found December 12: TriMark careers page, then the Dayforce candidate portal list, read on December 12 (lead task:trimark).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t47)
+
+**Sources**  [Job description](<https://jobs.dayforcehcm.com/en-US/trimarkusa/CANDIDATEPORTAL/jobs/29302>) · [Indeed copy (archived as wider on 2026-12-06)](<https://www.indeed.com/viewjob?jk=d7dc6e040870896b>)
+
+### NWN Carousel — Sr. Billing Analyst
+
+Remote (United States) · in-office or remote · **Listed on job board** · Card `near-T48` · Now Near misses, details still to read
+
+- **Qualifications**  Proven work experience as a Billing Analyst or similar role (required); proficient with Oracle NetSuite, Salesforce and ServiceNow; strong interpersonal skills; great work ethic and attention to detail; advanced computer skills (Outlook, Word and Excel); exceptional analytical, problem-solving and organizational skills; adaptable to a changing, fast-paced environment; ability to provide exceptional client service; ability to work within a team and independently; excellent multitasking and prioritization.
+- **Preferred or worth confirming**  Associate's degree in finance or accounting.
+- **Work and responsibilities**  Manages and analyzes billing operations: oversees invoice preparation, review and distribution; analyzes billing data and trends; investigates and resolves complex billing issues, including disputes, late payments and incorrect invoicing, with clients and internal teams; generates financial reports including aged receivables and revenue forecasts; supports billing system upgrades and audits; trains and mentors junior billing staff; serves as point of contact for complex billing queries.
+- **Pay, schedule and availability**  Senior level; in-office or remote, hiring remotely in the United States; requires travel (Yes); benefits: medical, dental and vision, HSA and FSA, disability and life insurance, 401(k) with company match, unlimited PTO, paid holidays, paid bonding leave, EAP; background check required; pay and closing date not shown.
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring across the United States, so Illinois qualifies. Pay is not posted, so it cannot be checked against $23–30. Billing dispute research, late-payment follow-up, discrepancy research, client inquiries and Outlook, Word and Excel match the resolution duties; invoice preparation, aged-receivable reports, NetSuite and ServiceNow and mentoring juniors are new.
+- **Résumé evidence to use**  Lead with billing dispute, short-payment and discrepancy research, calls on late and past-due payments, accurate documentation, client and internal inquiries, a high-value account portfolio and Excel. Do not claim invoice preparation, billing data analysis, aged receivable reports, forecasts, NetSuite, Salesforce, ServiceNow or mentoring unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated, in-office or remote. Found December 12: Built In Chicago lead from the December 12 board search (billing), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t48)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/sr-billing-analyst/12987983>)
+
+### BCS Financial Corporation — Billing Specialist
+
+Oakbrook Terrace · on-site · **Listed on job board** · Card `near-T49` · Now Near misses, details still to read
+
+- **Qualifications**  Associate's degree in business, accounting, finance or a related field, or equivalent combination of education and work experience; 2–4 years of experience in billing, premium accounting, invoicing, accounts receivable or related financial operations within the insurance, health plan or TPA industry; demonstrated experience with group billing processes (List Bill and/or Self-billing); experience resolving billing discrepancies, premium variances and customer payment issues; proficiency with Microsoft Office Suite, especially Excel (pivot tables, VLOOKUP, reconciliation).
+- **Preferred or worth confirming**  Bachelor's degree in business administration, accounting, finance, insurance or a related field; LOMA ACS or FLMI; AHIP Health Insurance Associate; CEBS or progress toward; experience with policy administration and billing systems; knowledge of supplemental health products; experience with BCBS plans, brokers or group enrollment platforms; familiarity with remittance processing, cash allocation and eligibility administration; prior experience supporting customer onboarding or implementation from a billing perspective.
+- **Work and responsibilities**  Billing administration for the Supplemental Health Solutions block: outreach to group customers about payment discrepancies, misdirected payments and missing remits; generates monthly List Bill invoices; manages self-billing reconciliation; reviews error reports, suspense items and billing-versus-remit discrepancies; group reconciliations and cash allocation with the Remittance Department; decides refunds, write-offs and reinstatements; billing expert on escalation calls.
+- **Pay, schedule and availability**  On-site in Oakbrook Terrace per the HiringCafe card (the page text does not state the work mode); schedule, pay and closing date not shown; minimal travel required.
+- **Résumé match**  Close (heavy day-to-day overlap). Oakbrook Terrace, a 55-minute drive from Tinley Park, on-site. Pay is not posted, so it cannot be checked against $23–30. Customer payment calls, cash application, reconciliation, short-payment and billing dispute research and Excel match most duties; List Bill invoicing and insurance or TPA billing are new. The degree accepts equivalent experience.
+- **Résumé evidence to use**  Lead with payments applied to open invoices (cash application), reconciliation, short-payment and billing dispute research, calls to customers about balances and payments, and Excel. Do not claim List Bill or self-billing, premium accounting, refunds, write-offs, suspense items, pivot tables or VLOOKUP unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated, on-site. Found December 12: HiringCafe search for billing specialist, Tinley Park 50 miles (boards lead), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t49)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/billing-specialist-bcs-financial-corporation-oakbrook-terrace-illinois-qd56geh9otcwjybn>)
+
+### Amnex Solutions Corp — Accounting Specialist Accounts Receivable Accounts Payable
+
+Lisle · on-site · **Listed on job board** · Card `near-T50` · Now Near misses, details still to read
+
+- **Qualifications**  Previous experience in accounts receivable, accounts payable, bookkeeping or a related accounting position; strong attention to detail and commitment to accuracy; proficiency in Microsoft Excel, Google Sheets and accounting software; ability to organize and prioritize multiple tasks while meeting deadlines; strong analytical and problem-solving skills; excellent written and verbal communication; professional approach to customer collections and carrier payment inquiries; ability to work independently while collaborating with a team.
+- **Preferred or worth confirming**  Experience in freight brokerage, transportation, logistics or third-party logistics (3PL) is strongly preferred; experience with a transportation management system, particularly Turvo, is a plus.
+- **Work and responsibilities**  AR: prepares and issues customer invoices for freight shipments; verifies rates, accessorial charges and proof of delivery; monitors customer balances and AR aging; follows up on overdue invoices; investigates billing disputes, short payments and rejected invoices; applies incoming payments and reconciles customer accounts. AP: processes carrier and vendor invoices against rates and load records and resolves freight discrepancies. Also bank reconciliations and month-end support.
+- **Pay, schedule and availability**  Full-time, in person, on-site in Lisle, IL; benefits listed on iHire: 401(k) and health insurance; salary range is an unfilled placeholder; no posting date or closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Lisle, on-site, a 45-minute drive from Tinley Park. Pay is not posted (the page holds a template placeholder), so ask the range against the $23–30 target. Collections follow-up, short payment and dispute research, payment application and reconciliation match the receivables half; freight logistics, invoicing and the payables half would be new.
+- **Résumé evidence to use**  Lead with collection calls on overdue balances and payment promises, short payment and billing dispute research, payments applied to open invoices, reconciled customer accounts and Excel. Do not claim invoicing, aging reports, payables, bookkeeping, freight experience, Google Sheets or Turvo unless true.
+- **Advertised pay and source**  Pay not posted (the page holds an unfilled template: 'Compensation range: [Insert salary range]') · full-time, on-site. Found December 12: iHireAccounting search for accounts receivable, Tinley Park 50 miles (boards lead), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t50)
+
+**Sources**  [Job description](<https://www.ihireaccounting.com/jobs/view/551588872>)
+
+### Healthcare Linen Services Group — Accounts Receivable Specialist
+
+St. Charles · work mode not stated · **Listed on job board** · Card `near-T51` · Now Near misses, details still to read
+
+- **Qualifications**  10+ years' experience in a collections role (stated minimum); experience with Microsoft Excel, VLOOKUPs and pivot tables; experience in NetSuite or another ERP system; ability to work in a fast-paced environment with changing priorities; ability to work independently with little supervision yet maintain a team environment; excellent verbal and written communication skills; ability to manage multiple accounts and prioritize workload; customer-focused approach while maintaining collection objectives; highly organized, detail-oriented and able to multi-task.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Manages daily AR operations for an assigned business unit; contacts customers by phone, e-mail and letter to collect overdue balances; reviews aging reports and prioritizes collections to meet DSO goals; resolves collection barriers and disputes with the commercial, customer-service and accounting teams; reviews credit memos and adjustments; handles unapplied cash and chargebacks; tracks and resolves payment discrepancies; initiates refund and credit requests and write-offs; supports month-end close.
+- **Pay, schedule and availability**  Work mode and schedule not stated; benefits: medical with prescription coverage, dental, vision, life insurance, 401(k) with company match, paid holidays, PTO, company training program, tuition reimbursement; 'casual work environment'; no pay or closing date shown.
+- **Résumé match**  Direct (the same line of work). St. Charles, a 75-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. Collections calls, dispute and discrepancy research, payment application and reconciliation match the duties. 10+ years in collections, NetSuite or another ERP and aging reports are the asks to address.
+- **Résumé evidence to use**  Lead with collection calls and emails on past-due balances and payment promises, payment discrepancy, short payment and billing dispute research, payments applied to open invoices, reconciliation and Excel. Do not claim aging reports, DSO goals, NetSuite, credit memos, chargebacks or write-offs unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated. Found December 12: HiringCafe search for accounts receivable, Tinley Park 50 miles (boards lead), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t51)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-specialist-healthcare-linen-services-group-st-45ar1e0cf9vmgz1z>)
+
+### Spectrum Billing Solutions — Revenue Cycle AR Collections Specialist
+
+Skokie · remote or hybrid (home/office) · **Listed on job board** · Card `near-T52` · Now Near misses, details still to read
+
+- **Qualifications**  3+ years of experience in healthcare billing and collections (stated minimum); experience in all aspects of revenue cycle management; knowledge of commercial insurance and government payor guidelines; understanding of insurance benefits and reimbursement; proficient in medical terminology, HIPAA and other governmental regulations; organized and detail-oriented; ability to multi-task and meet deadlines; ability to analyze and reconcile accounts; superior communication, problem-solving and follow-up skills; strong computer skills (Word, Excel, billing software).
+- **Preferred or worth confirming**  Experience in behavioral and/or mental health billing.
+- **Work and responsibilities**  Revenue cycle collections: researches and resolves insurance denials; files appeals on denied or underpaid claims; checks claim status with payors and sends medical records; follows up with patients and payors for payments; negotiates out-of-network reimbursement rates; reviews accounts receivable aging reports; meets daily, monthly and quarterly billing metrics.
+- **Pay, schedule and availability**  Remote or home/office hybrid; 'competitive salary' with no figure; benefits: medical, dental and vision, flexible PTO, growth opportunities; no closing date shown; the HiringCafe card shows an age of 3 months.
+- **Résumé match**  Reach (a level up or a new field). Skokie, remote or home/office hybrid; the office is a 100-minute drive from Tinley Park. Pay is 'competitive' with no figure, so ask the range against the $23–30 target. Collections follow-up on past-due balances, payment calls and reconciliation carry over. Insurance denials, appeals and 3+ years of healthcare billing would be new.
+- **Résumé evidence to use**  Lead with calls and email on past-due balances and payment follow-up, short payment and billing dispute research, payments applied to open invoices, reconciliation and Excel. Do not claim healthcare billing, insurance denials, appeals, claims, payor systems, HIPAA knowledge or aging reports unless true.
+- **Advertised pay and source**  Pay not posted ('competitive salary', no figure) · schedule not stated, remote or hybrid. Found December 12: HiringCafe search for collections specialist, Tinley Park 50 miles (boards lead), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t52)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/revenue-cycle-ar-collections-specialist-spectrum-billing-solutions-aqrg2uianotdzsjw>)
+
+### Garfield Park Behavioral Hospital (Universal Health Services) — Patient Account Representative
+
+Chicago · on-site (Garfield Park, 520 N. Ridgeway) · **Listed on job board** · Card `near-T53` · Now Near misses, details still to read
+
+- **Qualifications**  High school degree or equivalent; 3–5 years of experience in behavioral health hospital admitting, billing and collections, required; computer literacy; organizational, filing and typing skills required.
+- **Preferred or worth confirming**  Bachelor's degree; bilingual Spanish-speaking skills (highly preferred).
+- **Work and responsibilities**  Performs daily billing and collections to relieve accounts receivable; verifies insurance and sets primary versus secondary payers; works with families on financial needs through financial counseling or community resources; prepares the daily cash deposit and posts cash to patient accounts; maintains and updates spreadsheets and does data entry.
+- **Pay, schedule and availability**  Full-time, days, Monday–Friday 8:00am–4:30pm; on-site at Garfield Park Hospital, 520 North Ridgeway, Chicago 60642; competitive compensation (no figure posted); medical, dental, vision and prescription plan; generous paid time off; 401(k) with company match; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Garfield Park, Chicago, on-site Monday to Friday 8:00 to 4:30, about a 70-minute drive from Tinley Park. Pay is not posted, so ask the range against the $23–30 target. Collections, payment posting, data entry and Spanish match; insurance verification, behavioral health billing and the 3–5 years asked would be new.
+- **Résumé evidence to use**  Lead with Spanish and English customer calls, collections on past-due balances, payments applied to accounts, accurate records and data entry, and Excel. Do not claim hospital billing, insurance verification, financial counseling, cash deposits, typing speed or behavioral health experience unless true.
+- **Advertised pay and source**  Pay not posted ("competitive compensation") · full-time, days, Monday–Friday 8:00am–4:30pm. Found December 12: HiringCafe search on December 12 (bilingual billing collections, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t53)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/patient-account-representative-universal-health-services-chicago-66o26thrgj7gejom>)
+
+### PremiStar — Payroll Specialist
+
+Itasca · on-site (office and field) · **Listed on job board** · Card `near-T54` · Now Near misses, details still to read
+
+- **Qualifications**  Bachelor's degree in accounting, business administration, human resources or related experience; 2+ years of progressively responsible payroll processing experience; experience processing payroll for multiple legal entities, business units, states and pay frequencies; experience with payroll audits, reconciliations, balancing and payroll register validation; working knowledge of federal, state and local wage-and-hour and payroll-tax requirements; strong payroll audit, reconciliation and variance-analysis skills; strong Excel skills, including lookup functions, pivot tables, data validation and reconciliation formulas; strong attention to detail and accuracy.
+- **Preferred or worth confirming**  Union payroll, prevailing wages, certified payrolls and union benefit reporting (strongly preferred); payroll taxes, garnishments and retirement deductions; payroll system conversions, implementations or centralization; UKG (preferred); multi-union environment.
+- **Work and responsibilities**  Processes payroll on time across multiple divisions and pay schedules; performs pre- and post-payroll audits of hours, earnings, deductions, taxes and net pay; identifies payroll exceptions, investigates root causes and coordinates corrections; supports payroll tax administration, union payroll and certified payroll reports; processes garnishments and new hires, terminations and pay-rate changes; prepares and validates payroll registers; maintains payroll SOPs and reconciliation tools.
+- **Pay, schedule and availability**  On-site in Itasca with an office and field environment; largely sedentary, with some filing; pay not posted; schedule and benefits not listed in the posting text; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Itasca, on-site, a 65-minute drive from Tinley Park. Pay is not posted, so ask the range against the $23–30 target. Reconciliations, discrepancy research, accurate records and Excel carry over from his credit work. The 2+ years of payroll processing asked, union payroll and UKG would be new.
+- **Résumé evidence to use**  Lead with account reconciliation and discrepancy research, accurate records and documentation, confidential account information, deadlines and policy compliance, and Excel. Do not claim payroll processing, audits, payroll taxes, garnishments, union or certified payroll, UKG or lookup and pivot table skills unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated. Found December 12: HiringCafe search on December 12 (payroll, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t54)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-premistar-itasca-illinois-raynznz0825mre9t>)
+
+### DMG MORI USA — Accounts Payable Associate
+
+Hoffman Estates or Chicago · on-site · **Listed on job board** · Card `near-T60` · Now Near misses, details still to read
+
+- **Qualifications**  2+ years of experience in accounts payable or general accounting; strong proficiency in Excel and familiarity with ERP/accounting systems (e.g., SAP, NetSuite, QuickBooks); excellent attention to detail, organizational skills, and ability to manage multiple priorities; strong communication and customer-service skills; ability to analyze data, identify discrepancies, and resolve issues efficiently
+- **Preferred or worth confirming**  Bachelor's degree in Accounting, Finance, or related field preferred
+- **Work and responsibilities**  Manage vendor invoices and payments: review, verify and enter vendor invoices, prepare weekly check runs, ACH payments and wire transfers, match purchase orders, receiving documents and invoices, reconcile the AP subledger to the general ledger, and prepare AP aging reports and month-end closing support.
+- **Pay, schedule and availability**  Monday through Friday, 8:30 AM to 5:30 PM; non-exempt hourly; on-site in Hoffman Estates or Chicago (general office with periodic manufacturing exposure); travel 0%; employment conditioned on export licensing; no pay, benefits or closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Hoffman Estates (an 80-minute drive from Tinley Park) or Chicago (70 minutes), on-site. Pay is not posted, so ask the range against the $23–30 target. Reconciliation, discrepancy research and customer service carry over; vendor invoices, check runs, three-way matching, ERP systems and the 2+ years of payables asked would be new.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy research and resolution, accurate documentation, customer service by phone and email, and payments applied to open invoices, plus Excel. Do not claim vendor invoices, check runs, ACH or wires, three-way matching, ERP systems, ledger or month-end work unless true.
+- **Advertised pay and source**  Pay not posted · Monday to Friday, 8:30 AM to 5:30 PM, non-exempt hourly, on-site. Found December 12: HiringCafe search for accounts payable, Tinley Park 50 miles, on December 12 (lead boards:234), then read on HiringCafe.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t60)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-associate-dmg-mori-usa-hoffman-estates-illinois-3dg93pybrhilrbv6>)
+
+### Safety Meeting Outlines, Inc. — part-time customer care representative
+
+Frankfort · on-site (work from home possible after training) · **Listed on job board** · Card `near-T61` · Now Near misses, details still to read
+
+- **Qualifications**  At least three years of relevant experience in business-to-business customer service, sales, or similar; excellent communication skills, with a clear speaking voice and clear written communication; ability to interact with customers by phone and e-mail; comfortable answering the phone several hours each day; strong prioritization and planning skills; attention to precision and detail; proficient in Microsoft Word and Excel; comfortable in a Windows 10 environment; very good typing or keyboarding skills
+- **Preferred or worth confirming**  Experience in the construction industry highly desirable; experience in construction or industrial safety highly desirable; ability to speak Spanish desirable
+- **Work and responsibilities**  Customer care by phone and e-mail: answering the phone, taking orders, responding to e-mail, managing and updating customer accounts; inside sales with inbound and outbound calls and e-mails; order entry, entering and processing orders and associated payments and checking order accuracy.
+- **Pay, schedule and availability**  Part-time or full-time; office hours 8:00 AM to 5:00 PM Monday through Friday (part-time about 9:00 AM to 3:00 PM possible; full-time 8:00 to 4:00 or 9:00 to 5:00); work from home may be an option after training on custom software; salary commensurate with experience and education; no benefits listed; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Frankfort, an 18-minute drive from Tinley Park, part-time or full-time; work from home may follow training. Pay is not provided, so ask the range against the $23–30 target. B2B customer calls and email, account updates, applied payments and Spanish match. Three years of B2B customer service, order entry and typing are the gaps.
+- **Résumé evidence to use**  Lead with B2B customer calls and email, managing and updating customer accounts, order-release reviews, payments applied to open invoices, accurate records and Spanish with customers. Do not claim order entry, inside selling, typing speed, Windows 10, construction or safety experience unless true.
+- **Advertised pay and source**  Pay not provided · part-time or full-time, Monday to Friday. Found December 12: Indeed lead (indeed:60), read on Indeed on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t61)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=588d3d9caabaa1c3>)
+
+### Pappageorge Haymes Partners — Billing Specialist
+
+Chicago · on-site (in-office; address not shown) · **Open on employer site** · Card `near-T73` · Now Near misses, details still to read
+
+- **Qualifications**  Strong understanding of project-based accounting principles; highly organized with strong attention to detail and accuracy; ability to manage multiple projects and deadlines in a fast-paced environment; proficiency in Microsoft Office, particularly Excel; self-directed, dependable, and comfortable taking ownership of work
+- **Preferred or worth confirming**  Bachelor's degree in Accounting, Finance, or related field; 2+ years of relevant experience, preferably in AEC industry or professional services; proficiency in Deltek
+- **Work and responsibilities**  Leads monthly project billing and invoicing to contract terms and project schedules, reviews project financial reports, sets up new projects with contract review and budget coordination, validates timesheets for billing accuracy, and answers internal and external inquiries about project billing and financial records.
+- **Pay, schedule and availability**  Full-time, in-office at a Chicago architecture studio. Benefits: employer-paid health, life and long-term disability insurance, dental and vision, 401(k) with employer match, employer-funded ESOP, paid vacation and personal days, continuing education allowance, discretionary performance bonus. Pay not posted (the page asks for salary expectations). The application asks whether he will need visa sponsorship now or later. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, in-office, a 70-minute drive from Tinley Park; address not shown. Pay is not posted (the page asks for salary expectations), so ask the range against the $23–30 target. Billing dispute research, customer and internal inquiries, reconciliation and Excel match. Project accounting, timesheet checks, contract-based invoicing and Deltek would be new.
+- **Résumé evidence to use**  Lead with billing dispute and short payment research, customer and internal inquiries about balances and records, reconciliation, accurate documentation, work with internal teams and Excel. Do not claim project billing, invoicing, timesheet review, project accounting, financial reports or Deltek unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 12: Lead boards:129 (HiringCafe billing search, Tinley Park 50 miles, on December 12); a WebSearch named the employer, then the employer's own career page listed this Billing Specialist, read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t73)
+
+**Sources**  [Job description](<https://pappageorgehaymes.theresumator.com/apply/bhqUkwfXcv/Billing-Specialist>)
+
+### Horvath & Tremblay — Capital Markets – Loan Processor
+
+Chicago · street not shown · on-site · **Listed on job board** · Card `near-T74` · Now Near misses, details still to read
+
+- **Qualifications**  2+ years of experience as a Loan Processor, Loan Closer, Loan Coordinator, or in a similar role; bachelor's degree in Finance, Business, Real Estate, Economics, or a related discipline (equivalent professional experience will also be considered); working knowledge of the loan process, including loan documentation, third-party reports, underwriting, and closing requirements; highly organized with the ability to manage multiple transactions and deadlines; excellent interpersonal, written, and verbal communication skills; proficiency in Microsoft Office (Excel, Word, Outlook); self-motivated and able to work independently and as part of a team; ability to handle sensitive and confidential financial information with discretion
+- **Preferred or worth confirming**  Commercial real estate lending experience preferred; experience with CRM or loan management systems is a plus
+- **Work and responsibilities**  Supports Capital Markets Loan Originators by processing commercial real estate loans from application through closing: collects borrower and property financials and tax documents, assembles loan packages for lenders, orders and tracks third-party reports, maintains timelines and checklists, reviews term sheets and closing documents, and coordinates closing logistics with borrowers, lenders, attorneys and title companies.
+- **Pay, schedule and availability**  On-site, full-time, Greater Chicago area. No pay posted in the part of the page read. Easy Apply on LinkedIn (not used). The benefits and closing date were not in the part of the page read.
+- **Résumé match**  Reach (a level up or a new field). Chicago, on-site, a 70-minute drive from Tinley Park. Pay is not posted, so ask the range against the $23–30 target. Credit review, accurate documentation, follow-up, confidential account handling and Excel, Word and Outlook carry over. Loan processing, commercial real estate lending and the 2+ years asked would be new.
+- **Résumé evidence to use**  Lead with credit information review under policy, accurate documentation, credit limit requests, follow-up with customers, confidential account information, deadlines and Excel, Word and Outlook. Do not claim loan processing, underwriting, closings, borrower financials, third-party reports, term sheets, CRM or loan systems unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 12: LinkedIn job view read in Chrome on December 12 (lead linkedin:149); the posting offers LinkedIn Easy Apply, which was not used.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t74)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4479583012/>)
+
+### Commercial Credit Group Inc. — Documentation Specialist
+
+Naperville · on-site · **Listed on job board** · Card `near-T75` · Now Near misses, details still to read
+
+- **Qualifications**  Strong communication, interpersonal, and analytical skills required; proficient in Microsoft Windows, Word and Excel; detail oriented with ability to multitask; strong organizational skills; ability to work in a fast-paced team environment; a positive and entrepreneurial attitude
+- **Preferred or worth confirming**  Prior loan documentation experience a plus; prior experience in commercial finance or similar field
+- **Work and responsibilities**  Prepares equipment finance loans for funding and booking; works with customers, the sales team and the credit department to keep documentation accurate and timely; handles lien releases and MCO, CO and extension paperwork; collects and verifies conditions; keeps the company in priority lien positions with enforceable documents; collects and organizes post-closing documentation and follows up after closing.
+- **Pay, schedule and availability**  On-site in Naperville, full-time. Pay not posted. Easy Apply on LinkedIn (not used). The posting describes a permanent assignment to the Documentation Department with room to advance. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Naperville, on-site, a 50-minute drive from Tinley Park. Pay is not posted, so ask the range against the $23–30 target. The stated needs match: communication, Word and Excel, attention to detail, and work with customers and a credit department. Loan documentation, liens and equipment finance are listed as a plus and would be new.
+- **Résumé evidence to use**  Lead with accurate documentation, working with customers and internal teams in a credit department, credit information review under policy, follow-up on balances, and Word, Excel and Outlook. Do not claim loan documentation, liens, equipment finance, funding or booking, or Windows unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 12: LinkedIn job view read in Chrome on December 12 (lead older:20, first seen 2026-12-06); the posting offers LinkedIn Easy Apply, which was not used.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t75)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491580619/>)
+
+### Metals USA Flat Rolled Group (Reliance Inc subsidiary) — Accounting Clerk
+
+Northbrook · in-office · **Listed on job board** · Card `near-T76` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent; order entry experience; strong mathematical, analytical and organizational skills with close attention to detail; ability to work accurately in a high-volume, transaction-driven, deadline-oriented environment while managing multiple concurrent tasks; ability to communicate effectively, orally and in writing, with internal and external customers; knowledge of standard office practices; computer literacy including Microsoft Excel and ERP systems; sedentary up to 75% of the workday
+- **Preferred or worth confirming**  associate degree coursework in accounting, finance or business; one to two years of related accounting, billing, order entry, inventory receiving or administrative experience; inventory costing, job costing, manufacturing transactions or ERP-based cost accounting
+- **Work and responsibilities**  Receives inventory and records purchase-order receipts in the ERP system, reviews purchase orders, supplier invoices and shipping documents, reviews and enters sales invoices, investigates customer billing inquiries and credits, supports invoice verification and payment approval, participates in physical inventory counts, and supports reconciliations and inventory valuation.
+- **Pay, schedule and availability**  In-office in Northbrook, IL. Junior level. Pay not posted; the schedule is not shown. Benefits: three weeks PTO within a year, health, dental and vision, life and AD&D, HSA and FSA, short- and long-term disability, 401(k) with company match, wellness program, tuition reimbursement. Closing date and work authorization not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Northbrook, in-office, a 100-minute drive from Tinley Park; pay is not posted, so ask the range against the $23–30 target. Billing dispute research, reconciliation, accurate records and Excel match, and a diploma or equivalent is the education asked. Order entry (required), ERP, inventory counts and costing are new.
+- **Résumé evidence to use**  Lead with billing dispute and short-pay research, reconciled accounts, payments applied to open invoices, accurate records, order-release reviews and Excel. Do not claim order entry, ERP receiving, sales invoice entry, inventory counts, costing or supplier invoice verification unless true.
+- **Advertised pay and source**  Pay not posted · schedule not shown, in-office. Found December 12: Lead boards:73 (Built In Chicago posting, read in Chrome, December 12).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t76)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounting-clerk/12966760>)
+
+### Premier Mechanical, Inc. — Accounts Payable Specialist
+
+Addison · on-site · **Listed on job board** · Card `near-T83` · Now Near misses, details still to read
+
+- **Qualifications**  No requirements section posted; the duties call for full-cycle accounts payable processing, examining, verifying and reconciling a variety of transactions, and daily matching and posting of vendor and subcontractor invoices with POs and work orders in Viewpoint and Key-Style
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Full-cycle accounts payable: matches and posts vendor and subcontractor invoices, checks certificates of insurance before payment, sends an open payable report to the Controller for each check run, answers vendor payment questions, and prepares the monthly City of Chicago sales use tax and worker's comp reporting. Also monthly payroll, accounts receivable backup, mail, filing and office duties.
+- **Pay, schedule and availability**  On-site, Monday to Friday in-office work week; full-time; competitive wage (no figure posted); 401(k) with match and profit-sharing plan; life insurance; short- and long-term disability; paid vacation, holidays and sick days; no closing date shown; work authorization not stated
+- **Résumé match**  Adjacent (the same skills in a different function). Addison, on-site, a 60-minute drive from Tinley Park; no pay figure is posted, so ask the range against the $23–30 target. Examining and reconciling transactions, and the accounts receivable backup duty, match his work. Full-cycle payables, Viewpoint, Key-Style, payroll and tax reporting would be new; no experience level is stated.
+- **Résumé evidence to use**  Lead with reconciled accounts and verified balances and transactions, payments applied to open invoices, discrepancy research with accurate documentation, and payment questions answered by phone and email. Do not claim payables, vendor invoices, Viewpoint, Key-Style, payroll, tax reporting or check runs unless true.
+- **Advertised pay and source**  Pay not posted · full-time, on-site. Found December 12: Jooble search on December 12 (accounts receivable, Tinley Park 50 mi), then the LinkedIn posting read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t83)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4499075180/>)
+
+### Ignite Medical Resorts — Accounts Payable Associate II
+
+Park Ridge · work mode not stated (home office) · **Listed on job board** · Card `near-T84` · Now Near misses, details still to read
+
+- **Qualifications**  Minimum of 3 years Accounts Payable experience; high-volume data entry; experience with Bill.com; proficiency in Microsoft Office (Excel)
+- **Preferred or worth confirming**  Experience with Sage Intacct
+- **Work and responsibilities**  High-volume invoice processing and data entry; ensures invoices follow set procedures; answers vendor and staff inquiries; requests W-9s and helps set up e-payments; helps with mid-month reporting and reconciliations; helps automate tasks and document processes.
+- **Pay, schedule and availability**  Pay not posted ('competitive wages'); benefits include health, dental and vision, 401(k) with employer match, PTO, holiday pay, HSA, disability, employer-paid life insurance and on-demand pay; work mode and hours not stated; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). Park Ridge, an 80-minute drive from Tinley Park; work mode not stated. Pay is not posted, only competitive wages, so ask the range against the $23–30 target. Data entry, reconciliations, following procedures, staff and customer inquiries and Excel match. Three years of AP, Bill.com and Sage Intacct are the asks to address.
+- **Résumé evidence to use**  Lead with accurate data entry and account records, reconciliations, discrepancy research, payments applied to open invoices, inquiries answered by phone and email, following procedures and Excel. Do not claim payables, vendor work, W-9 requests, Bill.com, Sage Intacct or reporting unless true.
+- **Advertised pay and source**  Pay not posted ('competitive wages') · schedule not stated. Found December 12: HiringCafe accounts payable search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:247).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t84)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-associate-ii-ignite-medical-resorts-park-ridge-l8nahcitm7j6xnyq>)
+
+### Murgado Automotive Group — Payroll Clerk / Payroll Specialist
+
+Barrington · work mode not stated (dealership group) · **Listed on job board** · Card `near-T85` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or GED required; 5+ years of payroll processing experience; working knowledge of payroll systems; strong Excel skills and attention to detail; solid understanding of payroll tax and wage regulations; ability to maintain confidentiality and meet strict deadlines
+- **Preferred or worth confirming**  Associate's degree in Accounting; automotive dealership or multi-location payroll experience; Paycom experience a plus
+- **Work and responsibilities**  Processes weekly and bi-weekly payroll for multiple dealership locations; keeps payroll compliant with federal, state and local law; maintains payroll records and audit documentation; resolves employee payroll questions; reviews timecards; works with HR and Accounting on payroll reporting and reconciliation.
+- **Pay, schedule and availability**  Pay not posted; benefits include medical, dental, vision, 401(k) with match, paid time off and paid holidays; family-owned group; work mode and hours not stated; apply through Indeed (per the posting); no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Barrington, a 90-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. His high school diploma meets the education asked, and reconciliation, records, confidentiality and deadlines carry over. Payroll is a new field: 5+ years of processing, payroll tax and systems are the asks.
+- **Résumé evidence to use**  Lead with reconciled accounts, discrepancy research, accurate records and documentation, confidential account information, deadlines and Excel, Word and Outlook. Do not claim payroll processing, payroll tax, timecards, Paycom or dealership payroll unless true.
+- **Advertised pay and source**  Pay not posted ('competitive salary') · schedule not stated. Found December 12: HiringCafe payroll search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:265); WebSearch for the employer and title.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t85)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-clerk-payroll-specialist-murgado-automotive-group-barrington-qin87qnmxs9ktbb2>)
+
+### Stord (The Consumer Experience Company; headquartered in Atlanta) — Payroll and Benefits Compliance Specialist
+
+Remote, hiring across the United States (no state limit shown) · **Listed on job board** · Card `near-T91` · Now Near misses, details still to read
+
+- **Qualifications**  Hands-on experience in multi-state U.S. payroll tax, payroll compliance, benefits compliance, or related audit and controls work, with working knowledge of how payroll deductions and benefits administration interact; working knowledge of federal and state payroll and benefits compliance, including wage payment and final pay, leave and wage-hour rules; hands-on experience running reconciliations across payroll, HRIS or vendor systems and tracing differences to their source; Excel proficiency including lookup formulas, pivot tables and checks for missing, duplicate or mismatched records; hands-on experience testing payroll or HRIS changes against expected results; ability to manage recurring deadlines and keep audit-ready records; clear written communication and sound judgment with confidential employee information
+- **Preferred or worth confirming**  2-3 years of ADP SmartCompliance; hands-on Workday reporting, reconciliation or testing; Fidelity or comparable platforms; U.S. 401(k) administration, health and welfare, COBRA or leave compliance; multi-entity U.S. payroll, state and local payroll tax registrations, acquisitions or entity launches; equity grant tracking, Board approval materials or Carta; Power Query or scheduled-report automation
+- **Work and responsibilities**  Independent control review of multi-entity U.S. payroll and benefits: reconciles payroll tax liabilities against ADP filings and deposits, verifies state and local registrations, reviews final pay on terminations, cross-checks Workday, carrier, COBRA, HealthEquity and Fidelity records, reviews PFML and leave compliance, reconciles the equity grant tracker, monitors regulatory changes, writes guidance for processors, and tests Workday and ADP changes
+- **Pay, schedule and availability**  Remote, hiring across the United States; junior level; pay not posted; travel as needed, including benefits open enrollment events and onsite team meetings; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring across the United States, junior level; pay is not posted, so ask the range against the $23–30 target. Reconciling, tracing differences, accurate records, confidential information and written communication carry over. Multi-state payroll tax, benefits compliance and ADP or Workday are new; travel as needed is listed.
+- **Résumé evidence to use**  Lead with account reconciliation and discrepancy research, short payment and billing dispute research, accurate documentation, confidential account information, deadlines and Excel. Do not claim payroll tax, benefits, ADP, Workday, HRIS testing or lookup and pivot table work unless true.
+- **Advertised pay and source**  Pay not posted. Found December 12: Built In Chicago job 13165786 (boards:56) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t91)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/payroll-and-benefits-compliance-specialist/13165786>)
+
+### O'Brien Veterinary Group (veterinary hospital locations in NW Indiana) — Payroll Administrator
+
+Westville, Indiana · must be local to or willing to travel to the NW Indiana hospitals; work mode not stated · **Listed on job board** · Card `near-T92` · Now Near misses, details still to read
+
+- **Qualifications**  Minimum of 1-3 years of payroll administration experience; strong attention to detail, confidentiality, customer service and organizational skills; Microsoft Excel (basic formulas and functions such as VLOOKUP or XLOOKUP); local, or willing to travel to NW Indiana to visit multiple hospital locations as needed
+- **Preferred or worth confirming**  Multi-state payroll experience; experience managing onboarding and offboarding; Paycor or Paychex familiarity (a plus, not required)
+- **Work and responsibilities**  Processes biweekly payroll in Paycor, reviewing hours, pay rates, shift differentials, reimbursements and work-location allocation; handles payroll adjustments, retroactive and bonus payments, final paychecks and off-cycle payrolls; supports payroll reconciliations, audits and compliance; prepares payroll and ad-hoc reports; sets up payroll for new hires and processes separations; primary contact for employee payroll questions
+- **Pay, schedule and availability**  Westville, IN (NW Indiana); pay not posted; benefits: healthcare, vision and dental, 401(k) with a 4% company match, veterinary care discounts, PTO and a referral program; full-time or part-time not stated; closing date not shown
+- **Résumé match**  Reach (a level up or a new field). Westville, Indiana, a 65-minute drive from Tinley Park, with visits to NW Indiana hospitals; pay is not posted, so ask the range against the $23–30 target. Attention to detail, confidentiality, customer service, reconciliation and Excel match. Payroll processing, Paycor and the 1–3 years of payroll administration asked are new.
+- **Résumé evidence to use**  Lead with attention to detail, confidential account information, customer and internal inquiries by phone and email, reconciliation, accurate records and Excel. Do not claim payroll, Paycor or Paychex, off-cycle or final pay, onboarding, VLOOKUP or XLOOKUP unless true.
+- **Advertised pay and source**  Pay not posted (page says competitive compensation based on experience and industry benchmarks). Found December 12: HiringCafe card from a Tinley Park payroll search (boards:286), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t92)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-administrator-obrien-veterinary-group-westville-indiana-21en9cozcrou0mfr>)
+
+### RCM Staff BPO — Medical Billing Specialist (athenahealth, Neurology)
+
+Remote (United States) · **Listed on job board** · Card `near-T99` · Now Near misses, details still to read
+
+- **Qualifications**  At least 2 years of experience with U.S. healthcare insurance; experience with full-cycle physician billing, including claim submission, denial management, A/R follow-up, and payment posting; familiarity with commercial insurance and government health plans; experience using payer portals and insurance websites; strong written and spoken English; excellent attention to detail and follow-up skills; ability to work independently and manage multiple patient accounts; reliable internet connection and a suitable remote workspace
+- **Preferred or worth confirming**  Experience billing for neurology or sleep medicine practices; experience using athenahealth (athenaOne); familiarity with Texas insurance plans, including Texas Medicaid; experience billing diagnostic testing such as EEG, EMG and nerve conduction studies, and sleep studies
+- **Work and responsibilities**  Full-cycle physician billing in athenaOne for a neurology and sleep medicine practice in Texas: charge and claim review, claim submission, clearinghouse rejections, denial follow-up and appeals, payment posting and reconciliation, eligibility checks, and patient balance questions.
+- **Pay, schedule and availability**  Full-time; must be available during Central Time business hours; remote; final schedule set by practice needs; no pay or benefits shown; page says Hiring Remotely in USA but also Philippines-based applicants preferred.
+- **Résumé match**  Reach (a level up or a new field). Remote, hiring in the USA, for a Texas neurology practice on Central Time hours; pay is not posted, so ask the range against the $23–30 target. Payment posting, reconciliation, past-due follow-up, short-pay research and balance questions match the tasks. Healthcare insurance, claims, denials and athenaOne are new; the page also prefers Philippines-based applicants.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciliation, follow-up on past-due balances, short-pay and billing dispute research, balance questions by phone and email, and attention to detail. Do not claim healthcare billing, claims, denials, appeals, athenaOne, payer portals or eligibility checks unless true.
+- **Advertised pay and source**  Pay not posted · full-time, remote. Found December 12: Built In Chicago listing from the December 12 search for remote billing jobs (lead boards:30), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t99)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/medical-billing-specialist-athenahealth-neurology/13153753>)
+
+### AmeriNat — Collections Specialist
+
+Palatine · on-site (work mode not stated) · **Listed on job board** · Card `near-T100` · Now Near misses, details still to read
+
+- **Qualifications**  Minimum of 12 months of collections, mortgage servicing, financial services, banking operations, call center, customer service, or related experience; high school diploma or equivalent required; strong customer service, interpersonal communication, listening, and negotiation skills; ability to follow established procedures, documented workflows, client requirements, investor guidelines, and servicing standards; working knowledge of Microsoft Outlook, Word, and Excel; sedentary office environment with frequent computer use
+- **Preferred or worth confirming**  Two or more years of collections or mortgage servicing experience preferred; associate degree or higher education preferred; Black Knight MSP experience preferred; bilingual English/Spanish considered a plus
+- **Work and responsibilities**  Contacts borrowers about past-due mortgage payments by inbound and outbound calls, manages delinquency queues up to about 90 days delinquent, negotiates payment arrangements, collects and documents payment commitments, researches account activity and servicing records, and refers borrowers to the Loss Mitigation department.
+- **Pay, schedule and availability**  Pay and schedule not posted; sedentary office environment, business casual; benefits: 401k, performance incentives, medical, life and long-term disability, dental, PTO and holiday pay, advancement opportunities; Fair Chance ordinance statement; no supervisory duties.
+- **Résumé match**  Close (heavy day-to-day overlap). Palatine, on-site, an 85-minute drive from Tinley Park; pay is not posted, so ask the range against the $23–30 target. Calls on past-due balances, documented payment commitments, account research and Spanish with customers match. Mortgage servicing, delinquency queues and negotiating arrangements are new; 2 or more years of collections is preferred, not required.
+- **Résumé evidence to use**  Lead with calls on past-due balances and documented payment commitments, inbound and outbound customer calls, Spanish with customers, account and payment research, procedures and Outlook, Word and Excel. Do not claim mortgage servicing, negotiating arrangements, loss mitigation, Black Knight MSP or delinquency queues unless true.
+- **Advertised pay and source**  Pay not posted; schedule not stated. Found December 12: HiringCafe collections search on December 12 (lead boards:318), then the HiringCafe job page read in Chrome; one WebSearch found no other copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t100)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/collections-specialist-amerinat-palatine-illinois-ge8bt9cqh9u1k8y7>)
+
+### ALIYA Healthcare Consulting — Accounts Payable Specialist
+
+Skokie · on-site (corporate office) · **Listed on job board** · Card `near-T101` · Now Near misses, details still to read
+
+- **Qualifications**  3+ years of accounts payable or accounting experience required; strong understanding of accounts payable processes and basic accounting principles; strong data entry and reconciliation skills; excellent attention to detail and accuracy; strong organizational and time-management skills; ability to meet deadlines and prioritize multiple tasks; strong written and verbal communication skills; ability to maintain confidentiality and handle sensitive financial information; proficiency with Microsoft Office, particularly Excel and Outlook; ability to work independently and collaborate with a corporate accounting team
+- **Preferred or worth confirming**  Associate's or Bachelor's degree in accounting, finance, business administration or a related field; healthcare, skilled nursing or long-term care experience (strongly preferred); experience processing a high volume of invoices; accounting software such as QuickBooks, Sage Intacct, NetSuite or Great Plains; bill.com and Adelpo
+- **Work and responsibilities**  Processes and codes invoices, verifies them against purchase orders, contracts and receipts, enters invoices and payments, prepares checks and ACH payments, reconciles vendor statements, communicates with vendors about payment status and W-9s, and supports month-end and year-end closing.
+- **Pay, schedule and availability**  Full-time, Monday through Friday, corporate office in Skokie (on-site); competitive salary based on experience (not posted); benefits package for eligible employees; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Skokie, on-site, a 100-minute drive from Tinley Park; pay is not posted, so ask the range against the $23–30 target. Reconciliation, data entry, discrepancy research, confidentiality, Excel and Outlook match. The asks to address: 3+ years of AP or accounting, invoice coding, checks and ACH, month-end close and healthcare experience.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research in both jobs, accurate data entry and records, confidential account information, deadlines, phone and email communication and Excel and Outlook. Do not claim payables, invoice coding, checks, ACH, vendor statements, month-end close or healthcare experience unless true.
+- **Advertised pay and source**  Pay not posted ('competitive salary based on experience') · full-time, Monday-Friday. Found December 12: HiringCafe accounts payable search on December 12 (lead boards:235), then the HiringCafe job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t101)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-aliya-healthcare-consulting-skokie-404kfgp0ew7b7a2n>)
+
+### ORS Nasco — Accounts Payable Processor I
+
+Elk Grove Village · on-site (25 Northwest Point Blvd., Suite 100) · **Listed on job board** · Card `near-T102` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma or equivalent required; basic understanding of accounting principles and accounts payable processes; proficiency in Microsoft Office applications, especially Excel; strong attention to detail and organizational skills; ability to communicate clearly and professionally both verbally and in writing
+- **Preferred or worth confirming**  Associate's degree in accounting, finance or a related field; experience with accounting software or ERP systems such as SAP, Oracle or QuickBooks; prior experience in an accounts payable or finance-related role; knowledge of regulatory requirements and internal controls related to accounts payable; ability to multitask; strong problem-solving skills
+- **Work and responsibilities**  Reviews and processes vendor invoices and payment requests; verifies invoice details, including purchase orders, contracts and payment terms; maintains accounts payable records; communicates with vendors and internal departments to resolve discrepancies; assists with month-end close and audit support.
+- **Pay, schedule and availability**  On-site in Elk Grove Village; entry-level position; health, dental, vision and 401K listed in the header; pay and schedule not shown; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Elk Grove Village, on-site, a 70-minute drive from Tinley Park; pay is not posted: ask the range against the $23–30 target. His high school diploma meets the education required, and payments applied to open invoices, discrepancy research, payment terms and Excel match. Vendor invoices, purchase orders and month-end close are new; the role is entry-level.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, discrepancy research with accurate documentation, payment terms, reconciled accounts, internal and customer communication and Excel. Do not claim vendor invoices, purchase orders, contracts, month-end close, audit support, SAP, Oracle or QuickBooks unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated. Found December 12: HiringCafe accounts payable search on December 12 (lead boards:259), then the HiringCafe job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t102)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-processor-i-ors-nasco-elk-grove-village-illinois-2ta2ktgr17yzub79>)
+
+### White Lodging — Payroll Administrator
+
+Merrillville, Indiana · work mode not stated on the copy read · **Listed on job board** · Card `near-T103` · Now Near misses, details still to read
+
+- **Qualifications**  Working knowledge of federal, state and local payroll tax regulations; strong attention to detail with the ability to meet strict deadlines; proficiency in Excel and payroll systems; excellent problem-solving, time management and multitasking skills; high level of integrity and ability to maintain confidentiality; strong verbal and written communication skills with a customer-service focus
+- **Preferred or worth confirming**  Lawson experience (preferred); Kronos (a plus)
+- **Work and responsibilities**  Runs end-to-end gross-to-net payroll for 30+ multi-state locations; reconciles payroll calculations, including federal, state and local tax withholdings; works with property management teams to resolve missed punches, approvals and payroll exceptions; processes off-cycle payments and retroactive pay adjustments; runs payroll reports and system queries; answers payroll questions from associates and managers.
+- **Pay, schedule and availability**  Merrillville, Indiana; work mode and schedule not stated; pay not posted; benefits: Day 1 medical, dental and vision, paid parental leave, vacation and PTO with rollover, tuition reimbursement, wellness tools, referral bonuses, 401(k) with company match, leadership development and hotel discounts; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Merrillville, Indiana, a 40-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. His reconciliation, discrepancy research, customer and internal inquiries, confidential information and Excel carry over. Gross-to-net payroll, payroll tax rules and Lawson are new.
+- **Résumé evidence to use**  Lead with account reconciliation and discrepancy research (2+ years), customer and internal inquiries, confidential credit information, time-sensitive work and Excel, Word and Outlook. Do not claim payroll processing, payroll tax, off-cycle pay, timekeeping, Lawson, Kronos or payroll reports unless true.
+- **Advertised pay and source**  Pay not posted · schedule not shown. Found December 12: HiringCafe payroll search for Tinley Park on December 12 (lead boards:277), then the HiringCafe job page read in Chrome; one WebSearch for the employer's copy found only third-party boards.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t103)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-administrator-white-lodging-merrillville-indiana-q0aqas1trq9bj6co>)
+
+### Humboldt Park Health — Payroll Specialist
+
+Chicago (Humboldt Park) · work mode not stated · **Listed on job board** · Card `near-T104` · Now Near misses, details still to read
+
+- **Qualifications**  High School/GED Diploma is required; minimum of 5 years of experience
+- **Preferred or worth confirming**  College degree
+- **Work and responsibilities**  Oversees the day-to-day operations of the payroll department and runs multiple payrolls; makes sure federal, state and local taxes, Social Security and deductions are withheld; performs and oversees payroll reconciliations and audits and the payroll feeds to finance; administers garnishments, child support and tax levies; completes quarterly and annual federal and state tax reporting, including W-2s; coordinates with other departments and develops payroll system processes.
+- **Pay, schedule and availability**  Pay not posted; schedule and work mode not stated on this copy; benefits: medical, dental and vision, employer-paid life and AD&D, FSA, 403(b) with employer match, PTO that grows with service, education reimbursement (subject to eligibility) and wellness programs; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Humboldt Park in Chicago, an 80-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. His high school diploma meets the education asked, and reconciliation, discrepancy research and accurate records overlap. Running payrolls, tax reporting and the five years asked are the gaps.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research (2+ years, both jobs), accurate documentation, confidential credit information, communication with customers and internal departments, and Excel, Word and Outlook. Do not claim payroll runs, garnishments, tax filings, W-2s, audits or oversight of a department unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated on this copy. Found December 12: HiringCafe payroll search for Tinley Park on December 12 (lead boards:292), then the HiringCafe job page read in Chrome; one WebSearch found only third-party copies.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t104)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-humboldt-park-health-chicago-illinois-rxi6khzsytu9iuce>)
+
+### First Hospitality — Payroll Specialist
+
+Chicago · hybrid (four office days a week) · **Listed on job board** · Card `near-T118` · Now Near misses, details still to read
+
+- **Qualifications**  Minimum 3 years of payroll experience with a multi-state employer; customer-focused mindset with strong service orientation; high level of integrity, professionalism and confidentiality; strong collaboration skills; ability to prioritize tasks in high-volume workloads; exceptional organizational skills and attention to detail; works independently within established procedures; proficiency in Microsoft Office 365, especially Excel.
+- **Preferred or worth confirming**  Full-cycle payroll processing experience (strongly preferred); UltiPro or Kronos systems experience.
+- **Work and responsibilities**  Process weekly and bi-weekly multi-state payroll for about 50 hotels in UKG Dimensions; perform pre- and post-payroll audits; administer the UKG time and attendance system; analyze and audit tax withholding, direct deposit and wage distribution; reconcile and file labor and unemployment reports; process garnishments; assist with year-end W-2 and W-2C processing; investigate payroll discrepancies; ensure compliance with federal, state and local payroll rules.
+- **Pay, schedule and availability**  Chicago; hybrid, four in-office days a week with one remote day possibly offered; pay not posted; benefits: insurance enrollment, paid time off and holiday pay from day 1, 401(k) after 30 days, hotel and travel discounts; closing date not shown; work authorization not stated.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park, hybrid with four office days a week. Pay is not posted, so ask the range against the $23–30 target. Reconciliation, discrepancy investigation, customer service, confidentiality and Excel carry over. Payroll itself, three years of multi-state payroll and UKG are the gaps; offer 2+ years of reconciliation and apply.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy investigation (2+ years), customer service by phone and email, confidential account information, established credit policies and procedures, organizational skills and Excel, Word and Outlook. Do not claim payroll, UKG, UltiPro, Kronos, garnishments, W-2s or tax withholding work unless true.
+- **Advertised pay and source**  Pay not posted · hybrid, four in-office days a week; insurance, PTO and holiday pay from day 1. Found December 12: Lead boards:288 (HiringCafe payroll search, Tinley Park, 50 miles): opened the HiringCafe job page; no employer copy searched.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t118)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-specialist-first-hospitality-chicago-illinois-wfzm41p8m9qygupt>)
+
+### Terran Industries — Staff Accountant (Entry Level)
+
+Lisle · on-site · **Listed on job board** · Card `near-T119` · Now Near misses, details still to read
+
+- **Qualifications**  Bachelor's degree in Accounting, Finance, or a related field (required); 0 to 2 years of relevant accounting experience; understanding of GAAP and basic accounting principles; proficient in Microsoft Excel and accounting software such as QuickBooks, NetSuite or similar; strong attention to detail and analytical skills; ability to meet deadlines and manage time; excellent verbal and written communication.
+- **Preferred or worth confirming**  Internship or co-op experience in an accounting or finance role; familiarity with ERP systems.
+- **Work and responsibilities**  Assist with general ledger entries, account reconciliations, monthly, quarterly and annual financial statements, and accounts payable and accounts receivable processing; support month-end and year-end close, audit and tax schedules, and ad-hoc reports.
+- **Pay, schedule and availability**  Full-time, permanent; on-site in Lisle (work location in person); salary $60,000 to $65,000 a year; benefits: paid holidays, paid time off, health, dental, disability insurance, 401(k), on-site gym; closing date not shown; work authorization not stated.
+- **Résumé match**  Adjacent (the same skills in a different function). Lisle, on-site, a 45-minute drive from Tinley Park. $60,000–$65,000 a year is about $29–$31 an hour, starting inside the $23–30 target. Account reconciliations, receivables work and accurate records overlap the entry-level duties, and 0–2 years is asked. The required bachelor's degree is the main gap; GAAP and accounting software are new.
+- **Résumé evidence to use**  Lead with account reconciliations (2+ years, both jobs), accounts receivable work, payments applied to open invoices, discrepancy research, accurate records and Excel, Word and Outlook. Mention community college. Do not claim ledger entries, GAAP, close, audit or tax schedules, QuickBooks or NetSuite unless true.
+- **Advertised pay and source**  $60,000–$65,000/year · full-time, on-site. Found December 12: Lead boards:143 (SimplyHired search for accounts receivable in Tinley Park did not show it on page 1); then a SimplyHired search for staff accountant in Lisle, found the card and read the SimplyHired job page.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t119)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/9bajyRWweHl3URLuLoHaIr2JwhymjYk6trQQjTapn5Fsu3TKqMATgg>) · [Y-Axis aggregator copy (seen in a search summary, not opened)](<https://jobs.y-axis.com/jobs/staff-accountant-terran-industries>)
+
+### Avalign Technologies — Accounts Payable/Receivable Specialist
+
+Rosemont · work mode not stated · **Listed on job board** · Card `near-T120` · Now Near misses, details still to read
+
+- **Qualifications**  5 years of Accounts Receivable/Payable Experience; Experience with Microsoft Office. Also under Who You Are: a self-starter who thrives in a fast-paced environment; an effective communicator, written and verbal; able to plan and execute plans across teams.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Accounts payable: match invoices to receiving detail in Epicor (ERP), enter invoices, prepare weekly payments by check and wire/ACH, reconcile accounts, assist with month-end close. Accounts receivable: generate and distribute invoices, monitor customer accounts for non-payment, research and resolve payment discrepancies, process cash receipts and lockbox payments, generate aging reports, prepare credit memos.
+- **Pay, schedule and availability**  Work mode and schedule not stated; pay not posted. Benefits: comprehensive medical, dental and vision, paid vacation and 10 observed paid holidays, employer-funded basic life and AD&D, STD and LTD, tuition reimbursement, 401(k) with company match, employee referral bonus. Background, drug and education checks. Closing date not shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Rosemont, an 80-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. The receivables half matches: monitoring accounts, collection calls, payments applied to open invoices, payment discrepancies and reconciliation. Payables, Epicor and the five years of AR/AP asked are the gaps.
+- **Résumé evidence to use**  Lead with monitoring customer accounts, collection calls on past-due balances, payments applied to open invoices, payment discrepancy research, account reconciliation and Excel, Word and Outlook. Do not claim payables, Epicor, check, wire or ACH payments, lockbox, aging reports, credit memos or month-end close unless true.
+- **Advertised pay and source**  Pay not posted · schedule not stated. Found December 12: Lead boards:248 (HiringCafe accounts payable search, Tinley Park 50 miles, December 12): found the card on the search page, then read its HiringCafe job page in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t120)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-receivable-specialist-avalign-technologies-rosemont-ogcftoxp9wjkm9eb>)
+
+### Tonn and Blank Construction — Accounts Receivable Coordinator
+
+Michigan City, Indiana · on-site · **Open on employer site** · Card `near-T128` · Now Near misses, details still to read
+
+- **Qualifications**  3+ years of accounting experience; thorough knowledge of accounting principles; knowledge of the general construction industry; understanding of generally accepted accounting principles and attention to detail; strong mathematical and organizational skills; excellent time-management and the ability to prioritize tasks; excellent verbal and written communication skills; successful drug, alcohol, MVR and background checks; willingness to accept responsibility to acquire specialized training
+- **Preferred or worth confirming**  Bachelor's degree from an accredited institution in Accounting; experience in construction accounting; Indiana Notary; Sage (Timberline) experience
+- **Work and responsibilities**  Prepares affiliated and non-affiliated job billings with cost support and waivers of lien, applies cash deposits daily and follows up on receipt discrepancies, reviews TimberScan with AP for invoice processing, generates AR statements for Staff Accountant review, and sets up and closes jobs in Sage (Timberline).
+- **Pay, schedule and availability**  On-site at the Michigan City, IN office; exempt, full-time; supervisor is the Controller. Benefits: healthy work/life balance, generous vacation time, medical, vision, dental and life insurance, education opportunities, professional development, profit-sharing retirement contributions. Pay not posted; closing date not shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Michigan City, Indiana, on-site, a 65-minute drive from Tinley Park; pay not posted, so ask the range against the $23–30 target. Payment application, receipt discrepancies and statements match his receivables work. Job billings, lien waivers, Timberline and construction are new; it asks 3+ years of accounting, and he has 2+ in credit and receivables.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, follow-up on payment discrepancies, customer account statements and balances, reconciliation, accurate records, time management and Excel, Word and Outlook. Do not claim job billing, lien waivers, TimberScan, Sage (Timberline), construction accounting or a notary commission unless true.
+- **Advertised pay and source**  Pay not posted · exempt, full-time, on-site. Found December 12: HiringCafe lead (Tinley Park, 50 miles, accounts receivable search) opened in Chrome on December 12; find for 'no longer active' returned nothing; employer careers page then read, which lists the role.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t128)
+
+**Sources**  [Job description](<https://www.tonnandblank.com/careers>) · [HiringCafe listing](<https://hiringcafe.com/job/accounts-receivable-coordinator-tonn-and-blank-michigan-city-indiana-hlebxbyij82o73sk>)
+
+### ARCO Companies (ARCO/Murray) — Project Accountant
+
+Downers Grove · on-site (Downers Grove office) · **Open on employer site** · Card `near-T129` · Now Near misses, details still to read
+
+- **Qualifications**  High school diploma required; Microsoft Office and Excel knowledge; ability to work independently, set priorities and see projects through; ability to work under deadlines and high pressure; strong communication and organizational skills; ability to build relationships with a wide variety of people
+- **Preferred or worth confirming**  5-15 years of accounting experience; construction accounting experience (a plus); subcontractor experience; Viewpoint software; Textura and title company experience (a plus)
+- **Work and responsibilities**  Prepares billings to owners with project managers; processes all overhead and job-cost invoices through the month; works daily with vendors and subcontractors on billing and payment issues; collects, logs and verifies lien waivers from subcontractors and suppliers for every payout; reconciles and closes accounts payable and accounts receivable monthly and assists with the cash reconciliation; maintains the monthly collection reports; answers project managers on job-cost and subcontractor issues; handles work delegated by the controller.
+- **Pay, schedule and availability**  Downers Grove office; pay not posted; performance-based bonus program; ESOP; traditional and Roth 401k; tuition reimbursement; medical, dental and vision; 12-week paid maternity leave; paid sabbatical after five years; described as a long-term opportunity; closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Downers Grove, on-site, a 50-minute drive from Tinley Park; pay not posted, so ask the range against the $23–30 target. The high school diploma requirement is met, and his collections, billing dispute research and AR reconciliation overlap. Owner billings, payables, lien waivers and Viewpoint are new; 5–15 years of accounting is preferred, not required.
+- **Résumé evidence to use**  Lead with collection calls on past-due balances, billing dispute and payment discrepancy research, receivables reconciliation, accurate records, working with customers and internal teams, and Excel, Word and Outlook. Do not claim owner billing, lien waivers, payables, subcontractor accounting, Viewpoint or collection reports unless true.
+- **Advertised pay and source**  Pay not posted · on-site, Downers Grove office; full-time not stated. Found December 12: LinkedIn search lead read on ARCO's own Greenhouse board on December 12; archived as lead on 2026-12-12; a CareerBuilder copy found by WebSearch had expired.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t129)
+
+**Sources**  [Job description](<https://job-boards.greenhouse.io/arco/jobs/4544370009>) · [LinkedIn search (lead, archived as lead on 2026-12-12)](<https://www.linkedin.com/jobs/search/?keywords=Project%20Accountant%20ARCO%20Murray>)
+
 ### Roseland Christian Ministries — Finance & Accounting Coordinator
 
 Chicago · Roseland, 10858 S Michigan Ave · hybrid · **Listed on job board** · Card `near-T11` · Now Near misses, part time or temporary
@@ -5615,6 +7865,141 @@ Chicago · Roseland, 10858 S Michigan Ave · hybrid · **Listed on job board** �
 - **Online application**  Not walked through yet. [Entry](application-audit.md#near-t11)
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=961c5b6fe7a1fdc4>)
+
+### City of Highland Park — Community Development Clerk (Part-Time)
+
+Highland Park · 1150 Half Day Rd · on-site · **Open on employer site** · Card `near-T44` · Now Near misses, part time or temporary
+
+- **Qualifications**  Graduation from high school or GED equivalent is required; experience in clerical work with moderate skill in typing, knowledge of Microsoft Office and modern office practices; strong customer service and organizational skills, attention to detail, basic math skills, and data entry experience required; skill in performing clerical tasks including filing, typing, and data entry; knowledge of customer service practices and ability to interact effectively with the public; proficiency in Microsoft Office and modern office procedures; ability to communicate clearly and professionally, both orally and in writing
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Provide customer service support by answering phones, scheduling appointments, greeting the public, and assisting with permit processing. Assist with cashiering and financial transactions, and perform clerical and administrative tasks including filing, data entry, research, preparing mailings and assembling packets.
+- **Pay, schedule and availability**  Part-time, about 999 hours a year (about 19 hours a week); hourly $20.16–$25.20; general office setting in the Public Services Building, Highland Park; Opening Date 11/25/2026, closing continuous; job number 2026-33; benefits tab not shown in the page text; no Spanish, travel or work-authorization terms shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Highland Park, a 100-minute drive from Tinley Park, on-site and part-time at about 19 hours a week. $20.16–$25.20 an hour starts under the $23 floor, with the top inside the target. Phone and email customer service, data entry, accurate records and Microsoft Office carry over; permit, counter and cashiering work are new.
+- **Résumé evidence to use**  Lead with customer service by phone and email, data entry and accurate records, the shared inbox and research on accounts, math accuracy with balances, and Excel, Word and Outlook. Do not claim typing speed, filing, permit processing, cashiering, in-person front counter work, mailings or Tyler Munis unless true.
+- **Advertised pay and source**  $20.16–$25.20/hr · part-time, about 19 hours a week (about 999 hours/year), on-site. Found December 12: Lead public2:22 (GovernmentJobs listing from the December 12 search), read in Chrome on the city's own GovernmentJobs posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t44)
+
+**Sources**  [Job description](<https://www.governmentjobs.com/jobs/5562475-0/community-development-clerk-part-time>)
+
+### Park District of Highland Park — Accounts Payable-Accountant
+
+Highland Park · Administration office · on-site · **Open on employer site** · Card `near-T70` · Now Near misses, part time or temporary
+
+- **Qualifications**  High school diploma or equivalent; minimum 2 years accounts payable or accounting experience; proficiency with Microsoft Office Suite; ability to learn accounting system and P-Card program; ability to lift up to 25 pounds (from the HiringCafe copy; the park district page lists no qualifications)
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Accounts payable work for the Finance team at the administration office. The park district page describes the role as keeping numbers organized and accurate; the HiringCafe copy names the P-Card program and an accounting system. No duties list on the employer page.
+- **Pay, schedule and availability**  Part-time; hourly salary range $22.50 to $30.00 on the park district page (HiringCafe card showed $23-$30/hr); benefits: health and fitness membership at a discounted rate, outdoor pool membership and seasonal beach access, program and facility discounts. No closing date or posting date on the employer page.
+- **Résumé match**  Adjacent (the same skills in a different function). Highland Park, a 100-minute drive from Tinley Park, on-site and part-time. $22.50–$30 an hour starts just under the $23 floor and reaches the $30 top. Payments applied to open invoices, reconciliation and accurate records match the work; 2+ years of payables or accounting, a P-Card program and an accounting system are new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, account reconciliation, organized and accurate records, discrepancy research, and Excel, Word and Outlook. Mention the company's credit system once. Do not claim accounts payable, accounting, P-Card or purchase-card work, vendor invoices or an accounting system unless true.
+- **Advertised pay and source**  $22.50–$30.00/hr · part-time, on-site. Found December 12: Lead boards:260: HiringCafe accounts payable card, then the Park District's own jobs page (Accounts Payable-Accountant) read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t70)
+
+**Sources**  [Job description](<https://www.pdhp.org/get-involved/jobs/accounts-payable-accountant/>)
+
+### Oak Lawn Community High School District 229 — On-Call Secretary
+
+Oak Lawn · Oak Lawn Community High School · on-site (campus) · **Open on employer site** · Card `near-T71` · Now Near misses, part time or temporary
+
+- **Qualifications**  High school diploma; must be available on an as-needed basis, with assignments beginning as early as 7:30 am on weekdays; proficient computer skills and basic office procedures; strong interpersonal and communication skills, able to work effectively and professionally with students, staff, and visitors; strong organizational skills with the ability to manage multiple tasks and priorities
+- **Preferred or worth confirming**  Previous secretarial, administrative or office experience
+- **Work and responsibilities**  On-call secretary work at Oak Lawn Community High School, assigned as needed; the duties are only in the attached on-call secretary job description, which was not opened (no downloads).
+- **Pay, schedule and availability**  Secretarial/Clerical on-call position; as-needed assignments beginning as early as 7:30 am on weekdays; closing open (no date); no pay or benefits stated on the page
+- **Résumé match**  Adjacent (the same skills in a different function). Oak Lawn, a 30-minute drive from Tinley Park, on-site at the high school, on call from as early as 7:30 AM. Pay is not posted, so ask the rate. Phone and email inquiries, a shared inbox, accurate records and Microsoft Office match; school office experience is new.
+- **Résumé evidence to use**  Lead with phone and email inquiries, the shared inbox with customers and internal teams, accurate records and data entry, following procedures, time-sensitive work and Microsoft Office. Keep credit specifics short. Do not claim school, student or secretarial experience unless true.
+- **Advertised pay and source**  Pay not posted on the page (only in the attached job description, not opened) · on-call, as needed, assignments from as early as 7:30 AM weekdays. Found December 12: Lead public2:364 (JobID 1158): AppliTrack openings list for Oak Lawn CHSD 229 (5 openings), Show/Hide expanded for this JobID, read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t71)
+
+**Sources**  [Job description](<https://www.applitrack.com/d229/onlineapp/jobpostings/view.asp?AppliTrackJobId=1158&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+### St. Coletta's of Illinois — Staff Accountant (part-time)
+
+Tinley Park · on-site · **Listed on job board** · Card `near-T77` · Now Near misses, part time or temporary
+
+- **Qualifications**  Bachelor's degree in accounting, finance or a related field (required); prior experience in accounting, data entry and Microsoft Office applications, including Excel (required); valid IL or IN driver's license
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Supports day-to-day accounting: enters financial transactions, prepares and posts routine journal entries, reconciles bank, credit card and general ledger accounts, assists with accounts payable and receivable, supports month-end and year-end close, tracks prepaid expenses, accruals and fixed assets, resolves account discrepancies, and prepares basic reports and audit or tax support.
+- **Pay, schedule and availability**  Part-time, on-site in Tinley Park, IL. Pay $30 an hour. Benefits listed for full-time staff: health, dental, disability and life insurance, vacation, personal and sick days, 10 paid holidays. Hours not stated. Closing date and work authorization not shown.
+- **Résumé match**  Reach (a level up or a new field). On-site in Tinley Park, his own town, part-time at $30 an hour, the top of the $23–30 target; hours are not shown. Account reconciliations, receivables activity, discrepancy research, data entry and Excel overlap. Address the required accounting bachelor's degree, journal entries, general ledger and month-end close in the application, then apply.
+- **Résumé evidence to use**  Lead with account reconciliations and discrepancy research (2+ years), accurate records and data entry, payments applied to open invoices and Excel, and say community college is under way. Do not claim journal entries, general ledger, payables, month-end close, accruals, fixed assets or audit support unless true.
+- **Advertised pay and source**  $30/hr · part-time, on-site (hours not shown). Found December 12: Lead boards:145 (SimplyHired search for accounts receivable, Tinley Park, December 12), then the SimplyHired job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t77)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/f8o85LI86fw4-PHFoCSoyIhai23CkJqaCI_l2dhfNUJnphH-5gnXGA>)
+
+### Nidec Motor Corporation — Accounts Payable/Receivable Clerk
+
+Markham · work mode not stated · **Listed on job board** · Card `near-T89` · Now Near misses, part time or temporary
+
+- **Qualifications**  Post-secondary certificate or diploma in Accounting, Finance, Business Administration (Accounting), or a related field, or an equivalent combination of education and experience; 3-5 years of experience in accounts receivable, accounts payable, or general accounting support; experience with cash application, invoice processing, account reconciliations, and transaction management; working knowledge of accounts receivable processes, cash application, collections, and account reconciliations; working knowledge of accounts payable processes and vendor payment procedures; knowledge of Canadian tax regulations and invoicing requirements; proficiency in Microsoft Office, particularly Excel
+- **Preferred or worth confirming**  Experience working with ERP systems, preferably JDE and Oracle
+- **Work and responsibilities**  Posts and applies customer payments (checks, ACH, wires, lockbox); processes invoices, credit memos, adjustments and write-offs; monitors balances, unapplied cash and aging, and flags past-due items; supports AP invoice and payment questions; performs AR reconciliations and month-end close support.
+- **Pay, schedule and availability**  Six (6) month contract with potential to move to a regular full-time role; SimplyHired's Job Details says Full-time; pay not shown; work mode not stated; no closing date shown
+- **Résumé match**  Close (heavy day-to-day overlap). Markham, a 12-minute drive from Tinley Park; work mode not stated. Pay is not posted, so ask the range against the $23–30 target. Six-month contract that may become full-time. Cash application, collections follow-up, reconciliation and discrepancy research match the receivables half; payables, credit memos and write-offs are new, and 3–5 years are asked.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, calls on past-due balances, monitoring of customer account balances, account reconciliation and discrepancy research (2+ years) and Excel. Do not claim payables, invoice processing, credit memos, write-offs, ACH, wires, lockbox, aging reports, ERP systems or Canadian tax unless true.
+- **Advertised pay and source**  Pay not posted · six-month contract (SimplyHired tags it full-time). Found December 12: SimplyHired accounts receivable search, Tinley Park, on December 12, then read in Chrome (lead boards:138).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t89)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/N6u5kKsI6mziYo_7qAyPZQx4NqjRFaYMjOPNct0CshgXnmjLMnahog>)
+
+### BillionToOne — Patient Billing Associate (Temporary)
+
+Remote (United States) · **Listed on job board** · Card `near-T97` · Now Near misses, part time or temporary
+
+- **Qualifications**  2+ years of prior client-facing experience; Advanced organizational skills with the ability to handle multiple assignments; Fast learner with the ability to navigate complex workflows and technology; Outstanding verbal, written and presentation skills, with the ability to tailor messages to different audiences
+- **Preferred or worth confirming**  Inside Sales / Customer Service background in a fast paced, high-volume environment strongly preferred; Experience using Salesforce; speaking fluently in Spanish is a nice-to-have
+- **Work and responsibilities**  Handles high-volume patient, clinic and physician billing inquiries by phone, email, web, outbound calls and SMS; explains costs, billing, insurance coverage and diagnostic services; obtains missing reimbursement information from physicians; documents interactions and works a follow-up queue until each issue is resolved
+- **Pay, schedule and availability**  Temporary, remote; reports to the Associate Director, Inside Sales; 20–30 inbound and 40–50 outbound calls a day; page gives no duration, schedule or closing date; total compensation package listed; benefits described only in general terms
+- **Résumé match**  Close (heavy day-to-day overlap). Remote, hiring across the US, so Illinois is open. Base pay of $54,396 a year (about $26 an hour), with total compensation to $70,396, is inside the $23–30 target; the job is temporary with no end date given. Customer calls on balances and payments and accurate follow-up match; healthcare billing, insurance and Salesforce are new.
+- **Résumé evidence to use**  Lead with inbound and outbound customer calls about balances and payments, follow-up with customers, accurate documentation, a shared inbox and Spanish with customers. Do not claim patient or insurance billing, medical terms, Salesforce, text-message outreach, inside sales or daily call volumes unless true.
+- **Advertised pay and source**  $54K–$70K/year (page: base $54,396; total compensation $70,396) · temporary, remote. Found December 12: Built In Chicago search on December 12 (patient billing, remote), lead read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t97)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/patient-billing-associate-temporary/12981799>)
+
+### Advocate Health Care (oncology clinics; location 1221 N. Highland Ave., Aurora, IL) — Financial Navigator – Oncology
+
+Aurora · on-site, Monday, Wednesday and Friday 7:45 AM–4:15 PM · **Listed on job board** · Card `near-T98` · Now Near misses, part time or temporary
+
+- **Qualifications**  High school diploma or equivalent; 1-2 years in a medical setting or equivalent; 2-3 years of customer service in a high-volume, multitask, high-stress environment; plus 1 year of hospital or medical-office collections or financial counseling experience; experience handling difficult callers, customers and patients; basic knowledge of managed care and commercial insurance, medical terminology, billing and coding; familiarity with all third-party payors and IDPA eligibility for the MANG program; previous verification experience; good communication, computer, time management and organizational skills; able to lift up to 35 pounds
+- **Preferred or worth confirming**  Bachelor's degree; oncology background; bilingual in Spanish
+- **Work and responsibilities**  Financial counseling for oncology patients: evaluates financial hardship, explains insurance benefits, deductibles, bills and EOBs, sets up payment plans; verifies oncology insurance coverage and works with prior authorization and revenue cycle teams; helps patients apply for manufacturer, copay and foundation assistance; tracks denials and supports appeals; documents in the electronic medical record; joins oncology care-team meetings
+- **Pay, schedule and availability**  Part-time, 24 hours a week, Monday/Wednesday/Friday 7:45 AM–4:15 PM, on-site in Aurora, no weekends or holidays; pay $24.10–$36.15 an hour; benefits eligible (medical, dental, vision, life, disability, FSA, paid time off, retirement match with employer contribution, paid parental leave, education assistance); call may be required; hospital work environment; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). Aurora, a 65-minute drive from Tinley Park, on-site Monday, Wednesday and Friday, part-time at 24 hours a week. Pay starts at $24.10 an hour, inside the $23–30 target. Collections calls, dispute research, documentation and Spanish with customers carry over; medical billing, insurance and oncology are new, and a year of medical collections is asked.
+- **Résumé evidence to use**  Lead with calls on past-due balances and payment promises, billing dispute and short payment research, explaining balances and terms to customers, accurate documentation and Spanish with customers. Do not claim healthcare, insurance, payment plans, medical billing, coding, verification, financial counseling or electronic medical record experience unless true.
+- **Advertised pay and source**  $24.10–$36.15/hr · part-time, 24 hours a week, benefits eligible. Found December 12: HiringCafe card from a Tinley Park financial navigator search (boards:298, also employers:23), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t98)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/financial-navigator-oncology-advocate-health-care-aurora-illinois-6kq8xpno9hfdpzrp>)
+
+### CME Group (fixed-term via a third-party vendor) — Securities Clearing – Credit Risk Consultant
+
+Chicago · on-site 5 days a week per the posting text (LinkedIn tags it hybrid) · **Listed on job board** · Card `near-T108` · Now Near misses, part time or temporary
+
+- **Qualifications**  Direct experience in counterparty credit risk evaluation; knowledge of fixed income, cash Treasuries and repo markets; experienced in Excel, PowerPoint and Word; Bloomberg; familiarity with relational databases (MS SQL, Oracle) and SQL; ability to manipulate large data sets; strong analytical, quantitative and organizational skills; knowledge of financial analysis at an intermediate level; excellent written and verbal communication skills; capability to work independently and in a team setting
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Performs in-depth analysis of market, credit and industry data to identify risks and measure exposures for the clearinghouse; runs daily credit and liquidity stress tests and escalates findings; liaises with market risk and surveillance teams; maintains risk models; prepares responses to regulatory requests and reports for governance committees.
+- **Pay, schedule and availability**  LinkedIn lists full-time and hybrid, but the text describes a fixed-term engagement from 10/26/2026 to 4/30/2027 through a third-party vendor that employs the consultant; hourly pay range $42-$45 (actual pay depends on experience and comparison to internal staff); daily presence in the Chicago office, 5 days a week; no closing date shown.
+- **Résumé match**  Reach (a level up or a new field). Chicago, a 70-minute drive from Tinley Park, on-site five days a week per the posting text. Fixed-term vendor engagement at $42–$45 an hour, above the $23–30 target. Credit limit and exposure review, balance monitoring, Excel and Word overlap. Counterparty risk, SQL, Bloomberg and fixed-income markets are new.
+- **Résumé evidence to use**  Lead with credit limit and exposure review on a high-value portfolio, balance and payment monitoring, credit holds and order-release decisions, accurate records, Excel and Word. Do not claim counterparty risk, stress testing, SQL, Bloomberg, fixed income, repo markets, PowerPoint, risk models or regulatory work unless true.
+- **Advertised pay and source**  $42–$45/hr (expected; fixed-term consultant engagement) · full-time per LinkedIn, fixed-term, on-site. Found December 12: LinkedIn search for the CME title on December 12 (lead linkedin:46), then the job view read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t108)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4459391990/>) · [LinkedIn search for the title (lead link)](<https://www.linkedin.com/jobs/search/?keywords=Securities%20Clearing%20Credit%20Risk%20Consultant%20CME%20Group>)
+
+### DuPage High School District 88 — Temporary Payroll Specialist
+
+Addison · on-site (district office) · **Listed on job board** · Card `near-T130` · Now Near misses, part time or temporary
+
+- **Qualifications**  High school diploma or equivalent; skills in pertinent payroll software, accounting procedures and accurate recordkeeping; ability to perform detailed tasks and meet deadlines
+- **Preferred or worth confirming**  Payroll experience with increasing responsibility (desired)
+- **Work and responsibilities**  Calculates and prepares payroll checks and direct-deposit vouchers in the financial system; reconciles all payroll to an internal control spreadsheet every cycle and reconciles payroll account balances (bank statements, wage attachments, benefits, deductions); prepares payroll reports and filings (W-2s, IMRF and TRS reporting, federal and state 941s, unemployment); coordinates payroll with HR, benefits and site administrators; resolves payroll and withholding discrepancies; answers staff and agency questions on pay and deductions; supports the Chief Financial Officer.
+- **Pay, schedule and availability**  Temporary, anticipated through mid-January 2027 (the page also lists a 12-month duration; may be shortened or extended); start immediately; application deadline posted until filled; district office in Addison; Level VI, Step 1 schedule; benefits not shown on the page.
+- **Résumé match**  Adjacent (the same skills in a different function). Addison, a 60-minute drive from Tinley Park, on-site at the district office. Pay of $31 an hour is above the $23–30 target. Temporary through mid-January 2027. Reconciliations, discrepancy resolution, accurate records and answering questions match; payroll software, filings and tax reporting are new. The high school diploma meets the education asked.
+- **Résumé evidence to use**  Lead with account reconciliations (2+ years), discrepancy research, accurate records and documentation, inquiries answered professionally, confidential account information and work with internal teams. Do not claim payroll, payroll software, direct deposit, W-2, IMRF, TRS or 941 filings, withholding or benefit deductions unless true.
+- **Advertised pay and source**  $31/hr (HiringCafe card; detail page lists Level VI, Step 1) · temporary, on-site, start immediately. Found December 12: HiringCafe lead (payroll search, 50 miles of Tinley Park) archived as lead on 2026-12-12 under 'Employer not captured'; the employer is named on the card and the detail page; read in Chrome on December 12; employer copy not checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t130)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/temporary-payroll-specialist-dupage-high-school-district-88-addison-c3mp3984ia0xxuj5>)
 
 ### Pace Suburban Bus — Accountant I
 
@@ -5645,6 +8030,141 @@ Mount Prospect · work mode not stated · **Listed on job board** · Card `near-
 - **Online application**  Not walked through yet. [Entry](application-audit.md#near-t13)
 
 **Sources**  [Job description](<https://www.indeed.com/viewjob?jk=d7084adb56d832a6>)
+
+### Community Consolidated School District 62 — Accounting Specialist – Payables
+
+Des Plaines · District 62 business office · on-site (not stated) · **Listed on job board** · Card `near-T66` · Now Near misses, farther away
+
+- **Qualifications**  Not stated on the posting copy; the qualifications sit in an attached job description (Accounts Payable Job Description .pdf), which was not opened so that nothing was downloaded
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Accounting support in the District 62 business office for payables (Business Services). Detailed duties are only in the attached job description, which was not opened.
+- **Pay, schedule and availability**  Full time, 12-month, 245-day position; starting salary $23.87 per hour with fully paid individual health benefits; part of the Des Plaines Educational Support Personnel Association, with pay set by the collective bargaining agreement; available 12/2026; closing: when filled. The district's application link was not followed.
+- **Résumé match**  Adjacent (the same skills in a different function). Des Plaines, an 80-minute drive from Tinley Park (District 62 business office). $23.87 an hour to start is inside his $23–30 target, with individual health benefits fully paid. Reconciliation, payments applied to open invoices and accurate records are the nearest match for payables, which is new. The duties are in an attachment not read.
+- **Résumé evidence to use**  The duties and qualifications are in an attached job description that was not read, so this version is tailored from the title and terms only. Lead with reconciliation, payments applied to open invoices, accurate records and confidential information. Do not claim payables, purchasing or payroll unless true.
+- **Advertised pay and source**  $23.87/hr starting, individual health benefits fully paid · full-time, 12-month, 245-day. Found December 12: Lead boards:330 (district number not captured on the card): HiringCafe collections search card, then the HiringCafe copy of the District 62 posting (JobID 2409) read in Chrome on December 12; one WebSearch found no district copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t66)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounting-specialist-payables-community-consolidated-school-district-72w8aj3g967plg69>)
+
+### HOH Water Technology — Accounts Payable Specialist
+
+Palatine · hybrid · **Listed on job board** · Card `near-T72` · Now Near misses, farther away
+
+- **Qualifications**  Intermediate level proficiency in Excel; strong time management and organizational skills, with high attention to detail and accuracy in all tasks; comfortable working under deadlines and with repetitive processes; a distraction-free work from home space if utilizing remote work options; must pass a drug screening and relevant background checks; must be legally authorized to work in the United States
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Manages the Payables mailbox, saves and uploads invoices to the Rapid Payables system in the ERP, vouchers invoices, investigates and resolves invoice errors, audits monthly vendor statements, converts vendors to ACH payments, supports weekly check and ACH pay runs, co-manages the corporate card program and the annual 1099 reporting, and cross-trains on client invoicing, orders and AR check deposits.
+- **Pay, schedule and availability**  Hybrid, working out of the Palatine office. Pay $23 to $28 an hour based on experience. Profit-sharing bonus eligibility starting in 2027 with a typical target of 3 to 4 weeks of annual salary; medical and dental; HSA contributions of $1,200 family or $800 individual; 401(k) with a 40% match on up to 8% of salary; 15 PTO days and 16 paid holidays. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Palatine, an 85-minute drive from Tinley Park, hybrid out of the Palatine office. $23–$28 an hour fits his $23–30 target. Managing a shared inbox, answering inbound calls, resolving billing disputes and discrepancies, and Excel overlap the duties. Payables processing, vendor statements and pay runs are new, and the drive is the trade-off.
+- **Résumé evidence to use**  Lead with the shared inbox and inbound calls, billing dispute and discrepancy research, reconciliation, accuracy and deadline-driven work, and Excel and Outlook. Do not claim vouchering invoices, vendor statements, ACH or check runs, 1099 reporting, corporate cards or the ERP unless true.
+- **Advertised pay and source**  $23–$28/hr based on experience · hybrid, schedule not shown. Found December 12: HiringCafe accounts payable search for Tinley Park (50 miles) on December 12 (lead boards:256), then the HiringCafe job page read in Chrome; one web search found no employer copy of this posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t72)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-hoh-water-technology-palatine-illinois-4sasgjmzulhfuzzr>)
+
+### Europa Eyewear (Europa Eyewear platform, Vernon Hills headquarters) — Accounts Payable Specialist
+
+Vernon Hills · on-site (headquarters; one possible work-from-home day a week) · **Listed on job board** · Card `near-T90` · Now Near misses, farther away
+
+- **Qualifications**  Previous Accounts Payable experience (minimum 2 years); experience with ERP or accounting software; strong computer proficiency including Microsoft Excel and Outlook; excellent organizational and data entry skills; strong written and verbal communication skills; ability to manage confidential financial information; ability to prioritize multiple tasks while meeting deadlines
+- **Preferred or worth confirming**  Associate degree in Accounting, Business or a related field (preferred but not required); strong computer skills valued more than previous ERP experience; enjoys learning new technology; comfortable across multiple systems
+- **Work and responsibilities**  Processes vendor invoices and payments across three companies on two ERP systems; prepares weekly payment runs; maintains vendor records and banking information; resolves invoice discrepancies with vendors and internal departments; monitors vendor statements; supports month-end AP close and accruals; helps with accounts receivable outreach and customer payment follow-up when needed; supports reconciliations
+- **Pay, schedule and availability**  Full-time, onsite at the Vernon Hills, IL headquarters, with potential to work from home one day a week; salary range $55,000–$65,000 (base, good-faith estimate); legal authorization to work required with no action needed from the employer; benefits described as region-specific and not listed; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). Vernon Hills, a 100-minute drive from Tinley Park, on-site with one possible home day. $55,000–$65,000 a year (about $26–$31 an hour) sits mostly inside his $23–30 target. Receivables outreach, payment follow-up, reconciliations and discrepancy research match listed duties. Payables itself and the 2 years of payables experience asked for are new.
+- **Résumé evidence to use**  Lead with receivables outreach and customer payment follow-up, discrepancy research, reconciliations, data entry, confidential account information, and Excel and Outlook. Do not claim vendor invoices, payment runs, vendor records, month-end close, accruals or an ERP unless true.
+- **Advertised pay and source**  $55,000–$65,000/year (employer's good-faith salary range) · full-time, onsite. Found December 12: HiringCafe search on December 12 (accounts payable, Tinley Park 50 miles), lead read on the HiringCafe job page in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t90)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-europa-eyewear-vernon-hills-illinois-r06h871rbf09h358>)
+
+### Reynolds Consumer Products — Accounts Payable Associate (Shared Services)
+
+Lake Forest · corporate HQ · on-site per the posting · **Listed on job board** · Card `near-T109` · Now Near misses, farther away
+
+- **Qualifications**  High school diploma or GED; 2+ years of experience in accounts payable, procure-to-pay or related finance operations; knowledge of AP processes and vendor master data administration; working knowledge of SAP and invoice workflow tools (OpenText VIM, Medius); two-way and three-way matching and invoice exception handling; understanding of internal controls, SOX and segregation of duties; Microsoft Excel proficiency; strong attention to detail
+- **Preferred or worth confirming**  Associate degree or coursework in accounting, finance or business; customer service orientation; continuous-improvement mindset
+- **Work and responsibilities**  Process high-volume vendor invoices through OpenText VIM and Medius; resolve invoice exceptions, blocked invoices and discrepancies; two- and three-way matching; monitor invoice queues and aging; create, maintain and inactivate vendor master records in SAP, including bank and tax checks; support month-end and year-end close with vendor statement reconciliations; maintain SOX controls and audit trails; partner with AP, procurement, receiving, treasury and tax
+- **Pay, schedule and availability**  Full-time shared-services role at the Lake Forest corporate headquarters; the HiringCafe header says Remote, but the posting text says on-site at HQ (conflict kept here); pay $48,000 to $75,000 a year per HiringCafe; the aggregator copies add a 5% bonus opportunity; benefits not shown on the copy read; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). Lake Forest, a 110-minute drive from Tinley Park, on-site at headquarters though HiringCafe's header says Remote. From $48,000 a year, about $23 an hour, the floor of the $23–30 target. Reconciliation, discrepancy research, accurate records and Excel carry over; payables work, SAP, invoice workflow tools and three-way matching are new.
+- **Résumé evidence to use**  Lead with reconciliation in both jobs, discrepancy research, payments applied to open invoices, accurate documentation, customer service by phone and email, and Excel. Do not claim accounts payable, vendor records, invoice exceptions, three-way matching, SAP, OpenText VIM, Medius, month-end close or SOX controls unless true.
+- **Advertised pay and source**  $48,000–$75,000/year (HiringCafe) · full-time. Found December 12: Lead boards:242, HiringCafe accounts-payable search (Tinley Park, 50 miles), job page read in Chrome on December 12; WebSearch found aggregator copies with the same pay and HQ location, not the employer's careers site.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t109)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-associate-reynolds-consumer-products-lake-forest-c7z7ijkh62rp2yrn>) · [Aggregator copy of the same AP Associate posting (found by WebSearch, not opened)](<https://freehire.me/jobs/accounts-payable-associate-join-reynoldsconsumerproducts-com-fecngpk4>)
+
+### Wurth Baer Supply Co. (Würth Baer Supply Company) — Accounts Payable Clerk
+
+Vernon Hills · 909 Forest Edge Dr · on-site · **Listed on job board** · Card `near-T110` · Now Near misses, farther away
+
+- **Qualifications**  High school diploma or equivalent; proven experience in an accounts payable role; strong understanding of accounting principles and AP processes; proficiency in SAP and MS Office, especially Excel; excellent attention to detail and accuracy; strong organization and time management; good communication skills
+- **Preferred or worth confirming**  Associate degree in accounting or a related field
+- **Work and responsibilities**  Receive, review and verify vendor invoices; match invoices to trade and non-trade purchase orders; code invoices to general ledger accounts and cost centers; prepare and process payments on schedule; reconcile vendor statements and resolve discrepancies; assist with month-end and year-end close; answer vendor and internal payment inquiries; set up new vendors; maintain AP records for audit; prepare AP reports
+- **Pay, schedule and availability**  Full-time, Monday to Friday 8:00 to 5:00, onsite at the Vernon Hills branch, direct hire; $25 to $27 an hour starting range; benefits: medical, dental and vision (after the first of the month after hire), free life insurance, tuition reimbursement, 401(k) with company match, 2 weeks paid vacation (up to 5 with seniority), 1 week paid sick time, 8 paid holidays; no closing date shown
+- **Résumé match**  Adjacent (the same skills in a different function). Vernon Hills, a 100-minute drive from Tinley Park, on-site Monday to Friday 8–5. $25–$27 an hour is inside the $23–30 target. Reconciliation, discrepancy research, payment inquiries, accurate records and Excel carry over; invoice matching, SAP and proven payables experience are new.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research, payments applied to open invoices, answering payment inquiries by phone and email, accurate records and documentation, and Excel, Word and Outlook. Do not claim accounts payable, vendor invoices, purchase order matching, general ledger coding, SAP, month-end close or AP reports unless true.
+- **Advertised pay and source**  $25.00–$27.00/hr starting range, based on experience · full-time. Found December 12: Lead boards:253, HiringCafe accounts-payable search (Tinley Park, 50 miles), job page read in Chrome on December 12; WebSearch found aggregator copies that agree on pay and the Vernon Hills address but disagree on hybrid vs onsite.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t110)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-clerk-vernon-hills-il-wurth-baer-supply-co-vernon-lxuej175xot1uwn7>) · [Aggregator copy (found by WebSearch, not opened)](<https://freehire.me/jobs/accounts-payable-clerk-vernon-hills-il-wurth-baer-supply-company-u2mcdiwn>)
+
+### Visual Comfort & Co. — Accounts Payable Specialist
+
+Skokie · on-site · **Listed on job board** · Card `bridge-T21` · Now Near misses, farther away
+
+- **Qualifications**  5+ years of previous experience in accounts payable, accounting, finance or related financial operations (stated minimum; equivalent education and experience considered); strong knowledge of AP processes including PO and non-PO invoices, three-way matching, payment processing, vendor reconciliations, vendor maintenance and expense reporting; experience preparing check runs and supporting ACH and wire payments; strong attention to detail; exceptional organizational and time management skills; ability to prioritize multiple tasks; authorized to work in the United States (no sponsorship).
+- **Preferred or worth confirming**  Associate or bachelor's degree in accounting, finance, business or a related field; experience with ERP systems (JD Edwards and/or Microsoft Dynamics 365); Concur expense management and corporate card processes; interior design, home building, furnishings or lighting industry experience (a plus).
+- **Work and responsibilities**  Reviews, verifies and processes vendor invoices with accurate coding and approvals; performs three-way matching and resolves pricing, quantity and receipt discrepancies; prepares payment proposals and supports check runs, ACH and wire payments; manages AP inboxes and serves as the primary vendor contact; reconciles vendor statements and researches missing invoices, unapplied credits and duplicates; processes vendor setups and W-9s, expense reports and card transactions; supports the monthly close and audits.
+- **Pay, schedule and availability**  On-site (#LI-Onsite), Monday–Friday 8:00am–5:00pm; compensation range $23.00–$31.00 per hour; benefits: PTO and vacation accrual, 7 paid holidays plus 2 floating holidays, company covers most employee medical premiums, vision and dental, company-paid life and short-term disability, 401(k) with company match up to 4%, structured training program; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Skokie, a 100-minute drive from Tinley Park, on-site Monday to Friday 8–5. $23–$31 an hour starts at the floor of the $23–30 target. Reconciliation, discrepancy research, statement follow-up and the shared inbox carry over; 5+ years of payables, three-way matching, check runs and ERP systems are new, though equivalent experience is considered.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research, statement follow-up, short payment and billing dispute research, payments applied to open invoices, the shared inbox and attention to detail. Do not claim accounts payable, three-way matching, check runs, ACH or wire payments, vendor setup, W-9s, Concur or ERP systems unless true.
+- **Advertised pay and source**  $23.00–$31.00/hr · on-site, Monday–Friday 8:00am–5:00pm. Found December 12: HiringCafe search on December 12 (accounts payable, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#bridge-t21)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-specialist-visual-comfort-and-co-skokie-illinois-f9d1nxeie4dfc72t>)
+
+### McGrath Arlington Kia — Payroll Administrator (HiringCafe title: Payroll Admin)
+
+Arlington Heights · on-site · **Listed on job board** · Card `near-T111` · Now Near misses, farther away
+
+- **Qualifications**  2+ years of payroll experience; knowledge of payroll software systems (ADP, NetChex, CDK, Reynolds & Reynolds); understanding of payroll best practices, wage and hour laws and tax regulations; strong attention to detail, confidentiality and organization; excellent communication and interpersonal skills
+- **Preferred or worth confirming**  Automotive dealership or similar payroll environment
+- **Work and responsibilities**  Process weekly and monthly payroll for dealership sales, service, parts and admin staff; calculate commissions, bonuses and spiffs; review timesheets, attendance and PTO; maintain employee payroll records; handle garnishments, deductions and benefits contributions; prepare payroll reports for management and audits; reconcile payroll with accounting; assist with year-end tax filings; onboarding and offboarding payroll setup
+- **Pay, schedule and availability**  Full-time, onsite in Arlington Heights; $73,000 to $78,000 a year per HiringCafe; benefits not shown on the copy read; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Arlington Heights, a 90-minute drive from Tinley Park, on-site. $73,000–$78,000 a year is about $35 an hour at the bottom, above the $23–30 target. Reconciliation, discrepancy research, accurate records and confidential account information carry over; payroll itself, dealership payroll software and the 2+ years of payroll asked are new.
+- **Résumé evidence to use**  Lead with reconciliation and discrepancy research, accurate data entry and records, confidential account information, customer inquiries by phone and email, policy compliance and Excel. Do not claim payroll processing, commissions, garnishments, tax filings, timekeeping, ADP, NetChex, CDK or Reynolds and Reynolds unless true.
+- **Advertised pay and source**  $73,000–$78,000/year (HiringCafe) · full-time. Found December 12: Lead boards:272, HiringCafe payroll search (Tinley Park, 50 miles), job page read in Chrome on December 12; no employer copy searched.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t111)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payroll-admin-mcgrath-arlington-kia-arlington-heights-illinois-s9p0dmihcpxmugar>)
+
+### PACS — Payroll/HR (Junior)
+
+Arlington Heights · in office or remote (per Built In) · **Listed on job board** · Card `near-T122` · Now Near misses, farther away
+
+- **Qualifications**  High school diploma or equivalent required; 2 years of administrative experience, preferably within an HR department, is highly desirable; strong interpersonal and customer service skills; clerical knowledge and computer literacy; knowledge of office machines and equipment.
+- **Preferred or worth confirming**  Two years of college education.
+- **Work and responsibilities**  Supports HR and payroll for a healthcare facility: orientation, recruitment and onboarding, benefits administration, employment records, compliance audits, incident documentation and workers' compensation cases; processes payroll (garnishments, tax and deduction calculations, paychecks, manual checks, termination pay, sick and vacation accruals), reconciles payroll before transmission, and prepares payroll reports and allocations for finance.
+- **Pay, schedule and availability**  Built In shows In-Office or Remote and 'Hiring Remotely in Arlington Heights, IL, USA'; pay $25.00 to $33.00 an hour depending on experience; duties include facility orientation, fire and disaster drills and resident evacuation, which read as on-site; benefits not listed in the text read; closing date not shown; work authorization not stated.
+- **Résumé match**  Adjacent (the same skills in a different function). Arlington Heights, a 90-minute drive from Tinley Park; Built In says in-office or remote, but the duties read on-site. $25–$33 an hour starts inside the $23–30 target. Phone and email customer service, clerical records, reconciliation and Excel, Word and Outlook carry over; payroll processing and HR administration are new.
+- **Résumé evidence to use**  Lead with customer service by phone and email, accurate data entry and records, reconciliation and discrepancy research, confidential information, the shared inbox and Excel, Word and Outlook. Do not claim payroll processing, garnishments, tax calculations, benefits administration, onboarding, workers' compensation or HR experience unless true.
+- **Advertised pay and source**  $25–$33/hr, depending on experience · junior level; schedule not stated. Found December 12: Lead boards:60 (Built In Chicago job page, read on December 12); no employer copy searched.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t122)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/payroll-hr/12916299>)
+
+### Chicago Behavioral Hospital — Remit Specialist
+
+Des Plaines · on-site · **Listed on job board** · Card `near-T121` · Now Near misses, farther away
+
+- **Qualifications**  A minimum of one (1) year of experience in a health care collections or related field, or any combination of education, training, or experience in a health care business office environment; knowledge of CPT coding and billing procedures; knowledge of insurance billing and collection procedures; knowledge of computer software applications and business systems; skill in organizing and prioritizing workloads to meet deadlines; effective oral and written communication skills.
+- **Preferred or worth confirming**  High school graduate or equivalent; experience with insurance billing and with computer and business software programs (Excel).
+- **Work and responsibilities**  Billing, follow-up and collection of assigned patient accounts, contacting patients, insurance companies and third-party payers to resolve outstanding balances; works with collection agencies for bad debt recovery; maintains third-party logs; may assist with coding and posting receivables from patients, insurers and third-party payors.
+- **Pay, schedule and availability**  Full-time; schedule Monday to Friday, 8:00 a.m. to 4:30 p.m.; onsite; may be required to work flexible hours; monthly bonus eligible; benefits: 401(k) with match, health, dental, vision, life insurance, long-term disability, paid time off, paid holidays, cafeteria and free parking; closing date not shown; work authorization not stated.
+- **Résumé match**  Close (heavy day-to-day overlap). Des Plaines, an 80-minute drive from Tinley Park, on-site 8–4:30. $24–$26 an hour plus monthly bonus is inside the $23–30 target. Collection calls on past-due balances, payments posted to accounts and account follow-up match the duties; patients, insurers, CPT coding and insurance billing are new.
+- **Résumé evidence to use**  Lead with collection calls on past-due balances and documented payment commitments, payments applied to open invoices, billing dispute and short payment research, follow-up on assigned accounts, and Excel. Do not claim healthcare, patient or insurance work, CPT coding, billing, collection agencies or bad debt recovery unless true.
+- **Advertised pay and source**  $24.00–$26.00/hr · full-time, on-site; monthly bonus eligible. Found December 12: Lead boards:324 (HiringCafe collections search, Tinley Park, 50 miles; card name was cut off): opened the HiringCafe job page; one WebSearch found older board copies only and no employer careers page.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t121)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/remit-specialist-chicago-behavioral-hospital-des-plaines-illinois-j710kc07p4xdeqvs>)
 
 ### Enova International (CashNetUSA) — CashNetUSA Outbound Collections Representative (Remote)
 
@@ -5811,6 +8331,21 @@ South Holland area · district Federal Programs Office (no street address on the
 
 **Sources**  [Job description](<https://www.applitrack.com/tthsd205/onlineapp/jobpostings/view.asp?AppliTrackJobId=8967&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
 
+### Thornton Township High School District 205 — Administrative Assistant I – ITC
+
+South Holland · Thornwood High School · on-site · **Open on employer site** · Card `near-T68` · Now Near misses, pay below target
+
+- **Qualifications**  Candidate should have the following: exceptional math skills; excellent written and verbal communication skills; strong organizational skills and ability to manage multiple projects; self-motivated and able to work independently; proficient in M.S. Office Applications, including Word, Excel, and PowerPoint; typing at 55 wpm (minimum)
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  The posting gives no duties beyond the title and the candidate list; the attached file named ITC was not opened (no downloads).
+- **Pay, schedule and availability**  Secretarial/Clerical, 12-month position for the 2026-2027 school year; pay in accordance with the clerical contract (Article 14), a proration of the base salary of $40,250.00; hours and benefits not posted; closing date 12/31/2026; apply through the online application
+- **Résumé match**  Adjacent (the same skills in a different function). South Holland, a 20-minute drive from Tinley Park, on-site at Thornwood High School. Base pay of $40,250 a year is about $19.35 an hour, under his $23 floor. Math accuracy, phone and email service, records, Excel and Word match the listed skills. Gaps: PowerPoint and 55 wpm typing; the duties file was not read.
+- **Résumé evidence to use**  The duties were not read: the posting lists only the candidate skills, so this version follows the title and those skills. Lead with math accuracy in reconciliation, accurate records, phone and email service, the shared inbox, Excel and Word. Add typing speed only once tested.
+- **Advertised pay and source**  $40,250/year base salary, a proration under the clerical contract (hours not posted) · 12-month, school year 2026–2027. Found December 12: Lead public2:255 (JobID 8938): AppliTrack openings list for Thornton Township HSD 205 (67 openings), Show/Hide expanded for this JobID, read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t68)
+
+**Sources**  [Job description](<https://www.applitrack.com/tthsd205/onlineapp/jobpostings/view.asp?AppliTrackJobId=8938&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
 ### Will County — Mapping Clerk II
 
 Joliet · on-site · **Open on employer site** · Card `near-T20` · Now Near misses, pay below target
@@ -5901,6 +8436,561 @@ Palos Hills · main campus · on-site · **Open on employer site** · Card `near
 
 **Sources**  [Job description](<https://jobs.morainevalley.edu/postings/7823>)
 
+### ATI Physical Therapy — Bilingual Contact Center Agent – Patient Access – Spanish-Speaking
+
+Remote (United States) · **Open on employer site** · Card `near-T46` · Now Near misses, pay below target
+
+- **Qualifications**  High School Diploma or equivalent; Prior customer service ideally in contact center/call center experience with the ability to manage a medium to high-volume, fast-paced call environment (e.g., 50+ calls per day) while maintaining empathy, accuracy, and professionalism; Proven success working from KPIs (quality, adherence, productivity)
+- **Preferred or worth confirming**  Some accredited post-secondary education preferred, ideally in medical office-related coursework (e.g., medical terminology); 1+ year in a customer service environment; healthcare or patient access experience a plus; remote work experience with strong self-management, communication, and technical skills; familiarity with contact center platforms (e.g., RingCentral, NICE CXOne, Five9) and EHR/scheduling systems; bilingual Spanish-speaking preferred
+- **Work and responsibilities**  Serves as the first point of care for patients and referral partners on a medium to high-volume, queue-based call center; handles inbound and outbound calls, follows referral intake workflows to schedule appointments, documents accounts and after-call work, and is measured on call center KPIs.
+- **Pay, schedule and availability**  Full time, remote (Virtual, USA); schedule hours vary, with open availability 6:00am-10:00pm daily requested; pay range $17.50-$22.91 per hour; benefits listed: PTO, paid holidays, medical, dental, vision, 401(k) match, HSA and FSA, continuing education benefits; needs a distraction-free workspace for PHI and a hardwired connection of at least 75 Mbps; no closing date shown; work authorization and state limits not stated
+- **Résumé match**  Adjacent (the same skills in a different function). Remote, so no commute. Pay of $17.50–$22.91 an hour sits under the $23–30 target, even at the top. Bilingual customer calls fit his inbound and outbound phone work with customers in English and Spanish. This job schedules appointments rather than handling balances, and healthcare, patient access and call-center targets are new.
+- **Résumé evidence to use**  Lead with inbound and outbound customer calls in English and Spanish, resolving concerns professionally, accurate account documentation, and work across multiple accounts and a shared inbox. Do not claim call center volume, call-quality targets, scheduling, healthcare or patient access, HIPAA, RingCentral, Five9 or electronic records experience unless true.
+- **Advertised pay and source**  $17.50–$22.91/hr · full-time, remote. Found December 12: ATI careers corporate jobs list on December 12 (lead task task:ati), then read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t46)
+
+**Sources**  [Job description](<https://careers.atipt.com/virtual-usa/bilingual-contact-center-agent-patient-access-spanish-speaking/E60437D2328142C89D4C721896E532BC/job/>) · [Sister posting without Spanish (job 2026-32009)](<https://careers.atipt.com/virtual-usa/contact-center-agent-patient-access/6FEAE2EFF120479EBC62211C0701FE08/job/>)
+
+### ServiceMaster DSI — Accounts Receivable Clerk / Office Administrator
+
+Downers Grove · on-site · **Listed on job board** · Card `near-T55` · Now Near misses, pay below target
+
+- **Qualifications**  Professional standards: high sense of urgency, professional appearance and demeanor, strong work ethic and a positive attitude; strong time-management and organizational abilities; proven capability to work independently; exceptional verbal and written communication skills.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Front-desk operations: greets guests and handles incoming AR calls; oversees accounts receivable functions, including invoicing, tracking payments and following up on outstanding balances; uses Microsoft Office to organize office data, build financial spreadsheets and format company documents.
+- **Pay, schedule and availability**  Full-time, 100% on-site at 2400 Wisconsin Ave, Downers Grove, IL; pay range $17.00–$23.00/hour based on experience; entry level; no benefits listed; Equal Opportunity Employer; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Downers Grove, on-site, a 50-minute drive from Tinley Park. Pay of $17–$23 an hour, based on experience, sits under the $23–30 target, reaching the $23 floor only at the top. Incoming AR calls, payment tracking and balance follow-up match his work; invoicing and front-desk duties are new, and the role is entry level.
+- **Résumé evidence to use**  Lead with calls on balances and past-due follow-up, payments applied to open invoices, balance and payment monitoring, accurate records, and Excel, Word and Outlook. Do not claim invoicing, front-desk or greeting work, financial spreadsheets or document formatting unless true.
+- **Advertised pay and source**  $17.00–$23.00/hour (based on experience) · full-time, on-site. Found December 12: Built In Chicago lead from the December 12 board search (accounts receivable), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t55)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-receivable-clerk-office-administrator/13018056>) · [HiringCafe copy (boards:313; name cut off on the card; archived as lead on 2026-12-12)](<https://hiringcafe.com/classic?searchState={"locations":[{"id":"fhk1yZQBoEtHp_8UuM8Z","types":["locality"],"address_components":[{"long_name":"Tinley+Park","short_name":"Tinley+Park","types":["locality"]},{"long_name":"Illinois","short_name":"IL","types":["administrative_area_level_1"]},{"long_name":"United+States","short_name":"US","types":["country"]}],"geometry":{"location":{"lat":41.57337,"lon":-87.78449}},"formatted_address":"Tinley+Park,+IL,+US","population":57143,"workplace_types":[],"options":{"radius":50,"radius_unit":"miles","ignore_radius":false}}],"searchQuery":"accounts+receivable"}>)
+
+### Dovenmuehle Mortgage — Payment Specialist I
+
+Lake Zurich · on-site (or a designated home office) · **Listed on job board** · Card `near-T56` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or equivalent; 1+ years of cash handling or accounting experience in a high-volume setting; superior data entry, basic math and cash balancing skills; solid PC skills, proficient with Microsoft applications; effective verbal and written communication skills, always professional with internal and external audiences.
+- **Preferred or worth confirming**  Experience with MSP; experience in mortgage servicing; bank teller experience.
+- **Work and responsibilities**  Processes payments or payoffs using internal servicing software; sorts payments and payoffs received by overnight and regular mail; works with other departments to process rejected payments and payoffs; assists with the Branch Payment Interface, wires, transmittals, reports and account research; completes annual regulatory compliance training.
+- **Pay, schedule and availability**  Full time, non-exempt, 37.5 hours a week, overtime as required; on-site office or a quiet, designated home office (the posting allows either); benefits: medical, dental, vision, wellness, FSA, EAP; employer-paid life, short-term and long-term disability; 401(k) with company match; paid vacation, sick, personal days and holidays; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Lake Zurich, a 100-minute drive from Tinley Park, on-site or a designated home office, 37.5 hours a week. Pay of $19–$20 an hour sits under the $23 floor. Payments applied to open invoices, reconciliation, account research and accurate data entry match; mortgage servicing software, mail payments, cash balancing and wires are new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, accurate data entry, account reconciliation, discrepancy research, math accuracy with balances and Microsoft applications. Do not claim mortgage servicing, MSP, servicing software, cash handling or balancing, bank teller work, wires, transmittals or mail processing unless true.
+- **Advertised pay and source**  $19–$20/hr · full-time, non-exempt, 37.5 hours a week. Found December 12: HiringCafe search on December 12 (cash application, Tinley Park, 50 miles), then read in Chrome; one WebSearch found only aggregator copies.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t56)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/payment-specialist-l-dovenmuehle-mortgage-lake-zurich-illinois-47jx8jya4iyfq3wa>)
+
+### Apria (Accendra Health) — Collections Representative
+
+Remote (United States) · **Open on employer site** · Card `near-T57` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma; at least one year of related experience; basic proficiency with Microsoft Word and Excel; ability to communicate clearly in English, verbally and in writing; basic math skills, including interpreting spreadsheet data; ability to work independently, keep accurate records and manage account follow-up; must physically reside and perform work within the United States.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Researches overdue, unpaid or partially paid account balances and follows up with insurance carriers or customers by phone or mail; reviews unpaid and underpaid insurance claims and resubmits them or prepares appeals; investigates account discrepancies and prepares adjustments or refunds; documents collection activity in the billing system; follows FDCPA rules where applicable.
+- **Pay, schedule and availability**  100% remote, U.S.-based, full time; schedule to be confirmed during hiring; occasional travel may be required; pay $15.94–$17.04/hr (may vary with experience and location); benefits: medical, dental, vision, PTO, 401(k), flexible spending accounts, basic life, short- and long-term disability, accident insurance, paid parental leave; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Remote, full time, so no commute. Pay of $15.94–$17.04 an hour is under the $23–30 target. Past-due follow-up by phone, short-payment and discrepancy research and documented collection activity match his collections work, and his 2+ years of credit work cover the one-year minimum. Insurance claim appeals, adjustments and FDCPA rules are new.
+- **Résumé evidence to use**  Lead with calls on past-due balances and documented payment promises, short-payment, deduction and billing dispute research, account discrepancy research and accurate records, plus Excel and Word. Do not claim insurance claims, appeals, adjustments, refunds, FDCPA knowledge or a billing system unless true.
+- **Advertised pay and source**  $15.94–$17.04/hr · full-time, remote. Found December 12: LinkedIn search on December 12 (Apria collections, remote, United States), then the LinkedIn view and the employer's Workday copy, read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t57)
+
+**Sources**  [Job description](<https://accendra.wd504.myworkdayjobs.com/AccendraCareers/job/Remote---US/Collections-Representative_REQ_26_71119>) · [LinkedIn listing](<https://www.linkedin.com/jobs/view/4490127411/>)
+
+### Pete's Fresh Market — Accounts Payable Clerk
+
+Calumet City · work mode not stated · **Listed on job board** · Card `near-T58` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or equivalency with 1–3 years of experience in accounting or other revenue-related accounting work (an associate of arts degree with at least 12 semester hours of accounting can substitute for one year, or an equivalent combination); working knowledge of current state laws on fee and tax collections; intermediate Microsoft Office and advanced Excel; knowledge of account billing; knowledge of accounting principles and procedures; business English and arithmetic; may lift under 20 pounds.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Verifies, inputs and retrieves financial data transactions and keeps records accurate; calculates and prepares checks for invoices, bills and taxes; reconciles semi-complex accounts payable and accounts receivable; calculates late fees and adjusts customer accounts for billing errors; maintains substantial contact with vendors; monitors and processes delinquent accounts; reviews purchase orders, payment vouchers and expenditure authorizations.
+- **Pay, schedule and availability**  Overtime eligible; pay by store: suburban $15–$20/hr, City of Chicago $17.05–$21/hr; benefits: medical, dental and vision; 401(k) with employer match; voluntary life, short-term disability, accident, critical-illness and hospital-indemnity plans; paid vacation; paid lunch break; direct deposit; employee lunch program; work mode and schedule not stated; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Calumet City, a 26-minute drive from Tinley Park; work mode not stated. Pay of $15–$20 an hour at suburban stores ($17.05–$21 in Chicago) is under the $23–30 target. Reconciling accounts, past-due follow-up, payments applied to invoices and billing dispute research carry over. Payables, vendor contact and state fee-and-tax law are new.
+- **Résumé evidence to use**  Lead with reconciling accounts, past-due follow-up and payment promises, applying payments to open invoices, billing dispute and short-payment research, accurate records and data entry, and Excel. Do not claim accounts payable, checks, vendor contact, purchase orders, late fees, state tax law or advanced Excel unless true.
+- **Advertised pay and source**  Suburban stores $15–$20/hr; City of Chicago stores $17.05–$21/hr (as posted) · schedule not stated. Found December 12: HiringCafe search on December 12 (accounts payable, Tinley Park, 50 miles), then the job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t58)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-payable-clerk-petes-fresh-market-calumet-city-illinois-46cqu5azm5k93c15>)
+
+### Sevita (Mentor Community Services, part of the Sevita family) — Accounts Receivable Coordinator
+
+Bourbonnais · work mode not stated · **Listed on job board** · Card `near-T62` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma/GED required; current driver's license, car registration and auto insurance required; strong attention to detail and organizational skills; ability to multi-task and meet deadlines; effective communication skills to manage relationships; a commitment to quality in everything you do
+- **Preferred or worth confirming**  Associates degree in related field preferred; one year accounts receivable experience preferred; proficiency in accounting and intermediate to advanced computer skills and applications
+- **Work and responsibilities**  Oversee and process billing and collections for the region: process billing, manage authorizations, match authorizations to service delivery or census data, and collect receivables; set up files and initiate billing for new admissions; verify eligibility and obtain payer service authorizations; collect census and service records from operations.
+- **Pay, schedule and availability**  Pay $20.30 per hour as shown on the page; Bourbonnais, IL; full-time benefits include 401(k) with company match, paid time off and holiday pay; referral bonus for eligible roles; schedule and work mode not stated; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Bourbonnais, a 40-minute drive from Tinley Park; work mode not stated. Pay of $20.30 an hour is under the $23–30 target. Receivables follow-up, accuracy, deadlines and customer relationships match his credit and collections work; a high school diploma and a car with license and insurance are the requirements. Billing and payer authorizations are new.
+- **Résumé evidence to use**  Lead with past-due follow-up and payment promises, payments applied to open invoices, accurate account records, order-release decisions, deadlines in a shared inbox and communication with high-value accounts. Do not claim billing, payer authorizations, census data, eligibility verification or accounting software unless true.
+- **Advertised pay and source**  $20.30 per hour · schedule not stated. Found December 12: HiringCafe search for accounts receivable, Tinley Park 50 miles, on December 12 (lead boards:301), then read on HiringCafe.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t62)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/accounts-receivable-coordinator-sevita-bourbonnais-illinois-nmn3mo2hgp9w41kf>)
+
+### James CDJR of Cedar Lake — Automotive Biller/ L&T Clerk
+
+Cedar Lake, Indiana · on-site (in person) · **Listed on job board** · Card `near-T63` · Now Near misses, pay below target
+
+- **Qualifications**  Automotive accounting experience a must; ability to handle multiple tasks at once; good social and interpersonal skills, as you deal with all staff; collaborative and eager to improve; professional personal appearance
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Bill all new and used car deals and post them into accounting; organize and check the paperwork in each deal; process pay-off checks for trade-ins and mail them to lenders; generate and maintain commission reports; route paid deals to the title clerk and assist with L&T processing; other duties may include payables, receivables and reconciling monthly manufacturer billing statements.
+- **Pay, schedule and availability**  Full-time, 40 hours a week, in person at 13007 Wicker Avenue, Cedar Lake, IN; benefits listed: 401(k) with match, health, dental, vision and life insurance, paid time off and employee discounts; the posting says free training is offered; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Cedar Lake, Indiana, a 50-minute drive from Tinley Park, in person and full time at $18–$25 an hour, starting under the $23–30 target. Accurate documentation, posting payments, reconciliation and receivables carry over. Automotive accounting experience is listed as a must, and deal billing, pay-off checks and title work are new.
+- **Résumé evidence to use**  Lead with accurate documentation and records, applying customer payments to open invoices, reconciliation, receivables follow-up, handling multiple tasks, and working with customers and internal teams. Do not claim automotive accounting, deal billing, pay-off checks, commission reports, title work, payables or manufacturer statements unless true.
+- **Advertised pay and source**  $18–$25/hr · full-time, 40 hours a week, in person. Found December 12: Indeed search result from indeed-part1 lead list, read on Indeed on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t63)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=bfa9fba70dd783f9>)
+
+### Athletico Physical Therapy — Revenue Cycle Specialist l
+
+Oak Brook · on-site · **Listed on job board** · Card `near-T64` · Now Near misses, pay below target
+
+- **Qualifications**  Must have accounts receivable experience (per the opening line of the posting); high school diploma required; working knowledge of revenue cycle systems; working knowledge of Microsoft Office; ability to understand and follow HIPAA regulations; ability to read, write and speak English proficiently
+- **Preferred or worth confirming**  Minimum 1 year of revenue cycle experience preferred
+- **Work and responsibilities**  Works on the Medicaid team as part of a multi-departmental team to answer billing inquiries; processes and follows up on payer issues with various entities; researches and resolves straightforward account activity; explains billing methods and principles to customers and resolves concerns; keeps the revenue cycle system accurate.
+- **Pay, schedule and availability**  Full-time, on-site in Oak Brook; salaried ranges shown are for full-time (40-hour) employees, at USD $19.75 to $21.00 an hour; benefits include medical, Rx, dental and vision from day one, HSA and FSA, 401(k) with per-pay company match, PTO accruing from hire, 6 major holidays and 2 floating holidays, and pre-tax transit and parking; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Oak Brook, a 55-minute drive from Tinley Park, on-site, at $19.75–$21.00 an hour, under the $23–30 target. The posting requires accounts receivable experience, which his 2+ years of credit and receivables work cover, and customer inquiries, past-due follow-up and account research carry over. Medicaid payers, revenue cycle systems and HIPAA are new.
+- **Résumé evidence to use**  Lead with 2+ years of accounts receivable work, answering customer inquiries on balances and payments, past-due follow-up, short-payment and billing dispute research, explaining terms and policies, and accurate records. Do not claim Medicaid, payers, claims, HIPAA or revenue cycle systems unless true.
+- **Advertised pay and source**  $19.75–$21.00/hr · full-time, on-site. Found December 12: LinkedIn lead (linkedin:28), read on LinkedIn on December 12; one search for the employer's own copy found iCIMS listings with no matching title, and the employer's iCIMS list did not load in the browser.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t64)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498602062/>)
+
+### Dental Dreams (KOS Services LLC) — Dental Billing Specialist
+
+Chicago · River North (Clark & Kinzie) · on-site · **Listed on job board** · Card `near-T65` · Now Near misses, pay below target
+
+- **Qualifications**  Well-organized, detail-oriented, and self-motivated; excellent communication and customer service skills; able to commute to the downtown Chicago office 5 days a week; knowledge of dental codes and/or dental insurance
+- **Preferred or worth confirming**  Knowledge of accounts receivables and insurance policies and benefits; experienced in the full dental billing cycle; Dentrix experience
+- **Work and responsibilities**  Collect balances and reconcile insurance and patient accounts; insurance billing, data entry and tracking payments for the clinics; check charts, submit claims, post checks and follow up on outstanding claims and balances.
+- **Pay, schedule and availability**  Fully on-site at the corporate office at Clark and Kinzie in River North, five days a week; benefits: medical and vision insurance, free dental at its clinics, 401(k), PTO, life and pet insurance; schedule (full-time or part-time) not shown; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, River North, a 70-minute drive from Tinley Park, on-site five days a week at $19–$21 an hour, under the $23–30 target. Collecting balances, monitoring and posting payments, reconciling accounts and follow-up on balances match his work. Dental codes, insurance billing, claims and Dentrix are new.
+- **Résumé evidence to use**  Lead with calls on past-due balances and documented payment promises, payments applied to open invoices, reconciled accounts, data entry and accurate records, and customer service by phone and email. Do not claim dental codes, insurance billing, claims, chart checks, accounts receivable aging or Dentrix unless true.
+- **Advertised pay and source**  $19–$21/hr · on-site five days a week; schedule not shown. Found December 12: HiringCafe lead boards:131 (billing specialist, Tinley Park 50 miles), read on HiringCafe on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t65)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/dental-billing-specialist-dental-dreams-chicago-illinois-fykqqespoqq2l2pu>)
+
+### Triton College — Financial Aid Specialist
+
+River Grove · Triton College main campus · on-site · **Open on employer site** · Card `near-T69` · Now Near misses, pay below target
+
+- **Qualifications**  Associate's degree or two (2) years of equivalent work experience; Minimum of one (1) year in a office setting; Strong verbal and written communication skills; ability to work efficiently and accurately with strong attention to detail; enjoys working with people of diverse backgrounds
+- **Preferred or worth confirming**  Experience preferably in Financial Aid or Student Records; general knowledge of college academic records and registration policies and procedures
+- **Work and responsibilities**  Advises students and parents on financial aid sources such as Pell Grant, Illinois State Grant and Work Study, helps them complete forms, verifies paperwork, assesses eligibility, certifies student loans and applies grants to tuition balances.
+- **Pay, schedule and availability**  Classified position; annual base salary of $39,071 with full benefits package; official transcripts required before employment; pre-employment screenings. No schedule, hours, on-site days or closing date shown; Equal Opportunity Employer.
+- **Résumé match**  Adjacent (the same skills in a different function). River Grove, a 70-minute drive from Tinley Park, on-site. The $39,071 base is about $18.78 an hour, under the $23–30 target. Customer service, eligibility reviews, accurate records and payments applied to balances match the duties, and 2+ years of work count in place of the degree. Financial aid and student records are new.
+- **Résumé evidence to use**  Lead with customer service by phone and email, guidance on credit requirements and terms, order-release eligibility reviews, accurate records, payments applied to open invoices, and assisting customers in English and Spanish. Do not claim financial aid, student records, loans, grants or federal regulations unless true.
+- **Advertised pay and source**  $39,071/year base with full benefits (about $18.78/hr) · schedule not posted. Found December 12: Lead public:36 (Triton portal posting 2648, S00663P), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t69)
+
+**Sources**  [Job description](<https://jobopenings.triton.edu/postings/2648>)
+
+### Pavilion Payments — Collections Specialist
+
+Des Plaines · on-site (100% in-office) · **Listed on job board** · Card `near-T78` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or equivalent; strong customer service and communication skills; confidence asking for payment and negotiating solutions; goal-oriented mindset; strong active-listening, problem-solving and objection-handling skills; ability to stay calm with frustrated customers; comfortable in a high-volume phone environment; ability to multitask while documenting account information; strong attention to detail and organizational skills; strong and accurate typing/data-entry skills
+- **Preferred or worth confirming**  previous experience in collections, customer service, sales, telemarketing or another high-volume phone-based environment; experience working toward quotas or incentive-based pay; consumer collections experience (a plus); familiarity with FDCPA or Regulation F; predictive dialer experience (helpful)
+- **Work and responsibilities**  Calls consumers by phone to resolve outstanding balances and returned-check obligations, negotiates payment arrangements and commitments, processes payments over the phone, documents account activity, and follows FDCPA, Regulation F and other collection rules, in a high-volume outbound and inbound phone role with commission on top of hourly pay.
+- **Pay, schedule and availability**  100% on-site in Des Plaines. Monday–Friday: three days 8:00 AM–5:00 PM and two days 10:00 AM–7:00 PM. Pay $19.00–$21.00 an hour plus commission. Full-time or part-time, benefits, closing date and work authorization not shown. Job code 1000108.
+- **Résumé match**  Close (heavy day-to-day overlap). Des Plaines, an 80-minute drive from Tinley Park, 100% on-site, with two days running to 7 PM. Pay of $19–$21 an hour plus commission starts under the $23–30 target. Outbound and inbound calls on past-due balances, asking for payment and documenting commitments are his work; consumer collections, negotiating arrangements and FDCPA are new.
+- **Résumé evidence to use**  Lead with outbound and inbound customer calls on past-due balances, asking for payment, documented payment commitments, accurate documentation, resolving account concerns professionally and payments applied to open invoices. Do not claim consumer collections, negotiating, taking payments by phone, typing speed, quotas, dialers or FDCPA knowledge unless true.
+- **Advertised pay and source**  $19.00–$21.00/hr + commission · Mon–Fri, three days 8:00 AM–5:00 PM and two days 10:00 AM–7:00 PM, on-site. Found December 12: Lead boards:316 (HiringCafe collections search, Tinley Park 50 miles, on December 12), then the HiringCafe job page read in Chrome; a WebSearch found Pavilion's other collections postings in Niles, not this one.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t78)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/collections-specialist-pavilion-payments-des-plaines-illinois-7ixsjb7xtuuaxp3o>)
+
+### RoadOne IntermodaLogistics — Customer Service Representative
+
+Joliet · on-site (3201 Centerpoint Way) · **Listed on job board** · Card `near-T79` · Now Near misses, pay below target
+
+- **Qualifications**  Previous customer service experience required; strong written and verbal communication skills; excellent computer, data-entry and organizational skills; ability to multitask, prioritize and maintain accuracy in a fast-paced environment; strong problem-solving skills and sound judgment; ability to make informed decisions independently; flexibility to work additional or adjusted hours for special customer requirements
+- **Preferred or worth confirming**  Experience in transportation, logistics, warehousing, intermodal, or import/export; associate degree or an equivalent combination of education and relevant experience
+- **Work and responsibilities**  Serves as the primary customer contact with shipment updates, coordinates and enters customer orders in the transportation management system, schedules pickups and deliveries, tracks and traces active shipments, works with dispatchers, drivers and rail carriers to resolve operational issues, and notifies customers of delays and accessorial charges.
+- **Pay, schedule and availability**  Full-time day shift, 6:00 AM–3:00 PM, on-site at 3201 Centerpoint Way, Joliet, IL 60436. Pay $20–$24 an hour depending on experience. Benefits: 401(k) with match, medical, dental and vision, health savings account, flexible spending account, life insurance, paid time off, employee assistance program, retirement plan. Pre-employment drug screen and background check. Closing date and work authorization not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Joliet, a 24-minute drive from Tinley Park, on-site, day shift 6 AM to 3 PM. Pay of $20–$24 an hour (one line says $22–$24) starts under the $23–30 target. Customer calls and email, data entry, order-release checks and accuracy carry over. Shipment tracking, the transportation system and logistics are new.
+- **Résumé evidence to use**  Lead with customer calls and email, order-release reviews, accurate data entry and records, a shared inbox, multitasking across accounts and inquiries, and contacting customers about account status. Do not claim logistics, shipment tracking, a transportation management system, accessorial charges, tracking reports or dispatch coordination unless true.
+- **Advertised pay and source**  $20–$24/hr depending on experience (one line says $22.00–$24.00) · full-time, day shift 6:00 AM–3:00 PM, on-site. Found December 12: Lead indeed:53 (Indeed search card, December 12), then the Indeed job page read in Chrome (no sign-in).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t79)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5c4968d9d8c59a45>)
+
+### Cintas Corporation — Customer Service Representative
+
+Chicago · on-site (address not shown) · **Listed on job board** · Card `near-T80` · Now Near misses, pay below target
+
+- **Qualifications**  1+ years of customer service experience; high school diploma or GED
+- **Preferred or worth confirming**  Bachelor's degree; experience with heavy inbound and outbound calls and transferring calls; 3+ years of business-to-business account support; proficiency with Microsoft Office (Word, Excel and Outlook) and intranet/internet; experience with proofreading and editing documents
+- **Work and responsibilities**  Answers customer calls and resolves issues promptly, enters data, assists with account reconciliation, prepares reports and invoices, processes new accounts and orders, and makes outbound calls to follow up on customer issues; occasional miscellaneous projects.
+- **Pay, schedule and availability**  Full-time, on-site, 1st shift, Chicago (address not shown). Estimated base $18.98–$23.93/hr. Benefits: medical, dental and vision (four plan options, one at zero cost), 401(k) with company match, profit sharing and ESOP, disability, life and AD&D (100% company paid), PTO and holidays, training. Requisition 240643; the posting stays open at least 5 days. Closing date and work authorization not shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago, a 70-minute drive from Tinley Park, on-site, 1st shift. Estimated pay of $18.98–$23.93 an hour starts under the $23–30 target. Inbound and outbound customer calls, data entry, account reconciliation and B2B account support match his credit work; 3+ years of B2B support is preferred. Reports, invoices and new accounts are new.
+- **Résumé evidence to use**  Lead with inbound and outbound customer calls, B2B account support, account reconciliation, data entry and accurate records, order-release work, and Excel, Word and Outlook. Do not claim reports, invoices, new-account setup, proofreading or 3+ years of B2B account support unless true.
+- **Advertised pay and source**  Estimated $18.98–$23.93/hr base · full-time, on-site, 1st shift. Found December 12: Lead linkedin:88 (LinkedIn job view, read in Chrome, December 12).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t80)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4489787687/>)
+
+### Uber Freight — Accounts Payable Specialist II (Intermodal Transportation)
+
+Chicago · 433 W Van Buren St · hybrid · **Listed on job board** · Card `near-T81` · Now Near misses, pay below target
+
+- **Qualifications**  High School Diploma, GED or equivalent; at least 1 year of Accounts Payable experience; superior communication skills (consistent, professional, effective, prompt, and courteous)
+- **Preferred or worth confirming**  Associate's or Bachelor's degree; 2 years of Accounts Payable experience in the Transportation industry; proficient in all Google Workspace/Microsoft Office Suite of products and tools; Zendesk experience; in-depth knowledge of Uber Freight TMS and TMS Financials systems
+- **Work and responsibilities**  Resolves carrier invoice discrepancies using Uber Freight guidelines, customer business rules and carrier rate agreements; creates shipments for non-managed freight; works with Operations, Procurement and Carrier Pricing on billing discrepancies; sets up customer and vendor locations in the TMS; applies customer receipts to invoices daily; fields carrier calls about invoice status; reviews carrier aging reports.
+- **Pay, schedule and availability**  Full-time, hourly, Monday to Friday 8 a.m. to 5 p.m. Hybrid: at least 3 days per week in the Chicago office at 433 W Van Buren Street. Illinois range $19.09 to $23.27 an hour. Benefits for employees over 30 hours include health, dental and vision, 401(k) match, parental leave, disability and life insurance. No immigration sponsorship. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, a 70-minute drive from Tinley Park, hybrid with at least three office days a week. Pay of $19.09–$23.27 an hour starts under his $23–30 target and only just reaches its floor at the top. Cash application and discrepancy research match; one year of accounts payable and the freight systems would be new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, short payment, deduction and billing dispute research, calls and email on balances and payments, and accurate records. Do not claim accounts payable, carrier invoices, aging reports, Zendesk, TMS or transportation experience unless true.
+- **Advertised pay and source**  $19.09–$23.27/hr (Illinois range) · full-time, hybrid, Monday to Friday 8 a.m. to 5 p.m.. Found December 12: SimplyHired job page read in Chrome on December 12 (lead older:2, first seen 2026-12-08); the employer's own copy was not searched.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t81)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/dHFh-RBsYfLYQbH5M7mY2mKwSicFEKA_FNJ_mZHkX29_4HnmitmhtA>)
+
+### Paragon Deductible Services (parent ARMStrong Insurance Services) — Collections Recovery Specialist
+
+Chicago · work mode not stated on the page · **Listed on job board** · Card `near-T86` · Now Near misses, pay below target
+
+- **Qualifications**  Self-motivated individual who thrives in a fast-paced atmosphere; ability to problem solve; computer skills and ability to keyboard 45 words per minute; excellent English communication and telephone competencies; strong interpersonal skills with great organization
+- **Preferred or worth confirming**  Telephone expertise in collections or customer service; background in insurance industry is a plus; bilingual a huge plus (no language named)
+- **Work and responsibilities**  Heavy phone work following up on balances due from policyholders, with some email; electronically reviews insurance policies and claims to find balances due; daily problem solving on previously billed invoices; supports the internal recovery department.
+- **Pay, schedule and availability**  $40,000 a year plus commission (DOE); benefits include health, dental, vision, life and disability options, 401(k) with company match, 18 days of PTO a year to start, and 7 standard plus 2 floating holidays paid from hire; work mode and hours not stated; no closing date shown
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago, a 70-minute drive from Tinley Park; the work mode is not stated. Base pay of $40,000 a year plus commission (about $19 an hour) starts under his $23–30 target. Collection calls on past-due balances, billing dispute research and documented payment commitments match; insurance policies and claims, and a typing test, would be new.
+- **Résumé evidence to use**  Lead with collection calls on past-due balances and documented payment commitments, billing dispute and short-pay research, accurate records, and bilingual English and Spanish. Do not claim insurance, policyholder or claims-review experience, or a typing speed, unless true.
+- **Advertised pay and source**  $40,000/year plus commission (DOE), about $19/hr base · schedule not stated. Found December 12: HiringCafe collections search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:320); one WebSearch found no separate employer copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t86)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/collections-recovery-specialist-paragon-deductible-services-chicago-1yh9fyyvjrkib8j3>)
+
+### VNA Health Care — Patient Financial Services Representative I
+
+Aurora · work mode not stated · **Listed on job board** · Card `near-T87` · Now Near misses, pay below target
+
+- **Qualifications**  High school graduate or GED required; coding certification required; at least three years' experience in medical accounts receivable; knowledge of CPT, HCPCS and ICD-10 codes; knowledge of insurance and medical terminology; knowledge of government and private payer rules and regulations
+- **Preferred or worth confirming**  Completion of business or college courses in the health insurance field; experience with home health billing and collection; bilingual in English/Spanish desirable
+- **Work and responsibilities**  Prepares and submits health center claims and monthly statements; posts payment vouchers and receipts; keeps accounts receivable records; verifies insurance, eligibility and benefits; investigates collections and answers third-party billing correspondence.
+- **Pay, schedule and availability**  Hourly range $20.00–$24.00 depending on experience; incentive up to $2,000 a year for productivity goals; benefits include medical, dental, vision, STD, LTD, life, critical illness and accident, 403(b), PTO and tuition reimbursement; work mode and hours not stated; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). Aurora, a 65-minute drive from Tinley Park; the work mode is not stated. Pay of $20.00–$24.00 an hour, plus an incentive up to $2,000 a year, starts under his $23–30 target. Payment posting, past-due follow-up, records and Spanish match; coding certification, claims and three years of medical receivables would be new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, past-due follow-up with documented payment commitments, billing dispute research, accurate account records, and English and Spanish with customers. Do not claim medical billing, coding, claims, insurance verification or payer experience unless true.
+- **Advertised pay and source**  $20.00–$24.00/hr, depending on experience · incentive up to $2,000/year; schedule not stated. Found December 12: HiringCafe bilingual accounts receivable search, Tinley Park 50 miles, on December 12, then read in Chrome (lead boards:295).
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t87)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/patient-financial-services-representative-i-vna-health-care-aurora-exhfq7lpgwmgasfl>)
+
+### St Charles Chrysler Dodge Jeep Ram — Payroll Specialist/HR- Part Time
+
+St. Charles · in person · **Listed on job board** · Card `near-T88` · Now Near misses, pay below target
+
+- **Qualifications**  Payroll: 2 years (Required); in-depth knowledge of payroll processes and regulations; ability to maintain confidentiality and exercise extreme discretion; strong mathematical and analytical skills; excellent attention to detail and accuracy; familiarity with general ledger accounting and account reconciliation; ability to perform with little to no supervision
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Processes weekly payroll for about 80 hourly and salaried employees; runs new-hire orientation and packets; enters employee data, deductions, garnishments and benefits into a third-party system; calculates wages and overtime from timesheets; answers HR questions on benefits and policies; runs MVR checks when needed.
+- **Pay, schedule and availability**  Part-time; $20.00–$22.00 per hour; overtime listed; in person at 1611 East Main Street, Saint Charles, IL 60174; Apply with Indeed; no closing date shown
+- **Résumé match**  Reach (a level up or a new field). St. Charles, a 75-minute drive from Tinley Park, in person. Part-time at $20–$22 an hour, under his $23–30 target. Account reconciliation, accurate records and confidential information carry over; two years of payroll, weekly payroll for about 80 employees and general ledger familiarity would be new.
+- **Résumé evidence to use**  Lead with account reconciliation (2+ years, both jobs), accurate records and data entry, confidential account information, attention to detail and a managed portfolio of accounts. Do not claim payroll, wages, garnishments, new-hire orientation, HR benefits, general ledger or MVR checks unless true.
+- **Advertised pay and source**  $20–$22/hr · part-time, overtime listed. Found December 12: Indeed listing from the December 12 search (lead indeed:6), read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t88)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=be9b9b680ac2e47f>)
+
+### HuFriedyGroup — Accounts Receivable Coordinator
+
+Northbrook · on-site (listed as In-Office) · **Listed on job board** · Card `near-T93` · Now Near misses, pay below target
+
+- **Qualifications**  1–3 years of experience in Accounts Receivable, accounting, or a related field; Customer service experience with strong communication skills; Proficiency in Microsoft Excel and Outlook; Strong analytical and problem-solving abilities; Excellent attention to detail and organizational skills; Ability to manage multiple priorities while maintaining accuracy; A collaborative approach and willingness to work across departments
+- **Preferred or worth confirming**  Experience with the following systems is beneficial: SAP, Epicor, Bank of America CashPro, iRec, Microsoft Excel
+- **Work and responsibilities**  Processes customer payments, reviews banking and lockbox activity, reconciles accounts, resolves unapplied cash and payment discrepancies, follows up on past-due invoices, prepares statements and processes adjustments; responds to customer inquiries and supports month-end close and audits
+- **Pay, schedule and availability**  On-site as listed in Northbrook (the page's office addresses are Chicago and Des Plaines); schedule not stated; pay range $20–$24 an hour, set by qualifications and experience; benefits: medical, dental and vision insurance, 401(k) with company match, life and disability insurance, bonus plans, voluntary options
+- **Résumé match**  Direct (the same line of work). Northbrook, a 100-minute drive from Tinley Park, in-office. Pay of $20–$24 an hour starts under his $23–30 target. Payments applied to open invoices, reconciliation, short-payment and deduction research and past-due follow-up match, and the 1–3 years is met; SAP, Epicor, lockbox and month-end work would be new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciled customer accounts, short payment and deduction research, past-due follow-up with documented payment promises, and customer calls and email. Do not claim SAP, Epicor, CashPro, lockbox, credit memos, unapplied cash, month-end close or audit work unless true.
+- **Advertised pay and source**  $20–$24/hr (posted range) · schedule not stated, on-site. Found December 12: Built In Chicago search on December 12 (accounts receivable), lead read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t93)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/accounts-receivable-coordinator/13009032>)
+
+### GreenState Credit Union (UICCU dba GreenState) — Bilingual Member Service Representative
+
+Naperville · on-site (retail branch) · **Listed on job board** · Card `near-T94` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or GED; must be bondable; thorough knowledge of deposit products and regulations; accuracy in the handling of cash, recording daily transactions and attention to detail; good telephone manners and techniques; member account problem-solving skills; proficiency with computer applications, spreadsheets and word processing; works with minimal direction and exercises sound judgment; reports punctually and works all scheduled hours
+- **Preferred or worth confirming**  Spanish speaking preferred; cash handling, sales and customer service experience desired; the credit union offers a Bilingual Pay Program for qualifying applicants
+- **Work and responsibilities**  Front-line member service at a branch: answers member questions about transactions and products, handles deposits, withdrawals, transfers, loan and credit card payments and check cashing, helps with member account discrepancies and statement problems, makes weekly outbound service calls, and balances the drawer and vault
+- **Pay, schedule and availability**  Flexible part-time, up to 32 hours a week; hourly pay $19.47–$22.76 with a monthly incentive and progressive benefits; hours Monday to Friday 8:45 AM–5:00 PM and rotating Saturdays 8:45 AM–12:00 PM; must be bondable; work authorization not stated; closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). Naperville, a 50-minute drive from Tinley Park, on-site at a branch. Part-time up to 32 hours a week at $19.47–$22.76 an hour, under his $23–30 target. Bilingual customer calls, discrepancy research, accurate balances and Excel and Word match; cash handling, deposits, check cashing and drawer duties would be new.
+- **Résumé evidence to use**  Lead with bilingual English and Spanish customer service, inbound and outbound calls, account discrepancy and billing dispute research, accurate balances and transactions, policies and procedures, and Excel and Word. Leave out cash handling and teller work unless the cash line is ticked, and leave out sales.
+- **Advertised pay and source**  $19.47–$22.76/hr, plus monthly incentive and progressive benefits · flexible part-time, up to 32 hours a week, Monday to Thursday 8:45 AM–5:00 PM, Friday 8:45 AM–5:00 PM, rotating Saturdays 8:45 AM–12:00 PM. Found December 12: HiringCafe search on December 12 (cash application, Tinley Park 50 miles), card 'Greenstate' read on the HiringCafe job page in Chrome; employer's iCIMS listing 3946 checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t94)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/bilingual-member-service-representative-greenstate-credit-union-gro4jjel6v7rin77>)
+
+### Lazarian Financial Corp., CPA's — Clerical Accounting Assistant
+
+Highland, Indiana · 3051 45th St · in person, not remote · **Listed on job board** · Card `near-T95` · Now Near misses, pay below target
+
+- **Qualifications**  Good math skills with accuracy, speed and attention; ability to perform well in a busy office and support the team
+- **Preferred or worth confirming**  Prior work experience or college coursework in accounting, math or computer applications; basic data entry and financial procedures; MS Excel or Word; typing speed and accuracy
+- **Work and responsibilities**  Clerical and bookkeeping support at a CPA firm: client billing and some collections, receiving clients and accepting payments, data entry into financial databases, checking spreadsheets, maintaining financial records, reception and appointments, support on accounts payable and receivable, bank reconciliations, payroll processing and payroll taxes, and tax-return support
+- **Pay, schedule and availability**  Part-time, flexible schedule; $15–$18 an hour; paid time off and employee discount; in person (Work Remotely: No); closing date not shown
+- **Résumé match**  Adjacent (the same skills in a different function). Highland, Indiana, a 26-minute drive from Tinley Park, in person and part-time at $15–$18 an hour, well under his $23–30 target. Collection follow-up, payments applied to open invoices, data entry and accurate records match; client billing, bank reconciliations, payroll and tax support would be new.
+- **Résumé evidence to use**  Lead with collection follow-up on past-due balances, payments applied to open invoices, data entry and accurate records, account reconciliation, and Excel and Word. Do not claim client billing, bookkeeping, bank reconciliations, payroll, tax work, reception or a typing speed unless true.
+- **Advertised pay and source**  $15–$18/hr · part-time, flexible schedule; paid time off and employee discount. Found December 12: Indeed job jk=5c17d15d8f48b75e (indeed-part1:21, also indeed:8), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t95)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=5c17d15d8f48b75e>)
+
+### Ritchie Bros. (IAA Holdings, LLC, a Ritchie Bros. company; vehicle auctions and remarketing) — Disbursements Specialist
+
+Westchester · on-site, full-time · **Listed on job board** · Card `near-T96` · Now Near misses, pay below target
+
+- **Qualifications**  2-4 years of experience working in an office environment; proficiency with Microsoft Excel; fluent verbal and written English; organized, detail-oriented and able to multi-task in a fast-paced environment; good analytical and problem-solving skills; customer-service orientation; excellent written and verbal communication; time management to meet strict deadlines
+- **Preferred or worth confirming**  Advanced Excel (macros, pivot tables, VLOOKUP); Microsoft Dynamics GP, Five9 and ServiceNow experience; ERP systems, with Oracle a plus
+- **Work and responsibilities**  Audits and approves vehicle sale settlements for all US branches against contract terms to meet settlement deadlines; reconciles and generates expense and payable vouchers for vendor invoices (transport, DMV and other vendors); audits, balances and prepares remittances (over $20 million a day) to customers; prepares aging detail and mails remittances and invoices to providers; supports branches through ServiceNow; works with accounting, tax, buyer services, treasury and finance on audits, refunds, rebates and payment reissues
+- **Pay, schedule and availability**  On-site in Westchester, IL; full-time; $21–$26 an hour; benefits: medical, dental, vision and basic life; 401(k) with a 100% match on the first 4%; 15 days of PTO a year; closing date not shown; 45 people had clicked apply
+- **Résumé match**  Adjacent (the same skills in a different function). Westchester, a 55-minute drive from Tinley Park, on-site and full-time. Pay of $21–$26 an hour starts under his $23–30 target. Reconciliation, discrepancy research, payments applied to open invoices, accuracy under deadlines and Excel match; vendor payable vouchers, settlement audits, remittances and Dynamics GP or ServiceNow would be new.
+- **Résumé evidence to use**  Lead with reconciliation (2+ years, both jobs), discrepancy research, payments applied to open invoices, accuracy and timely decisions under deadlines, customer service, and Excel. Do not claim payable vouchers, vendor work, settlements, remittances, advanced Excel, Dynamics GP, Five9, ServiceNow or Oracle unless true.
+- **Advertised pay and source**  $21–$26/hr · full-time; 401(k) with a 100% match on the first 4%; medical, dental, vision and basic life; 15 days of PTO/year. Found December 12: LinkedIn job 4457291543 (linkedin:120), the Disbursements Specialist card in the lead's LinkedIn search, read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t96)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4457291543/>)
+
+### IDN H. Hoffman, Inc — Accounts Receivable Clerk – Entry Level
+
+Norridge · on-site (in person) · **Listed on job board** · Card `near-T105` · Now Near misses, pay below target
+
+- **Qualifications**  Must be self-driven, task oriented, and able to manage time effectively; strong computer skills; proficient with Outlook, Teams, Excel, and other Microsoft Suite products; elevated verbal and written communication skills with an emphasis on professionalism; excellent attention to detail; basic math skills; team player; Accounts receivable: 1 year (Required); English (Required)
+- **Preferred or worth confirming**  1 to 3 years of Accounts Receivable experience
+- **Work and responsibilities**  Sends invoices and statements, maintains AR files, processes check, credit card and EFT payments, updates customer information, monitors inboxes, researches and resolves customer inquiries and discrepancies, contacts customers about past-due balances, and serves as a mediator between sales and customers.
+- **Pay, schedule and availability**  Full-time, in person in Norridge, IL 60706; $20.00 per hour; benefits: 401(k), dental, health and vision insurance, paid time off, paid sick time; reports to the Accounting Manager; no closing date shown.
+- **Résumé match**  Direct (the same line of work). Norridge, an 80-minute drive from Tinley Park, on-site and full-time. Pay of $20 an hour is under his $23–30 target. Payments applied to open invoices, past-due calls, discrepancy research, inbox work and Excel and Outlook match closely, and his 2+ years meet the one-year minimum. Invoicing and Teams would be new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, calls on past due balances with documented payment promises, customer inquiry and discrepancy research, the shared inbox, accurate records and Excel and Outlook. Do not claim invoicing, credit card or EFT processing, Teams or sales liaison work unless true.
+- **Advertised pay and source**  $20/hr · full-time, on-site. Found December 12: Indeed search on December 12 (lead indeed-part1:17), then the Indeed job page read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t105)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=80bbefa81d64919d>)
+
+### McGrath RentCorp — Accounts Payable Specialist
+
+Naperville · work mode not stated (131 W. Jefferson Ave.) · **Listed on job board** · Card `near-T106` · Now Near misses, pay below target
+
+- **Qualifications**  5+ years experience in accounts payable with general ledger accounting experience; attention to detail, accuracy and strong organizational skills; self-motivated, highly organized and able to function in a team environment; ability to research complex matters in multiple systems; excellent communications skills and able to work well with outside vendors; proficient in Microsoft Excel and Word; legally authorized to work in the United States, with no visa sponsorship; E-Verify
+- **Preferred or worth confirming**  Experience with accounts payable system/computer skills (MarkView, QuickBooks and Oracle preferred)
+- **Work and responsibilities**  Processes invoices, expense reports and credit card approvals and coding; obtains approvals across departments; responds to vendor calls and emails; codes and enters approved invoices in QuickBooks and Markview, and enters invoices in Oracle; manages purchase orders, W-9s and 1099s; matches POs and resolves PO discrepancies; monitors credit card usage; prepares financial and operational reports.
+- **Pay, schedule and availability**  Full-time; pay $13.65-$24.47/hr, depending on qualifications, experience and location; vacation and sick time; 10 days plus 2 half days company-paid holidays; 401(k) with company match; company-paid life insurance; DailyPay, HSA, FSA, EAP and pet insurance; work mode and closing date not stated.
+- **Résumé match**  Reach (a level up or a new field). Naperville, a 50-minute drive from Tinley Park; the work mode is not stated. Pay of $13.65–$24.47 an hour starts far under his $23–30 target and reaches it only at the top. Reconciliation, discrepancy research and applied payments carry over; 5+ years of accounts payable, ledger work and QuickBooks or Oracle would be new.
+- **Résumé evidence to use**  Lead with reconciliation (2+ years, both jobs), discrepancy research, payments applied to open invoices, calls and email with customers and internal teams, accurate records and Excel and Word. Do not claim accounts payable, vendor, purchase order, 1099, general ledger, QuickBooks, MarkView or Oracle work unless true.
+- **Advertised pay and source**  $13.65–$24.47/hr (as posted; depends on qualifications, experience and location) · full-time. Found December 12: Indeed copy of the McGrath RentCorp posting (lead boards:169, also indeed-part1:74), found from a December 12 accounts payable search and read in Chrome.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t106)
+
+**Sources**  [Job description](<https://www.indeed.com/viewjob?jk=c2590358fcfe06e5>) · [ZipRecruiter search (lead link; not a posting)](<https://www.ziprecruiter.com/jobs-search?search=accounts+receivable&location=Tinley+Park%2C+IL&days=7&sort=recent>) · [LinkedIn copy (listed under Kitchens To Go by Mobile Modular, a McGrath company)](<https://www.linkedin.com/jobs/view/4501383124/>)
+
+### MV Transportation — Payroll Clerk
+
+Chicago · on-site (address not shown) · **Listed on job board** · Card `near-T107` · Now Near misses, pay below target
+
+- **Qualifications**  High School diploma or equivalent; data entry, payroll processing and clerical experience; strong organizational skills; general knowledge of Windows-based computer operating systems; ability to read, write and speak English; effective written and oral communication skills; strong customer service skills; ability to work independently and follow directions; professional appearance and demeanor
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Prepares and processes bi-weekly payroll for project employees; enters payroll data daily and flags pay discrepancies; prepares daily and weekly reports comparing revenue hours and payroll hours to county-specified hours; answers employee questions about hours, pay rates, taxes, garnishments and paycheck discrepancies; keeps payroll accounting in the general ledger and monthly statements; maintains employee files.
+- **Pay, schedule and availability**  Full-time, on-site; starting pay $19.89/hour; full-time benefits: medical, dental and vision after 60 days, 401(k) with company match, 8 paid holidays, sick time after 12 months, vacation that accrues by service, personal days, jury duty and bereavement leave; pre-employment drug test and background check after a conditional offer; work authorization not stated; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Chicago, address not shown, a 70-minute drive from Tinley Park to the Loop. Starting pay of $19.89 an hour is under his $23 low end. Data entry, discrepancy research and answering inquiries carry over from his credit desk. Payroll processing, taxes, garnishments and the general ledger would be new.
+- **Résumé evidence to use**  Lead with data entry and accurate account records, discrepancy research, answering customer and internal inquiries, confidential account information and following policies. Do not claim payroll processing, taxes, garnishments, general ledger work, reports or employee files unless true.
+- **Advertised pay and source**  $19.89/hr starting pay · full-time, on-site. Found December 12: LinkedIn payroll clerk search and job view for MV Transportation (lead linkedin:169), read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t107)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4497543715/>)
+
+### Kinney Drugs — RCM Specialist – Cash Poster (1964)
+
+Remote (the page names only the Hoffman Estates, Illinois location and no eligible states) · **Listed on job board** · Card `near-T112` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or GED; understanding of HIPAA compliance; proficiency in Excel, Outlook and all other office applications; attention to detail and accuracy; competent in mathematic equations; strong communication, time management and organization skills; ability to work independently and collaboratively; accountability and follow-through
+- **Preferred or worth confirming**  One to three years of experience in cash posting for medical claims; familiarity with pharmacy management systems (CPR+, Wellsky, CareTend, etc.)
+- **Work and responsibilities**  Process and post electronic remittance advice (ERA/835), paper checks, credit cards and other payments; apply payments, contractual adjustments and denials; reconcile daily deposits to cash posted; research unapplied cash, unidentified payments and posting discrepancies; review EOBs; work with billing, accounts receivable and collections; help with month-end cash reconciliation.
+- **Pay, schedule and availability**  Full-time; remote, with the listed location Hoffman Estates, Illinois (the page names no eligible states); pay $20 to $25 an hour; meets daily and monthly productivity, accuracy and cash reconciliation deadlines; HIPAA compliance; no benefits, closing date or work authorization shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Remote, with Hoffman Estates listed and no eligible states named. $20–$25 an hour starts under his $23 low end and tops out inside his target. Posting payments, reconciling accounts and researching short payments and discrepancies match his cash application work. Medical claims posting (preferred), ERA/835 remittances, denials and pharmacy systems are new.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciled accounts, short payment and discrepancy research, past-due follow-up, accurate records, and Excel and Outlook. Do not claim ERA/835 or EOB posting, denials, card payments, deposits, HIPAA, month-end or pharmacy systems unless true.
+- **Advertised pay and source**  $20–$25/hr · full-time, remote. Found December 12: Lead boards:107, HiringCafe search for cash application (Tinley Park, 50 miles); job page read in Chrome on December 12; one WebSearch found no current Kinney copy.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t112)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/rcm-specialist-cash-poster-1964-kinney-drugs-hoffman-estates-illinois-dyl8cv8hf8pcjpvc>)
+
+### Quest Diagnostics — Billing Representative II
+
+Wood Dale · on-site · **Listed on job board** · Card `near-T113` · Now Near misses, pay below target
+
+- **Qualifications**  2 or more years related customer service excellence experience in healthcare-related field; experience delivering complex customer service excellence and achieving productivity, accuracy and quality standards; knowledge of billing/finance and eligibility processes, practices and concepts; high school diploma, GED (or higher) (Required); consistent exceptional customer service, accuracy and quality focus
+- **Preferred or worth confirming**  Good digital skills: computer (Outlook and Excel), phone systems, chat, automation, and AI; embrace continuous improvement and leveraging digital
+- **Work and responsibilities**  Moderately complex healthcare billing and customer service: inbound and outbound calls, patient and insurance billing inquiries, test and service questions, and issue resolution; supports revenue collection and keeps health information confidential.
+- **Pay, schedule and availability**  Monday to Friday, 8:00 AM to 4:30 PM Central; in-office in Wood Dale; pay range $20/hr to $23/hr; possible annual performance bonus; for full-time staff working 30+ hours, medical, dental and vision from day 1; 401(k) with company match up to 5% after 12 months; employee stock purchase plan; education assistance (MyQuest for Education); no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). On-site in Wood Dale, a 70-minute drive from Tinley Park. $20–$23 an hour is under his $23 low end, the top just reaching it. Inbound and outbound calls on balances and payments, issue resolution and past-due follow-up match his work. Two years of healthcare customer service and billing knowledge are the asks to address.
+- **Résumé evidence to use**  Lead with calls in and out about balances and payments, issue resolution, past-due follow-up, billing dispute research, accurate records, and Outlook and Excel. Do not claim healthcare, patient or insurance billing, eligibility checks, chat, automation or AI tools, or HIPAA knowledge unless true.
+- **Advertised pay and source**  $20–$23/hr · full-time, on-site. Found December 12: Lead boards:20 (also indeed-part1:57, linkedin:6), Built In Chicago listing read in Chrome on December 12; one WebSearch found Quest careers listings in Wood Dale but not this requisition.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t113)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/billing-representative-ii/13205585>) · [Indeed listing](<https://www.indeed.com/viewjob?jk=c0d78dac2c0b8424>) · [LinkedIn search](<https://www.linkedin.com/jobs/search/?keywords=Billing%20Representative%20II%20Quest%20Diagnostics&location=Wood%20Dale%2C%20IL>)
+
+### Stenograph LLC (owned by The HEICO Companies) — Customer Care Representative
+
+Downers Grove · hybrid · **Listed on job board** · Card `near-T114` · Now Near misses, pay below target
+
+- **Qualifications**  High school graduate or equivalent with at least three years of related experience; knowledge of general office practices and procedures, good writing and problem-solving skills; ability to communicate effectively and make basic decisions according to established policy; working knowledge of Microsoft Windows and thorough knowledge of word processing and spreadsheet software (Microsoft Office); experience with ERP and CRM applications; available for customer service hours of 8 AM to 4:30 PM CST
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Respond to internal and external customer concerns about order status, product quality, billing issues and company policies; process and audit orders and contracts; process credit cards and checks; apply payments, manage account reconciliations and collection follow-up; enforce past-due and collections policies; issue price adjustments, refunds and return authorizations; document customer activity in Navision; route operator calls.
+- **Pay, schedule and availability**  Full-time, hourly $21.00; hybrid: in office Tuesday, Wednesday and Thursday in Downers Grove, work from home Monday and Friday; hours 8 AM to 4:30 PM CST; benefits: medical and dental options, vision, HSA, healthcare and dependent care FSAs, voluntary benefit plans, 401(k) and PTO, starting after 60 days of employment; no closing date shown.
+- **Résumé match**  Close (heavy day-to-day overlap). Downers Grove, a 50-minute drive from Tinley Park, hybrid with three office days. $21.00 an hour is under his $23 low end. Customer inquiries, applying payments, account reconciliations and collection follow-up match his work. Three years of related experience, ERP and CRM applications, card payments and refunds are the asks to address.
+- **Résumé evidence to use**  Lead with customer concerns, payments applied to open invoices, reconciled accounts, past-due follow-up with documented payment commitments, short payment and billing dispute research, and Word, Excel and Outlook. Do not claim card or check processing, refunds, price adjustments, return authorizations, Navision, ERP or CRM unless true.
+- **Advertised pay and source**  $21.00/hr · full-time, hybrid. Found December 12: Lead linkedin:87, LinkedIn job view read in Chrome on December 12; one WebSearch found no Stenograph careers copy, only older or differing copies.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t114)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4458318162/>)
+
+### Toyota of Downtown Chicago (Murgado Automotive Group) — Automotive Accounting Clerk
+
+Chicago · on-site · **Listed on job board** · Card `near-T115` · Now Near misses, pay below target
+
+- **Qualifications**  Some dealership experience required; knowledge of automotive DMS; administrative skills, organization and data entry; analyzing and verbal communication skills; attention to detail; must submit to a pre-employment background check and drug test
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Dealership accounting transactions: vehicle stocking, manufacturer billing and payables, vendor payments, invoice and W-9 filing, schedule reconciliation, daily deposit filing, office supply ordering, and accounts receivable backup.
+- **Pay, schedule and availability**  Full-time, Monday to Friday, 8-hour shift, in an office in Chicago; pay shown as 19-22 Annually; benefits: medical, dental and vision, 401(k), flexible spending accounts, short and long-term disability, voluntary life, supplemental accident and hospital indemnity insurance, PTO and employee discount; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). In-office in Chicago, a 70-minute drive from Tinley Park to the Loop, full-time weekdays. Pay shows as '19-22 Annually', an unclear figure; read as hourly it is under his $23 low end. Reconciliation, data entry, accurate records and receivables work carry over. Required dealership experience, automotive DMS and payables are the asks to address.
+- **Résumé evidence to use**  Lead with reconciliation, data entry and accurate account records, accounts receivable monitoring, payments applied to open invoices, communication with customers and internal teams, and attention to detail. Do not claim dealership or DMS experience, manufacturer billing, payables, vendor payments, W-9s or deposit filing unless true.
+- **Advertised pay and source**  19–22 Annually (as shown on Built In) · full-time, on-site. Found December 12: Lead boards:71, Built In Chicago listing read in Chrome on December 12; no employer copy searched.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t115)
+
+**Sources**  [Job description](<https://www.builtinchicago.org/job/automotive-accounting-clerk/12999976>)
+
+### Prime Healthcare (Prime Healthcare Medical Group, Illinois Medical Group) — Account Resolution Specialist
+
+Chicago · work mode not shown · **Listed on job board** · Card `near-T116` · Now Near misses, pay below target
+
+- **Qualifications**  Minimum of 4 years of experience in medical billing, with a focus on Medicaid billing and follow-up; in-depth knowledge of Medicaid regulations, coding and billing procedures; experience with medical billing software and electronic health records systems; strong analytical and problem-solving abilities; attention to detail and accuracy; effective communication and interpersonal skills; ability to work independently and manage multiple tasks; proficiency in Microsoft Office Suite (Word, Excel); understanding of IDHS MEDI system
+- **Preferred or worth confirming**  Experience with Epic EHR preferred
+- **Work and responsibilities**  Timely follow-up with managed care and government payers by phone; A/R follow-up to resolve payer no-response and denial issues; follow up on unpaid claims and collection on outstanding balances; review medical records and payer contracts to resolve denials; write and submit appeal letters; identify and escalate denial patterns; coordinate with revenue, coding and billing departments; meet KPIs.
+- **Pay, schedule and availability**  Full-time, Monday to Friday 8:00am to 4:30pm, days shift; compensation estimate $18.00 to $26.07 that includes wages and benefits per the posting; benefits: paid time off, 401(k), medical, dental and vision, tuition reimbursement and voluntary options; no closing date shown; responses are managed off LinkedIn.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago, a 70-minute drive from Tinley Park to the Loop, work mode not shown. The $18.00–$26.07 estimate includes benefits, so the wage is unclear; its bottom is under his $23 low end. Phone follow-up on unpaid balances and dispute research match his collections work; four years of Medicaid medical billing would be new.
+- **Résumé evidence to use**  Lead with past-due follow-up calls and documented payment commitments, short payment and billing dispute research, accurate documentation, accounts receivable balance monitoring, and Excel and Word. Do not claim medical billing, Medicaid, claims, denials, appeal letters, EHR or Epic, or payer contract work unless true.
+- **Advertised pay and source**  Compensation estimate $18.00 to $26.07 (includes benefits; unit not stated) · full-time, Monday to Friday 8:00am to 4:30pm. Found December 12: Lead linkedin:25, LinkedIn job view read in Chrome on December 12.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t116)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4490103339/>)
+
+### Kiewit (Kiewit Industrial & Water Engineering) — Finance Administrative Coordinator
+
+Itasca · on-site (LinkedIn header says Chicago, IL) · **Listed on job board** · Card `near-T117` · Now Near misses, pay below target
+
+- **Qualifications**  0-5 years of finance, accounting, administrative or business support experience (entry-level candidates encouraged); strong written and verbal communication skills; ability to manage multiple priorities and meet deadlines; proficiency in Microsoft Office, particularly Excel, Word, PowerPoint, Outlook and SharePoint; strong attention to detail with a focus on accuracy and organization; comfort with financial data, reports, invoices and budgets; discretion with sensitive information; team-oriented mindset
+- **Preferred or worth confirming**  Associate's or bachelor's degree in Finance, Accounting, Business or a related field (preferred, not required with relevant experience); experience with Concur, ERP systems or other financial software (a plus)
+- **Work and responsibilities**  Assist with accounts payable, invoice processing, expense reports and purchasing card transactions in Concur; maintain financial records, budget tracking and project cost documentation; prepare financial reports and spreadsheets; coordinate vendor payments, purchase orders and invoice approvals; assist with monthly reporting and reconciliations; provide general administrative support, including meeting coordination and travel arrangements.
+- **Pay, schedule and availability**  Full-time, office-based in Itasca, IL; base compensation $20/hr to $30/hr; benefits: medical, dental and vision, voluntary wellness and employee assistance programs, life insurance, disability, retirement plan with matching, generous PTO; overtime and weekends as required; tuition help not mentioned; no closing date shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Itasca, a 65-minute drive from Tinley Park, on-site (LinkedIn shows Chicago). Base pay of $20–$30 an hour starts under his $23 low end and reaches the top of his target. The 0–5 years asked are met by his 2+ years. Reconciliation and accurate records carry over; payables, Concur and PowerPoint or SharePoint are new.
+- **Résumé evidence to use**  Lead with account reconciliation, discrepancy research, accurate records, confidential account information, a shared inbox, attention to detail, and Excel, Word and Outlook. Do not claim accounts payable, invoice processing, expense reports, purchasing cards, Concur, vendor payments, budgets, PowerPoint or SharePoint unless true.
+- **Advertised pay and source**  $20/hr–$30/hr base · full-time, on-site. Found December 12: Lead linkedin:157, LinkedIn job view read in Chrome on December 12; requisition 181500.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t117)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4498618682/>)
+
+### Reliable Home Care Providers, Inc. — Billing Specialist – Home Care
+
+Lincolnshire · on-site · **Listed on job board** · Card `near-T123` · Now Near misses, pay below target
+
+- **Qualifications**  Strong attention to detail and accuracy when reviewing billing records; proficiency in Microsoft Office and electronic billing systems; knowledge of non-medical home care services, service authorizations and billing systems; excellent organizational, communication and problem-solving skills; ability to manage multiple tasks, meet deadlines and work independently; ability to collaborate with administrative staff, care coordinators and external payer representatives. No years of experience stated.
+- **Preferred or worth confirming**  Previous experience in home care billing or healthcare claims processing preferred; experience with IDoA billing, Medicaid and insurance strongly preferred.
+- **Work and responsibilities**  Prepare, review and submit billing claims for non-medical home care services to Medicaid, insurance and Illinois Department on Aging (IDoA) programs; verify client eligibility, payer coverage, service authorizations and approved hours; monitor claim status and follow up on pending, rejected and denied claims; track accounts receivable, reconcile payments against submitted claims, and investigate and correct billing discrepancies.
+- **Pay, schedule and availability**  Full-time, onsite (Lincolnshire, IL, per the HiringCafe card); pay from $20/hour, compensation based on experience; benefits: 100% employer-paid major medical, dental and vision, 401(k), paid time off, paid sick leave, bi-weekly pay; client confidentiality under HIPAA; no closing date, work authorization or travel shown.
+- **Résumé match**  Adjacent (the same skills in a different function). On-site in Lincolnshire, a 100-minute drive from Tinley Park. Pay from $20 an hour, set by experience, is under his $23 low end. Monitoring receivables, reconciling accounts and researching discrepancies match his work. Medicaid and IDoA claims, eligibility checks and service authorizations are new; home care billing is preferred, and no years are stated.
+- **Résumé evidence to use**  Lead with reconciled accounts, payment and balance tracking, discrepancy research, accurate documentation, past-due follow-up, confidential account information, and Excel, Word and Outlook. Do not claim billing or claims submission, eligibility or authorization checks, Medicaid, IDoA, insurance or electronic billing systems unless true.
+- **Advertised pay and source**  from $20/hour, compensation based on experience · full-time, on-site. Found December 12: Lead boards:127 (HiringCafe billing search, Tinley Park 50 miles, December 12): found the card, then read its HiringCafe job page in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t123)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/billing-specialist-home-care-reliable-home-care-providers-d174qspqgh8fuzbq>)
+
+### Snap-on Credit LLC (financing arm of Snap-on Inc.) — Recovery Specialist
+
+Libertyville · office environment (work mode not labeled) · **Listed on job board** · Card `near-T124` · Now Near misses, pay below target
+
+- **Qualifications**  Two years of recent consumer collections experience; willing to train the right individual; skip tracing; third-party collections, auto collections and manual dialing; accountability to individual monthly goals; business understanding of credit and collections; verbal and written communication; professional and persuasive communication; computer applications; negotiation; self-motivated, goal driven and organized.
+- **Preferred or worth confirming**  College degree preferred but not required; equivalent work experience will also be considered.
+- **Work and responsibilities**  Notify customers of defaulted accounts, primarily by telephone, to resolve their financial obligations using various collection methods; collect on bad debt accounts; make outbound calls and handle inbound calls; locate customers to resolve bad debt accounts; achieve monthly goals.
+- **Pay, schedule and availability**  Libertyville, IL (headquarters of Snap-on Credit); full-time; salary range $44,000–$48,000; normal working hours; no travel expected; company-paid medical, dental, basic life, short- and long-term disability and EAP; 401(k) with employer match; paid time off and holidays; tuition assistance; bonus or incentives depending on position; immediate drug test on offer; posted 1 week ago.
+- **Résumé match**  Close (heavy day-to-day overlap). Libertyville, a 100-minute drive from Tinley Park, office environment, full-time. $44,000–$48,000 a year is about $21–$23 an hour, at or under his $23 low end. Phone collection calls, documented payment commitments and inbound calls match his work; two years of consumer collections, skip tracing and auto collections are the asks to address.
+- **Résumé evidence to use**  Lead with outbound calls on past-due balances, asking for payment and documenting payment commitments, inbound calls, accurate records, professional communication and the high-value portfolio. Do not claim consumer, third-party or auto collections, skip tracing, dialers, negotiation, bad debt or monthly goals unless true.
+- **Advertised pay and source**  $44,000–$48,000/year (HiringCafe salary range) · full-time, normal working hours. Found December 12: Lead boards:326 (HiringCafe collections search, Tinley Park 50 miles, December 12): found the card, then read its HiringCafe job page in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t124)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/recovery-specialist-snap-on-libertyville-illinois-xnjtl16b3e3kkn6k>)
+
+### Lawson Products — Customer Service Representative, Associate
+
+Chicago · headquarters · hybrid (in office Tuesday to Thursday) · **Listed on job board** · Card `near-T125` · Now Near misses, pay below target
+
+- **Qualifications**  High school diploma or GED; effective verbal and written communication skills; basic computer skills and the ability to navigate company internal and external websites; Microsoft Office knowledge including Outlook, Word and Excel; entry-level problem-solving skills; ability to maintain customer focus and multi-task in a fast-paced environment.
+- **Preferred or worth confirming**  Minimum 1 year experience in an inbound call center; basic maintenance, repair and operational (MRO) product knowledge; SAP experience is a plus; previous manufacturing, distribution and sales experience is a plus.
+- **Work and responsibilities**  Respond to a minimum of 40 calls per day in an inbound call center; input and modify customer orders in SAP; provide status of orders, quotes, returns, product audits, credits and invoice rebill requests; track order shipments and provide proof of delivery; provide basic account balance information and process customer credit card payments; process credit and debit memo requests within department policy; resolve transactional discrepancies and customer complaints.
+- **Pay, schedule and availability**  Chicago, IL (corporate headquarters); hybrid: in office Tuesday, Wednesday and Thursday, remote Monday and Friday; full-time; hourly rate $21.50; benefits: vision, dental, medical and retirement, paid holiday and PTO; work authorization and closing date not stated.
+- **Résumé match**  Close (heavy day-to-day overlap). Chicago headquarters, a 70-minute drive from Tinley Park, hybrid with three office days. $21.50 an hour is under his $23 low end. Inbound calls on balances and orders, discrepancy research and B2B service at a distributor match his work. One year in an inbound call center is preferred; SAP order entry is new.
+- **Résumé evidence to use**  Lead with inbound calls and email on balances, payments and orders, discrepancy and short payment research, B2B customer service at a wholesale distributor, accurate records, and Outlook, Word and Excel. Do not claim call center volume, SAP or order entry, returns, memos, card payments or MRO knowledge unless true.
+- **Advertised pay and source**  $21.50/hr · full-time, hybrid. Found December 12: Lead linkedin:86 (LinkedIn job view 4437608562, December 12): read the LinkedIn job view directly.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t125)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4437608562/>)
+
+### Zimmer Biomet — Accounts Receivable Assoc Coordinator
+
+Remote (United States) · **Listed on job board** · Card `near-T126` · Now Near misses, pay below target
+
+- **Qualifications**  Minimum qualification: high school diploma or equivalent and no experience; what makes you stand out: strong communication and interpersonal skills, able to interact with employees at all levels; general understanding of accounting principles; data entry and database management; Microsoft Office; able to work under pressure and meet deadlines; detail oriented, matching and identifying discrepancies; understanding of established general accounting policies and procedures; JDE, Stellent or Ariba experience.
+- **Preferred or worth confirming**  Associate's degree in accounting or related field; experience in administrative processing, preferably in an accounting function.
+- **Work and responsibilities**  60% process all types of accounts receivable invoices; 5% process customer maintenance requests; 5% respond to invoice inquiries and requests; 25% audit invoicing requests; 5% assist with projects; responsible for accurate processing of invoices and compliance with policies and procedures.
+- **Pay, schedule and availability**  United States, remote (no states named); full-time; base salary $45,000–$48,000 plus annual bonus; travel up to 100% during the accounts receivable transition and training, under 5% once A/R is transitioned; EOE; benefits, work authorization and closing date not stated in the text read.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote across the United States, no states named. Base $45,000–$48,000 plus a bonus is about $21.60–$23.10 an hour, starting under the $23–30 target. Applying payments, reconciliation, discrepancy research and customer inquiries match the receivables duties; invoice processing, auditing and JDE or Ariba are new, and travel runs up to 100% during the transition.
+- **Résumé evidence to use**  Lead with payments applied to open invoices, reconciliation, discrepancy research, accurate account records and data entry, customer and internal inquiries, and Excel, Word and Outlook. Do not claim invoice processing, auditing invoices, customer master data, JDE, Stellent or Ariba unless true.
+- **Advertised pay and source**  base salary $45,000–$48,000 plus annual bonus · full-time, remote. Found December 12: Lead linkedin:200 (LinkedIn search for Zimmer Biomet accounts receivable, United States, remote filter, December 12): found the Zimmer Biomet card and read the LinkedIn job view 4500515538 in full.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t126)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4500515538/>)
+
+### Alsco Uniforms — Accounts Receivable Clerk
+
+Chicago · on-site · **Listed on job board** · Card `near-T127` · Now Near misses, pay below target
+
+- **Qualifications**  Proficient with MS Office, with an emphasis on Excel spreadsheets summarizing aging and past-due accounts; excellent written and verbal communication in English, especially telephone skills; proven interpersonal skills in a team environment; great organizational and multi-tasking skills; detail oriented; successful experience pressing collection efforts; good understanding of general business operating procedures; proficient in data entry; some business experience.
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Process customer payments according to company policy; monitor customer accounts for non-payment, skipped invoices and partial payments; organize a recovery system and initiate collection efforts; communicate with customers by phone, e-mail, mail or in person to make payment arrangements on delinquent accounts; complete monthly and quarterly closing statements and reports; investigate and resolve customer inquiries; perform reference checks on credit applications; submit accounts for bad debt write-offs.
+- **Pay, schedule and availability**  Chicago, on-site; full-time; non-exempt; $21/hr; travel requirements none; benefits: 401(k) with company match, medical, dental, vision, FSA and HSA, life and disability insurance, vacation, sick time and holidays, employee assistance program; background and drug screening required; lifting up to 30 lbs; closing date not stated.
+- **Résumé match**  Direct (the same line of work). Chicago, on-site, about a 70-minute drive from Tinley Park to the Loop, full-time at $21 an hour, under the $23–30 target. Collection calls on past-due accounts, documented payment commitments, applied payments, short-payment research and phone service match the duties. Aging summaries in Excel, credit-application checks, write-offs and closing statements are new.
+- **Résumé evidence to use**  Lead with collection calls on past-due and delinquent accounts and documented payment commitments, payments applied to open invoices, short-payment and billing dispute research, phone and email service and Excel. Do not claim aging reports, credit application checks, write-offs, closing reports or collection agencies unless true.
+- **Advertised pay and source**  $21/hr · full-time, on-site. Found December 12: Lead older:4 (LinkedIn job view 4491431633, December 12): read the LinkedIn job view directly; archived as lead on 2026-12-06 and not read then.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t127)
+
+**Sources**  [Job description](<https://www.linkedin.com/jobs/view/4491431633/>)
+
+### Morris Hospital & Healthcare Centers — Collections Specialist
+
+Morris · on-site · **Listed on job board** · Card `near-T131` · Now Near misses, pay below target
+
+- **Qualifications**  High School diploma or equivalent required; typing, computer entry and other clerical skills and experience required; knowledge of medical terminology; strong communication skills; knowledge of overall patient access / financial services process; strong working knowledge of Medicare, Medicaid, Blue Cross and commercial insurance billing is required
+- **Preferred or worth confirming**  None stated.
+- **Work and responsibilities**  Follows up on insurance and self-pay accounts in a fast-paced collections department, resubmits claims under government and third-party payor guidelines, resolves denials and appeals claims, sets up payment arrangements on self-pay accounts, refers delinquent accounts to a collection agency, and handles short payments, refunds, adjustments and customer reconciliations.
+- **Pay, schedule and availability**  On-site, full-time (HiringCafe card). Benefits: medical, dental and vision plans; paid time off; retirement plan with immediate 100% vesting; life and disability coverage; nurse residency program; wellness program; health club reimbursement; reward and recognition; tuition reimbursement; employee assistance program. Actual pay determined by qualifications, experience and internal equity. Closing date not shown.
+- **Résumé match**  Adjacent (the same skills in a different function). Morris, a 50-minute drive from Tinley Park, on-site and full-time. HiringCafe lists $19–$28 an hour, which starts under the $23–30 target. Collection calls, payment commitments, short-payment research and reconciliations match the self-pay side, and a high school diploma is the only education asked. Insurance billing, claims and denials are new.
+- **Résumé evidence to use**  Lead with calls on past-due balances and documented payment commitments, short-payment and billing dispute research, reconciliation, data entry, accurate records and phone and email service. Do not claim insurance billing, claims, denials, appeals, medical terminology, collection agency referrals, refunds or typing speed unless true.
+- **Advertised pay and source**  $19–$28/hr (HiringCafe card; not repeated in the posting text) · full-time, on-site. Found December 12: HiringCafe lead (Tinley Park, 50 miles, collections search) opened in Chrome on December 12; find for 'no longer active' returned nothing; one WebSearch found no employer copy, only older third-party listings.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t131)
+
+**Sources**  [Job description](<https://hiringcafe.com/job/collections-specialist-morris-hospital-and-healthcare-centers-morris-nznmdqsom03uko7n>)
+
+### Chomps — Learner, Accounts Payable
+
+Remote (United States); Chicago office also open to local staff · **Listed on job board** · Card `near-T132` · Now Near misses, pay below target
+
+- **Qualifications**  At least junior standing while pursuing a degree in finance, accounting, economics, business or a related field, or recently graduated; conceptual understanding of GAAP principles; comfortable working with numbers and data in Excel; organized, detail-oriented and reliable; good communication; able to work independently and in a team setting; must reside in the United States
+- **Preferred or worth confirming**  Interest in the CPG industry, with a focus on transactional data and accounting
+- **Work and responsibilities**  Processes vendor invoices with accurate coding, proper approvals and timely entry; assists with employee expense reimbursements; monitors and routes the accounting inbox; researches invoice discrepancies and payment inquiries; maintains vendor records; assists with month-end close, expense accruals, general ledger reconciliations and journal-entry support; reviews expense coding and classification; supports process improvement and internal controls.
+- **Pay, schedule and availability**  Part-time, 20–28 hours a week; 6-month temporary, non-exempt, with possible extension or full-time conversion; $20–$25/hr; 401(k) with 6% match; monthly wellness and home-office reimbursements; 15+ paid holidays; hybrid and flexible remote schedule (Chicago office open to local staff); no visa sponsorship; accepting applications 12/7/26–12/15/26.
+- **Résumé match**  Adjacent (the same skills in a different function). Remote for any US resident, with a Chicago office open locally. Pay is $20–$25 an hour, the bottom under the $23–30 target, part-time at 20–28 hours for six months. Reconciliations, discrepancy research, a shared inbox and Excel match; vendor invoices and month-end close are new, and junior standing in a degree is asked.
+- **Résumé evidence to use**  Lead with reconciliation, discrepancy and payment inquiry research, accurate documentation, the shared inbox with customers and internal teams, Excel and policies and procedures. Mention current community college enrollment. Do not claim vendor invoices, expense coding, month-end close, accruals, ledger work or GAAP unless true.
+- **Advertised pay and source**  $20–$25/hr · part-time, 20–28 hours a week, 6-month temporary, non-exempt. Found December 12: Lead archived as lead on 2026-12-08 (known.txt); read on the SimplyHired copy in Chrome on December 12; the employer's own careers page was not checked.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t132)
+
+**Sources**  [Job description](<https://www.simplyhired.com/job/pKJ4OlfhMB8DzwzQEH7aacl1TF-00RDhoyOKBBxMkmpV08cImly0Gw>)
+
 ### County of DuPage (DuPage Care Center) — Unit Secretary
 
 Wheaton · Kenneth Moy DuPage Care Center, 400 N County Farm Rd · on-site · **Open on employer site** · Card `near-T41` · Now Near misses, evening hours
@@ -5930,6 +9020,21 @@ Chicago · John H. Stroger, Jr. Hospital, 1969 W Ogden Ave · on-site · **Open 
 - **Online application**  Not walked through yet. [Entry](application-audit.md#near-t42)
 
 **Sources**  [Job description](<https://cookcountyil.taleo.net/careersection/200/jobdetail.ftl?job=00139919>)
+
+### Cook County Health (Health and Hospital Systems) — Health Services Representative I – Ancillary Services
+
+Chicago · 1969 W Ogden Ave (Stroger Hospital) · on-site · **Open on employer site** · Card `near-T45` · Now Near misses, evening hours
+
+- **Qualifications**  High School Diploma or GED equivalent is required (official copy due at interview); minimum of (2) years of experience in a customer service environment in a hospital that includes phone experience is required; basic computer experience that includes using e-mail, looking up information in a database (such as Cerner) and data entry is required
+- **Preferred or worth confirming**  Bilingual English/Spanish is preferred
+- **Work and responsibilities**  Answers, screens and transfers telephone inquiries from patients and their families, and greets patients, visitors and vendors and directs them to hospital locations. Staffs the information and service desks, checks visitor passes and keeps visitor and patient logs.
+- **Pay, schedule and availability**  Full-time; shift 3:00 P.M. to 11:00 P.M.; AFSCME 1111 bargaining unit; posting salary $26.153 starting hourly; benefits: medical, dental and vision, basic term life, pension, deferred compensation, paid holidays, vacation and sick time, Public Service Loan Forgiveness eligibility; offers contingent on references, background and drug screen; veteran preference; closing Dec 24, 2026 11:59 PM.
+- **Résumé match**  Adjacent (the same skills in a different function). Chicago's Medical District (Stroger Hospital), a 70-minute drive from Tinley Park, on the 3–11 p.m. shift. $26.15 an hour starting is inside the $23–30 target. Inbound and outbound phone calls in English and Spanish, data entry and accurate records match the duties; two years of hospital customer service is the main gap.
+- **Résumé evidence to use**  Lead with received and placed telephone calls in English and Spanish, professional resolution of customer concerns, accurate data entry and records, email, confidential account information, and the company's credit system. Do not claim hospital, patient, Cerner, visitor log or front desk experience unless true.
+- **Advertised pay and source**  $26.153/hr starting · full-time, on-site, 3:00–11:00 p.m. shift (AFSCME 1111). Found December 12: Lead public2:567 (Taleo listing from the December 12 search), read in Chrome on Cook County Health's own Taleo posting.
+- **Online application**  Not walked through yet. [Entry](application-audit.md#near-t45)
+
+**Sources**  [Job description](<https://cookcountyil.taleo.net/careersection/200/jobdetail.ftl?job=00139910>)
 
 ### Heights Finance — Bilingual (Spanish) Financial Service Representative
 
