@@ -166,7 +166,8 @@ view time:
 - opened from that computer (`http://localhost:8765`), it reads `private/candidate.private.json`;
 - anywhere else, the first résumé opened in a browser asks four questions. `assets/details-lock.js` carries the
   details encrypted with a key made from the answers (written by `tools/lock-details.mjs` from
-  `private/unlock.json`); the right answers open it and the browser keeps the key. "Not now" leaves placeholders.
+  `private/unlock.json`); the right answers open it and the browser keeps the key. Until then no résumé shows:
+  "Not now" closes the questions, and there is no placeholder version.
   This stops someone who stumbles on the site, not someone who knows or guesses all four answers;
 - details can also be typed in or imported on the Profile & résumé tab, and are then kept in that browser's
   storage only. Nothing is sent to a server.

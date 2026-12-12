@@ -1,5 +1,6 @@
 /* Résumé tools for the career search site.
    - The "Tailored résumé" window on each job card: preview, PDF download, match notes, "add if true" lines.
+     It opens only once this browser has the personal details; until then a résumé button asks the questions.
    - Personal details: read from the private folder on the owner's computer, typed in or imported on a device, or
      opened from the encrypted copy in assets/details-lock.js by answering its questions once per browser.
    - The checklist of likely-true additions, and a tool that tailors the résumé to any pasted listing.
@@ -62,7 +63,7 @@
      assets/details-lock.js holds the details sealed with a key made from the answers to its questions. The answers
      are asked once per browser; the key is then kept in this browser, so later visits open the copy by themselves. */
   var LOCK = window.RZ_LOCK && window.RZ_LOCK.ct ? window.RZ_LOCK : null;
-  var UNLOCK_KEY = 'chicagoland-career-unlock-v1', SKIP_KEY = 'chicagoland-career-unlock-later';
+  var UNLOCK_KEY = 'chicagoland-career-unlock-v1';
   var subtle = window.crypto && window.crypto.subtle, unlockDlg = null;
   function canUnlock() { return !!(LOCK && subtle && window.TextEncoder && window.TextDecoder); }
   function fromB64(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
@@ -78,9 +79,7 @@
     }).then(function (plain) { return JSON.parse(new TextDecoder().decode(plain)); });
   }
   function useUnlocked(j) { priv = j; privFrom = 'unlocked'; if (j.confirm && !Object.keys(cf).length) cf = clone(j.confirm); }
-  function later() { try { return sessionStorage.getItem(SKIP_KEY) === '1'; } catch (e) { return false; } }
-  function setLater(on) { try { if (on) sessionStorage.setItem(SKIP_KEY, '1'); else sessionStorage.removeItem(SKIP_KEY); } catch (e) {} }
-  function lockAgain() { write(UNLOCK_KEY, null); setLater(false); if (privFrom === 'unlocked') { priv = null; privFrom = ''; } }
+  function lockAgain() { write(UNLOCK_KEY, null); if (privFrom === 'unlocked') { priv = null; privFrom = ''; } }
 
   /* ---------- details and checklist storage ---------- */
   function start() {
@@ -197,14 +196,11 @@
     $('.rz-fitline', dlg).textContent = L.pages.length === 1 ? 'Fits on one page' : 'Runs to ' + L.pages.length + ' pages. Untick a line or two to bring it back to one.';
     var warn = $('.rz-warn', dlg);
     warn.hidden = !doc.placeholder;
+    // The window opens only with details in this browser, so this shows only when details typed in here leave a gap.
     if (doc.placeholder && !warn.firstChild) add(warn, [
-      h('strong', { text: 'Placeholder name, employer and dates. ' }),
-      canUnlock()
-        ? ['The real details are on this site only in encrypted form. ',
-          h('button', { type: 'button', class: 'rz-link', onclick: function () { openUnlock(null); } }, 'Answer the questions'),
-          ' once in this browser to fill them in, or ', h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'type them in'), '.']
-        : ['Add them on this device (they stay in this browser) and every résumé here fills in. ',
-          h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Add my details')]]);
+      h('strong', { text: 'Some details are missing. ' }),
+      'The name, phone, email or most recent employer is blank in this browser’s details, and a placeholder stands in for it. ',
+      h('button', { type: 'button', class: 'rz-link', onclick: openDetails }, 'Fill them in'), '.']);
   }
 
   function section(title, body, cls) { return h('section', { class: 'rz-sec' + (cls ? ' ' + cls : '') }, title ? h('h3', { text: title }) : null, body); }
@@ -313,9 +309,10 @@
   }
 
   /* ---------- opening ---------- */
-  // The first résumé opened in a browser without details asks the questions first. "Not now" shows placeholders
-  // and is not asked again until the browser is next opened.
-  function gate(go) { ready.then(function () { if (priv || !canUnlock() || later()) go(); else openUnlock(go); }); }
+  // A résumé shows only with the personal details. In a browser without them, a résumé button asks the questions;
+  // the résumé, its PDF and its match notes open once they are answered, and "Not now" closes without showing one.
+  // A browser that cannot open the encrypted copy is told so and offered the details form instead.
+  function gate(go) { ready.then(function () { if (priv) go(); else if (canUnlock()) openUnlock(go); else openNoDetails(go); }); }
   function openJob(id, card) {
     loadData().then(function (d) {
       var info = cardInfo(card), t = d.jobs[id];
@@ -336,7 +333,7 @@
 
   /* ---------- the questions that open the encrypted details ---------- */
   function openUnlock(after) {
-    if (!canUnlock()) { if (after) after(); return; }
+    if (!canUnlock()) return;
     if (unlockDlg) unlockDlg.remove();
     var finished = false, msg = h('p', { class: 'rz-note rz-unlock-msg', role: 'status', 'aria-live': 'polite' });
     // Birthdays use the browser's own date picker (the calendar and wheels on an iPhone). A browser without one
@@ -349,8 +346,9 @@
         placeholder: date ? 'Month, day and year' : '', oninput: clear, onchange: clear });
     });
     var submit = h('button', { type: 'submit', class: 'rz-btn rz-primary' }, 'Open my details');
-    var finish = function () { if (finished) return; finished = true; closeDialog(unlockDlg); if (after) after(); };
-    var notNow = function () { setLater(true); finish(); };
+    // Only the right answers go on to the résumé; "Not now", the close button and Escape just close the questions.
+    var finish = function (opened) { if (finished) return; finished = true; closeDialog(unlockDlg); if (opened && after) after(); };
+    var notNow = function () { finish(false); };
     var say = function (text, bad) { msg.textContent = text; msg.classList.toggle('rz-bad', !!bad); };
     var form = h('form', { class: 'rz-form rz-unlock-form', method: 'dialog' },
       LOCK.q.map(function (q, i) { return h('label', { class: 'rz-field' }, h('span', { text: q.q }), inputs[i]); }),
@@ -368,24 +366,42 @@
       submit.disabled = true; say('Checking…');
       var bits = null;
       deriveKey(k.text).then(function (b) { bits = b; return openLock(b); }).then(function (j) {
-        write(UNLOCK_KEY, toB64(bits)); setLater(false);
+        write(UNLOCK_KEY, toB64(bits));
         useUnlocked(j);
         refresh(); buildChecklist();
-        finish();
+        finish(true);
       }, function () {
         submit.disabled = false;
         say('Those answers don’t open the details. Check the spelling and the dates.', true);
       });
     });
     unlockDlg = h('dialog', { class: 'rz rz-unlock', 'aria-labelledby': 'rz-unlock-title' }, h('div', { class: 'rz-frame' },
-      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Asked once in each browser' }), h('h2', { id: 'rz-unlock-title', text: 'Fill in the real details' }),
-        h('p', { class: 'rz-sub', text: 'The name, contact line, employer and schools are on this site only in encrypted form. Answer these questions to open them here, and every résumé fills in.' })),
+      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Asked once in each browser' }), h('h2', { id: 'rz-unlock-title', text: 'Open the résumés' }),
+        h('p', { class: 'rz-sub', text: 'The résumés show only with the real name, contact line, employer and schools, which are on this site in encrypted form. Answer these questions to open them in this browser.' })),
         h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: notNow }, '×')),
       h('div', { class: 'rz-body rz-single' }, form)));
     unlockDlg.addEventListener('cancel', function (e) { e.preventDefault(); notNow(); });
     document.body.appendChild(unlockDlg);
     openDialog(unlockDlg);
     inputs[0].focus();
+  }
+
+  // A browser that cannot open the encrypted copy (no copy on the page, or no Web Crypto, as on a plain-http address)
+  // gets no résumé either: it can type the details in on this device, and the résumé then opens.
+  function openNoDetails(go) {
+    if (unlockDlg) unlockDlg.remove();
+    var close = function () { closeDialog(unlockDlg); };
+    unlockDlg = h('dialog', { class: 'rz rz-unlock', 'aria-labelledby': 'rz-unlock-title' }, h('div', { class: 'rz-frame' },
+      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Tailored résumé' }), h('h2', { id: 'rz-unlock-title', text: 'The résumés need the real details' }),
+        h('p', { class: 'rz-sub', text: LOCK
+          ? 'They are on this site only in encrypted form, and this browser cannot open it; a current browser on the site’s https address can. They can also be typed in on this device, where they stay in this browser.'
+          : 'Type them in on this device, or import a details file on the Profile & résumé tab. They stay in this browser.' })),
+        h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: close }, '×')),
+      h('div', { class: 'rz-body rz-single' }, h('div', { class: 'rz-formbar' },
+        h('button', { type: 'button', class: 'rz-btn rz-primary', onclick: function () { close(); openDetails(go); } }, 'Add my details'),
+        h('button', { type: 'button', class: 'rz-btn', onclick: close }, 'Close')))));
+    document.body.appendChild(unlockDlg);
+    openDialog(unlockDlg);
   }
 
   /* ---------- personal details editor ---------- */
@@ -412,7 +428,8 @@
       h('button', { type: 'button', class: 'rz-link', onclick: function () { row.remove(); } }, 'Remove this job'));
     return row;
   }
-  function openDetails() {
+  function openDetails(then) {
+    then = typeof then === 'function' ? then : null;   // also used directly as a click handler, which passes the event
     if (detailsDlg) detailsDlg.remove();
     var src = priv || {}, form = h('form', { class: 'rz-form', method: 'dialog' });
     FIELDS.forEach(function (g) {
@@ -442,6 +459,7 @@
       setPriv(o);
       closeDialog(detailsDlg);
       refresh();
+      if (then) then();
     });
     detailsDlg = h('dialog', { class: 'rz rz-details', 'aria-labelledby': 'rz-details-title' }, h('div', { class: 'rz-frame' },
       h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Kept in this browser only' }), h('h2', { id: 'rz-details-title', text: 'My details' }),
@@ -488,9 +506,9 @@
         : privFrom === 'unlocked'
         ? 'Opened from the encrypted copy on the site by answering the questions, and kept in this browser until it is locked again. Edits saved here stay in this browser only.'
         : 'Saved in this browser only. They are not part of the published page and are never uploaded.')
-        : 'None in this browser, so résumé previews use placeholders. ' + (canUnlock()
-          ? 'The real details are on this site only in encrypted form: answer the questions once in this browser to open them, or type them in or import a details file.'
-          : 'Type them in or import a details file; they then stay in this browser only.') + (storageOK ? '' : ' This browser is blocking storage, so details will last only until the page is closed.') }),
+        : 'None in this browser, so the résumés stay closed. ' + (canUnlock()
+          ? 'The real details are on this site only in encrypted form: answer the questions once in this browser to open them and the résumés, or type them in or import a details file.'
+          : 'Type them in or import a details file to open the résumés; the details then stay in this browser only.') + (storageOK ? '' : ' This browser is blocking storage, so details will last only until the page is closed.') }),
       has ? h('dl', { class: 'rz-facts' }, [
         ['Name', priv.name], ['Contact', [priv.phone, priv.email, priv.city].filter(Boolean).join(' · ')],
         ['Most recent job', jobLine('rep')], ['Job before that', jobLine('asst')],
