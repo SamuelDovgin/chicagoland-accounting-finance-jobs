@@ -4,7 +4,7 @@
 
 A Tinley Park–centered job search site built around one candidate’s résumé: about two and a half years of B2B credit and accounts receivable work at a wholesale distributor, bilingual in English and Spanish, now enrolled at a community college. It holds 602 job cards and a 120-employer watchlist. Every open job card has a version of the résumé rewritten for that listing, with a PDF preview, and all but 440 of the cards have a recorded walk-through of the online application (none of the 417 added on December 8 and 12 has been opened yet).
 
-Nothing readable in this repository identifies the candidate. The name, contact details, employer, schools and exact dates are published only in encrypted form, and a browser shows the résumés only after four questions are answered there once ([Privacy](#privacy)).
+Nothing readable in this repository identifies the candidate. The name, contact details, employer, schools and exact dates are published only in encrypted form, and a browser shows the résumés only after two questions are answered there once ([Privacy](#privacy)).
 
 ## What is on the site
 
@@ -38,7 +38,7 @@ Nothing is invented. Every line rests on a line of the original résumé or on a
 
 - `private/` holds the original résumé, the personal details and the generated PDFs. `.gitignore` excludes it, so it is never committed or published.
 - Opened from the owner’s computer (`python3 -m http.server 8765` in this folder, then `http://localhost:8765`), the page reads `private/candidate.private.json` and every résumé fills in. Add `?public` to the address to see the page as everyone else does.
-- Anywhere else, the first résumé opened in a browser asks four questions. `assets/details-lock.js` holds the details encrypted (AES-256-GCM, with a key derived by PBKDF2 from the answers); the right answers open it, and that browser keeps the key so it is not asked again. **Lock again** on the Profile & résumé tab removes it. Until the questions are answered, no résumé, PDF or match notes show; “Not now” closes them. A browser that cannot open the copy can type the details in instead. The answers are not in the repository, so the copy keeps out anyone who stumbles on the site, but anyone who knows or guesses all four answers can open it.
+- Anywhere else, the first résumé opened in a browser asks two questions. `assets/details-lock.js` holds the details encrypted (AES-256-GCM, with a key derived by PBKDF2 from the answers); the right answers open it, and that browser keeps the key so it is not asked again. **Lock again** on the Profile & résumé tab removes it. Until the questions are answered, no résumé, PDF or match notes show; “Not now” closes them. A browser that cannot open the copy can type the details in instead. Anyone who knows or guesses both answers can open the encrypted copy.
 - The questions and their answers are in `private/unlock.json`. After changing that file or the details, run `node tools/lock-details.mjs` and then the build.
 - Details can also be typed in or imported on the Profile & résumé tab. They are kept in that browser’s storage only; nothing is sent to a server.
 - `sh tools/check-private.sh --all` scans every file git would publish for the strings in `private/identifiers.txt`. `sh tools/install-hooks.sh` makes git run that check before each commit on this computer.

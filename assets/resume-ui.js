@@ -336,7 +336,7 @@
     if (!canUnlock() || (unlockDlg && unlockDlg.open)) return;
     if (unlockDlg) unlockDlg.remove();
     var finished = false, msg = h('p', { class: 'rz-note rz-unlock-msg', role: 'status', 'aria-live': 'polite' });
-    // Birthdays use the browser's own date picker (the calendar and wheels on an iPhone). A browser without one
+    // Date questions use the browser's own date picker. A browser without one
     // shows a text box instead, and the engine reads any usual way of writing the date.
     var clear = function () { msg.textContent = ''; msg.classList.remove('rz-bad'); };
     var inputs = LOCK.q.map(function (q, i) {
@@ -352,7 +352,7 @@
     var say = function (text, bad) { msg.textContent = text; msg.classList.toggle('rz-bad', !!bad); };
     var form = h('form', { class: 'rz-form rz-unlock-form', method: 'dialog' },
       LOCK.q.map(function (q, i) { return h('label', { class: 'rz-field' }, h('span', { text: q.q }), inputs[i]); }),
-      h('p', { class: 'rz-note', text: 'Capital letters don’t matter. Tap a birthday box to pick the date.' }),
+      h('p', { class: 'rz-note', text: 'Capital letters don’t matter.' }),
       h('div', { class: 'rz-formbar' }, submit, h('button', { type: 'button', class: 'rz-btn', onclick: notNow }, 'Not now'), msg));
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
@@ -372,7 +372,7 @@
         finish(true);
       }, function () {
         submit.disabled = false;
-        say('Those answers don’t open the details. Check the spelling and the dates.', true);
+        say('Those answers don’t open the details. Check them and try again.', true);
       });
     });
     unlockDlg = h('dialog', { class: 'rz rz-unlock', 'aria-labelledby': 'rz-unlock-title' }, h('div', { class: 'rz-frame' },

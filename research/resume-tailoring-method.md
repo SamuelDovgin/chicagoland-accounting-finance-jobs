@@ -164,11 +164,11 @@ dates are in a `private/` folder on the owner's computer, which `.gitignore` exc
 view time:
 
 - opened from that computer (`http://localhost:8765`), it reads `private/candidate.private.json`;
-- anywhere else, the first résumé opened in a browser asks four questions. `assets/details-lock.js` carries the
+- anywhere else, the first résumé opened in a browser asks two questions. `assets/details-lock.js` carries the
   details encrypted with a key made from the answers (written by `tools/lock-details.mjs` from
   `private/unlock.json`); the right answers open it and the browser keeps the key. Until then no résumé shows:
   "Not now" closes the questions, and there is no placeholder version.
-  This stops someone who stumbles on the site, not someone who knows or guesses all four answers;
+  Anyone who knows or guesses both answers can open the encrypted copy;
 - details can also be typed in or imported on the Profile & résumé tab, and are then kept in that browser's
   storage only. Nothing is sent to a server.
 
