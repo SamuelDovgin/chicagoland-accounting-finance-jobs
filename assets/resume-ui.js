@@ -333,7 +333,7 @@
 
   /* ---------- the questions that open the encrypted details ---------- */
   function openUnlock(after) {
-    if (!canUnlock()) return;
+    if (!canUnlock() || (unlockDlg && unlockDlg.open)) return;
     if (unlockDlg) unlockDlg.remove();
     var finished = false, msg = h('p', { class: 'rz-note rz-unlock-msg', role: 'status', 'aria-live': 'polite' });
     // Birthdays use the browser's own date picker (the calendar and wheels on an iPhone). A browser without one
@@ -376,14 +376,15 @@
       });
     });
     unlockDlg = h('dialog', { class: 'rz rz-unlock', 'aria-labelledby': 'rz-unlock-title' }, h('div', { class: 'rz-frame' },
-      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Asked once in each browser' }), h('h2', { id: 'rz-unlock-title', text: 'Open the résumés' }),
+      h('div', { class: 'rz-head' }, h('div', null, h('div', { class: 'rz-eyebrow', text: 'Asked once in each browser' }), h('h2', { id: 'rz-unlock-title', tabindex: '-1', autofocus: true, text: 'Open the résumés' }),
         h('p', { class: 'rz-sub', text: 'The résumés show only with the real name, contact line, employer and schools, which are on this site in encrypted form. Answer these questions to open them in this browser.' })),
         h('button', { class: 'rz-x', type: 'button', 'aria-label': 'Close', onclick: notNow }, '×')),
       h('div', { class: 'rz-body rz-single' }, form)));
     unlockDlg.addEventListener('cancel', function (e) { e.preventDefault(); notNow(); });
     document.body.appendChild(unlockDlg);
+    // Leave the mobile keyboard closed until the user taps an answer field.
     openDialog(unlockDlg);
-    inputs[0].focus();
+    if (!unlockDlg.showModal) $('#rz-unlock-title', unlockDlg).focus({ preventScroll: true });
   }
 
   // A browser that cannot open the encrypted copy (no copy on the page, or no Web Crypto, as on a plain-http address)
