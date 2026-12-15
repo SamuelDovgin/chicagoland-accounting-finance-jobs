@@ -413,6 +413,7 @@ def main():
         'n_jobs': n_jobs, 'n_open': n_jobs - n_closed, 'n_closed': n_closed, 'n_tailored': sum(1 for i in placed if i in jobs), 'n_new': sum(1 for c in new_cards if c.get('added', '2026-12-06') == '2026-12-06'),
         'n_added': sum(1 for c in new_cards if c.get('added') == '2026-12-08'),
         'n_added12': sum(1 for c in new_cards if c.get('added') == '2026-12-12'),
+        'n_added14': sum(1 for c in new_cards if c.get('added') == '2026-12-14'),
         'n_strong': counts['strong'], 'n_stretch': counts['stretch'], 'n_bridge': counts['bridge'], 'n_near': counts['near'],
         'n_bilingual': counts['bilingual'], 'n_public': counts['public'], 'n_watch': counts['watch'], 'repo': REPO,
         'n_moved': sum(1 for i, v in info.items() if i.split('-')[0] in JOB_PANELS and i.split('-')[0] != v['group'].split('-')[0] and not any(c['id'] == i for c in new_cards)),

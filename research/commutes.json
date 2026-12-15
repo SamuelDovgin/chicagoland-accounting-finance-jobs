@@ -1,8 +1,8 @@
 {
  "about": "How far each place named on a card is from Tinley Park, and the usual weekday morning drive. tools/build_site.py reads this and writes a (~N mi) note after each place in a card’s location line; hovering over or tapping the note shows the drive time. One entry per place; Chicago addresses outside downtown have their own entries.",
  "from": "Tinley Park, IL",
- "checked": "2026-12-12",
- "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026; the places added on December 12 were looked up the same way for 7:30 AM on Wednesday, December 16, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
+ "checked": "2026-12-14",
+ "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026; the places added on December 12 and December 14 were looked up the same way for 7:30 AM on Wednesday, December 16, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
  "chicago_spots": {
   "8430 W Bryn Mawr": "Chicago (O’Hare)",
   "53rd and Pulaski": "Chicago (53rd and Pulaski)",
@@ -17,7 +17,15 @@
   "1969 W Ogden": "Chicago (Medical District)",
   "60615": "Chicago (Hyde Park)",
   "60659": "Chicago (West Ridge)",
-  "60647": "Chicago (Logan Square)"
+  "60647": "Chicago (Logan Square)",
+  "4653 N Milwaukee": "Chicago (Jefferson Park)",
+  "8550 W Bryn Mawr": "Chicago (O’Hare)",
+  "60628": "Chicago (Roseland)",
+  "60666": "Chicago (O’Hare)",
+  "5740 S Michigan": "Chicago (Washington Park)",
+  "10347 S Ewing": "Chicago (East Side)",
+  "4136 S California": "Chicago (Brighton Park)",
+  "7134 W 65th": "Chicago (60638)"
  },
  "places": {
   "Addison": {
@@ -69,6 +77,16 @@
    "drive_range": "55 min to 1 hr 25 min",
    "drive_miles": 47.8,
    "via": "I-355 N and I-88 W"
+  },
+  "Bannockburn": {
+   "google_place": "Bannockburn, Illinois 60015",
+   "lat": 42.1933581,
+   "lng": -87.8664579,
+   "miles": 43.0,
+   "drive_min": 90,
+   "drive_range": "1 hr 15 min to 2 hr",
+   "drive_miles": 59.6,
+   "via": "I-294 N"
   },
   "Barrington": {
    "google_place": "Barrington, Illinois",
@@ -271,6 +289,26 @@
    "drive_miles": 36.3,
    "via": "I-57 N"
   },
+  "Chicago (Brighton Park)": {
+   "google_place": "4136 S California Ave, Chicago, IL 60632",
+   "lat": 41.8180982,
+   "lng": -87.6953979,
+   "miles": 17.7,
+   "drive_min": 65,
+   "drive_range": "50 min to 1 hr 25 min",
+   "drive_miles": 32.7,
+   "via": "I-57 N"
+  },
+  "Chicago (East Side)": {
+   "google_place": "10347 S Ewing Ave, Chicago, IL 60617",
+   "lat": 41.7068768,
+   "lng": -87.5349757,
+   "miles": 16.2,
+   "drive_min": 40,
+   "drive_range": "30–50 min",
+   "drive_miles": 26.5,
+   "via": "I-80 E and I-94 W"
+  },
   "Chicago (Humboldt Park)": {
    "google_place": "2753 W North Ave, Chicago, IL 60647",
    "lat": 41.910079,
@@ -290,6 +328,16 @@
    "drive_range": "40 min to 1 hr 10 min",
    "drive_miles": 25.7,
    "via": "I-57 N"
+  },
+  "Chicago (Jefferson Park)": {
+   "google_place": "4653 N Milwaukee Ave, Chicago, IL 60630",
+   "lat": 41.9654185,
+   "lng": -87.7583238,
+   "miles": 27.2,
+   "drive_min": 80,
+   "drive_range": "1 hr 5 min to 1 hr 50 min",
+   "drive_miles": 49.0,
+   "via": "I-294 N"
   },
   "Chicago (Logan Square)": {
    "google_place": "Chicago, IL 60647",
@@ -361,6 +409,16 @@
    "drive_miles": 17.5,
    "via": "I-57 N"
   },
+  "Chicago (Washington Park)": {
+   "google_place": "5740 S Michigan Ave, Chicago, IL 60637",
+   "lat": 41.7900169,
+   "lng": -87.6235058,
+   "miles": 17.4,
+   "drive_min": 40,
+   "drive_range": "30–55 min",
+   "drive_miles": 23.8,
+   "via": "I-57 N"
+  },
   "Chicago (West Ridge)": {
    "google_place": "Chicago, IL 60659",
    "lat": 41.9909198,
@@ -380,6 +438,16 @@
    "drive_range": "20–35 min",
    "drive_miles": 15.5,
    "via": "I-80 E and S Halsted St"
+  },
+  "Country Club Hills": {
+   "google_place": "Country Club Hills, Illinois 60478",
+   "lat": 41.5680898,
+   "lng": -87.7203257,
+   "miles": 3.8,
+   "drive_min": 10,
+   "drive_range": "10–16 min",
+   "drive_miles": 5.6,
+   "via": "183rd St"
   },
   "Crest Hill": {
    "google_place": "Crest Hill, Illinois",
@@ -411,6 +479,16 @@
    "drive_miles": 19.4,
    "via": "I-57 S"
   },
+  "Crown Point": {
+   "google_place": "Crown Point, Indiana 46307",
+   "lat": 41.4169806,
+   "lng": -87.3653135,
+   "miles": 24.6,
+   "drive_min": 50,
+   "drive_range": "40 min to 1 hr",
+   "drive_miles": 40.3,
+   "via": "I-80 E"
+  },
   "Des Plaines": {
    "google_place": "Des Plaines, Illinois",
    "lat": 42.0416537,
@@ -420,6 +498,16 @@
    "drive_range": "1 hr to 1 hr 50 min",
    "drive_miles": 38.8,
    "via": "S Harlem Ave and I-294 N"
+  },
+  "Dolton": {
+   "google_place": "Dolton, Illinois",
+   "lat": 41.6389236,
+   "lng": -87.607268,
+   "miles": 10.6,
+   "drive_min": 24,
+   "drive_range": "20–28 min",
+   "drive_miles": 18.8,
+   "via": "I-80 E"
   },
   "Downers Grove": {
    "google_place": "Downers Grove, Illinois",
@@ -541,6 +629,16 @@
    "drive_miles": 59.0,
    "via": "I-294 N"
   },
+  "Glenview": {
+   "google_place": "Glenview, Illinois",
+   "lat": 42.0778065,
+   "lng": -87.8223368,
+   "miles": 34.9,
+   "drive_min": 90,
+   "drive_range": "1 hr 10 min to 2 hr",
+   "drive_miles": 51.3,
+   "via": "I-294 N"
+  },
   "Hammond": {
    "google_place": "Hammond, Indiana",
    "lat": 41.5833688,
@@ -559,6 +657,16 @@
    "drive_min": 20,
    "drive_range": "16–24 min",
    "drive_miles": 12.2,
+   "via": "I-80 E"
+  },
+  "Hazel Crest": {
+   "google_place": "Hazel Crest, Illinois",
+   "lat": 41.571701,
+   "lng": -87.6944915,
+   "miles": 5.1,
+   "drive_min": 12,
+   "drive_range": "9–16 min",
+   "drive_miles": 8.3,
    "via": "I-80 E"
   },
   "Hickory Hills": {
@@ -640,6 +748,16 @@
    "drive_range": "1 hr 5 min to 1 hr 50 min",
    "drive_miles": 53.2,
    "via": "I-355 N"
+  },
+  "Hometown": {
+   "google_place": "Hometown, Illinois 60456",
+   "lat": 41.7306407,
+   "lng": -87.7319495,
+   "miles": 11.3,
+   "drive_min": 35,
+   "drive_range": "24–55 min",
+   "drive_miles": 13.3,
+   "via": "S Harlem Ave and SW Hwy"
   },
   "Itasca": {
    "google_place": "Itasca, Illinois",
@@ -830,6 +948,16 @@
    "drive_range": "55 min to 1 hr 15 min",
    "drive_miles": 53.1,
    "via": "I-80 E"
+  },
+  "Midlothian": {
+   "google_place": "Midlothian, Illinois 60445",
+   "lat": 41.6253116,
+   "lng": -87.7175491,
+   "miles": 5.3,
+   "drive_min": 16,
+   "drive_range": "12–20 min",
+   "drive_miles": 10.2,
+   "via": "I-80 E and I-57 N"
   },
   "Mokena": {
    "google_place": "Mokena, Illinois",
@@ -1050,6 +1178,16 @@
    "drive_range": "1 hr 5 min to 2 hr",
    "drive_miles": 53.9,
    "via": "I-355 N"
+  },
+  "Palos Heights": {
+   "google_place": "Palos Heights, Illinois",
+   "lat": 41.6680885,
+   "lng": -87.7964416,
+   "miles": 6.6,
+   "drive_min": 14,
+   "drive_range": "10–22 min",
+   "drive_miles": 6.6,
+   "via": "S Harlem Ave"
   },
   "Palos Hills": {
    "google_place": "Palos Hills, Illinois 60465",
