@@ -1,6 +1,6 @@
 {
- "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–14, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
- "checked": "2026-12-14",
+ "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–15, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
+ "checked": "2026-12-15",
  "new_days": 7,
  "method": "on: the posting date, to the day (a date on the posting, or a count such as “14 days ago” or “6 days ago”). between: the earliest and latest possible dates when the source was coarser (LinkedIn’s “1 week ago” means 7 to 13 days and “2 weeks ago” 14 to 20; Indeed’s “within 7 days” filter gives only the earliest date); where two checks gave different coarse ages, the range is where both agree. by: posted on or before this date (Workday’s “30+ days ago”). repost: the date is when the listing was reposted or refreshed, so the job itself is older; reposts never get the New badge. Where an employer’s own page and a job board disagreed, the employer’s page was used.",
  "cards": {
@@ -3654,6 +3654,61 @@
    "job": "Consumers Credit Union (CCU) — Contact (Call) Center Representative",
    "on": "2026-12-07",
    "source": "UltiPro posting detail on December 14: posted on December 7, 2026"
+  },
+  "stretch-U54": {
+   "job": "Great Lakes Credit Union — GLCU Foundation – Housing Counselor",
+   "on": "2026-11-14",
+   "source": "ADP post date on GLCU’s job list, read December 15"
+  },
+  "stretch-U55": {
+   "job": "Rush University Medical Center — Financial Coordinator – Hematology/Oncology",
+   "on": "2026-11-06",
+   "source": "Post date on Rush’s job board (Job ID 31408), read December 15"
+  },
+  "stretch-U56": {
+   "job": "Rush University Medical Center — Financial Counselor – Patient Access",
+   "on": "2026-07-23",
+   "source": "Post date on Rush’s job board (Job ID 27479), read December 15"
+  },
+  "stretch-U57": {
+   "job": "Rush University Medical Center — Access Specialist 1",
+   "on": "2026-12-07",
+   "source": "Post date on Rush’s job board (Job ID 30608), read December 15"
+  },
+  "stretch-U58": {
+   "job": "Rush University Medical Center — Access Specialist 2",
+   "on": "2026-10-08",
+   "source": "Post date on Rush’s job board (Job ID 30665), read December 15"
+  },
+  "stretch-U59": {
+   "job": "Rush University Medical Center — Client Services Representative",
+   "on": "2026-11-19",
+   "source": "Post date on Rush’s job board (Job ID 31643), read December 15"
+  },
+  "near-U57": {
+   "job": "Rush University Medical Center — Intake Coordinator – Home Infusion Solutions",
+   "on": "2026-12-07",
+   "source": "Post date on Rush’s job board (Job ID 27663), read December 15"
+  },
+  "near-U58": {
+   "job": "Rush University Medical Center — Admission Registration Specialist 1",
+   "on": "2026-12-04",
+   "source": "Post date on Rush’s job board (Job ID 29626), read December 15"
+  },
+  "stretch-U60": {
+   "job": "JPMorganChase — Margin & Collateral Associate I",
+   "on": "2026-11-24",
+   "source": "Posting date on JPMorganChase’s job page, read December 15"
+  },
+  "stretch-U61": {
+   "job": "JPMorganChase — Implementation Solutions Analyst",
+   "on": "2026-12-15",
+   "source": "Posting date on JPMorganChase’s job page, read December 15"
+  },
+  "stretch-U62": {
+   "job": "JPMorganChase — Client Service Associate",
+   "on": "2026-12-04",
+   "source": "Posting date on JPMorganChase’s job page, read December 15"
   }
  }
 }

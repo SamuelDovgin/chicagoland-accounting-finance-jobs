@@ -10,9 +10,11 @@ Walked through on December 5, 2026 (145 job cards) and December 6, 2026 (nine mo
 
 **Cards added December 14, 2026.** A new search of LinkedIn, Indeed, public-sector, school and college job sites, employer career pages, health-system and bank career sites, other job boards and web searches added 131 cards. None of their applications has been opened; each is listed under [Cards added December 14, 2026](#cards-added-december-14-2026) at the end, in the site’s order, with the place it took that day.
 
+**Cards added December 15, 2026.** A reading of the five employer job sites the December 14 search could not open (Great Lakes Credit Union, Old National Bank, First American Bank, JPMorganChase and Rush) added 12 cards. None of their applications has been opened; each is listed under [Cards added December 15, 2026](#cards-added-december-15-2026) at the end, in the site’s order, with the place it took that day.
+
 The same records are in [application-audit.json](application-audit.json) (source of truth) and [application-audit.csv](application-audit.csv) (one row per card). On the site, every job card has an **Online application: questions and résumé** section with the same information.
 
-[At a glance](#at-a-glance) · [Application systems](#application-systems) · [Steps you will have to do yourself](#steps-you-will-have-to-do-yourself) · [Questions that keep coming up](#questions-that-keep-coming-up) · [What to have ready](#what-to-have-ready) · [Changes made to the cards](#changes-made-to-the-cards) · [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Cards added December 8, 2026](#cards-added-december-8-2026) · [Cards added December 12, 2026](#cards-added-december-12-2026) · [Cards added December 14, 2026](#cards-added-december-14-2026)
+[At a glance](#at-a-glance) · [Application systems](#application-systems) · [Steps you will have to do yourself](#steps-you-will-have-to-do-yourself) · [Questions that keep coming up](#questions-that-keep-coming-up) · [What to have ready](#what-to-have-ready) · [Changes made to the cards](#changes-made-to-the-cards) · [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Cards added December 8, 2026](#cards-added-december-8-2026) · [Cards added December 12, 2026](#cards-added-december-12-2026) · [Cards added December 14, 2026](#cards-added-december-14-2026) · [Cards added December 15, 2026](#cards-added-december-15-2026)
 
 ## At a glance
 
@@ -11559,3 +11561,167 @@ Chicago · hybrid (Touhy operations support center, Chicago 60666; work from hom
 - **Where the walk-through stopped**  Not walked through yet. This card was added on December 14, 2026 and its application has not been opened. Read the form before starting.
 
 **Application page**  [Open](<https://recruiting2.ultipro.com/ALL1033ALLIA/JobBoard/dc90e825-a948-4516-8a12-125bf49ecf03/OpportunityDetail?opportunityId=ccb9a5bb-ee4b-498e-8c01-a1c5d8d12502>)
+
+## Cards added December 15, 2026
+
+Found on December 15 ([search log](search-2026-12-15.md)). The applications have not been opened. Where the posting page names the system it uses, that is noted; nothing was clicked past the posting.
+
+### Stretch jobs
+
+<a id="stretch-u55"></a>
+
+#### Rush University Medical Center — Financial Coordinator – Hematology/Oncology
+
+Chicago · Rush University Medical Center, Illinois Medical District (Hematology-Oncology); work arrangement not stated · $20.19–$31.80/hr · full-time, 8:00 AM–4:30 PM · B20 · Card `stretch-U55`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 31408; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="stretch-u56"></a>
+
+#### Rush University Medical Center — Financial Counselor – Patient Access
+
+Chicago · Rush University Medical Center, Illinois Medical District (Patient Access, Pre-Visit); work arrangement not stated · $18.87–$29.73/hr · full-time, 8:00 AM–4:30 PM · B21 · Card `stretch-U56`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 27479; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="stretch-u57"></a>
+
+#### Rush University Medical Center — Access Specialist 1
+
+Chicago · Rush University Medical Center, Illinois Medical District (Access Center, Specialty Care); work arrangement not stated · $18.87–$29.73/hr · full-time, 8:30 AM–5:00 PM · B22 · Card `stretch-U57`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 30608; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="stretch-u58"></a>
+
+#### Rush University Medical Center — Access Specialist 2
+
+Chicago · Rush University Medical Center, Illinois Medical District (Access Center, Primary Care); work arrangement not stated · $21.61–$34.04/hr · full-time, 8:00 AM–4:30 PM · B23 · Card `stretch-U58`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 30665; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="stretch-u59"></a>
+
+#### Rush University Medical Center — Client Services Representative
+
+Chicago · Rush University Medical Center, Illinois Medical District (Rush Medical Laboratories, University Pathologists); work arrangement not stated, with visits to client sites · $20.19–$28.52/hr · full-time, 7:00 AM–3:30 PM (a second posting, Job ID 31644, is 3:00–11:30 PM) · B24 · Card `stretch-U59`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 31643; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="stretch-u54"></a>
+
+#### Great Lakes Credit Union — GLCU Foundation – Housing Counselor
+
+Country Club Hills · GLCU Foundation housing counseling program (60478); work arrangement not stated, with weekly community outreach · $47,504.29–$71,256.63/year; anticipated hiring range $47,504.29–$59,380.46 (about $22.84–$28.55/hr) · full-time · B44 · Card `stretch-U54`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP Workforce Now (GLCU’s careers page).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a55eff2-0ff9-4fec-96ec-697876c98620&ccId=19000101_000001&lang=en_US&jobId=753676>)
+
+<a id="stretch-u60"></a>
+
+#### JPMorganChase — Margin & Collateral Associate I
+
+Chicago · 10 S Dearborn St (Loop); work arrangement not stated · $64,600–$87,500/year · full-time, day shift · B52 · Card `stretch-U60`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809228>)
+
+<a id="stretch-u61"></a>
+
+#### JPMorganChase — Implementation Solutions Analyst
+
+Chicago · 10 S Dearborn St (Loop); work arrangement not stated · $58,187–$79,500/year · full-time · B53 · Card `stretch-U61`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816621>)
+
+<a id="stretch-u63"></a>
+
+#### Old National Bank — Treasury Management Service Specialist
+
+Joliet · 3800 Rock Creek Blvd · on-site (the posting also lists Lake Elmo, Minnesota) · $22.00–$34.00/hr · full-time, on-site · B70 · Card `stretch-U63`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Old National careers (iCIMS).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers-oldnational.icims.com/jobs/21078/job>)
+
+<a id="stretch-u62"></a>
+
+#### JPMorganChase — Client Service Associate
+
+Chicago · 10 S Dearborn St (Loop); work arrangement not stated · $64,600–$90,000/year · full-time · C23 · Card `stretch-U62`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813758>)
+
+### Near misses
+
+<a id="near-u57"></a>
+
+#### Rush University Medical Center — Intake Coordinator – Home Infusion Solutions
+
+Chicago · Rush University Medical Center, Illinois Medical District (Home Infusion Solutions); work arrangement not stated · $17.63–$27.77/hr · full-time, 8:00 AM–4:30 PM · Tier C · Card `near-U57`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 27663; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+<a id="near-u58"></a>
+
+#### Rush University Medical Center — Admission Registration Specialist 1
+
+Oak Park · Rush Oak Park Hospital (Patient Registration); overnight shift · $17.63–$27.77/hr · full-time, overnight 11:00 PM–7:30 AM · Tier B · Card `near-U58`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Rush's Infor job board (search Job ID 29626; applying needs a Rush candidate account).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)

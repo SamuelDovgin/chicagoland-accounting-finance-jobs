@@ -150,6 +150,13 @@ Each moved card now reads **Closed** (or **Verify availability** for the two pas
 - **Tabs.** Each subagent used its own tab of the same Chrome window, and the tabs were closed at the end of the session.
 - Nothing was submitted, no account was created and no one was contacted.
 
+## Follow-up, December 15
+
+- **Old National (near-R29, stretch-N25).** Both Tinley Park jobs are open on Old National’s own iCIMS pages, read on December 15: the Digital Consumer Lending Specialist (job 20956) and the Client Service Representative (job 20352), along with the Bolingbrook copy of the latter (job 21864). Both cards stay where they are and now read “Checked December 15, 2026”.
+- **JPMorganChase (near-P1).** The Transactions Specialist II – Receivable Operations card, open on December 14, closed: Indeed’s copy now says “This job has expired on Indeed,” and JPMorganChase’s own job search no longer lists the job. It moved to the bottom of Near misses.
+- **Also open on the employer’s own page:** JPMorganChase’s Loan Origination Specialist III (stretch-P5), Old National’s Commercial Banking Spec II (stretch-Q3), First American Bank’s Commercial Credit Analyst (stretch-T75), and Great Lakes Credit Union’s Collector (strong-U14), Member Care Specialist (stretch-U14) and part-time Country Club Hills teller (near-U56). All but stretch-Q3, which already linked to Old National’s posting, now link to those pages and read “Open on employer site”; all six read “Checked December 15, 2026”.
+- The other cards listed above as not confirmed or unclear were not part of this follow-up and stay where they are.
+
 ## Card-by-card results
 
 | Card | Employer | Role | Where it was | Result | Note |

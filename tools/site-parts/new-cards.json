@@ -186,8 +186,8 @@
   "source": "Openings archive lead (Indeed search: collections specialist, Dec 6); opened Dec 6",
   "posted": "",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "closed",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -221,7 +221,11 @@
    "stopped": "Not yet walked through."
   },
   "id": "near-P1",
-  "source_label": "Board · Indeed"
+  "source_label": "Board · Indeed",
+  "status_note": {
+   "lead": "Closed on December 15, 2026.",
+   "text": "Indeed’s copy of this posting, the card’s link, now says “This job has expired on Indeed.” JPMorganChase’s own job search, read the same day for receivable, transaction and Receivable Operations openings, no longer lists a Transactions Specialist II – Receivable Operations job in Chicago or anywhere else."
+  }
  },
  {
   "employer": "GATX",
@@ -533,12 +537,17 @@
   "location": "Chicago · 131 S Dearborn St (Loop)",
   "pay": "$23.75–$32.21/hr · full-time, in office",
   "url": "https://www.indeed.com/viewjob?jk=c54942ea1c5d94a1",
-  "alt_urls": [],
+  "alt_urls": [
+   {
+    "label": "JPMorganChase’s own posting",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813208"
+   }
+  ],
   "source": "Openings archive lead (Indeed search: loan processor bank operations, Dec 6); opened Dec 6",
   "posted": "",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "open",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -2910,7 +2919,7 @@
   "posted": "Dec 5 (LinkedIn: reposted 3 days ago)",
   "kind": "Employer",
   "availability": "open",
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -20328,6 +20337,10 @@
   "url": "https://hiringcafe.com/job/commercial-credit-analyst-first-american-bank-elk-grove-village-f0qcb8k25quatieq",
   "alt_urls": [
    {
+    "label": "First American’s own posting",
+    "url": "https://careers-firstambank.icims.com/jobs/3505/job"
+   },
+   {
     "label": "Built In Chicago copy",
     "url": "https://www.builtinchicago.org/job/commercial-credit-analyst/12808958"
    },
@@ -20339,8 +20352,8 @@
   "source": "Lead boards:206, HiringCafe search for credit analyst (Tinley Park, 50 miles), job page read in Chrome on December 12; one WebSearch found Built In and Talentify copies, not the bank's own careers page",
   "posted": "Posted 3 weeks ago (HiringCafe)",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "open",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -24181,12 +24194,17 @@
   "location": "Chicago · 8430 W Bryn Mawr Ave · hybrid after on-site training",
   "pay": "$20.48–$30.73/hr (anticipated hiring range $20.48–$25.60) · full-time or part-time",
   "url": "https://www.indeed.com/viewjob?jk=c214335bf7a11c41",
-  "alt_urls": [],
+  "alt_urls": [
+   {
+    "label": "GLCU’s own posting (ADP)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a55eff2-0ff9-4fec-96ec-697876c98620&ccId=19000101_000001&lang=en_US&jobId=758959"
+   }
+  ],
   "source": "Indeed search 'customer account representative', Tinley Park 35 mi, past 3 days (fromage=3), then read in Chrome",
   "posted": "Indeed: within the past 3 days (search filter); no date shown on the page",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "open",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -28940,6 +28958,10 @@
   "url": "https://www.indeed.com/cmp/Great-Lakes-Credit-Union/jobs?jk=0745d3735cdd23bc",
   "alt_urls": [
    {
+    "label": "GLCU’s own posting (ADP)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a55eff2-0ff9-4fec-96ec-697876c98620&ccId=19000101_000001&lang=en_US&jobId=753053"
+   },
+   {
     "label": "Indeed company page (12 jobs)",
     "url": "https://www.indeed.com/cmp/Great-Lakes-Credit-Union/jobs"
    }
@@ -28947,8 +28969,8 @@
   "source": "Indeed company page for Great Lakes Credit Union on December 14, then the job panel in Chrome (view only); greatlakescu.org did not load",
   "posted": "Not shown on the Indeed page (checked December 14)",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "open",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -29119,6 +29141,10 @@
   "url": "https://www.indeed.com/viewjob?jk=51c6e4e691295f1a",
   "alt_urls": [
    {
+    "label": "GLCU’s own posting (ADP)",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a55eff2-0ff9-4fec-96ec-697876c98620&ccId=19000101_000001&lang=en_US&jobId=753635"
+   },
+   {
     "label": "Indeed company page (12 jobs)",
     "url": "https://www.indeed.com/cmp/Great-Lakes-Credit-Union/jobs"
    }
@@ -29126,8 +29152,8 @@
   "source": "Indeed company page for Great Lakes Credit Union (12 jobs) on December 14, then the posting in Chrome; greatlakescu.org did not load",
   "posted": "Not shown on the Indeed page (checked December 14)",
   "kind": "Board",
-  "availability": "board",
-  "checked": "2026-12-14",
+  "availability": "open",
+  "checked": "2026-12-15",
   "spanish": false,
   "public": false,
   "school": "",
@@ -29157,5 +29183,573 @@
   "id": "near-U56",
   "source_label": "Board · Indeed",
   "added": "2026-12-14"
+ },
+ {
+  "employer": "Great Lakes Credit Union",
+  "title": "GLCU Foundation – Housing Counselor",
+  "location": "Country Club Hills · GLCU Foundation housing counseling program (60478); work arrangement not stated, with weekly community outreach",
+  "pay": "$47,504.29–$71,256.63/year; anticipated hiring range $47,504.29–$59,380.46 (about $22.84–$28.55/hr) · full-time",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a55eff2-0ff9-4fec-96ec-697876c98620&ccId=19000101_000001&lang=en_US&jobId=753676",
+  "alt_urls": [
+   {
+    "label": "GLCU’s Join Our Team page",
+    "url": "https://www.glcu.org/about-us/join-our-team/"
+   }
+  ],
+  "source": "Great Lakes Credit Union's own ADP job list (14 openings), read in Chrome on December 15; the credit union's site is glcu.org",
+  "posted": "Nov 14 (ADP post date)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Credit union",
+   "Nonprofit"
+  ],
+  "REQ": "Bachelor's degree or two years of experience in financial counseling or a related field; HUD Housing Counselor Certification, or the ability to earn it within six months of employment",
+  "PREF": "None listed beyond the requirements",
+  "WORK": "First point of contact for the GLCU Foundation housing counseling program (intake, triage and scheduling); one-on-one counseling on home buying, delinquency, credit and rental questions; homebuyer and financial education classes (money management, credit, mortgage loans, foreclosure prevention, predatory loans); client files, case management and follow-ups; weekly outreach and canvassing; client education on bankruptcy, collection actions, court judgments, credit reports, fair housing, RESPA, FCRA, HMDA, consumer protection and student loans; reporting help for the supervisor",
+  "TERMS": "Full-time; anticipated hiring range $47,504.29–$59,380.46 within a $47,504.29–$71,256.63 grade; weekends and evenings as necessary; medical, dental and vision, company-paid disability and life insurance, paid time off, 401(k) with match and tuition reimbursement",
+  "key_terms": [
+   "homebuyer education and financial education workshops",
+   "delinquency counseling, credit counseling, rental counseling",
+   "providing triage and intake, and scheduling appointments",
+   "Maintain client files and provide case management services",
+   "bankruptcy, collection actions, court judgments, credit education, credit reports",
+   "HUD Housing Counselor Certification"
+  ],
+  "tier": "B",
+  "why": "Country Club Hills, a 10-minute drive from Tinley Park. The anticipated hiring range of about $22.84–$28.55 an hour starts just under the $23 floor and sits inside the target. Past-due calls, credit guidance, accurate records and phone and inbox work match; HUD certification, classes and housing topics are new.",
+  "app": {
+   "system": "ADP Workforce Now (GLCU’s careers page) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U54",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Financial Coordinator – Hematology/Oncology",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Hematology-Oncology); work arrangement not stated",
+  "pay": "$20.19–$31.80/hr · full-time, 8:00 AM–4:30 PM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 31408",
+  "posted": "Nov 6 (Rush job board, Job ID 31408)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma or GED; basic knowledge of medical terminology; basic understanding of insurance plans (benefits) and contracts (in and out of network); basic registration and insurance concepts; Microsoft Office; interpersonal skills for an interdisciplinary team; working knowledge of creating and maintaining spreadsheet-based reports",
+  "PREF": "Two years of relevant experience (listed under preferred, though the line says required); previous healthcare experience as a Patient Access Coordinator, Biller/Collector or Financial Counselor strongly preferred; bilingual proficiency preferred",
+  "WORK": "Financial counseling for hematology and oncology patients: estimates patient cost and out-of-pocket responsibility and answers questions about it; builds payment plans and documents payment arrangements with letters of agreement; accepts and applies patient payments; processes Financial Assistance applications and tracks them in Epic; gathers the clinical information needed for authorizations; collects the documents Finance needs to bill transplant services; explains network and contract details; counsels self-pay patients and refers them to programs; creates and maintains reports",
+  "TERMS": "Full-time (0.9–1.0 FTE), day shift 8:00 AM–4:30 PM; $20.19–$31.80/hr; Rush benefits",
+  "key_terms": [
+   "developing a payment plan",
+   "accepting and posting a patient's payment",
+   "Accurately documents all payment arrangements",
+   "Calculates an estimated patient cost and out of pocket",
+   "Biller/Collector, or Financial Counselor",
+   "Bilingual proficiency preferred"
+  ],
+  "tier": "B",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $20.19–$31.80 an hour starts under the $23 floor and passes the top of the target. Collection calls, payment promises, payments applied and documentation match the payment work; medical terminology, insurance plans, Epic and healthcare experience are new.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 31408; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U55",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Financial Counselor – Patient Access",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Patient Access, Pre-Visit); work arrangement not stated",
+  "pay": "$18.87–$29.73/hr · full-time, 8:00 AM–4:30 PM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 27479",
+  "posted": "Jul 23 (Rush job board, Job ID 27479)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma or equivalent; two years of previous experience in a medical healthcare environment; knowledge and proficiency in securing governmental and non-governmental accounts for payment; working knowledge of creating and maintaining spreadsheet-based reports",
+  "PREF": "Bilingual proficiency",
+  "WORK": "Secures payment for transplant, psychiatric and rehabilitation services: counsels potential and recurring bad-debt patients before non-urgent care and offers payment options under policy; identifies charity and grant patients, helps them complete eligibility applications, decides eligibility up to $5,000 in charges and tells patients the outcome; makes patient payment arrangements; looks for other payment sources; accepts payments",
+  "TERMS": "Full-time (0.9–1.0 FTE), day shift (the posting lists 8:00–4:30); $18.87–$29.73/hr; Rush benefits",
+  "key_terms": [
+   "identifying payment sources",
+   "Offer payment options to patients",
+   "Make patient payment arrangements",
+   "Investigate additional payment sources",
+   "Accept payments",
+   "securing governmental and non-governmental accounts for payment"
+  ],
+  "tier": "B",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $18.87–$29.73 an hour starts under the $23 floor and reaches the top of the target. Calls asking customers to pay, payment promises and applied payments match; healthcare experience (two years asked), government and commercial payers and charity-care rules are new.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 27479; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U56",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Access Specialist 1",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Access Center, Specialty Care); work arrangement not stated",
+  "pay": "$18.87–$29.73/hr · full-time, 8:30 AM–5:00 PM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 30608",
+  "posted": "Dec 7 (Rush job board, Job ID 30608)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma; excellent communication, customer service and listening skills; critical thinking, sound judgment and problem solving; strong attention to detail and accuracy; typing 40 WPM; basic Microsoft Office, Outlook and Word; must pass the Epic scheduling test",
+  "PREF": "Bachelor's degree or equivalent work experience in patient care or a related setting such as a clinic, ambulatory care center, medical call center or physician office (strongly preferred); bilingual skills a plus; Certified Healthcare Access Associate (CHAA)",
+  "WORK": "Handles clinical and non-clinical calls for Rush specialty practices in a high-volume call center: routine and advanced scheduling in Epic Cadence, basic triage, message taking and referral management; works with Access Center and practice staff on access, revenue cycle and scheduling goals; documents in Epic while on the call",
+  "TERMS": "Full-time (0.9–1.0 FTE), day shift 8:30 AM–5:00 PM; $18.87–$29.73/hr; Rush benefits",
+  "key_terms": [
+   "manages all clinical and non-clinical calls",
+   "routine and advanced scheduling, basic triage, message taking, and referral management",
+   "revenue cycle and scheduling objectives",
+   "fast paced and challenging call center environment",
+   "Ability to type 40 WPM",
+   "Bilingual skills a plus"
+  ],
+  "tier": "B",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $18.87–$29.73 an hour starts under the $23 floor and reaches the top of the target. Inbound calls and email, accuracy and bilingual English and Spanish match; Epic scheduling (a test is required), medical call-center work and triage are new.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 30608; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U57",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Access Specialist 2",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Access Center, Primary Care); work arrangement not stated",
+  "pay": "$21.61–$34.04/hr · full-time, 8:00 AM–4:30 PM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 30665",
+  "posted": "Oct 8 (Rush job board, Job ID 30665)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma; bachelor's degree or equivalent work experience in patient care or a related setting such as a healthcare contact center, clinic, ambulatory care center or physician office; excellent communication, customer service and listening skills; critical thinking, multitasking and problem solving; attention to detail; typing 40 WPM; Word, Outlook and Office; must pass the Epic scheduling test",
+  "PREF": "Certified Healthcare Access Associate (CHAA); bilingual highly regarded",
+  "WORK": "Answers the calls in its assignment and schedules patients accurately under department and Epic guidelines (ambulatory scheduling or radiology); evaluates non-scheduling inquiries, including clinical calls, and routes or escalates them, with warm transfers to RN triage or clinics; reaches out to patients by phone or electronically to turn referrals into appointments; becomes the go-to on MyChart; works with Access Center and practice staff on access, revenue cycle and scheduling goals",
+  "TERMS": "Full-time (0.9–1.0 FTE), day shift 8:00 AM–4:30 PM; $21.61–$34.04/hr; Rush benefits",
+  "key_terms": [
+   "manages all clinical and non-clinical calls",
+   "Answers all telephone calls",
+   "accurately scheduling patients",
+   "Performs outreach to patients via telephone",
+   "convert referrals to scheduled appointments",
+   "Bilingual highly regarded"
+  ],
+  "tier": "B",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $21.61–$34.04 an hour starts just under the $23 floor and passes the top of the target. Answering calls, phone outreach and bilingual English and Spanish match; patient-care or contact-center experience, Epic scheduling (a test is required) and MyChart are new.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 30665; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U58",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Client Services Representative",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Rush Medical Laboratories, University Pathologists); work arrangement not stated, with visits to client sites",
+  "pay": "$20.19–$28.52/hr · full-time, 7:00 AM–3:30 PM (a second posting, Job ID 31644, is 3:00–11:30 PM)",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 31643",
+  "posted": "Nov 19 (Rush job board, Job ID 31643)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma or equivalent; knowledge of governmental and institutional laboratory regulations and reimbursement requirements; Epic or similar systems; three years of relevant experience (healthcare experience helpful); Outlook, Word and Excel; interpersonal skills with clients; writing and organizational skills to develop procedures and training documents; well organized and able to work independently",
+  "PREF": "Bachelor's degree in a relevant area or equivalent knowledge and experience; travels to client sites in Chicago and the suburbs; works in a laboratory with exposure to potentially infectious specimens",
+  "WORK": "Liaison between Rush Medical Laboratories’ clients (clinics, private physicians, other labs), the lab and the Department of Pathology: sets up new client accounts and trains clients on specimen collection, lab systems and report distribution; reviews client accounts; checks and files requisitions; writes client procedures; prepares, submits and monitors billing to clients and corrects rejected charges; helps with lab billing reports; handles client supply orders; reports to lab leadership",
+  "TERMS": "Full-time (0.9–1.0 FTE); day shift 7:00 AM–3:30 PM (Job ID 31643) or evening shift 3:00–11:30 PM (Job ID 31644); $20.19–$28.52/hr; Rush benefits",
+  "key_terms": [
+   "servicing and maintenance of existing client accounts",
+   "resolving problems, and establishing good rapport",
+   "Prepare, submit and monitor billing for services to clients",
+   "Monitor and correct rejected charges",
+   "Regularly review client accounts",
+   "reimbursement requirements"
+  ],
+  "tier": "B",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $20.19–$28.52 an hour starts under the $23 floor and reaches the target's upper part. Client account upkeep, billing dispute research and problem solving match; lab rules, reimbursement and Epic are new, and three years of experience is asked.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 31643; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U59",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Intake Coordinator – Home Infusion Solutions",
+  "location": "Chicago · Rush University Medical Center, Illinois Medical District (Home Infusion Solutions); work arrangement not stated",
+  "pay": "$17.63–$27.77/hr · full-time, 8:00 AM–4:30 PM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 27663",
+  "posted": "Dec 7 (Rush job board, Job ID 27663)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school diploma or equivalent; two years of experience with medical insurance authorization in infusion services or another healthcare field; one year of experience with PBM and major medical prior authorizations; problem solving; verbal and written communication; organization and time management",
+  "PREF": "Associate's degree; healthcare or pharmacy experience; CPR; medical terminology; insurance verification and prior authorization experience; Microsoft Office and office equipment",
+  "WORK": "Obtains insurance verification and prior authorizations from patient referral data for Rush Home Infusion Solutions; verifies coverage and drug coverage under different plans; knows the billing requirements for different drugs; documents billing procedures and information related to the collection process; serves navigators, clinical partners and patients",
+  "TERMS": "Full-time (0.9–1.0 FTE), day shift 8:00 AM–4:30 PM; $17.63–$27.77/hr; Rush benefits",
+  "key_terms": [
+   "insurance verification and authorization information",
+   "processing prior authorizations",
+   "reimbursement components",
+   "pertinent information related to the collection process",
+   "Verifies patients’ insurance coverage",
+   "Good problem-solving skills"
+  ],
+  "tier": "C",
+  "why": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $17.63–$27.77 an hour starts under the $23 floor and reaches the target's upper part. Documented collection details, problem solving and clear communication carry over; insurance authorizations are new, and two years of them are asked.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 27663; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "near-U57",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Rush University Medical Center",
+  "title": "Admission Registration Specialist 1",
+  "location": "Oak Park · Rush Oak Park Hospital (Patient Registration); overnight shift",
+  "pay": "$17.63–$27.77/hr · full-time, overnight 11:00 PM–7:30 AM",
+  "url": "https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true",
+  "alt_urls": [
+   {
+    "label": "Rush careers page",
+    "url": "https://www.rush.edu/rush-careers/apply-position-rush"
+   }
+  ],
+  "source": "Rush University Medical Center's external job board (Infor), searched in Chrome on December 15 for billing, collection, financial, account, insurance, revenue and access specialist; Job ID 29626",
+  "posted": "Dec 4 (Rush job board, Job ID 29626)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Healthcare",
+   "Nonprofit",
+   "Large company"
+  ],
+  "REQ": "High school graduate or equivalent; 1–2 years in a high-volume clinical, financial or service-intensive setting (healthcare registration, medical billing or financial services, for example); Epic or another electronic health record; intermediate Word and Excel; problem solving under pressure; verbal communication and active listening; attention to detail; works independently",
+  "PREF": "Associate's degree in accounting, business or healthcare administration; revenue cycle experience such as medical claims processing or financial counseling; Medicare, Medicaid and managed care and coordination of benefits; medical terminology",
+  "WORK": "Revenue-cycle registration for hospital admissions: real-time financial clearance and pre-service estimates; works electronic work queues and fixes registration errors so claims go out clean; prepares Good Faith Estimates for uninsured and self-pay patients under the No Surprises Act; verifies demographic, financial and clinical data and insurance (coordination of benefits), obtains authorizations and secures payment for inpatient stays",
+  "TERMS": "Full-time (0.9–1.0 FTE), shift 3, 11:00 PM–7:30 AM; $17.63–$27.77/hr; Rush benefits",
+  "key_terms": [
+   "real-time financial clearance, pre-service estimation",
+   "mitigate claim denials",
+   "financial services",
+   "Collects and verifies demographic, financial, and clinical data",
+   "securing payment for inpatient stays",
+   "High attention to detail with the ability to maintain consistency and data integrity"
+  ],
+  "tier": "B",
+  "why": "Rush Oak Park Hospital in Oak Park, a 65-minute drive from Tinley Park, overnight 11:00 PM to 7:30 AM. Pay of $17.63–$27.77 an hour starts under the $23 floor and reaches the target's upper part. Accurate data, discrepancy research and payment follow-up match; Epic, insurance verification and medical terminology are new.",
+  "app": {
+   "system": "Rush's Infor job board (search Job ID 29626; applying needs a Rush candidate account) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "near-U58",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "JPMorganChase",
+  "title": "Margin & Collateral Associate I",
+  "location": "Chicago · 10 S Dearborn St (Loop); work arrangement not stated",
+  "pay": "$64,600–$87,500/year · full-time, day shift",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809228",
+  "alt_urls": [],
+  "source": "JPMorganChase's own job search (Oracle), openings within 25 miles of Chicago, read on December 15",
+  "posted": "Nov 24 (JPMorganChase posting date)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Banking",
+   "Financial services",
+   "Large company"
+  ],
+  "REQ": "Strong analytical skills and a control-focused mindset; works independently under strict deadlines; challenges existing processes; relationship-building and communication with global and local stakeholders; time management and organization; intermediate Excel; basic understanding of securities; eagerness to learn in a fast-paced setting",
+  "PREF": "Background in finance, accounting, economics or business management; Treasury Operations experience; experience in an operational, financial services or customer service environment; exposure to financial products and derivatives",
+  "WORK": "Treasury Operations for JPMorgan’s Global Clearing business: projects daily funding needs; settles cash and collateral movements against clearing-house cut-offs; manages movements requested by Global Treasury and Client Service; reconciles cash and collateral positions and balances; follows regulatory and client-money controls; works daily with custody, Financial Control and Treasury Services to resolve issues; coordinates with EMEA and APAC teams; joins project work on new products and markets",
+  "TERMS": "Full-time, day shift; $64,600–$87,500 base; JPMorganChase benefits (health care, retirement savings, tuition reimbursement and more)",
+  "key_terms": [
+   "Reconcile cash and collateral positions and balances",
+   "Settle cash and collateral movements",
+   "resolve issues and process transactions",
+   "Intermediate Excel skills",
+   "customer service environment",
+   "deliver under strict deadlines"
+  ],
+  "tier": "B",
+  "why": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $64,600–$87,500 a year, about $31–$42 an hour, is above the $23–30 target. Reconciliation, discrepancy research and deadline work match; securities, collateral and Treasury Operations are new, and a finance or accounting background is preferred.",
+  "app": {
+   "system": "JPMorganChase careers (Oracle Candidate Experience) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U60",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "JPMorganChase",
+  "title": "Implementation Solutions Analyst",
+  "location": "Chicago · 10 S Dearborn St (Loop); work arrangement not stated",
+  "pay": "$58,187–$79,500/year · full-time",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816621",
+  "alt_urls": [
+   {
+    "label": "Same job, posted Dec 14",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812812"
+   },
+   {
+    "label": "Same text as Client Onboarding Analyst",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809809"
+   }
+  ],
+  "source": "JPMorganChase's own job search (Oracle), openings within 25 miles of Chicago, read on December 15; the same description is posted three times",
+  "posted": "Dec 15 (JPMorganChase posting date; copies posted Dec 14 and Dec 9)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Banking",
+   "Financial services",
+   "Large company"
+  ],
+  "REQ": "Critical thinking to resolve routine queries and escalate unusual situations; experience using influence and persuasion to build credibility and trust; beginning data and tech literacy; developing emotional intelligence in professional interactions",
+  "PREF": "Presentation skills to explain onboarding procedures and updates to clients; coordinating assigned project management activities; developing experience with AI-powered analytics, workflow automation or process tools",
+  "WORK": "Client onboarding in the Commercial & Investment Bank: moves existing clients’ products onto the Chase banking platform; carries out onboarding initiatives and projects under set routines; resolves routine queries and escalates unusual ones; uses data to give insights; builds trust with clients and teammates",
+  "TERMS": "Full-time; $58,187–$79,500 base; JPMorganChase benefits (health care, retirement savings, tuition reimbursement and more)",
+  "key_terms": [
+   "resolve routine queries and escalate unusual situations",
+   "client onboarding process",
+   "establish credibility and trust",
+   "data and tech literacy",
+   "adhering to established routines and procedures",
+   "maintaining accuracy"
+  ],
+  "tier": "B",
+  "why": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $58,187–$79,500 a year starts at about $28 an hour, inside the $23–30 target, and rises above it. Resolving routine queries, following procedures and calls with customers match; client onboarding, treasury products and project coordination are new.",
+  "app": {
+   "system": "JPMorganChase careers (Oracle Candidate Experience) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U61",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "JPMorganChase",
+  "title": "Client Service Associate",
+  "location": "Chicago · 10 S Dearborn St (Loop); work arrangement not stated",
+  "pay": "$64,600–$90,000/year · full-time",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813758",
+  "alt_urls": [],
+  "source": "JPMorganChase's own job search (Oracle), openings within 25 miles of Chicago, read on December 15",
+  "posted": "Dec 4 (JPMorganChase posting date)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Banking",
+   "Financial services",
+   "Large company"
+  ],
+  "REQ": "3 years of client-facing experience in a financial services environment; managing client relationships and resolving service issues across complex products and services; partnering with internal stakeholders; using data for reporting, trends and presentations; strong verbal and written communication; organization across multiple priorities and deadlines; adapting to change in a team",
+  "PREF": "Developing ability to mentor or support team members",
+  "WORK": "Day-to-day support for business clients across treasury and cash management products: resolves inquiries and service issues, holds periodic client reviews, works with internal partners to improve service quality and reduce friction, and supports adoption of digital tools",
+  "TERMS": "Full-time; $64,600–$90,000 base; JPMorganChase benefits (health care, retirement savings, tuition reimbursement and more)",
+  "key_terms": [
+   "resolving inquiries, managing service issues",
+   "client-facing experience in a financial services environment",
+   "resolve issues and strengthen long-term relationships",
+   "partnering with internal stakeholders",
+   "Strong verbal and written communication skills",
+   "manage multiple priorities and deliver to deadlines"
+  ],
+  "tier": "C",
+  "why": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $64,600–$90,000 a year, about $31–$43 an hour, is above the $23–30 target. Resolving client inquiries, working with internal teams and deadlines match; treasury and cash management products are new, and three years in financial services is asked.",
+  "app": {
+   "system": "JPMorganChase careers (Oracle Candidate Experience) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U62",
+  "source_label": "Employer",
+  "added": "2026-12-15"
+ },
+ {
+  "employer": "Old National Bank",
+  "title": "Treasury Management Service Specialist",
+  "location": "Joliet · 3800 Rock Creek Blvd · on-site (the posting also lists Lake Elmo, Minnesota)",
+  "pay": "$22.00–$34.00/hr · full-time, on-site",
+  "url": "https://careers-oldnational.icims.com/jobs/21078/job",
+  "alt_urls": [
+   {
+    "label": "Second posting (Joliet or Saint Paul)",
+    "url": "https://careers-oldnational.icims.com/jobs/20548/job"
+   }
+  ],
+  "source": "Old National's own job list (iCIMS), filtered to Illinois (79 openings), read in Chrome on December 15",
+  "posted": "No date shown on the posting (checked December 15)",
+  "kind": "Employer",
+  "availability": "open",
+  "checked": "2026-12-15",
+  "spanish": false,
+  "public": false,
+  "school": "",
+  "cats": [
+   "Banking",
+   "Large company"
+  ],
+  "REQ": "Associate's or bachelor's degree and/or high school diploma or GED with equivalent work experience; strong knowledge of Treasury Management products and services; proven ability to troubleshoot hardware and software issues; ability to communicate with business clients on complex technical solutions; 3-5 years of experience in business banking products and services; proficient with internet browsers; strong attention to detail; works independently using standard practices and procedures",
+  "PREF": "None listed separately",
+  "WORK": "First point of contact for Treasury Management business clients and internal associates: assesses each request, resolves issues on first contact where it can, owns each request through resolution and escalates when needed; documents every client interaction; trains existing clients on Treasury Management services; performs client maintenance and configuration changes; passes cross-sell opportunities to Treasury Management Consultants",
+  "TERMS": "Regular full-time; on-site; $22.00–$34.00/hr; salary and incentive program; medical, dental and vision; 401(k); continuing education; employee assistance program",
+  "key_terms": [
+   "first point of contact service and support",
+   "Resolve client issue on first contact",
+   "Own the clients request through resolution",
+   "Maintain documentation on each client interaction",
+   "Perform existing client maintenance and configuration change",
+   "3-5 years of experience in business banking products and services"
+  ],
+  "tier": "B",
+  "why": "Joliet, a 24-minute drive from Tinley Park, on-site. Pay of $22.00–$34.00 an hour starts just under the $23 floor and passes the top of the target. Business client service by phone and email, documentation and attention to detail match; treasury management products and troubleshooting are new, and 3–5 years of business banking is asked.",
+  "app": {
+   "system": "Old National careers (iCIMS) (as the posting shows; the application was not opened)",
+   "depth": "not walked",
+   "stopped": "This card was added on December 15, 2026 and its application has not been opened. Read the form before starting."
+  },
+  "id": "stretch-U63",
+  "source_label": "Employer",
+  "added": "2026-12-15"
  }
 ]

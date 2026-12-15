@@ -2,7 +2,7 @@
  "version": "2026-12-06a",
  "about": "Which job card sits in which list and tier, in display order. Edit and run tools/build_site.py. Card ids never change.",
  "hero": "Built around two and a half years of B2B credit and accounts receivable experience, not a degree. A bilingual candidate’s guide to credit, collections, receivables and customer account jobs, with accounting and banking paths for a business degree now in progress.",
- "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7, 8, 10, 12 and 14, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more and the lists were reranked again, on December 12 another search and a reading of its leads added {{n_added12}}, and on December 14 a new search added {{n_added14}} without moving the cards already listed. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
+ "footer": "Source: Chicagoland Bilingual Finance Career Search, prepared December 4, 2026 and updated December 5, 6, 7, 8, 10, 12, 14 and 15, 2026. All 120 employer targets and 39 job leads from the original document are retained among the {{n_jobs}} job cards. On December 6 the lists were reranked against the candidate’s résumé and {{n_new}} cards were added; on December 8 a new search added {{n_added}} more and the lists were reranked again, on December 12 another search and a reading of its leads added {{n_added12}}, on December 14 a new search added {{n_added14}} without moving the cards already listed, and on December 15 a reading of five employer job sites added {{n_added15}} more the same way. {{n_tailored}} cards have a tailored résumé. No personal details are part of this page: a name, contact details, employer and schools are filled in only in the browser of the person using it. Local notes and statuses are stored on this browser if supported; export the tracker to keep a separate copy. External links require internet access. No automatic vacancy updates.",
  "headings": {
   "strong": [
    "Strong-fit openings",
@@ -413,6 +413,11 @@
    "stretch-U39",
    "stretch-U40",
    "stretch-U41",
+   "stretch-U55",
+   "stretch-U56",
+   "stretch-U57",
+   "stretch-U58",
+   "stretch-U59",
    "stretch-T78",
    "stretch-T13",
    "stretch-T14",
@@ -432,6 +437,7 @@
    "stretch-U13",
    "stretch-T27",
    "stretch-U14",
+   "stretch-U54",
    "stretch-U15",
    "stretch-N26",
    "stretch-A5",
@@ -439,6 +445,8 @@
    "stretch-U21",
    "stretch-N11",
    "stretch-P5",
+   "stretch-U60",
+   "stretch-U61",
    "stretch-Q7",
    "stretch-U22",
    "stretch-Q6",
@@ -455,6 +463,7 @@
    "strong-S3",
    "stretch-N14",
    "stretch-N25",
+   "stretch-U63",
    "stretch-N4",
    "stretch-U25",
    "stretch-T76",
@@ -502,6 +511,7 @@
    "stretch-Q20",
    "stretch-Q23",
    "stretch-U36",
+   "stretch-U62",
    "stretch-U37",
    "stretch-U53",
    "stretch-Q27",
@@ -871,6 +881,7 @@
    "near-U34",
    "near-T86",
    "near-T87",
+   "near-U57",
    "near-T88",
    "near-T93",
    "near-T94",
@@ -905,11 +916,11 @@
    "near-T132"
   ],
   "near-hours": [
-   "near-P1",
    "near-R13",
    "near-T41",
    "near-T42",
    "near-T45",
+   "near-U58",
    "near-Q25",
    "near-Q32",
    "near-U47",
@@ -933,7 +944,8 @@
    "near-T46",
    "near-T118",
    "near-T29",
-   "near-T69"
+   "near-T69",
+   "near-P1"
   ]
  },
  "views": {

@@ -35453,6 +35453,613 @@
     "Posted pay is $17.05–$25.03 an hour, with an anticipated hiring range of $17.05–$20.86, under the $23 target: ask where tellers start before answering a desired-pay question.",
     "Requirements list cash handling in a financial institution or retail, while another line calls it helpful but not required and asks for no banking experience; answer truthfully and apply."
    ]
+  },
+  "stretch-U54": {
+   "level": "reach",
+   "fit": "Country Club Hills, a 10-minute drive from Tinley Park. The anticipated hiring range of about $22.84–$28.55 an hour starts just under the $23 floor and sits inside the target. Past-due calls, credit guidance, accurate records and phone and inbox work match; HUD certification, classes and housing topics are new.",
+   "ev": "Lead with calls on past-due balances and documented payment promises, guidance on credit requirements and terms, inbound credit inquiries by phone and email, accurate records and Spanish with customers. Do not claim counseling, classes, HUD certification, housing or mortgage work, or bankruptcy and court knowledge unless true.",
+   "head": "Bilingual B2B Credit Representative | Credit Guidance & Account Follow-Up",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant, and currently enrolled in community college. Called customers about past-due balances and documented payment promises, explained credit requirements, Net Terms and payment terms, answered inquiries by phone and email, and kept accurate account records and documentation.",
+   "aim": "Seeking to bring that credit guidance, past-due follow-up and accurate client records to the Housing Counselor role in the GLCU Foundation program at Great Lakes Credit Union.",
+   "skills": ["Guidance on credit requirements and terms", "Delinquency and past-due follow-up", "Inbound inquiries by phone and email", "Shared inbox and customer follow-up", "Accurate account records and documentation", "Researching and resolving discrepancies", "Credit policies and procedures", "Confidential account and credit information", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Explained credit requirements, Net Terms, payment terms and account status to customers, and assisted with credit limit increase requests.", "s": ["R6", "R5"]},
+    {"t": "Made collection calls to customers about statements, past-due and delinquent balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Handled inbound calls and credit inquiries in English and Spanish and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone", "spanish"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]}
+   ],
+   "asst": [
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reviewed account balances and credit information to support timely order-release decisions.", "s": ["A2"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
+   ],
+   "kw": ["delinquency", "follow-up", "credit"],
+   "met": [
+    "Two years of experience in financial counseling or a related field: 2+ years of credit work, guiding customers on credit requirements and terms",
+    "Credit and delinquency questions: calls on past-due balances and guidance on credit requirements and terms",
+    "Client files and follow-ups: accurate account records and documentation, with follow-up until resolved",
+    "Inbound inquiries by phone and email and a shared inbox, in English and Spanish"
+   ],
+   "gaps": [
+    {"g": "HUD Housing Counselor Certification, or earning it within six months of hire", "how": "Not on the résumé; claim none unless held. The listing allows six months after hire to earn it; say he is ready, and ask how study is supported."},
+    {"g": "Teaching homebuyer and financial education classes and workshops", "how": "New; claim none. Offer explaining credit requirements, Net Terms and payment terms to customers; tick the training line only if he helped onboard newer coworkers.", "k": "trained"},
+    {"g": "Housing counseling: home buying, rental, foreclosure prevention, mortgage and student loans", "how": "Not on the résumé. Offer past-due follow-up and credit guidance with business accounts as the closest true work, and say housing topics would be learned."},
+    {"g": "Bankruptcy, court judgments, credit reports, fair housing, RESPA, FCRA and HMDA", "how": "Not on the résumé; claim none. Calls on past-due balances are, but the legal and credit report topics would be learned."},
+    {"g": "Weekly community outreach and canvassing; evenings and weekends as necessary", "how": "Not on the résumé. Confirm outreach days, event travel and evening or weekend hours, and check them against class times."}
+   ],
+   "opt": [
+    {"k": "trained", "t": "Helped train and onboard newer members of the credit team.", "to": "rep"},
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"}
+   ],
+   "screen": [
+    "The anticipated hiring range is $47,504.29–$59,380.46 a year, about $22.84–$28.55 an hour, within a grade up to $71,256.63: the range to use if desired pay is asked.",
+    "Weekends and evenings as necessary, plus weekly community outreach and canvassing; check these against class times.",
+    "HUD Housing Counselor Certification is required, or the ability to earn it within six months of hire; ask how the exam and study are supported.",
+    "The listing asks for a bachelor's degree or two years in financial counseling or a related field; answer truthfully, naming 2+ years of credit work."
+   ]
+  },
+  "stretch-U55": {
+   "level": "adjacent",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $20.19–$31.80 an hour starts under the $23 floor and passes the top of the target. Collection calls, payment promises, payments applied and documentation match the payment work; medical terminology, insurance plans, Epic and healthcare experience are new.",
+   "ev": "Lead with collection calls on past-due balances and documented payment promises, payments applied to open invoices, accurate documentation, Excel, Word and Outlook, and bilingual English and Spanish. Do not claim healthcare, insurance, Epic, medical terminology, payment plans, cost estimates or patient counseling unless true.",
+   "head": "Bilingual B2B Credit Representative | Collection Calls, Payments & Documentation",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant. Called customers about past-due balances, asked for payment and documented payment promises, applied customer payments to open invoices, researched short payments and billing disputes, and kept accurate account records while working with customers and internal teams.",
+   "aim": "Seeking to bring that collections follow-up, payment application and documentation experience to the Financial Coordinator role in Hematology/Oncology at Rush University Medical Center.",
+   "skills": ["Past-due follow-up and payment promises", "Cash application (payment posting)", "Short payment and billing dispute research", "Accurate documentation of account activity", "B2B credit and accounts receivable", "Account reconciliation", "Interpersonal skills with customers and teams", "Customer service by phone and email", "Microsoft Office: Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Responded to customer questions about balances, Net Terms, payment terms and account status in English and Spanish, and resolved account concerns professionally and efficiently.", "s": ["R6", "R3", "spanish"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Explained credit requirements and terms to customers and assisted with credit limit increase requests.", "s": ["R5"]}
+   ],
+   "asst": [
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
+   ],
+   "kw": ["Microsoft Office", "interpersonal skills", "Bilingual", "payments"],
+   "met": [
+    "High school diploma or GED",
+    "Microsoft Office: Excel, Word and Outlook",
+    "Interpersonal skills for a team: calls, email and a shared inbox with customers and internal teams",
+    "Bilingual proficiency (preferred): English and Spanish, used with customers at work",
+    "Documenting and applying payments: payment promises documented, customer payments applied to open invoices"
+   ],
+   "gaps": [
+    {"g": "Medical terminology, insurance plans, authorizations and in- and out-of-network contracts", "how": "Not on the résumé; claim no healthcare or insurance work. Offer accurate documentation and customer account follow-up as the base, and say plan and network terms would be learned."},
+    {"g": "Two years of relevant experience; healthcare as Biller/Collector or Financial Counselor (preferred)", "how": "His 2+ years of credit, collections and payment work are the related base; healthcare would be new. Answer the years question truthfully, add any earlier work, and apply.", "k": "earlier"},
+    {"g": "Epic, including tracking Financial Assistance applications", "how": "He has worked in the company's credit system; name it if asked. Epic would be learned on the job.", "k": "erp"},
+    {"g": "Estimating patient cost; payment plans and letters of agreement", "how": "Payment promises on past-due balances are documented; plans, estimates and agreement letters would be new. Describe the real calls and ask how cost estimates are taught."},
+    {"g": "Working knowledge of creating and maintaining spreadsheet-based reports", "how": "Excel is on the résumé; reports are not. Tick the reports line only if account or credit reports were prepared or run.", "k": "reports"}
+   ],
+   "opt": [
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"},
+    {"k": "cash", "t": "Cash handling and receiving payments in person", "to": "skills"},
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted pay is $20.19–$31.80 an hour, full-time, day shift 8:00 AM to 4:30 PM: the range to use if desired pay is asked.",
+    "The work arrangement is not stated; the job is in Hematology-Oncology in the Illinois Medical District. Confirm on-site days and the 70-minute drive.",
+    "Two years of relevant experience sits under preferred but is worded as required; answer truthfully, naming 2+ years of credit and collections work.",
+    "Expect required questions on medical terminology, insurance plans and Epic; answer truthfully and apply."
+   ]
+  },
+  "stretch-U56": {
+   "level": "adjacent",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $18.87–$29.73 an hour starts under the $23 floor and reaches the top of the target. Calls asking customers to pay, payment promises and applied payments match; healthcare experience (two years asked), government and commercial payers and charity-care rules are new.",
+   "ev": "Lead with calls asking customers to pay and documented payment promises, payments applied to open invoices, monitored balances, accurate records, Excel and bilingual English and Spanish. Do not claim healthcare, insurance or government payer work, charity-care eligibility, payment plans or accepting patient payments unless true.",
+   "head": "Bilingual B2B Credit Representative | Payment Follow-Up & Account Accuracy",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant. Called customers about past-due balances, asked for payment and documented payment promises, applied customer payments to open invoices, monitored balances and payment activity on a portfolio of high-value accounts, and followed credit policies and procedures.",
+   "aim": "Seeking to bring that payment follow-up, payment application and customer communication to the Financial Counselor role in Patient Access at Rush University Medical Center.",
+   "skills": ["Past-due follow-up and payment promises", "Cash application (payment posting)", "Monitoring balances and payment activity", "B2B credit and accounts receivable", "Explaining payment terms and account status", "Customer communication by phone and email", "Short payment and billing dispute research", "Accurate account records and documentation", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Explained Net Terms, payment terms, credit policies and account status to customers in English and Spanish, and assisted with credit limit increase requests.", "s": ["R6", "R5", "spanish"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Handled inbound credit inquiries by phone and email and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone"]}
+   ],
+   "asst": [
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]}
+   ],
+   "kw": ["Bilingual", "payments"],
+   "met": [
+    "High school diploma or equivalent",
+    "Bilingual proficiency (preferred): English and Spanish, used with customers at work",
+    "Following up for payment: calls asking customers to pay, with payment promises documented",
+    "Applying and tracking payments: customer payments applied to open invoices, balances and payment activity monitored"
+   ],
+   "gaps": [
+    {"g": "Two years of experience in a medical healthcare environment", "how": "Healthcare would be new. His 2+ years of credit, collections and payment work are the related base; answer the years question truthfully, add any earlier work, and apply.", "k": "earlier"},
+    {"g": "Securing government and non-government accounts for payment (insurance payers)", "how": "New: insurance payers. Offer calls on past-due balances and payment promises on business accounts as the closest true work, and ask how payer rules are taught."},
+    {"g": "Charity and grant eligibility applications and decisions on charges", "how": "Not on the résumé; claim none. Offer credit limit guidance and policy-based account review as the closest true work, and ask how eligibility rules are taught."},
+    {"g": "Offering payment options and making payment arrangements for patients", "how": "Payment promises on past-due balances are on the résumé; payment options and plans would be new. Describe the real calls and ask how payment options are taught."},
+    {"g": "Working knowledge of creating and maintaining spreadsheet-based reports", "how": "Excel is on the résumé; reports are not. Tick the reports line only if account or credit reports were prepared or run.", "k": "reports"}
+   ],
+   "opt": [
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"},
+    {"k": "cash", "t": "Cash handling and receiving payments in person", "to": "skills"},
+    {"k": "aging", "t": "Worked from the accounts receivable aging to prioritize follow-up on past-due accounts.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted pay is $18.87–$29.73 an hour, full-time, listed 8:00 AM to 4:30 PM: the range to use if desired pay is asked; ask where in it the offer falls.",
+    "Two years of experience in a medical healthcare environment is required; answer truthfully, naming 2+ years of credit and payment work, and apply.",
+    "Duties include deciding charity eligibility up to $5,000 in charges and counseling patients before non-urgent care; ask how eligibility rules are taught.",
+    "The work arrangement is not stated (Patient Access, Pre-Visit); confirm on-site days and the 70-minute drive."
+   ]
+  },
+  "stretch-U57": {
+   "level": "adjacent",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $18.87–$29.73 an hour starts under the $23 floor and reaches the top of the target. Inbound calls and email, accuracy and bilingual English and Spanish match; Epic scheduling (a test is required), medical call-center work and triage are new.",
+   "ev": "Lead with inbound calls and email inquiries, concerns resolved professionally, accurate documentation, attention to detail, Excel, Word and Outlook, and Spanish with customers. Do not claim healthcare, scheduling, triage, Epic or a typing speed unless true.",
+   "head": "Bilingual B2B Credit Representative | Inbound Calls & Customer Service",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B customer service in the credit department of a national wholesale distributor, moving up from Credit Assistant. Handled inbound calls and emails about balances, payments and account status, resolved customer concerns professionally, researched discrepancies, kept accurate documentation and assisted Spanish-speaking customers.",
+   "aim": "Seeking to bring that inbound phone service, accuracy and bilingual customer service to the Access Specialist 1 role in the Access Center at Rush University Medical Center.",
+   "skills": ["Inbound customer calls and email", "Customer service and communication skills", "Problem solving and discrepancy research", "Attention to detail and accuracy", "Accurate documentation and record-keeping", "Account status and balance inquiries", "Shared inbox with customers and internal teams", "Account reconciliation", "Microsoft Office: Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Handled inbound calls and credit inquiries in English and Spanish and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone", "spanish"]},
+    {"t": "Responded to customer inquiries by phone and email about Net Terms, payment terms, credit policies and account status.", "s": ["R6", "phone"]},
+    {"t": "Contacted customers by phone and email about account statements, balances, payments and account inquiries.", "s": ["R2", "phone"]},
+    {"t": "Researched and resolved account discrepancies, including short payments, deductions and billing disputes, while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]}
+   ],
+   "asst": [
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
+   ],
+   "kw": ["customer service", "communication", "problem solving", "attention to detail", "accuracy", "Microsoft Office", "Outlook", "Word", "Bilingual"],
+   "met": [
+    "High school diploma",
+    "Communication and customer service skills: B2B customer calls and email",
+    "Problem solving: account concerns and discrepancies researched and resolved",
+    "Attention to detail and accuracy: reconciliation and accurate documentation",
+    "Basic Microsoft Office, Outlook and Word: Excel, Word and Outlook",
+    "Bilingual skills (a plus): English and Spanish with customers at work"
+   ],
+   "gaps": [
+    {"g": "Epic scheduling (Cadence) and the required Epic scheduling test", "how": "He has worked in the company's credit system; name it if asked. Epic scheduling would be learned on the job; prepare for the test.", "k": "erp"},
+    {"g": "Typing 40 words per minute", "how": "No typing speed on the résumé. Take a typing test first and enter the real figure only if the form or a test asks.", "k": "typing"},
+    {"g": "Patient care, clinic or medical call-center experience, or a bachelor's degree (strongly preferred)", "how": "Healthcare is new. Offer 2+ years of B2B customer phone and email service as the equivalent work experience, answer truthfully, and apply.", "k": "earlier"},
+    {"g": "Routine and advanced scheduling, basic triage, message taking, referral management", "how": "New work; claim none of it. Offer inbound inquiries answered by phone and email and a shared inbox managed, and ask how scheduling and triage are taught."},
+    {"g": "Certified Healthcare Access Associate (CHAA) (preferred)", "how": "Not on the résumé; claim none unless held. Preferred only. Ask whether the certification can be earned after hire."}
+   ],
+   "opt": [
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"},
+    {"k": "spanish_written", "t": "Professional written Spanish (email)", "to": "skills"}
+   ],
+   "screen": [
+    "Posted pay is $18.87–$29.73 an hour, full-time, 8:30 AM to 5:00 PM: the range to use if desired pay is asked; ask where in it the offer falls.",
+    "Required: pass the Epic scheduling test and type 40 WPM, so expect a scheduling test and possibly a typing test.",
+    "A high-volume call center for specialty practices; the work arrangement is not stated, so confirm on-site days and the 70-minute drive.",
+    "Patient-care experience or a bachelor's degree is strongly preferred, not required; answer truthfully and apply."
+   ]
+  },
+  "stretch-U58": {
+   "level": "adjacent",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $21.61–$34.04 an hour starts just under the $23 floor and passes the top of the target. Answering calls, phone outreach and bilingual English and Spanish match; patient-care or contact-center experience, Epic scheduling (a test is required) and MyChart are new.",
+   "ev": "Lead with inbound and outbound customer calls, concerns resolved professionally, phone and email follow-up, accurate records, attention to detail and Spanish with customers. Do not claim healthcare, scheduling, triage, Epic, MyChart or a typing speed unless true.",
+   "head": "Bilingual B2B Credit Representative | Customer Calls, Follow-Up & Accuracy",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B customer service in the credit department of a national wholesale distributor, moving up from Credit Assistant. Answered telephone calls and emails from customers, made outbound calls about balances and payments, resolved account concerns professionally, kept accurate records and assisted Spanish-speaking customers.",
+   "aim": "Seeking to bring that call handling, phone outreach and bilingual customer service to the Access Specialist 2 role in the Access Center at Rush University Medical Center.",
+   "skills": ["Answering customer calls and email", "Phone outreach on balances and payments", "Customer service and communication skills", "Problem solving and attention to detail", "Accurate documentation and record-keeping", "Account status and balance inquiries", "Shared inbox with customers and internal teams", "Account reconciliation", "Microsoft Office: Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Answered telephone calls and emails from customers about account balances, payments and account status, in English and Spanish, and resolved account concerns professionally and efficiently.", "s": ["R3", "R6", "phone", "spanish"]},
+    {"t": "Made outbound calls and emails to customers about account statements, balances, payments and account inquiries.", "s": ["R2", "phone"]},
+    {"t": "Called customers about past-due balances, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Researched and resolved account discrepancies, including short payments, deductions and billing disputes, while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]}
+   ],
+   "asst": [
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
+   ],
+   "kw": ["telephone calls", "outreach", "customer service", "communication", "problem solving", "attention to detail", "Word", "Outlook", "Bilingual"],
+   "met": [
+    "High school diploma",
+    "Excellent communication, customer service and listening skills: B2B customer calls and email",
+    "Problem solving and attention to detail: discrepancies researched and resolved, accurate records",
+    "Word, Outlook and Office: Excel, Word and Outlook",
+    "Bilingual (highly regarded): English and Spanish used with customers at work",
+    "Answering calls and phone outreach: inbound and outbound customer calls about balances and payments"
+   ],
+   "gaps": [
+    {"g": "Bachelor's degree or equivalent work experience in patient care or a related healthcare setting", "how": "The equivalent named is healthcare; his is B2B phone and email service. Offer 2+ years of customer calls, answer the question truthfully, and apply.", "k": "earlier"},
+    {"g": "Epic ambulatory or radiology scheduling, MyChart and the required Epic scheduling test", "how": "He has worked in the company's credit system; name it if asked. Epic and MyChart would be learned on the job; prepare for the test.", "k": "erp"},
+    {"g": "Clinical calls, RN triage, warm transfers, converting referrals to appointments", "how": "New work; claim none of it. Offer inbound and outbound customer calls with accurate follow-up, and ask how scheduling and triage are taught."},
+    {"g": "Typing 40 words per minute", "how": "No typing speed on the résumé. Take a typing test first and enter the real figure only if the form or a test asks.", "k": "typing"},
+    {"g": "Certified Healthcare Access Associate (CHAA) (preferred)", "how": "Not on the résumé; claim none unless held. Preferred only. Ask whether the certification can be earned after hire."}
+   ],
+   "opt": [
+    {"k": "spanish_written", "t": "Professional written Spanish (email)", "to": "skills"},
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted pay is $21.61–$34.04 an hour, full-time, 8:00 AM to 4:30 PM: the range to use if desired pay is asked.",
+    "Required: pass the Epic scheduling test and type 40 WPM, so expect a scheduling test and possibly a typing test.",
+    "The posting asks for a bachelor's degree or equivalent work experience in patient care or a healthcare contact center; answer truthfully, naming 2+ years of customer phone work.",
+    "The work arrangement is not stated (Access Center, Primary Care; ambulatory scheduling or radiology); confirm on-site days and the 70-minute drive."
+   ]
+  },
+  "stretch-U59": {
+   "level": "adjacent",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $20.19–$28.52 an hour starts under the $23 floor and reaches the target's upper part. Client account upkeep, billing dispute research and problem solving match; lab rules, reimbursement and Epic are new, and three years of experience is asked.",
+   "ev": "Lead with a portfolio of high-value client accounts, account reviews, short payment and billing dispute research, concerns resolved professionally, accurate documentation, and Excel, Word and Outlook. Do not claim billing, lab or healthcare work, Epic, writing procedures or training clients unless true.",
+   "head": "B2B Credit Representative | Client Accounts, Disputes & Account Reviews",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant. Managed a portfolio of high-value client accounts, reviewed balances and account activity, researched and resolved short payments, deductions and billing disputes, answered client inquiries by phone and email, and kept accurate documentation.",
+   "aim": "Seeking to bring that client account upkeep, dispute research and problem solving to the Client Services Representative role at Rush University Medical Center (Rush Medical Laboratories).",
+   "skills": ["B2B client account management", "Service and upkeep of existing client accounts", "Account reviews and balance monitoring", "Short payment and billing dispute research", "Interpersonal skills with clients", "Client communication by phone and email", "Accurate documentation and account records", "Cash application (payment posting)", "Account reconciliation", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Managed a portfolio of high-value B2B client accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Handled inbound credit inquiries by phone and email and resolved client account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Contacted clients by phone and email about account statements, balances, payments and account inquiries.", "s": ["R2", "phone"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Explained Net Terms, payment terms, credit policies and account status to clients.", "s": ["R6"]}
+   ],
+   "asst": [
+    {"t": "Reviewed account balances and credit information on Net 30 B2B accounts to support timely order-release decisions.", "s": ["A1", "A2"]},
+    {"t": "Supported the Credit Representatives with account reviews, client inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Managed the credit department's shared inbox, responding to clients and internal teams.", "s": ["A5"]}
+   ],
+   "kw": ["client accounts", "interpersonal skills", "billing", "Excel", "Word", "Outlook"],
+   "met": [
+    "High school diploma or equivalent",
+    "Outlook, Word and Excel: Microsoft Excel, Word and Outlook",
+    "Interpersonal skills with clients: B2B customer calls and email",
+    "Servicing existing client accounts and resolving problems: high-value portfolio, account concerns resolved professionally",
+    "Reviewing client accounts: balances, payment activity and credit information monitored and reviewed",
+    "Correcting disputed charges (a duty): short payments, deductions and billing disputes researched and resolved"
+   ],
+   "gaps": [
+    {"g": "Laboratory regulations and reimbursement requirements", "how": "Not on the résumé; claim none. Offer credit policies followed and billing dispute research as the closest true work, and ask how lab rules are taught."},
+    {"g": "Epic or similar systems", "how": "He has worked in the company's credit system; name it if asked. Epic would be learned on the job.", "k": "erp"},
+    {"g": "Three years of relevant experience (healthcare experience helpful)", "how": "He has 2+ years of B2B credit and receivables work. Count both jobs, add any earlier work, answer the years question truthfully, and apply.", "k": "earlier"},
+    {"g": "Writing client procedures and training documents; training clients", "how": "Not on the résumé. Tick the training line only if he helped onboard newer coworkers; otherwise offer accurate documentation and following procedures.", "k": "trained"},
+    {"g": "Preparing, submitting and monitoring billing to clients; correcting rejected charges", "how": "Billing would be new; claim none. Researching billing disputes and short payments and resolving discrepancies are on the résumé; ask what rejected charges involve."}
+   ],
+   "opt": [
+    {"k": "trained", "t": "Helped train and onboard newer members of the credit team.", "to": "rep"},
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"},
+    {"k": "invoices", "t": "Answered customer questions about invoices and billing issues and sent invoice copies on request.", "to": "rep"}
+   ],
+   "screen": [
+    "Two postings: day shift 7:00 AM to 3:30 PM (Job ID 31643) and evening 3:00 to 11:30 PM (Job ID 31644), same pay; choose the shift that fits class times.",
+    "Posted pay is $20.19–$28.52 an hour, full-time: the range to use if desired pay is asked; ask where in it the offer falls.",
+    "Travels to client sites in Chicago and the suburbs, and the lab has some exposure to infectious specimens; confirm how often, and answer any driving or physical question truthfully.",
+    "Three years of relevant experience, lab knowledge and Epic are asked; answer truthfully, naming 2+ years of B2B account work, and apply."
+   ]
+  },
+  "near-U57": {
+   "level": "reach",
+   "fit": "The Illinois Medical District in Chicago, a 70-minute drive from Tinley Park. Pay of $17.63–$27.77 an hour starts under the $23 floor and reaches the target's upper part. Documented collection details, problem solving and clear communication carry over; insurance authorizations are new, and two years of them are asked.",
+   "ev": "Lead with collection calls and documented payment promises, account reviews, discrepancy research, accurate documentation, phone and email service to customers and internal teams, and organization on deadlines. Do not claim insurance verification, prior authorizations, pharmacy or healthcare work, medical terminology or CPR unless true.",
+   "head": "B2B Credit Representative | Account Documentation, Collections & Follow-Up",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant, and currently enrolled in community college. Reviewed account balances and credit information, called customers about past-due balances and documented payment promises, researched and resolved discrepancies, answered customer and internal inquiries by phone and email, and followed credit policies and procedures on time-sensitive work.",
+   "aim": "Currently enrolled in community college and seeking to bring that account documentation, follow-up and problem solving to the Intake Coordinator role in Home Infusion Solutions at Rush University Medical Center.",
+   "skills": ["Accurate documentation and record-keeping", "Collection calls and documented payment promises", "Account reviews and credit information", "Discrepancy research and problem solving", "Verbal and written communication", "Shared inbox with customers and internal teams", "Organization and time management", "Account reconciliation", "Confidential account and credit information", "Microsoft Office: Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Handled inbound credit inquiries by phone and email and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Explained Net Terms, payment terms, credit policies and account status to customers.", "s": ["R6"]}
+   ],
+   "asst": [
+    {"t": "Monitored credit holds and reviewed account balances and credit information on Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1", "A2"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Reconciled customer accounts and researched discrepancies as part of daily credit operations.", "s": ["A7", "A3"]}
+   ],
+   "kw": ["problem solving", "verbal and written communication", "organization and time management", "Microsoft Office", "collection"],
+   "met": [
+    "High school diploma or equivalent",
+    "Problem solving: account discrepancies and concerns researched and resolved",
+    "Verbal and written communication: calls and email with customers and internal teams",
+    "Organization and time management: timely order-release decisions on time-sensitive work",
+    "Microsoft Office (preferred): Excel, Word and Outlook",
+    "Documenting information related to the collection process: payment promises documented on collection calls"
+   ],
+   "gaps": [
+    {"g": "Two years with medical insurance authorization in infusion or another healthcare field", "how": "New field. His 2+ years of B2B credit and receivables work, with documented follow-up, are the related base; answer the years question truthfully, add any earlier work, and apply.", "k": "earlier"},
+    {"g": "One year of PBM and major medical prior authorizations", "how": "Not on the résumé; claim none. Offer order-release eligibility reviews of balances and credit information, with accurate documentation, as the closest true work."},
+    {"g": "Insurance verification, drug coverage and billing requirements for different plans", "how": "New; claim no insurance work. Offer account status and payment-term questions answered accurately, and ask how coverage checks are taught."},
+    {"g": "Associate's degree; healthcare or pharmacy experience; medical terminology (preferred)", "how": "Preferred only. He is in community college now; add the program on the résumé if he wants it shown, and answer education questions truthfully.", "k": "program"},
+    {"g": "CPR certification (preferred)", "how": "Not on the résumé. Preferred only; ask whether it can be earned after hire, and list it only if held."}
+   ],
+   "opt": [
+    {"k": "aging", "t": "Worked from the accounts receivable aging to prioritize follow-up on past-due accounts.", "to": "rep"},
+    {"k": "invoices", "t": "Answered customer questions about invoices and billing issues and sent invoice copies on request.", "to": "rep"},
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted pay is $17.63–$27.77 an hour, full-time, day shift 8:00 AM to 4:30 PM: the range to use if desired pay is asked; ask where in it the offer falls.",
+    "Required: two years of medical insurance authorization experience and a year of PBM and major medical prior authorizations; answer truthfully, naming 2+ years of credit and receivables work, and apply.",
+    "The work arrangement is not stated (Rush Home Infusion Solutions); confirm on-site days and the 70-minute drive.",
+    "CPR, an associate's degree, healthcare or pharmacy experience and medical terminology are all listed as preferred."
+   ]
+  },
+  "near-U58": {
+   "level": "adjacent",
+   "fit": "Rush Oak Park Hospital in Oak Park, a 65-minute drive from Tinley Park, overnight 11:00 PM to 7:30 AM. Pay of $17.63–$27.77 an hour starts under the $23 floor and reaches the target's upper part. Accurate data, discrepancy research and payment follow-up match; Epic, insurance verification and medical terminology are new.",
+   "ev": "Lead with accurate account data and records, discrepancies researched and resolved, payment follow-up with documented payment promises, payments applied, deadlines, Excel and Word. Do not claim healthcare registration, insurance verification, Epic, authorizations, estimates or Medicare and Medicaid knowledge unless true.",
+   "head": "Bilingual B2B Credit Representative | Accurate Data & Payment Follow-Up",
+   "sum": "Bilingual (English and Spanish) credit representative with 2+ years of B2B credit and accounts receivable experience in the credit department of a national wholesale distributor, moving up from Credit Assistant, and currently enrolled in community college. Reconciled accounts, researched and resolved discrepancies, called customers about past-due balances and documented payment promises, applied customer payments to open invoices, and kept accurate records with attention to detail.",
+   "aim": "Currently enrolled in community college and seeking to bring that account accuracy and payment follow-up to the Admission Registration Specialist 1 role at Rush University Medical Center.",
+   "skills": ["Accurate data entry and account records", "Account reconciliation: balances and transactions", "Discrepancy research and problem solving", "Past-due follow-up and payment promises", "Cash application (payment posting)", "Verbal communication with customers", "Customer service by phone and email", "Time-sensitive work and deadlines", "Confidential account information", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Handled inbound calls and credit inquiries in English and Spanish and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone", "spanish"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Responded to inquiries about Net Terms, payment terms, credit policies and account status.", "s": ["R6"]}
+   ],
+   "asst": [
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]}
+   ],
+   "kw": ["attention to detail", "problem solving", "verbal communication", "Excel", "Word"],
+   "met": [
+    "High school graduate or equivalent: high school diploma",
+    "1–2 years in a financial or service-intensive setting: 2+ years in a credit department, serving customers by phone and email",
+    "Word and Excel: Microsoft Excel, Word and Outlook (the listing asks for intermediate)",
+    "Problem solving and verbal communication: inbound calls and account concerns resolved professionally",
+    "Attention to detail with consistency and data integrity: accurate account information, reconciliation and documentation",
+    "Securing payment (a duty): calls on past-due balances that got payment promises, payments applied to open invoices"
+   ],
+   "gaps": [
+    {"g": "Epic or another electronic health record", "how": "He has worked in the company's credit system; name it if asked. Epic would be learned on the job.", "k": "erp"},
+    {"g": "Insurance verification, coordination of benefits, authorizations, Medicare, Medicaid and managed care", "how": "New; claim none. Offer accurate data review, discrepancy research and payment follow-up as the closest true work, and ask how verification steps are taught."},
+    {"g": "Real-time financial clearance, pre-service estimates and Good Faith Estimates", "how": "Not on the résumé; claim none. Offer payments applied, balances reconciled and accurate records, and say estimate steps under the No Surprises Act would be learned."},
+    {"g": "Revenue cycle experience, such as medical claims processing or financial counseling; medical terminology", "how": "Receivables work on the credit side is the nearest true point: collections calls, payments applied and reconciliation. Claim no claims or healthcare work."},
+    {"g": "Associate's degree in accounting, business or healthcare administration (preferred)", "how": "Preferred only. He is in community college now; add the program on the résumé if he wants it shown, and answer education questions truthfully.", "k": "program"}
+   ],
+   "opt": [
+    {"k": "aging", "t": "Worked from the accounts receivable aging to prioritize follow-up on past-due accounts.", "to": "rep"},
+    {"k": "invoices", "t": "Answered customer questions about invoices and billing issues and sent invoice copies on request.", "to": "rep"},
+    {"k": "cash", "t": "Cash handling and receiving payments in person", "to": "skills"}
+   ],
+   "screen": [
+    "Full-time overnight shift 3, 11:00 PM to 7:30 AM, at Rush Oak Park Hospital; check the hours and the 65-minute drive against class times.",
+    "Posted pay is $17.63–$27.77 an hour: the range to use if desired pay is asked; ask where in it the offer falls.",
+    "Asks for 1–2 years in a high-volume clinical, financial or service-intensive setting; answer truthfully, naming 2+ years in a credit department.",
+    "Expect required questions on Epic, insurance verification and medical terminology; answer truthfully and apply."
+   ]
+  },
+  "stretch-U60": {
+   "level": "reach",
+   "fit": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $64,600–$87,500 a year, about $31–$42 an hour, is above the $23–30 target. Reconciliation, discrepancy research and deadline work match; securities, collateral and Treasury Operations are new, and a finance or accounting background is preferred.",
+   "ev": "Lead with reconciled accounts, discrepancy research and resolution, policies and procedures followed, timely decisions, customer service, high-value accounts and Excel. Do not claim securities, collateral, treasury, clearing, derivatives or funding work unless true.",
+   "head": "B2B Credit Representative | Reconciliation, Discrepancies & Deadlines",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant, and currently enrolled in community college. Reconciled accounts so balances, transactions and account records stayed accurate, researched and resolved discrepancies, supported timely order-release decisions under credit policies and procedures, and provided customer service to business customers and internal teams by phone and email.",
+   "aim": "Seeking to bring that reconciliation, discrepancy research and time-sensitive accuracy to the Margin & Collateral Associate I role at JPMorganChase.",
+   "skills": ["Account reconciliation: balances and transactions", "Discrepancy research and resolution", "Credit policy and procedure compliance", "Time-sensitive work and deadlines", "Accuracy and attention to detail", "B2B credit and accounts receivable", "Customer service by phone and email", "Communication with customers and internal teams", "Working independently under deadlines", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Handled inbound credit inquiries by phone and email and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Responded to inquiries on Net Terms, payment terms, credit policies and account status.", "s": ["R6"]},
+    {"t": "Assisted with credit limit increase requests and explained credit requirements and terms.", "s": ["R5"]}
+   ],
+   "asst": [
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]}
+   ],
+   "kw": ["reconcile", "balances", "transactions", "resolve", "customer service", "Excel", "deadlines"],
+   "met": [
+    "Control-focused mindset: credit policies and procedures followed, with accurate account records",
+    "Works under deadlines and time management: timely order-release decisions on time-sensitive work",
+    "Reconciling positions and balances (a core duty): accounts reconciled in both jobs, with discrepancy research",
+    "Communication with stakeholders: customers and internal teams by phone and email",
+    "Customer service environment (preferred): B2B customer service in a credit department",
+    "Operational environment (preferred): daily credit operations supporting the Credit Representatives"
+   ],
+   "gaps": [
+    {"g": "Basic understanding of securities; exposure to financial products and derivatives", "how": "Not on the résumé; claim none. Offer accurate reconciliation of balances and transactions and a readiness to learn, and mention current community college enrollment."},
+    {"g": "Treasury Operations: funding needs, settling cash and collateral against clearing-house cut-offs", "how": "New field; do not claim it. Offer time-sensitive release decisions and reconciled balances as the nearest true work, and ask how settlement steps are taught."},
+    {"g": "Finance, accounting, economics or business background (preferred)", "how": "Preferred only. He is in community college now; add the program on the résumé if he wants it shown, and answer education questions truthfully.", "k": "program"},
+    {"g": "Intermediate Excel skills", "how": "Excel is on the résumé without detail. Add the functions he really uses through the Excel box, and claim nothing more.", "k": "excel"},
+    {"g": "Coordinating with EMEA and APAC teams; project work on new products and markets", "how": "Not on the résumé. Offer working with customers and internal teams, and say he is ready for shifting priorities and project work."}
+   ],
+   "opt": [
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"},
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted base pay is $64,600–$87,500 a year, about $31–$42 an hour: the range to use if desired pay is asked.",
+    "Full-time day shift at 10 S Dearborn Street in the Loop; the work arrangement is not stated, so confirm on-site days and the 70-minute drive.",
+    "Daily work follows clearing-house cut-offs and coordination with EMEA and APAC teams; ask about start times and check them against class times.",
+    "Expect questions on securities, Treasury Operations and a finance or accounting background; answer truthfully and apply."
+   ]
+  },
+  "stretch-U61": {
+   "level": "reach",
+   "fit": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $58,187–$79,500 a year starts at about $28 an hour, inside the $23–30 target, and rises above it. Resolving routine queries, following procedures and calls with customers match; client onboarding, treasury products and project coordination are new.",
+   "ev": "Lead with inbound inquiries resolved professionally, discrepancy research, credit procedures followed, accurate records, calls that got payment promises, and Excel. Do not claim onboarding, project coordination, presentations, banking products or AI and automation tools unless true.",
+   "head": "B2B Credit Representative | Customer Queries, Procedures & Accuracy",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant, and currently enrolled in community college. Resolved routine queries and account concerns professionally, researched discrepancies, adhered to credit policies and procedures with accuracy, called customers about balances and payments, and kept accurate records in the company's credit system.",
+   "aim": "Seeking to bring that query resolution, adherence to procedures and accuracy to the Implementation Solutions Analyst role at JPMorganChase.",
+   "skills": ["Resolving routine queries from customers", "Adhering to established procedures", "Maintaining accuracy in account records", "Discrepancy research and resolution", "Customer communication by phone and email", "Past-due follow-up and payment promises", "Professional communication with B2B customers", "Data entry and account record maintenance", "Account work in the company's credit system", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Handled inbound credit inquiries by phone and email and resolved routine queries and customer account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Responded to inquiries on Net Terms, payment terms, credit policies and account status, explaining credit requirements and terms to business customers.", "s": ["R6", "R5"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]}
+   ],
+   "asst": [
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]}
+   ],
+   "kw": ["routine queries", "procedures", "accuracy", "data"],
+   "met": [
+    "Critical thinking to resolve routine queries: account concerns and discrepancies researched and resolved",
+    "Influence and persuasion with customers: calls on past-due balances that got payment promises",
+    "Established routines and procedures: credit policies and procedures followed, with accurate records",
+    "Beginning data and tech literacy: Excel, Word, Outlook and the company's credit system",
+    "Professional interactions: account concerns resolved professionally and efficiently with business customers"
+   ],
+   "gaps": [
+    {"g": "Client onboarding: moving existing clients' products onto the Chase banking platform", "how": "New; claim none. Offer account reviews, accurate records and following procedures as the closest true work, and ask how onboarding projects are taught."},
+    {"g": "Escalating unusual situations", "how": "Not on the résumé. Offer resolving concerns and researching discrepancies, and describe a real escalation to a manager only if one happened."},
+    {"g": "Presentation skills to explain onboarding procedures and updates to clients (preferred)", "how": "Explaining payment terms and account status to customers is on the résumé; presentations are not. Offer that and claim no presentations unless given."},
+    {"g": "Coordinating assigned project management activities (preferred)", "how": "Not on the résumé. Offer daily credit operations support and timely, accurate follow-through, and say project work would be new."},
+    {"g": "AI-powered analytics, workflow automation or process tools (preferred)", "how": "He has worked in the company's credit system; name it if asked. Automation tools are learned on the job; claim none unless used.", "k": "erp"}
+   ],
+   "opt": [
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"},
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted base pay is $58,187–$79,500 a year, about $28–$38 an hour: the range to use if desired pay is asked.",
+    "Full-time at 10 S Dearborn Street in the Loop; the work arrangement is not stated, so confirm on-site days and the 70-minute drive.",
+    "The listing states skills, not years or a degree; answer any experience question truthfully, naming 2+ years of B2B credit and customer inquiry work.",
+    "Onboarding moves existing clients' products onto the Chase banking platform; ask how the routines and projects are taught."
+   ]
+  },
+  "stretch-U62": {
+   "level": "adjacent",
+   "fit": "10 S Dearborn Street in the Chicago Loop, a 70-minute drive from Tinley Park. Pay of $64,600–$90,000 a year, about $31–$43 an hour, is above the $23–30 target. Resolving client inquiries, working with internal teams and deadlines match; treasury and cash management products are new, and three years in financial services is asked.",
+   "ev": "Lead with B2B account service by phone and email, inquiries and account concerns resolved professionally, internal teams, the high-value portfolio, support for Credit Representatives and time-sensitive decisions. Do not claim treasury or cash management products, client reviews, data reporting or digital tool adoption unless true.",
+   "head": "B2B Credit Representative | Client Inquiries & Service Issues",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant. Client-facing work on a portfolio of high-value accounts: resolved inquiries and account concerns by phone and email, partnered with internal teams, reviewed balances and credit information, researched discrepancies, and managed multiple priorities and deadlines.",
+   "aim": "Seeking to bring that client-facing account service and issue resolution to the Client Service Associate role at JPMorganChase.",
+   "skills": ["Client-facing service on business accounts", "Resolving inquiries and service issues", "Strong verbal and written communication", "Partnering with internal teams", "Managing multiple priorities and deadlines", "Account reviews and credit information", "Discrepancy research and resolution", "B2B credit and accounts receivable", "Support for Credit Representatives", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Handled inbound credit inquiries by phone and email and resolved customer account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Called customers about statements, past-due balances and open invoices, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Researched and resolved short payments, deductions, billing disputes and other account discrepancies while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Explained Net Terms, payment terms, credit policies and account status to customers, and assisted with credit limit increase requests.", "s": ["R6", "R5"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]}
+   ],
+   "asst": [
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]},
+    {"t": "Managed the credit department's shared inbox, responding to customers and internal teams.", "s": ["A5"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Maintained accurate account information and followed credit policies and procedures.", "s": ["A6"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]}
+   ],
+   "kw": ["client-facing", "resolving inquiries", "service issues", "verbal and written communication", "multiple priorities", "deadlines"],
+   "met": [
+    "Client-facing experience: 2+ years of B2B customer calls and email on credit accounts",
+    "Managing client relationships and resolving service issues: high-value portfolio, account concerns resolved professionally",
+    "Partnering with internal stakeholders: the credit team, a shared inbox and internal teams",
+    "Strong verbal and written communication: phone and email with customers and internal teams",
+    "Organization across multiple priorities and deadlines: portfolio monitoring and timely release decisions",
+    "Supporting team members (preferred): support of the Credit Representatives"
+   ],
+   "gaps": [
+    {"g": "3 years of client-facing experience in a financial services environment", "how": "His 2+ years of client-facing B2B credit and receivables work are the base. Count both jobs, add any earlier work, answer the years question truthfully, and apply.", "k": "earlier"},
+    {"g": "Treasury and cash management products and services", "how": "New: banking products. Offer account status, payment terms and balance questions answered for business customers, and say product knowledge is learned on the job."},
+    {"g": "Using data for reporting, trends and presentations", "how": "Excel is on the résumé; reporting and presentations are not. Tick the reports line only if account or credit reports were prepared or run.", "k": "reports"},
+    {"g": "Periodic client reviews; working with partners on service quality and friction", "how": "Account reviews are on the résumé; client reviews are not. Offer account reviews and accurate follow-up, and ask what the periodic reviews cover."},
+    {"g": "Supporting adoption of digital tools", "how": "Not on the résumé. He has worked in the company's credit system; name it if asked, and say digital tools are learned.", "k": "erp"}
+   ],
+   "opt": [
+    {"k": "reports", "t": "Ran account reports to track balances and payment activity.", "to": "rep"},
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"},
+    {"k": "trained", "t": "Helped train and onboard newer members of the credit team.", "to": "rep"}
+   ],
+   "screen": [
+    "Posted base pay is $64,600–$90,000 a year, about $31–$43 an hour: the range to use if desired pay is asked.",
+    "Full-time at 10 S Dearborn Street in the Loop; the work arrangement is not stated, so confirm on-site days and the 70-minute drive.",
+    "The listing asks for three years of client-facing experience in financial services; answer truthfully, naming 2+ years of B2B client-facing credit work, and apply.",
+    "Duties include periodic client reviews and supporting digital tool adoption; ask what these involve and how new hires are taught."
+   ]
+  },
+  "stretch-U63": {
+   "level": "reach",
+   "fit": "Joliet, a 24-minute drive from Tinley Park, on-site. Pay of $22.00–$34.00 an hour starts just under the $23 floor and passes the top of the target. Business client service by phone and email, documentation and attention to detail match; treasury management products and troubleshooting are new, and 3–5 years of business banking is asked.",
+   "ev": "Lead with inbound inquiries from B2B accounts by phone and email, the shared inbox as first point of contact, account concerns resolved, discrepancies followed through resolution and documented payment promises. Do not claim treasury management, banking products, troubleshooting, configuration changes or cross-selling unless true.",
+   "head": "B2B Credit Representative | Business Client Service & Documentation",
+   "sum": "Credit representative with 2+ years of B2B credit and accounts receivable experience at a national wholesale distributor, moving up from Credit Assistant. Answered inbound inquiries from business clients and internal teams by phone and email, resolved account concerns, researched discrepancies through resolution, documented payment promises and account activity, and followed credit policies and procedures with attention to detail.",
+   "aim": "Seeking to bring that business client service, documentation and attention to detail to the Treasury Management Service Specialist role at Old National Bank in Joliet.",
+   "skills": ["Business client service by phone and email", "Resolving client issues and discrepancies", "Accurate documentation of client interactions", "Account maintenance and accurate records", "B2B credit and accounts receivable", "Standard practices and procedures", "Attention to detail", "Shared inbox with clients and internal teams", "Account work in the company's credit system", "Microsoft Excel, Word and Outlook", "Bilingual: English and Spanish"],
+   "rep": [
+    {"t": "Handled inbound credit inquiries by phone and email from business clients and resolved account concerns professionally and efficiently.", "s": ["R3", "phone"]},
+    {"t": "Researched account discrepancies through resolution, including short payments, deductions and billing disputes, while maintaining accurate documentation.", "s": ["R7", "disputes"]},
+    {"t": "Called customers about past-due balances, asked for payment and documented payment promises.", "s": ["R2", "phone", "collections"]},
+    {"t": "Managed a portfolio of high-value B2B accounts, including million-dollar and multiple six-figure accounts, monitoring balances, payment activity, credit limits and order releases.", "s": ["R1"]},
+    {"t": "Explained Net Terms, payment terms, credit policies and account status to business clients.", "s": ["R6"]},
+    {"t": "Applied customer payments to open invoices and reconciled accounts so balances, transactions and account records stayed accurate.", "s": ["R4", "cashapp"]}
+   ],
+   "asst": [
+    {"t": "Served as first point of contact on the credit department's shared inbox, responding to business clients and internal teams.", "s": ["A5"]},
+    {"t": "Answered inbound inquiries by phone and email about account balances, payment information, credit holds and account status.", "s": ["A4", "phone"]},
+    {"t": "Maintained accurate account information in the company's credit system while following credit policies and procedures.", "s": ["A6"]},
+    {"t": "Reconciled customer accounts and researched discrepancies while reviewing balances and credit information to support timely order-release decisions.", "s": ["A7", "A2"]},
+    {"t": "Monitored credit holds and reviewed Net 30 B2B accounts to determine order-release eligibility.", "s": ["A1"]},
+    {"t": "Supported the Credit Representatives with account reviews, inquiries and daily credit operations.", "s": ["A3"]}
+   ],
+   "kw": ["first point of contact", "business clients", "attention to detail", "documentation", "procedures", "through resolution"],
+   "met": [
+    "High school diploma with equivalent work experience: 2+ years of B2B credit and receivables work",
+    "Communicating with business clients: inbound and outbound calls and email with B2B customers",
+    "Strong attention to detail: accurate account records, reconciliation and documentation",
+    "Standard practices and procedures: credit policies and procedures followed",
+    "Documenting each client interaction: payment promises and account activity documented",
+    "First point of contact for requests: inbound inquiries and the shared credit inbox"
+   ],
+   "gaps": [
+    {"g": "3-5 years of experience in business banking products and services", "how": "He has 2+ years of B2B credit and receivables work with business customers. Count both jobs, add any earlier work, answer the years question truthfully, and apply.", "k": "earlier"},
+    {"g": "Strong knowledge of Treasury Management products and services", "how": "New: bank products. Offer business account service and payment-term questions as the closest true work, and say treasury products are learned on the job."},
+    {"g": "Troubleshooting hardware and software issues; proficient with internet browsers", "how": "He has worked in the company's credit system; name it if asked. Claim no hardware troubleshooting unless done.", "k": "erp"},
+    {"g": "Client maintenance and configuration changes; training existing clients", "how": "Not on the résumé. Offer accurate account information maintained under procedures; tick the training line only if he helped onboard newer coworkers.", "k": "trained"},
+    {"g": "Passing cross-sell opportunities to Treasury Management Consultants", "how": "New and sales-adjacent; do not claim it. Offer working with internal teams, and tick the Sales and Customer Service line only if true.", "k": "sales_cs"}
+   ],
+   "opt": [
+    {"k": "sales_cs", "t": "Worked with Sales and Customer Service representatives to resolve held orders and account issues.", "to": "rep"},
+    {"k": "trained", "t": "Helped train and onboard newer members of the credit team.", "to": "rep"}
+   ],
+   "screen": [
+    "Regular full-time and on-site at 3800 Rock Creek Boulevard, Joliet; the posting also lists Lake Elmo, Minnesota, so choose the Joliet location.",
+    "Posted pay is $22.00–$34.00 an hour, with a salary and incentive program: the range to use if desired pay is asked.",
+    "The listing asks for 3–5 years of business banking experience and Treasury Management knowledge; answer truthfully, naming 2+ years of B2B account work, and apply.",
+    "A high school diploma or GED with equivalent work experience is accepted; answer the education question with the high school diploma."
+   ]
   }
  }
 }
