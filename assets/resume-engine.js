@@ -367,12 +367,40 @@
     return o.join('\n');
   }
 
+  /* The name an employer sees on the upload: Name-Resume-Employer-Job-Title.pdf, each part short and whole. */
+  var HANGING = /^(and|of|the|for|at|in|on|to|with|a|an|or|[A-Za-z])$/i;
   function fileName(doc) {
-    var slug = function (s) { return clean(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, ' and ').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); };
-    var parts = [slug(doc.name), 'Resume'];
-    if (doc.job && doc.job.company) parts.push(slug(doc.job.company).split('-').slice(0, 3).join('-'));
-    if (doc.job && doc.job.title) parts.push(slug(doc.job.title).split('-').slice(0, 5).join('-'));
-    return parts.filter(Boolean).join('-') + '.pdf';
+    // "U.S." becomes US and "Children\u2019s" Childrens, so neither breaks into loose letters
+    var slug = function (s) { return clean(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\b([A-Za-z])\./g, '$1').replace(/['\u2019]/g, '').replace(/&/g, ' and ').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); };
+    var words = function (s) { return slug(s).split('-').filter(Boolean); };
+    // at most n words; a cut never leaves "and", "of" or a lone letter at the end
+    var cap = function (w, n) {
+      if (w.length <= n) return w;
+      w = w.slice(0, n);
+      while (w.length > 1 && HANGING.test(w[w.length - 1])) w.pop();
+      return w;
+    };
+    var job = doc.job || {}, co = clean(job.company), title = clean(job.title);
+    // The employer as people name it: a card's note after it ("(packaging manufacturer)", "\u00b7 client undisclosed"),
+    // a leading "The" and "Inc." or "LLC" come off, and a job board's stand-in for a hidden employer is left out.
+    var initials = /\(([A-Z][A-Z0-9&]{1,7})\)/.exec(co);
+    co = co.split(/ \(| \u00b7 | \/ | - | \u2013 | \u2014 /)[0];
+    for (var k = 0; k < 2; k++) co = co.replace(/^the\s+/i, '').replace(/,?\s+(&\s+)?(inc|llc|llp|pllc|ltd|corp|co|lp|plc|n\.\s?a|p\.\s?c|pc|s\.\s?c)\.?$/i, '');
+    if (/confidential|undisclosed|not shown|^law firm of\b/i.test(co)) co = '';
+    var cw = words(co);
+    if (cw.length > 4 && initials) cw = [initials[1]];  // SASED rather than "School Association for Special"
+    cw = cap(cw, 4);
+    // "Lennar Title" + "Title Escrow Officer": the job title's first word is not said twice at the join.
+    var first = title.split(' ')[0], fw = words(first);
+    if (cw.length && fw.length === 1 && title.indexOf(' ') > 0 && fw[0].toLowerCase() === cw[cw.length - 1].toLowerCase()) title = title.slice(first.length + 1);
+    // A long title stops at its first break (" \u2013 Bilingual", ", Full Time", " (Req 421504)", " or ") if two words are left.
+    var tw = words(title);
+    if (tw.length > 6) {
+      var parts = title.split(/ \(| \u00b7 | \/ | - | \u2013 | \u2014 |, | or /);
+      for (var i = 1; i < parts.length; i++) { var pw = words(parts.slice(0, i).join(' ')); if (pw.length >= 2) { tw = pw; break; } }
+    }
+    tw = cap(tw, 6);
+    return [slug(doc.name), 'Resume'].concat(cw, tw).filter(Boolean).join('-') + '.pdf';
   }
 
   /* ---------- tailoring for a listing that has no hand-written version ----------
