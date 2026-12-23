@@ -65,7 +65,7 @@
       asst: { title: 'Credit Assistant', employer: 'National wholesale apparel distributor', location: 'Illinois', start: '2024', end: '2025' }
     },
     education: [
-      { school: 'Community college', location: '', dates: '2026 – Present', detail: 'Currently enrolled' },
+      { school: 'Community college', location: '', dates: '2026', detail: '' },
       { school: 'High school', location: '', dates: '', detail: 'High School Diploma' }
     ]
   };
@@ -449,7 +449,7 @@
     ['Payroll', /payroll/i, null, 'Not on the résumé.'],
     ['General ledger, journal entries or month-end close', /general ledger|\bGL\b|journal entr|month[- ]end/, null, 'Not on the résumé.'],
     ['Sales, quotas or referrals', /\bsales\b|quota|upsell|referrals?/i, null, 'Not on the résumé. The customer contact was account service, not selling.'],
-    ['A college degree', /associate(’|')?s? degree|bachelor|\bdegree\b/i, 'program', 'In community college now. Where the listing says "or equivalent experience", the 2+ years count; otherwise apply anyway and say the degree is in progress.'],
+    ['A college degree', /associate(’|')?s? degree|bachelor|\bdegree\b/i, null, 'No degree yet. Lead with the 2+ years of credit and receivables work: they count wherever the listing says "or equivalent experience". Otherwise apply anyway, and answer any education question truthfully.'],
     ['Written Spanish or translation', /written spanish|read and write spanish|translat|interpret/i, 'spanish_written', 'The résumé lists bilingual English and Spanish. Tick it if written Spanish is solid.'],
     ['A driver’s license', /driver(’|')?s license|valid license/i, 'license', 'Say so on the application if you have one.']
   ];

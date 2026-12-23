@@ -11,7 +11,7 @@ listing's own words for things the person has really done gets through that firs
 job card the site holds a version of the résumé rewritten for that one listing: same facts, the listing's
 vocabulary, the most relevant lines first.
 
-Two rules sit above everything else:
+Three rules sit above everything else:
 
 1. **Nothing is invented.** Every line of every version rests on a line of the original résumé, or on a fact the
    candidate has confirmed (listed below).
@@ -19,6 +19,10 @@ Two rules sit above everything else:
    version notes what the listing asks for that the résumé does not show and how to handle it honestly. No side
    note calls a job a long shot, says he falls short, or points him to "a likelier route"; where a listing
    accepts experience in place of a degree, his 2+ years count and are listed as met.
+3. **Experience leads; he is never described as a student.** Since December 22, 2026, no headline, summary, aim,
+   skill or bullet says or implies that he is enrolled, in school, studying or working toward a degree, and no
+   side note tells him to bring it up. The college appears only as its line under Education. If a form asks about
+   education, he answers truthfully.
 
 ## What the original résumé says
 
@@ -49,10 +53,10 @@ all, with one move up:
 | A6 | Maintained accurate account information while adhering to credit policies and procedures. |
 
 **Skills:** bilingual English and Spanish; B2B credit account management; account reconciliation; Microsoft
-Word, Excel and Outlook. **Education:** a high school diploma and a community college (enrolled since fall 2026).
+Word, Excel and Outlook. **Education:** a high school diploma and a community college.
 The original lists both schools by name and dates, with no program. It shows four completed years of high school
-without using the word "diploma"; the diploma is confirmed, so every version prints "High School Diploma". He is
-working toward an associate degree, with business or accounting planned later; the résumés name no program.
+without using the word "diploma"; the diploma is confirmed, so every version prints "High School Diploma". The
+résumés name no program and claim no degree.
 
 ## Confirmed on December 7, 2026
 
@@ -108,6 +112,7 @@ Unless the candidate confirms it (next section), none of this appears in the sum
 - new-customer credit applications, credit reports, trade references, financial statements
 - fraud review, cash handling, teller work, sales, quotas, referrals
 - typing speed, supervising or training others, reports
+- being a student: enrollment, classes, coursework, a degree in progress or an expected graduation date
 - written Spanish, Spanish with coworkers, translation
 - a degree, certificate, program of study or course, or any diploma other than the high school diploma
 - any number that is not on the original, and any outcome claim ("reduced", "improved", "increased")
@@ -189,8 +194,8 @@ résumé to one page. A plain-text copy is available for forms that want the ré
 python3 tools/validate_tailoring.py
 ```
 
-checks every entry against the rules above: each bullet's source lines, the banned terms, numbers, keywords
-that must really appear, the confirmation keys, and identifying text. It must report 0 errors.
+checks every entry against the rules above: each bullet's source lines, the banned terms, any wording that says he
+is a student, numbers, keywords that must really appear, the confirmation keys, and identifying text. It must report 0 errors.
 
 ```bash
 python3 tools/build_site.py
@@ -217,7 +222,7 @@ service. The résumé shows B2B credit and accounts receivable. On December 6, 2
 - **Stretch** became a step sideways or a level up (experienced payables, fraud and risk, banking and lending,
   claims, healthcare billing, public-sector office work), and reaches further than before.
 - **Degree bridge** became entry accounting, payables, payroll and purchasing jobs and employers with tuition
-  help, for someone now in community college.
+  help.
 - **Near misses** kept only jobs with a catch in the terms: pay not posted, part time, distance, pay under
   target, evening hours. The six cards that were there for an "experience gap" moved into Stretch or Degree
   bridge.

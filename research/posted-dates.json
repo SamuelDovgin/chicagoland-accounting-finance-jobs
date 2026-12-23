@@ -1,6 +1,6 @@
 {
- "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–15, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
- "checked": "2026-12-15",
+ "about": "When each open job card’s posting went up, as the posting pages and job boards showed it during the December 4–22, 2026 research. tools/build_site.py reads this and puts a small note in each card’s top row: a flame “New” badge while a posting is at most new_days days old, otherwise how many days it has been open. The page counts the days from the visitor’s own date, so the numbers stay current between re-checks. Cards with no recorded date, and cards in the closed groups, get no note.",
+ "checked": "2026-12-22",
  "new_days": 7,
  "method": "on: the posting date, to the day (a date on the posting, or a count such as “14 days ago” or “6 days ago”). between: the earliest and latest possible dates when the source was coarser (LinkedIn’s “1 week ago” means 7 to 13 days and “2 weeks ago” 14 to 20; Indeed’s “within 7 days” filter gives only the earliest date); where two checks gave different coarse ages, the range is where both agree. by: posted on or before this date (Workday’s “30+ days ago”). repost: the date is when the listing was reposted or refreshed, so the job itself is older; reposts never get the New badge. Where an employer’s own page and a job board disagreed, the employer’s page was used.",
  "cards": {
@@ -505,11 +505,8 @@
   },
   "strong-N14": {
    "job": "Levata — Accounts Receivable Specialist",
-   "between": [
-    "2026-11-28",
-    "2026-12-05"
-   ],
-   "source": "Indeed on December 5: posted within the last 7 days"
+   "on": "2026-12-04",
+   "source": "SimplyHired: published December 4, 2026; live on Levata’s own job page on December 22"
   },
   "stretch-N1": {
    "job": "Old Second National Bank — NSL Collections Specialist I, II or III – Early Stage",
@@ -932,8 +929,9 @@
   },
   "stretch-Q16": {
    "job": "Hightower Advisors — Senior Billing Analyst",
-   "on": "2026-12-07",
-   "source": "LinkedIn on December 8: 23 hours ago"
+   "on": "2026-12-16",
+   "repost": true,
+   "source": "Hightower’s own job page: posted December 16, 2026; first posted December 7"
   },
   "stretch-Q17": {
    "job": "Motorola Solutions — Revenue Analyst",
@@ -943,8 +941,9 @@
   },
   "stretch-Q18": {
    "job": "Ovation Healthcare — Specialist, Accounts Receivable",
-   "on": "2026-12-04",
-   "source": "Ovation’s Workday page on December 12: requisition R2937, posted 8 days ago"
+   "on": "2026-12-22",
+   "repost": true,
+   "source": "Ovation’s Workday page on December 22: requisition R2959, posted that day; R2937, from December 4, is gone"
   },
   "stretch-Q19": {
    "job": "Pinnacle Healthcare Consulting — Accounts Receivable Specialist",
@@ -1745,8 +1744,9 @@
   },
   "strong-T23": {
    "job": "Atkore — Customer Service Representative",
-   "on": "2026-11-25",
-   "source": "Atkore careers page: Posted on November 25, 2026"
+   "on": "2026-12-22",
+   "repost": true,
+   "source": "Atkore’s careers page on December 22: Posted on December 22, 2026; it showed November 25 before"
   },
   "strong-T24": {
    "job": "Sidley Austin LLP — Billing Specialist",
@@ -2408,8 +2408,8 @@
   },
   "near-T84": {
    "job": "Ignite Medical Resorts — Accounts Payable Associate II",
-   "on": "2026-12-07",
-   "source": "HiringCafe card on December 12: 5d"
+   "on": "2026-12-15",
+   "source": "The employer’s Paylocity page: posted December 15, 2026"
   },
   "near-T85": {
    "job": "Murgado Automotive Group — Payroll Clerk / Payroll Specialist",
@@ -2619,8 +2619,9 @@
   },
   "strong-T49": {
    "job": "Mack & Associates, Ltd. — Billing Assistant",
-   "on": "2026-12-11",
-   "source": "LinkedIn on December 12: 22 hours ago"
+   "on": "2026-12-22",
+   "repost": true,
+   "source": "LinkedIn on December 22: the firm posted the job again that day"
   },
   "strong-T50": {
    "job": "Law Firm of Chicago IL — Accounts Receivable – Billing Specialist",
@@ -2812,11 +2813,9 @@
   },
   "near-T127": {
    "job": "Alsco Uniforms — Accounts Receivable Clerk",
-   "between": [
-    "2026-11-15",
-    "2026-11-21"
-   ],
-   "source": "LinkedIn on December 12: 3 weeks ago"
+   "on": "2026-12-22",
+   "repost": true,
+   "source": "LinkedIn on December 22: a new posting, 4 hours old; the earlier one, from November, closed"
   },
   "strong-T53": {
    "job": "Thornton Tomasetti — Billing Coordinator",
@@ -3048,8 +3047,8 @@
   },
   "stretch-U7": {
    "job": "Wheels, LLC — Credit Analyst – Commercial Underwriting and Portfolio Risk",
-   "on": "2026-12-14",
-   "source": "LinkedIn on December 14: 9 hours ago"
+   "on": "2026-11-23",
+   "source": "Wheels’ Workday page: posted November 23, 2026"
   },
   "stretch-U8": {
    "job": "Western Alliance Bank — 2027 Commercial Banking Development Program – Credit Analyst (Syndication Services)",
@@ -3224,8 +3223,9 @@
   },
   "stretch-U33": {
    "job": "CIBC — Sr. Specialist, Operations",
-   "on": "2026-11-24",
-   "source": "Workday on December 14: posted 20 days ago"
+   "on": "2026-12-21",
+   "repost": true,
+   "source": "Workday on December 22: posting starts December 21, 2026; it showed November 24 before"
   },
   "stretch-U43": {
    "job": "Byline Bank — Sr. Collateral & Pledging Analyst",
@@ -3709,6 +3709,1577 @@
    "job": "JPMorganChase — Client Service Associate",
    "on": "2026-12-04",
    "source": "Posting date on JPMorganChase’s job page, read December 15"
+  },
+  "strong-B4": {
+   "job": "Reliable Safety & Flow — Credit & Collections Specialist",
+   "on": "2026-04-22",
+   "source": "The employer’s Pinpoint page: posted April 22, 2026"
+  },
+  "strong-N2": {
+   "job": "Reliable Safety & Flow — Customer Care Representative – International",
+   "on": "2026-11-03",
+   "source": "The employer’s Pinpoint page: posted November 3, 2026"
+  },
+  "strong-N27": {
+   "job": "Reliable Safety & Flow — Accounts Payable Specialist",
+   "on": "2026-09-15",
+   "source": "The employer’s Pinpoint page: posted September 15, 2026"
+  },
+  "strong-N18": {
+   "job": "Viking Electric — Credit Analyst – Addison",
+   "on": "2026-12-19",
+   "repost": true,
+   "source": "Sonepar’s careers page on December 22: December 19, 2026; the job was already listed on December 4"
+  },
+  "strong-N21": {
+   "job": "Sonova — Order Entry Representative",
+   "on": "2026-12-15",
+   "repost": true,
+   "source": "Sonova’s careers page on December 22: December 15, 2026; the job was already listed in early December"
+  },
+  "strong-A3": {
+   "job": "Sourcebooks — Accounts Receivable Specialist",
+   "on": "2026-11-09",
+   "source": "The employer’s JazzHR page: posted November 9, 2026"
+  },
+  "strong-N1": {
+   "job": "H.B. Fuller — Customer Service Agent – Bilingual",
+   "on": "2026-11-20",
+   "source": "H.B. Fuller’s careers page: posted November 20, 2026"
+  },
+  "stretch-N8": {
+   "job": "AppFolio — Customer Care Specialist II – Payment Support",
+   "on": "2026-11-20",
+   "source": "AppFolio’s Ashby page: posted November 20, 2026"
+  },
+  "stretch-S1": {
+   "job": "Huntington Bank — Customer Experience Banker – Spanish preferred",
+   "on": "2026-11-10",
+   "source": "Huntington’s careers page: posted November 10, 2026"
+  },
+  "stretch-U10": {
+   "job": "Republic Bank of Chicago — MSB Customer Service Representative",
+   "on": "2026-08-20",
+   "source": "The bank’s Paycom page: posted August 20, 2026"
+  },
+  "stretch-U15": {
+   "job": "Republic Bank of Chicago — RCenter Associate",
+   "on": "2026-11-19",
+   "source": "The bank’s Paycom page: posted November 19, 2026"
+  },
+  "stretch-R9": {
+   "job": "Illinois Attorney General — Administrative Clerk 26-35",
+   "on": "2026-10-05",
+   "source": "GovernmentJobs page: posted October 5, 2026"
+  },
+  "near-R22": {
+   "job": "Illinois Attorney General — Legal Secretary 26-44",
+   "on": "2026-10-29",
+   "source": "GovernmentJobs page: posted October 29, 2026"
+  },
+  "near-R23": {
+   "job": "Illinois Attorney General — Accountant, Charitable Trust 26-26",
+   "on": "2026-07-14",
+   "source": "GovernmentJobs page: posted July 14, 2026"
+  },
+  "stretch-N9": {
+   "job": "Ramp — Fraud Operations Specialist",
+   "on": "2026-11-04",
+   "source": "Ramp’s Ashby page: posted November 4, 2026"
+  },
+  "bridge-U4": {
+   "job": "Levata — Accounting Clerk",
+   "on": "2026-11-24",
+   "source": "Levata’s Jobvite page: posted November 24, 2026"
+  },
+  "strong-N10": {
+   "job": "Milton Industries — Accounts Payable Clerk",
+   "on": "2026-12-09",
+   "repost": true,
+   "source": "The employer’s Paylocity page on December 22: December 9, 2026; the job was already listed in early December"
+  },
+  "near-R5": {
+   "job": "U.S. Census Bureau — Clerk (Office Automation)",
+   "on": "2026-11-30",
+   "source": "USAJOBS: opened November 30, 2026"
+  },
+  "near-T89": {
+   "job": "Nidec Motor Corporation — Accounts Payable/Receivable Clerk",
+   "on": "2026-10-14",
+   "source": "SimplyHired page: posted October 14, 2026"
+  },
+  "stretch-P5": {
+   "job": "JPMorganChase — Loan Origination Specialist III",
+   "on": "2026-12-02",
+   "source": "JPMorganChase’s own page: Posting Date 12/02/2026"
+  },
+  "stretch-N14": {
+   "job": "Wintrust Wealth Management — Trust Associate I",
+   "on": "2026-11-23",
+   "source": "Wintrust’s Workday page: posting starts November 23, 2026"
+  },
+  "strong-U14": {
+   "job": "Great Lakes Credit Union — Collector",
+   "on": "2026-11-30",
+   "source": "GLCU’s ADP page on December 22: 22 days ago"
+  },
+  "stretch-T66": {
+   "job": "Access Anesthesia (mobile anesthesia practice for dental offices) — Biller and Treatment Coordinator",
+   "on": "2026-12-11",
+   "source": "SimplyHired on December 22: 11 days ago"
+  },
+  "strong-T43": {
+   "job": "Serenity Home Health Care — AR Recovery Specialist",
+   "on": "2026-12-10",
+   "source": "SimplyHired on December 22: 12 days ago"
+  },
+  "near-T88": {
+   "job": "St Charles Chrysler Dodge Jeep Ram — Payroll Specialist/HR- Part Time",
+   "on": "2026-12-11",
+   "source": "SimplyHired on December 22: 11 days ago"
+  },
+  "near-T95": {
+   "job": "Lazarian Financial Corp., CPA's — Clerical Accounting Assistant",
+   "on": "2026-12-11",
+   "source": "SimplyHired on December 22: 11 days ago"
+  },
+  "near-T105": {
+   "job": "IDN H. Hoffman, Inc — Accounts Receivable Clerk – Entry Level",
+   "on": "2026-12-10",
+   "source": "SimplyHired on December 22: 12 days ago"
+  },
+  "near-T106": {
+   "job": "McGrath RentCorp — Accounts Payable Specialist",
+   "on": "2026-12-11",
+   "source": "SimplyHired on December 22: 11 days ago"
+  },
+  "strong-B1": {
+   "job": "Fortune Fish & Gourmet — AR Collections Specialist",
+   "by": "2026-11-22",
+   "source": "The employer’s ADP page on December 22: 30+ days ago"
+  },
+  "near-U56": {
+   "job": "Great Lakes Credit Union — Bank Teller (Part-Time)",
+   "by": "2026-11-22",
+   "source": "GLCU’s ADP page on December 22: 30+ days ago"
+  },
+  "strong-N7": {
+   "job": "Temperature Equipment Corporation — Sales Order Coordinator",
+   "between": [
+    "2026-10-24",
+    "2026-11-22"
+   ],
+   "source": "HiringCafe on December 22: posted 1 month ago"
+  },
+  "near-P1": {
+   "job": "JPMorganChase — Transactions Specialist II – Receivable Operations",
+   "on": "2026-12-21",
+   "repost": true,
+   "source": "JPMorganChase careers page, posting date 12/21/2026; first seen on Indeed on December 6"
+  },
+  "strong-S1": {
+   "job": "Worldpac — B2B Collections Representative",
+   "on": "2026-12-14",
+   "repost": true,
+   "source": "Worldpac careers page (Workday), posting date 12/14/2026; the first posting was seen on December 4"
+  },
+  "stretch-A2": {
+   "job": "Itasca Bank & Trust — Deposit Operations Specialist II",
+   "on": "2026-12-22",
+   "repost": true,
+   "source": "LinkedIn: posted 12 hours before it was read on December 22, 2026; first seen on December 4"
+  },
+  "strong-V2": {
+   "job": "Robert Half — Accounts Receivable Specialist",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "strong-V3": {
+   "job": "TOGA Technology — Accounting Clerk",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V4": {
+   "job": "Sourcebooks — Accounts Receivable Specialist-SAP-S/4HANA",
+   "on": "2026-11-09",
+   "source": "Sourcebooks’ own posting: posted November 9, 2026"
+  },
+  "strong-V5": {
+   "job": "Hunter Hamilton — Credit Analyst",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "strong-V6": {
+   "job": "Panduit — Product Support Specialist",
+   "on": "2026-12-18",
+   "source": "Panduit’s own posting: posted December 18, 2026"
+  },
+  "strong-V7": {
+   "job": "CDW — Order Management Specialist",
+   "on": "2026-12-22",
+   "source": "CDW’s own posting: posted December 22, 2026"
+  },
+  "strong-V8": {
+   "job": "Emery Jensen Distribution (Ace Hardware) — Key Account Support Associate",
+   "on": "2026-12-07",
+   "source": "Emery Jensen Distribution’s own posting: posted December 7, 2026"
+  },
+  "strong-V9": {
+   "job": "Jones Day — Billing Assistant - Law Firm",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "strong-V10": {
+   "job": "Polsinelli — Electronic Billing Operations Assistant",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "strong-V11": {
+   "job": "O’Hagan Meyer — Cash Application Specialist",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "strong-V12": {
+   "job": "Daniels Health — Accounts Receivable Specialist Call Center",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "strong-V13": {
+   "job": "Nelson (architecture and design) — Accounts Receivable Specialist",
+   "on": "2026-12-15",
+   "source": "Built In Chicago: posted December 15, 2026"
+  },
+  "strong-V14": {
+   "job": "Robert Half — Accounts Receivable Clerk",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "strong-V15": {
+   "job": "Robert Half — Accounts Receivable Specialist",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "strong-V16": {
+   "job": "LaSalle Intelligent Solutions — Accounts Receivable Analyst",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V17": {
+   "job": "Connect Search — Accounts Receivable Specialist (contract-to-hire)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V18": {
+   "job": "Darwill — Accounts Receivable Billing Specialist",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V19": {
+   "job": "RelaDyne LLC — Specialized Billing",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "strong-V20": {
+   "job": "Hawk Chevrolet Cadillac of Joliet — License & Title Clerk-Biller",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "strong-V21": {
+   "job": "Aramark — Operations Finance Coordinator",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V22": {
+   "job": "LeadingIT — Billing & AR Administrator",
+   "on": "2026-12-15",
+   "source": "SimplyHired: posted December 15, 2026"
+  },
+  "strong-V23": {
+   "job": "James Hardie Building Products — Customer Account Representative",
+   "on": "2026-12-16",
+   "source": "SimplyHired: posted December 16, 2026"
+  },
+  "strong-V24": {
+   "job": "Intermedia — Credit & Collections Analyst",
+   "on": "2026-12-15",
+   "source": "Built In Chicago: posted December 15, 2026"
+  },
+  "strong-V25": {
+   "job": "Claritev — Analyst, Accounts Receivable",
+   "on": "2026-12-17",
+   "source": "HiringCafe: posted December 17, 2026"
+  },
+  "strong-V26": {
+   "job": "Forbright Bank — Senior Associate, Servicing and Collections",
+   "on": "2026-12-16",
+   "source": "Built In Chicago: posted December 16, 2026"
+  },
+  "strong-V27": {
+   "job": "Flanagan | Bilton — Billing Specialist",
+   "on": "2026-12-15",
+   "source": "Built In Chicago: posted December 15, 2026"
+  },
+  "near-V92": {
+   "job": "O’Hagan Meyer — Legal Billing Appeals Clerk",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "strong-V29": {
+   "job": "RRD (RR Donnelley) — Legal eBilling Analyst",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "strong-V30": {
+   "job": "Canteen North America — Accounting Coordinator (A/R)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V31": {
+   "job": "Levy — Accounting Coordinator - AP/AR",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V32": {
+   "job": "Steiner Industries (Bunzl) — Customer Service Representative",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V33": {
+   "job": "Lakeshore Recycling Systems (LRS) — Billing Specialist",
+   "on": "2026-12-21",
+   "source": "Built In Chicago: posted December 21, 2026"
+  },
+  "strong-V34": {
+   "job": "VSP Vision Care — Senior Accounts Receivable Specialist",
+   "on": "2026-12-14",
+   "source": "Built In Chicago: posted December 14, 2026"
+  },
+  "strong-V35": {
+   "job": "UNFI (United Natural Foods) — Accounts Receivable Representative II - Remote",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "strong-V36": {
+   "job": "Bishop Lifting Products — E-Commerce CSR & Order Management Specialist",
+   "on": "2026-12-21",
+   "source": "Built In Chicago: posted December 21, 2026"
+  },
+  "strong-V37": {
+   "job": "Ebco Inc — Accounts Receivable Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "strong-V38": {
+   "job": "The Davey Tree Expert Company — Client Experience Coordinator",
+   "on": "2026-12-22",
+   "source": "The Davey Tree Expert Company’s own posting: posted December 22, 2026"
+  },
+  "strong-V39": {
+   "job": "Sonova — Customer Support Specialist",
+   "on": "2026-12-15",
+   "source": "Sonova’s own posting: posted December 15, 2026"
+  },
+  "strong-V41": {
+   "job": "Ricondo & Associates — Billing Associate",
+   "between": [
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "source": "LinkedIn on December 22: posted 2 weeks ago"
+  },
+  "bridge-V1": {
+   "job": "Clyde’s Donuts — Specialist, Accounting (AR/AP)",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "bridge-V2": {
+   "job": "Evergreen Park SD 124 — Business Office Specialist",
+   "on": "2026-12-17",
+   "source": "Evergreen Park SD 124’s own posting: posted December 17, 2026"
+  },
+  "bridge-V3": {
+   "job": "Grant Thornton — Payroll Coordinator",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "bridge-V4": {
+   "job": "CFS (Creative Financial Staffing) — Payroll Specialist",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "bridge-V5": {
+   "job": "Hawk Chevrolet Cadillac of Joliet — Assistant Office Manager",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "bridge-V6": {
+   "job": "The University of Chicago — Accounting Equipment Analyst",
+   "on": "2026-12-22",
+   "source": "The University of Chicago’s own posting: posted December 22, 2026"
+  },
+  "bridge-V7": {
+   "job": "After School Matters — Accounting Clerk",
+   "on": "2026-12-22",
+   "source": "After School Matters’ own posting: posted December 22, 2026"
+  },
+  "bridge-V8": {
+   "job": "LeadingIT — Accounting & Admin Assistant",
+   "on": "2026-12-15",
+   "source": "Built In Chicago: posted December 15, 2026"
+  },
+  "bridge-V9": {
+   "job": "AIDS Foundation of Chicago — Specialist, Grants & Contracts",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "bridge-V10": {
+   "job": "Robert Half — Junior Accountant",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "bridge-V11": {
+   "job": "HCSC (Blue Cross and Blue Shield) — General Accountant I",
+   "on": "2026-12-21",
+   "source": "HCSC’s own posting: posted December 21, 2026"
+  },
+  "bridge-V12": {
+   "job": "Federal Signal — Buyer",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "bridge-V13": {
+   "job": "Culligan Ultrapure — Staff Accountant",
+   "on": "2026-12-22",
+   "source": "Culligan Ultrapure’s own posting: posted December 22, 2026"
+  },
+  "bridge-V14": {
+   "job": "Tyndale House Publishers — Associate Accountant",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "bridge-V15": {
+   "job": "SPR — Entry-Level Staff Accountant",
+   "on": "2026-12-08",
+   "source": "SimplyHired: posted December 8, 2026"
+  },
+  "bridge-V16": {
+   "job": "Worldpac — Payroll Specialist – North America",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "bridge-V17": {
+   "job": "Corporate Resources of Illinois — Purchasing Specialist / Buyer",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V42": {
+   "job": "Fellowes — Senior Customer Service Specialist, Interiors",
+   "on": "2026-12-10",
+   "source": "Fellowes’ own posting: posted December 10, 2026"
+  },
+  "bridge-V18": {
+   "job": "JLL (Jones Lang LaSalle) — Property Associate",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "bridge-V19": {
+   "job": "Shorr Packaging — Data Coordinator I",
+   "on": "2026-12-10",
+   "source": "Shorr Packaging’s own posting: posted December 10, 2026"
+  },
+  "stretch-V1": {
+   "job": "Panduit — Administrative Assistant",
+   "on": "2026-12-15",
+   "source": "Panduit’s own posting: posted December 15, 2026"
+  },
+  "stretch-V2": {
+   "job": "Huntington Bank — Customer Experience Banker",
+   "on": "2026-12-15",
+   "source": "Huntington Bank’s own posting: posted December 15, 2026"
+  },
+  "stretch-V3": {
+   "job": "The Symicor Group — Loan Operations Specialist",
+   "on": "2026-12-18",
+   "source": "Recruiter’s site: posted December 18, 2026"
+  },
+  "stretch-V4": {
+   "job": "Fifth Third Bank — Personal Banker Associate II",
+   "on": "2026-12-15",
+   "source": "Fifth Third Bank’s own posting: posted December 15, 2026"
+  },
+  "stretch-V5": {
+   "job": "Addus HomeCare — Accounts Payable Specialist",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V6": {
+   "job": "Robert Half — Accounts Payable Clerk",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V8": {
+   "job": "Calamos Investments — Accounts Payable Specialist",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V9": {
+   "job": "Catholic Order of Foresters — Customer Service Specialist",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V10": {
+   "job": "Illinois Department of Human Services — Public Aid Eligibility Assistant (Spanish)",
+   "on": "2026-12-10",
+   "source": "Illinois Department of Human Services’ own posting: posted December 10, 2026"
+  },
+  "stretch-V11": {
+   "job": "Illinois Department of Children and Family Services — Team Clerical (Office Associate)",
+   "on": "2026-12-15",
+   "source": "Illinois Department of Children and Family Services’ own posting: posted December 15, 2026"
+  },
+  "stretch-V12": {
+   "job": "Illinois Department of Labor — Office Specialist",
+   "on": "2026-12-22",
+   "source": "Illinois Department of Labor’s own posting: posted December 22, 2026"
+  },
+  "stretch-V13": {
+   "job": "CFS (Creative Financial Staffing) — Expense Reimbursement Analyst",
+   "on": "2026-12-19",
+   "source": "LinkedIn: posted December 19, 2026"
+  },
+  "stretch-V14": {
+   "job": "Pinnacle Care Providers — Financial Operations Analyst",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "stretch-V15": {
+   "job": "SS&C Technologies — Account Administrator",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V16": {
+   "job": "Fellowes — Corporate Accounts Receivable Supervisor",
+   "on": "2026-12-17",
+   "source": "Fellowes’ own posting: posted December 17, 2026"
+  },
+  "stretch-V17": {
+   "job": "Fifth Third Bank — Personal Banker I (Spanish preferred)",
+   "on": "2026-12-14",
+   "source": "Fifth Third Bank’s own posting: posted December 14, 2026"
+  },
+  "stretch-V18": {
+   "job": "JPMorganChase — Virtual Banker II",
+   "on": "2026-12-22",
+   "source": "JPMorganChase’s own posting: posted December 22, 2026"
+  },
+  "stretch-V19": {
+   "job": "JPMorganChase — Quality Control Specialist IV (lending deal setup)",
+   "on": "2026-12-15",
+   "source": "JPMorganChase’s own posting: posted December 15, 2026"
+  },
+  "stretch-V20": {
+   "job": "Wintrust Financial — Electronic Services Specialist",
+   "on": "2026-12-18",
+   "source": "Wintrust Financial’s own posting: posted December 18, 2026"
+  },
+  "stretch-V21": {
+   "job": "Wintrust Financial — Treasury Management Specialist – Support",
+   "on": "2026-12-08",
+   "source": "Wintrust Financial’s own posting: posted December 8, 2026"
+  },
+  "stretch-V22": {
+   "job": "Rockefeller Capital Management — Client Operations Associate",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V23": {
+   "job": "Ovation Healthcare — Specialist, Cash Posting",
+   "on": "2026-12-22",
+   "source": "Ovation Healthcare’s own posting: posted December 22, 2026"
+  },
+  "stretch-V25": {
+   "job": "Northwestern Medicine — Financial Clearance Specialist",
+   "on": "2026-12-21",
+   "source": "Northwestern Medicine’s own posting: posted December 21, 2026"
+  },
+  "stretch-V26": {
+   "job": "Metropolitan Family Services — Registration and Billing Specialist",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V27": {
+   "job": "Addison Group — Reimbursement Specialist",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V28": {
+   "job": "SJH Derm — Insurance AR Specialist",
+   "on": "2026-12-19",
+   "source": "SimplyHired: posted December 19, 2026"
+  },
+  "stretch-V29": {
+   "job": "CSAA Insurance Group — Auto Claims Adjuster",
+   "on": "2026-12-18",
+   "source": "Built In Chicago: posted December 18, 2026"
+  },
+  "stretch-V30": {
+   "job": "Liberty Mutual — Auto Claims Desk Adjuster",
+   "on": "2026-12-09",
+   "source": "Built In Chicago: posted December 9, 2026"
+  },
+  "stretch-V31": {
+   "job": "Travelers — Auto Physical Damage Claim Representative",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V94": {
+   "job": "Dexian — Disputes Specialist",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "stretch-V35": {
+   "job": "UChicago Medicine — Customer Service Representative – Associate",
+   "on": "2026-12-11",
+   "source": "UChicago Medicine’s own posting: posted December 11, 2026"
+  },
+  "stretch-V36": {
+   "job": "UChicago Medicine — Patient Appointment Coordinator",
+   "on": "2026-12-17",
+   "source": "UChicago Medicine’s own posting: posted December 17, 2026"
+  },
+  "stretch-V37": {
+   "job": "UChicago Medicine — Medicaid Redetermination Specialist",
+   "on": "2026-12-08",
+   "source": "UChicago Medicine’s own posting: posted December 8, 2026"
+  },
+  "stretch-V38": {
+   "job": "Advocate Health — Patient Service Representative (Immediate Care)",
+   "on": "2026-12-20",
+   "source": "Advocate Health’s own posting: posted December 20, 2026"
+  },
+  "stretch-V39": {
+   "job": "Old Second National Bank — Electronic Payments Rep (Wires)",
+   "on": "2026-12-10",
+   "source": "Old Second National Bank’s own posting: posted December 10, 2026"
+  },
+  "stretch-V40": {
+   "job": "CIBC — US Sanctions Analyst",
+   "on": "2026-12-21",
+   "source": "CIBC’s own posting: posted December 21, 2026"
+  },
+  "stretch-V41": {
+   "job": "Ovation Healthcare — Specialist, Revenue Recovery",
+   "on": "2026-12-15",
+   "source": "Ovation Healthcare’s own posting: posted December 15, 2026"
+  },
+  "stretch-V42": {
+   "job": "Confidential auto dealership — Automotive Warranty Administrator",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "near-V1": {
+   "job": "UChicago Medicine AdventHealth — Financial Counselor I",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V2": {
+   "job": "CB&I — Sr. Accounting Admin",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V3": {
+   "job": "Kensington School — Billing Secretary",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "near-V4": {
+   "job": "Southwest Pediatric Dental — Billing Coordinator",
+   "on": "2026-12-10",
+   "source": "SimplyHired: posted December 10, 2026"
+  },
+  "near-V5": {
+   "job": "Symbria Rx Services — Pharmacy Billing Technician",
+   "on": "2026-12-14",
+   "source": "Built In Chicago: posted December 14, 2026"
+  },
+  "near-V7": {
+   "job": "Boostlingo — Accounts Receivable Specialist",
+   "on": "2026-12-17",
+   "source": "Built In Chicago: posted December 17, 2026"
+  },
+  "near-V8": {
+   "job": "Anchor Utility — Accounts Receivable & Collections Specialist",
+   "on": "2026-12-22",
+   "source": "HiringCafe: posted December 22, 2026"
+  },
+  "near-V9": {
+   "job": "Mobile Communications America — Collections Specialist",
+   "on": "2026-12-18",
+   "source": "Built In Chicago: posted December 18, 2026"
+  },
+  "near-V10": {
+   "job": "Herc Rentals — Customer Accounts Specialist",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V11": {
+   "job": "WeatherTech — International Accounts Specialist",
+   "on": "2026-12-16",
+   "source": "WeatherTech’s own posting: posted December 16, 2026"
+  },
+  "near-V12": {
+   "job": "Gotion — Accounts Receivable Accountant",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V13": {
+   "job": "Clearwater Analytics — Client Servicing Analyst",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V14": {
+   "job": "Northwestern Medicine — Patient Access Specialist",
+   "on": "2026-12-16",
+   "source": "Northwestern Medicine’s own posting: posted December 16, 2026"
+  },
+  "near-V15": {
+   "job": "CorVel — Medical Only Claims Specialist",
+   "on": "2026-12-16",
+   "source": "CorVel’s own posting: posted December 16, 2026"
+  },
+  "near-V16": {
+   "job": "Orbus — Customer Success Representative",
+   "on": "2026-12-21",
+   "source": "Orbus’ own posting: posted December 21, 2026"
+  },
+  "near-V17": {
+   "job": "Chicago Tube and Iron — Office Clerk",
+   "on": "2026-12-21",
+   "source": "Chicago Tube and Iron’s own posting: posted December 21, 2026"
+  },
+  "near-V18": {
+   "job": "Berwyn North SD 98 — Secretary",
+   "on": "2026-12-16",
+   "source": "Berwyn North SD 98’s own posting: posted December 16, 2026"
+  },
+  "near-V19": {
+   "job": "El Milagro — Accounts Payable Clerk",
+   "on": "2026-12-16",
+   "source": "El Milagro’s own posting: posted December 16, 2026"
+  },
+  "near-V20": {
+   "job": "Empire Today — Area Accounting Associate",
+   "on": "2026-12-19",
+   "source": "LinkedIn: posted December 19, 2026"
+  },
+  "near-V21": {
+   "job": "Lithia Motors — Accounts Receivable Administrator",
+   "between": [
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "source": "HiringCafe on December 22: posted 2 weeks ago"
+  },
+  "near-V22": {
+   "job": "Quest Diagnostics — Billing Representative II",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V23": {
+   "job": "Saint Xavier University — Financial Aid Counselor",
+   "on": "2026-12-15",
+   "source": "GovernmentJobs: posted December 15, 2026"
+  },
+  "near-V24": {
+   "job": "Joliet Junior College — Senior Administrative Assistant III",
+   "on": "2026-12-17",
+   "source": "Joliet Junior College’s own posting: posted December 17, 2026"
+  },
+  "near-V25": {
+   "job": "City of Elmhurst — Part-Time Customer Service Representative",
+   "on": "2026-12-17",
+   "source": "City of Elmhurst’s own posting: posted December 17, 2026"
+  },
+  "near-V26": {
+   "job": "JPMorganChase — Associate Banker, 30 Hours (Spanish required)",
+   "on": "2026-12-22",
+   "source": "JPMorganChase’s own posting: posted December 22, 2026"
+  },
+  "near-V27": {
+   "job": "UChicago Medicine — Patient Access Specialist, Medical Oncology (part time)",
+   "on": "2026-12-18",
+   "source": "UChicago Medicine’s own posting: posted December 18, 2026"
+  },
+  "near-V28": {
+   "job": "Addison Group — Accounting Assistant",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "near-V29": {
+   "job": "O’Hagan Meyer — Accounts Payable Clerk (Temp)",
+   "on": "2026-12-02",
+   "source": "O’Hagan Meyer’s own posting: posted December 2, 2026"
+  },
+  "near-V30": {
+   "job": "Saddle Creek Logistics Services — Client Service Coordinator (second shift)",
+   "on": "2026-12-18",
+   "source": "Saddle Creek Logistics Services’ own posting: posted December 18, 2026"
+  },
+  "near-V31": {
+   "job": "Illinois Department of Children and Family Services — After Hours Child Protection Team Clerical",
+   "on": "2026-12-17",
+   "source": "Illinois Department of Children and Family Services’ own posting: posted December 17, 2026"
+  },
+  "near-V32": {
+   "job": "Interactive Brokers — Funds & Banking Associate I",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "near-V33": {
+   "job": "Xylem — Export Customer Service Representative",
+   "on": "2026-12-15",
+   "source": "Xylem’s own posting: posted December 15, 2026"
+  },
+  "near-V34": {
+   "job": "City of Highland Park — Finance and Customer Service Specialist",
+   "on": "2026-12-16",
+   "source": "GovernmentJobs: posted December 16, 2026"
+  },
+  "strong-V44": {
+   "job": "Raco Steel Company (posted by Compass Business Solutions) — Sales Assistant (order entry and customer support)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V45": {
+   "job": "Patch My PC — Billing & Receivables Specialist",
+   "on": "2026-12-15",
+   "source": "SimplyHired: posted December 15, 2026"
+  },
+  "strong-V46": {
+   "job": "Crowell & Moring — Billing Coordinator",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "strong-V47": {
+   "job": "Deibel Laboratories — Cash Receipts Specialist",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "strong-V48": {
+   "job": "ServiceMac — Collections Specialist",
+   "on": "2026-12-16",
+   "source": "SimplyHired: posted December 16, 2026"
+  },
+  "strong-V49": {
+   "job": "Duraco Specialty Tapes and Liners — Customer Care Representative",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "near-V93": {
+   "job": "M.R. Lee Building Materials (GMS) — Inside Sales",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "strong-V51": {
+   "job": "Wantuck Comfort Solutions — Customer Service Representative",
+   "on": "2026-12-16",
+   "source": "SimplyHired: posted December 16, 2026"
+  },
+  "bridge-V20": {
+   "job": "Burbank School District 111 — Finance & Accounting Service Coordinator",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "bridge-V21": {
+   "job": "Creative Financial Staffing (CFS) — Payroll Coordinator",
+   "on": "2026-12-19",
+   "source": "LinkedIn: posted December 19, 2026"
+  },
+  "bridge-V22": {
+   "job": "USA Logistics — Finance Associate (accounts payable and driver settlements)",
+   "on": "2026-12-09",
+   "source": "SimplyHired: posted December 9, 2026"
+  },
+  "bridge-V23": {
+   "job": "UCP Seguin of Greater Chicago — Accounting Clerk, Client Funds Specialist",
+   "on": "2026-12-16",
+   "source": "SimplyHired: posted December 16, 2026"
+  },
+  "bridge-V24": {
+   "job": "Equity Property Management — Property Accountant",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "bridge-V25": {
+   "job": "Harrison LLP — Junior Accountant",
+   "on": "2026-12-01",
+   "source": "SimplyHired: posted December 1, 2026"
+  },
+  "bridge-V26": {
+   "job": "Made By The Water — Accounting Specialist",
+   "on": "2026-11-30",
+   "source": "SimplyHired: posted November 30, 2026"
+  },
+  "stretch-V43": {
+   "job": "NuMark Credit Union — Member Advisor II",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V44": {
+   "job": "Law Firm of Chicago IL — AP/AR Accountant",
+   "on": "2026-12-18",
+   "source": "SimplyHired: posted December 18, 2026"
+  },
+  "stretch-V45": {
+   "job": "CPH Insurance — Insurance Customer Service Representative",
+   "on": "2026-12-15",
+   "source": "SimplyHired: posted December 15, 2026"
+  },
+  "stretch-V46": {
+   "job": "Conagra Brands — Sales Support Coordinator",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V47": {
+   "job": "Levata — Client Experience Specialist",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V48": {
+   "job": "Doctors of Physical Therapy — Medical Collections Specialist (Epic)",
+   "on": "2026-11-25",
+   "source": "SimplyHired: posted November 25, 2026"
+  },
+  "stretch-V49": {
+   "job": "Atlas Healthcare Partners — Representative, Cash Posting L1",
+   "on": "2026-12-17",
+   "source": "SimplyHired: posted December 17, 2026"
+  },
+  "stretch-V50": {
+   "job": "NBCUniversal — Account Services Representative",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V51": {
+   "job": "Terex Corporation — Service Coordinator",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V52": {
+   "job": "UChicago Medicine AdventHealth — Consumer Access Specialist (bilingual)",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V53": {
+   "job": "Lakeshore Recycling Systems — Specialist, Accounts Payable",
+   "on": "2026-12-22",
+   "source": "Built In Chicago: posted December 22, 2026"
+  },
+  "stretch-V54": {
+   "job": "Learning Care Group — Accounts Payable Coordinator",
+   "on": "2026-12-22",
+   "source": "Built In Chicago: posted December 22, 2026"
+  },
+  "stretch-V55": {
+   "job": "Leidos — Accounts Payable Processor",
+   "on": "2026-12-17",
+   "source": "Built In Chicago: posted December 17, 2026"
+  },
+  "stretch-V56": {
+   "job": "Wintrust Financial — Treasury Management Specialist – Solutions",
+   "on": "2026-12-17",
+   "source": "Wintrust Financial’s own posting: posted December 17, 2026"
+  },
+  "stretch-V58": {
+   "job": "Fellowes — Customer Service Supervisor, Business Products",
+   "on": "2026-12-04",
+   "source": "Fellowes’ own posting: posted December 4, 2026"
+  },
+  "near-V35": {
+   "job": "Digital Direction — Sales Support & Billing Specialist",
+   "on": "2026-11-30",
+   "source": "SimplyHired: posted November 30, 2026"
+  },
+  "near-V36": {
+   "job": "National Material L.P. — Billing Specialist",
+   "on": "2026-11-30",
+   "source": "SimplyHired: posted November 30, 2026"
+  },
+  "near-V37": {
+   "job": "Central Rent-A-Crane — Accounting Associate",
+   "on": "2026-11-23",
+   "source": "SimplyHired: posted November 23, 2026"
+  },
+  "near-V38": {
+   "job": "Collabera — Billing Clerk",
+   "on": "2026-12-15",
+   "source": "Built In Chicago: posted December 15, 2026"
+  },
+  "near-V39": {
+   "job": "Powers Health — Revenue Cycle Analyst",
+   "on": "2026-12-15",
+   "source": "SimplyHired: posted December 15, 2026"
+  },
+  "near-V40": {
+   "job": "Holland Applied Technologies — Customer Service Representative",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V41": {
+   "job": "Mauser Packaging Solutions — Customer Service Representative",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V42": {
+   "job": "Ohly — Customer Service Representative",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V43": {
+   "job": "Lift Solutions Holdings — Inside Sales",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "near-V44": {
+   "job": "Berlin Packaging — Customer Care Advocate",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V45": {
+   "job": "Numotion — Service Coordinator, Order Experience I",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V46": {
+   "job": "R1 RCM — Financial Counseling Representative",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V47": {
+   "job": "Plainfield Surgery Center — ASC Business Office Support",
+   "on": "2026-12-11",
+   "source": "SimplyHired: posted December 11, 2026"
+  },
+  "near-V48": {
+   "job": "U.S. Bank — Call Center Collector",
+   "on": "2026-12-21",
+   "source": "U.S. Bank’s own posting: posted December 21, 2026"
+  },
+  "near-V49": {
+   "job": "Robert Half — Payroll Specialist (contract to hire)",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V50": {
+   "job": "Wicker Park Logistics — A/P & A/R Coordinator",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "near-V51": {
+   "job": "exp Federal — Accounting Clerk (part time)",
+   "on": "2026-12-16",
+   "source": "SimplyHired: posted December 16, 2026"
+  },
+  "near-V52": {
+   "job": "Let’s Pave — Accounting Assistant (part time)",
+   "on": "2026-12-09",
+   "source": "SimplyHired: posted December 9, 2026"
+  },
+  "near-V53": {
+   "job": "CYDI Charter High School — Nonprofit Accounting Clerk (part time)",
+   "on": "2026-12-14",
+   "source": "SimplyHired: posted December 14, 2026"
+  },
+  "near-V54": {
+   "job": "Unilumin USA — Accounts Receivable Specialist (three-month project)",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "strong-V52": {
+   "job": "Motus — Accounts Receivable Analyst",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "near-V55": {
+   "job": "Stream Realty Partners — Accounts Receivable Billing Specialist",
+   "between": [
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "source": "HiringCafe on December 22: posted 2 weeks ago"
+  },
+  "strong-V53": {
+   "job": "Inspira Financial — Billing Analyst",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "stretch-V59": {
+   "job": "Honeycomb Insurance — Customer Success Representative",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V56": {
+   "job": "Spectra Gutter Systems — Customer Service Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "LinkedIn on December 22: posted 1 week ago"
+  },
+  "near-V57": {
+   "job": "Creative Planning — Client Service Coordinator",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V58": {
+   "job": "LaSalle Intelligent Solutions (recruiter) — Medical Claims Adjudicator (contract)",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "bridge-V27": {
+   "job": "Storck USA — Accountant",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "stretch-V60": {
+   "job": "Travelers — Inside Auto Claim Representative Associate",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V54": {
+   "job": "LeadingIT — Office & Finance Administrator (billing and collections)",
+   "on": "2026-12-15",
+   "source": "SimplyHired: posted December 15, 2026"
+  },
+  "strong-V55": {
+   "job": "ProAmpac — Customer Service Assistant (order entry)",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "bridge-V28": {
+   "job": "Sinistar — Staff Accountant",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V61": {
+   "job": "Duly Health and Care — Research Billing and Finance Specialist",
+   "on": "2026-12-18",
+   "source": "Duly Health and Care’s own posting: posted December 18, 2026"
+  },
+  "stretch-V62": {
+   "job": "Warrior Insurance Network — Auto Property Damage Claims Specialist",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "near-V59": {
+   "job": "Amerisure Insurance — Claims Adjuster Associate, Workers’ Compensation",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V60": {
+   "job": "Cook County Health — Clerk V, Patient Access / Admissions",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "near-V61": {
+   "job": "HCSC (Luminare Health) — Claims Analyst",
+   "on": "2026-12-21",
+   "source": "HCSC’s own posting: posted December 21, 2026"
+  },
+  "near-V62": {
+   "job": "HCSC (Blue Cross and Blue Shield) — Customer Advocate I",
+   "on": "2026-12-18",
+   "source": "HCSC’s own posting: posted December 18, 2026"
+  },
+  "stretch-V63": {
+   "job": "Blazar Technology Solutions — AR and Operations Specialist",
+   "on": "2026-12-14",
+   "source": "SimplyHired: posted December 14, 2026"
+  },
+  "stretch-V64": {
+   "job": "Ovation Healthcare — Specialist, Follow Up (medical claims)",
+   "on": "2026-12-14",
+   "source": "Ovation Healthcare’s own posting: posted December 14, 2026"
+  },
+  "stretch-V65": {
+   "job": "Advocate Health — Revenue Integrity Specialist, Professional Billing",
+   "on": "2026-12-18",
+   "source": "Advocate Health’s own posting: posted December 18, 2026"
+  },
+  "near-V63": {
+   "job": "Medical Express Ambulance Service (MedEx) — Ambulance Accounts Receivable Specialist",
+   "on": "2026-12-17",
+   "source": "HiringCafe: posted December 17, 2026"
+  },
+  "near-V64": {
+   "job": "Wheaton Eye Clinic — Patient Billing, Entry Level",
+   "on": "2026-12-17",
+   "source": "Built In Chicago: posted December 17, 2026"
+  },
+  "near-V65": {
+   "job": "Silver Cross Hospital — Patient Service Representative, Oncology",
+   "on": "2026-12-08",
+   "source": "Silver Cross Hospital’s own posting: posted December 8, 2026"
+  },
+  "stretch-V66": {
+   "job": "Optum (UnitedHealth Group) — Collections Representative (pharmacy accounts)",
+   "on": "2026-12-18",
+   "source": "Optum’s own posting: posted December 18, 2026"
+  },
+  "stretch-V67": {
+   "job": "Optum (UnitedHealth Group) — Senior Billing Representative (hospital claims)",
+   "on": "2026-12-21",
+   "source": "Optum’s own posting: posted December 21, 2026"
+  },
+  "stretch-V68": {
+   "job": "U.S. Bank — Bilingual Relationship Banker 1 (Spanish)",
+   "on": "2026-12-22",
+   "source": "U.S. Bank’s own posting: posted December 22, 2026"
+  },
+  "stretch-V69": {
+   "job": "Will County Health Department — Customer Service Specialist, Community Health Center (CHC/031)",
+   "on": "2026-12-21",
+   "source": "Will County Health Department’s own posting: posted December 21, 2026"
+  },
+  "near-V66": {
+   "job": "Centier Bank — Staff Accountant",
+   "on": "2026-12-17",
+   "source": "Centier Bank’s own posting: posted December 17, 2026"
+  },
+  "stretch-V70": {
+   "job": "Zurich North America — Claims Specialist I, Auto Property Damage",
+   "on": "2026-12-09",
+   "source": "Zurich North America’s own posting: posted December 9, 2026"
+  },
+  "strong-V57": {
+   "job": "Reyes Coca-Cola Bottling — Cash Applications Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "strong-V58": {
+   "job": "Healthcare Linen Services Group — Cash Application Specialist",
+   "on": "2026-12-16",
+   "source": "HiringCafe: posted December 16, 2026"
+  },
+  "near-V67": {
+   "job": "Corpay — Cash Application Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "near-V68": {
+   "job": "Quest Diagnostics — Customer Service Representative II – Bilingual (English/Spanish)",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "strong-V59": {
+   "job": "Abatix — Sales Support Specialist / Order Entry",
+   "between": [
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "source": "HiringCafe on December 22: posted 2 weeks ago"
+  },
+  "near-V69": {
+   "job": "UniFirst — Customer Service Representative",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "stretch-V71": {
+   "job": "Wheaton Eye Clinic — Payment Posting Specialist",
+   "on": "2026-12-18",
+   "source": "HiringCafe: posted December 18, 2026"
+  },
+  "near-V70": {
+   "job": "C.H. Robinson — Associate Commercial Invoicing Representative",
+   "on": "2026-12-16",
+   "source": "HiringCafe: posted December 16, 2026"
+  },
+  "near-V71": {
+   "job": "Transformations Care Network — Revenue Cycle Cash Application Specialist",
+   "on": "2026-12-16",
+   "source": "HiringCafe: posted December 16, 2026"
+  },
+  "near-V72": {
+   "job": "AEG Vision — RCM Billing & Collections Specialist",
+   "between": [
+    "2026-12-02",
+    "2026-12-08"
+   ],
+   "source": "HiringCafe on December 22: posted 2 weeks ago"
+  },
+  "near-V73": {
+   "job": "Trusted Doctors — Medical Billing Insurance Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "HiringCafe on December 22: posted 1 week ago"
+  },
+  "strong-V60": {
+   "job": "Taconic Biosciences — Order Management Specialist II",
+   "on": "2026-12-17",
+   "source": "HiringCafe: posted December 17, 2026"
+  },
+  "strong-V61": {
+   "job": "STERIS — Fully Remote Region Specialist – Spanish/English Bilingual",
+   "on": "2026-12-22",
+   "source": "HiringCafe: posted December 22, 2026"
+  },
+  "stretch-V72": {
+   "job": "Liquidity Services (GovDeals) — Bilingual Operational Support Representative",
+   "on": "2026-12-18",
+   "source": "HiringCafe: posted December 18, 2026"
+  },
+  "stretch-V73": {
+   "job": "Jones Day — Billing Specialist",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V74": {
+   "job": "Liberty Personnel Services — Billing Coordinator (law firm)",
+   "on": "2026-12-19",
+   "source": "LinkedIn: posted December 19, 2026"
+  },
+  "stretch-V91": {
+   "job": "Plona Partners — Billing Specialist (law firm)",
+   "on": "2026-11-03",
+   "source": "Recruiter’s site: posted November 3, 2026"
+  },
+  "stretch-V75": {
+   "job": "Greenberg Traurig — Legal Billing Specialist",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "stretch-V76": {
+   "job": "AMS Staffing — Billing Coordinator (legal or professional services)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "strong-V62": {
+   "job": "Jackson Lewis P.C. — Billing Appeals Specialist",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V77": {
+   "job": "Quarles & Brady — Senior Billing Coordinator",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V78": {
+   "job": "Grant Thornton — Billing Senior Associate",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "strong-V63": {
+   "job": "Lucas James Talent Partners — Accounts Receivable Specialist (lead level)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V79": {
+   "job": "CFS (Creative Financial Staffing) — Senior Billing Analyst",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V80": {
+   "job": "Plona Partners — Senior Billing Coordinator (law firm)",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V81": {
+   "job": "SNI Financial — Senior Billing Specialist (law firm)",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "near-V74": {
+   "job": "Bank of America — Credit Support Associate – Commercial Credit",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V75": {
+   "job": "Bank of America — Commercial Credit Analyst",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V82": {
+   "job": "Belay Diagnostics — Reimbursement Specialist – Payment Posting",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "near-V76": {
+   "job": "DXP Enterprises — Customer Service Representative",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "stretch-V84": {
+   "job": "NewCold — Junior Customer Service Specialist",
+   "between": [
+    "2026-12-09",
+    "2026-12-15"
+   ],
+   "source": "LinkedIn on December 22: posted 1 week ago"
+  },
+  "near-V77": {
+   "job": "Easy Street JD&S — Forklift Sales Support Coordinator",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V78": {
+   "job": "Abbott — Sales Analyst II (Bilingual Spanish)",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "bridge-V29": {
+   "job": "McHugh Construction — Project Accountant",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "bridge-V30": {
+   "job": "CyberCoders — Staff Accountant – Manufacturing",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "stretch-V85": {
+   "job": "Ally — Admin – Loan Closing",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "stretch-V86": {
+   "job": "Loop — Client Operations Associate I",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "strong-V64": {
+   "job": "Choco — Customer Care Associate",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "stretch-V88": {
+   "job": "Northern Trust — Client Servicing Development Associate",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
+  },
+  "near-V79": {
+   "job": "Zenith American Solutions — Eligibility & Enrollment Processor 2",
+   "on": "2026-12-21",
+   "source": "LinkedIn: posted December 21, 2026"
+  },
+  "stretch-V89": {
+   "job": "First Financial Group — Wealth Management Administrator",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V80": {
+   "job": "NSI Group — Purchasing and Logistics Specialist",
+   "on": "2026-12-18",
+   "source": "LinkedIn: posted December 18, 2026"
+  },
+  "near-V81": {
+   "job": "Follett Higher Education — Buyer Assistant",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "strong-V65": {
+   "job": "Lendr — Third-Party Agency Specialist (collections)",
+   "on": "2026-11-30",
+   "source": "SimplyHired: posted November 30, 2026"
+  },
+  "near-V82": {
+   "job": "Chicago Pediatric Dentistry and Orthodontics — Dental Billing Specialist",
+   "on": "2026-11-24",
+   "source": "SimplyHired: posted November 24, 2026"
+  },
+  "bridge-V31": {
+   "job": "Generations College — Senior Staff Accountant",
+   "on": "2026-12-19",
+   "source": "SimplyHired: posted December 19, 2026"
+  },
+  "near-V83": {
+   "job": "CorroHealth — Customer Service Representative (patient accounts)",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "near-V84": {
+   "job": "Midwest Foods — Customer Service Representative, Evening Shift",
+   "on": "2026-12-21",
+   "source": "SimplyHired: posted December 21, 2026"
+  },
+  "near-V85": {
+   "job": "Kreg Therapeutics — Customer Service Representative (2nd shift)",
+   "on": "2026-12-17",
+   "source": "SimplyHired: posted December 17, 2026"
+  },
+  "near-V86": {
+   "job": "EssilorLuxottica — Customer Service Representative (1st shift)",
+   "on": "2026-12-22",
+   "source": "SimplyHired: posted December 22, 2026"
+  },
+  "near-V87": {
+   "job": "IPG (Intertape Polymer Group) — Customer Sales Support Representative (Polyair)",
+   "on": "2026-12-17",
+   "source": "SimplyHired: posted December 17, 2026"
+  },
+  "bridge-V32": {
+   "job": "dbHMS — Project Accountant",
+   "on": "2026-12-14",
+   "source": "SimplyHired: posted December 14, 2026"
+  },
+  "bridge-V33": {
+   "job": "EXP — Project Accountant",
+   "on": "2026-11-17",
+   "source": "SimplyHired: posted November 17, 2026"
+  },
+  "near-V88": {
+   "job": "Shriners Children’s — Patient Access Representative",
+   "on": "2026-12-17",
+   "source": "SimplyHired: posted December 17, 2026"
+  },
+  "bridge-V34": {
+   "job": "American Medical Association — Financial Analyst I",
+   "on": "2026-12-20",
+   "source": "LinkedIn: posted December 20, 2026"
+  },
+  "near-V89": {
+   "job": "DNOW — Sales Service Representative (quotes and orders)",
+   "on": "2026-12-22",
+   "source": "LinkedIn: posted December 22, 2026"
+  },
+  "near-V90": {
+   "job": "Gypsum Management and Supply (GMS) — Inside Sales",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "near-V91": {
+   "job": "USLI — Claims Examiner or Associate Claims Examiner (liability)",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "bridge-V35": {
+   "job": "LaSalle Intelligent Solutions (recruiter) — Payroll Specialist",
+   "on": "2026-12-16",
+   "source": "LinkedIn: posted December 16, 2026"
+  },
+  "bridge-V36": {
+   "job": "Prairie Consulting Services (recruiter) — Payroll Specialist (contract to hire)",
+   "on": "2026-12-17",
+   "source": "LinkedIn: posted December 17, 2026"
   }
  }
 }

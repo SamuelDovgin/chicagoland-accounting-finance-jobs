@@ -17,6 +17,9 @@ What it enforces, for every job:
   - listed keywords really appear in the résumé text and are terms from the listing, not filler words
   - "add if true" lines and gap keys use only the open confirmation keys (not the confirmed ones)
   - no side note counts him out of a job ("long shot", "falls short", "a likelier route" and the like)
+  - nothing says he is a student: no enrollment, classes, coursework or "in college" in the headline, summary, aim,
+    skills or bullets (December 22, 2026), and no side note asks him to say it. The Education entry is the only place
+    the college appears; an aim may name a college or a "Student Accounts" title when that is the employer or the job
   - nothing that identifies the candidate (checked against private/identifiers.txt when that file exists)
 """
 import json, re, sys
@@ -74,6 +77,10 @@ OPT_SOFTWARE = BANNED[:23]
 # Phrases that use a banned word but state a confirmed fact; blanked out before the banned-term check.
 ALLOW = [r'billing disputes?', r'(past[- ]due|overdue|open|unpaid|outstanding|disputed) invoices?', r'payments? (applied )?to (open |outstanding |customer )?invoices',
          r'invoices? disputes?']
+# The résumé leads with experience. He is never described as a student (December 22, 2026).
+STUDENT = re.compile(r'\benroll?(ed|ment)\b|\bstudents?\b|in school\b|community college|\bcolleges?\b|coursework|\bclass(es|work)\b|semester|freshman|sophomore|undergraduate|currently (studying|attending|pursuing)|working toward', re.I)
+STUDENT_AIM = re.compile(r'\benrolled\b|in school\b|coursework|\bclass(es|work)\b|semester|undergraduate|currently (studying|attending|pursuing)|(as|while) an? .{0,30}student|(college|university) student|working toward', re.I)
+STUDENT_NOTE = re.compile(r'(current(ly)?|community college) enroll(ed|ment)|(name|naming|mention|noting|state) .{0,30}(enrollment|community college)|enrolled in (community )?college|community college (is )?(under way|in progress)', re.I)
 DISCOURAGE = re.compile(r'long ?shot|likelier route|likelier path|unlikely|short of the|falls? short|not a fit|apply elsewhere|consider (other|skipping)|well short|senior role .{0,40} he (does not|doesn.t) have', re.I)
 
 def words(s): return len(re.findall(r"[^\s|]+", s or ''))
@@ -155,6 +162,12 @@ def main():
         notes = ' \n '.join([o['fit'], o['ev']] + list(o['met']) + [g.get('g', '') + ' ' + g.get('how', '') for g in o['gaps'] if isinstance(g, dict)] + list(o['screen']))
         m = DISCOURAGE.search(notes)
         if m: E(i, f'side note counts him out: "{m.group(0)}" …{notes[max(0, m.start()-60):m.end()+40]!r}')
+        m = STUDENT.search(o['head'] + ' \n ' + base)
+        if m: E(i, f'says or implies he is a student in head/sum/skills/bullets: "{m.group(0)}"')
+        m = STUDENT_AIM.search(o['aim'])
+        if m: E(i, f'aim says he is a student: "{m.group(0)}"')
+        m = STUDENT_NOTE.search(notes)
+        if m: E(i, f'side note leans on enrollment: "{m.group(0)}" …{notes[max(0, m.start()-50):m.end()+30]!r}')
         d = check_digits(base)
         if d: E(i, f'numbers not in the source résumé: {d}')
         alltext = json.dumps(o, ensure_ascii=False)

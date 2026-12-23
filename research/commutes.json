@@ -1,8 +1,8 @@
 {
  "about": "How far each place named on a card is from Tinley Park, and the usual weekday morning drive. tools/build_site.py reads this and writes a (~N mi) note after each place in a card’s location line; hovering over or tapping the note shows the drive time. One entry per place; Chicago addresses outside downtown have their own entries.",
  "from": "Tinley Park, IL",
- "checked": "2026-12-14",
- "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026; the places added on December 12 and December 14 were looked up the same way for 7:30 AM on Wednesday, December 16, 2026. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
+ "checked": "2026-12-22",
+ "method": "Google Maps driving directions from Tinley Park, IL to each place, departing at 7:30 AM on Wednesday, December 9, 2026; the places added on December 12 and December 14 were looked up the same way for 7:30 AM on Wednesday, December 16, 2026, and those added on December 22 for 7:30 AM on Wednesday, January 6, 2027. drive_min is the single drive time Google shows for that departure; drive_range is the “typically …” range it gives for the fastest route, drive_miles that route’s length and via its main roads. miles is the straight-line distance between the points Google used for Tinley Park and the place, shown on the page rounded to the nearest mile. Plain “Chicago” means downtown (the Loop). Tinley Park itself is shown as “in town”, with no lookup.",
  "chicago_spots": {
   "8430 W Bryn Mawr": "Chicago (O’Hare)",
   "53rd and Pulaski": "Chicago (53rd and Pulaski)",
@@ -26,7 +26,17 @@
   "10347 S Ewing": "Chicago (East Side)",
   "4136 S California": "Chicago (Brighton Park)",
   "7134 W 65th": "Chicago (60638)",
-  "Rush University Medical Center": "Chicago (Medical District)"
+  "Rush University Medical Center": "Chicago (Medical District)",
+  "3700 W 103rd": "Chicago (Mount Greenwood)",
+  "4313 S Cottage Grove": "Chicago (Bronzeville)",
+  "2525 S Michigan": "Chicago (Near South Side)",
+  "2919 S Western": "Chicago (Lower West Side)",
+  "980 N Michigan": "Chicago (Near North Side)",
+  "5801 N Tripp": "Chicago (North Tripp Ave)",
+  "S Pulaski Rd (60632)": "Chicago (53rd and Pulaski)",
+  "2133 W Lexington": "Chicago (Medical District)",
+  "Irving Park": "Chicago (Irving Park)",
+  "60637": "Chicago (Hyde Park)"
  },
  "places": {
   "Addison": {
@@ -1496,6 +1506,176 @@
    "drive_min": 60,
    "drive_range": "50 min to 1 hr 10 min",
    "drive_miles": 48.2,
+   "via": "I-80 W"
+  },
+  "Munster": {
+   "google_place": "Munster, Indiana 46321",
+   "lat": 41.5644798,
+   "lng": -87.5125412,
+   "miles": 14.5,
+   "drive_min": 22,
+   "drive_range": "18–26 min",
+   "drive_miles": 18.1,
+   "via": "I-80 E"
+  },
+  "Glendale Heights": {
+   "google_place": "Glendale Heights, Illinois",
+   "lat": 41.917519,
+   "lng": -88.0813813,
+   "miles": 28.0,
+   "drive_min": 60,
+   "drive_range": "50 min to 1 hr 20 min",
+   "drive_miles": 41.5,
+   "via": "I-355 N"
+  },
+  "Evergreen Park": {
+   "google_place": "Evergreen Park, Illinois 60805",
+   "lat": 41.7205889,
+   "lng": -87.7017175,
+   "miles": 11.2,
+   "drive_min": 35,
+   "drive_range": "24–45 min",
+   "drive_miles": 19.1,
+   "via": "I-57 N"
+  },
+  "Morton Grove": {
+   "google_place": "Morton Grove, Illinois 60053",
+   "lat": 42.0405852,
+   "lng": -87.7825621,
+   "miles": 32.3,
+   "drive_min": 90,
+   "drive_range": "1 hr 10 min to 2 hr",
+   "drive_miles": 50.7,
+   "via": "I-294 N"
+  },
+  "Cicero": {
+   "google_place": "Cicero, Illinois",
+   "lat": 41.8494148,
+   "lng": -87.7466746,
+   "miles": 19.2,
+   "drive_min": 65,
+   "drive_range": "50 min to 1 hr 40 min",
+   "drive_miles": 26.7,
+   "via": "US-45 N/LaGrange Rd and I-55 N"
+  },
+  "Burbank": {
+   "google_place": "Burbank, Illinois 60459",
+   "lat": 41.7467619,
+   "lng": -87.760738,
+   "miles": 12.1,
+   "drive_min": 30,
+   "drive_range": "22–50 min",
+   "drive_miles": 13.0,
+   "via": "S Harlem Ave"
+  },
+  "Forest Park": {
+   "google_place": "Forest Park, Illinois",
+   "lat": 41.8794758,
+   "lng": -87.81367,
+   "miles": 21.2,
+   "drive_min": 65,
+   "drive_range": "50 min to 1 hr 25 min",
+   "drive_miles": 39.5,
+   "via": "I-294 N"
+  },
+  "Villa Park": {
+   "google_place": "Villa Park, Illinois",
+   "lat": 41.8897519,
+   "lng": -87.9889543,
+   "miles": 24.1,
+   "drive_min": 60,
+   "drive_range": "45 min to 1 hr 30 min",
+   "drive_miles": 29.4,
+   "via": "S Harlem Ave and I-294 N"
+  },
+  "Chicago (Mount Greenwood)": {
+   "google_place": "3700 W 103rd St, Chicago, IL 60655",
+   "lat": 41.7069103,
+   "lng": -87.7161177,
+   "miles": 10.1,
+   "drive_min": 28,
+   "drive_range": "22–40 min",
+   "drive_miles": 18.3,
+   "via": "I-57 N"
+  },
+  "Chicago (Bronzeville)": {
+   "google_place": "4313 S Cottage Grove Ave, Chicago, IL 60653",
+   "lat": 41.8164288,
+   "lng": -87.6062025,
+   "miles": 19.4,
+   "drive_min": 50,
+   "drive_range": "40 min to 1 hr 5 min",
+   "drive_miles": 26.5,
+   "via": "I-57 N"
+  },
+  "Chicago (Near South Side)": {
+   "google_place": "2525 S Michigan Ave, Chicago, IL 60616",
+   "lat": 41.8470142,
+   "lng": -87.6209711,
+   "miles": 20.9,
+   "drive_min": 55,
+   "drive_range": "45 min to 1 hr 15 min",
+   "drive_miles": 28.4,
+   "via": "I-57 N"
+  },
+  "Chicago (Lower West Side)": {
+   "google_place": "2919 S Western Ave, Chicago, IL 60608",
+   "lat": 41.8394493,
+   "lng": -87.6847733,
+   "miles": 19.2,
+   "drive_min": 60,
+   "drive_range": "50 min to 1 hr 25 min",
+   "drive_miles": 30.9,
+   "via": "I-57 N"
+  },
+  "Chicago (Near North Side)": {
+   "google_place": "980 N Michigan Ave, Chicago, IL 60611",
+   "lat": 41.9006662,
+   "lng": -87.6245589,
+   "miles": 24.2,
+   "drive_min": 70,
+   "drive_range": "55 min to 1 hr 50 min",
+   "drive_miles": 32.1,
+   "via": "I-57 N"
+  },
+  "Chicago (North Tripp Ave)": {
+   "google_place": "5801 N Tripp Ave, Chicago, IL 60646",
+   "lat": 41.9860903,
+   "lng": -87.7336129,
+   "miles": 28.7,
+   "drive_min": 90,
+   "drive_range": "1 hr 10 min to 2 hr",
+   "drive_miles": 41.1,
+   "via": "I-57 N and I-90 W/I-94 W"
+  },
+  "East Hazel Crest": {
+   "google_place": "East Hazel Crest, Illinois",
+   "lat": 41.5754519,
+   "lng": -87.6461965,
+   "miles": 7.6,
+   "drive_min": 16,
+   "drive_range": "12–20 min",
+   "drive_miles": 11.7,
+   "via": "I-80 E"
+  },
+  "Chicago (Irving Park)": {
+   "google_place": "Irving Park, Chicago, Illinois",
+   "lat": 41.9538335,
+   "lng": -87.7193277,
+   "miles": 26.6,
+   "drive_min": 80,
+   "drive_range": "1 hr to 1 hr 50 min",
+   "drive_miles": 37.4,
+   "via": "I-57 N and I-90 W/I-94 W"
+  },
+  "Shorewood": {
+   "google_place": "Shorewood, Illinois",
+   "lat": 41.5200305,
+   "lng": -88.2017293,
+   "miles": 21.4,
+   "drive_min": 35,
+   "drive_range": "28–45 min",
+   "drive_miles": 26.0,
    "via": "I-80 W"
   }
  }

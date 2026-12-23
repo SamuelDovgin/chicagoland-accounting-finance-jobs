@@ -12,9 +12,11 @@ Walked through on December 5, 2026 (145 job cards) and December 6, 2026 (nine mo
 
 **Cards added December 15, 2026.** A reading of the five employer job sites the December 14 search could not open (Great Lakes Credit Union, Old National Bank, First American Bank, JPMorganChase and Rush) added 12 cards. None of their applications has been opened; each is listed under [Cards added December 15, 2026](#cards-added-december-15-2026) at the end, in the site’s order, with the place it took that day.
 
+**Cards added December 22, 2026.** A new search of LinkedIn, SimplyHired, HiringCafe, Built In Chicago, public-sector job sites and employer career pages added 279 cards. None of their applications has been opened; each is listed under [Cards added December 22, 2026](#cards-added-december-22-2026) at the end, in the site’s order, with the place it took that day.
+
 The same records are in [application-audit.json](application-audit.json) (source of truth) and [application-audit.csv](application-audit.csv) (one row per card). On the site, every job card has an **Online application: questions and résumé** section with the same information.
 
-[At a glance](#at-a-glance) · [Application systems](#application-systems) · [Steps you will have to do yourself](#steps-you-will-have-to-do-yourself) · [Questions that keep coming up](#questions-that-keep-coming-up) · [What to have ready](#what-to-have-ready) · [Changes made to the cards](#changes-made-to-the-cards) · [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Cards added December 8, 2026](#cards-added-december-8-2026) · [Cards added December 12, 2026](#cards-added-december-12-2026) · [Cards added December 14, 2026](#cards-added-december-14-2026) · [Cards added December 15, 2026](#cards-added-december-15-2026)
+[At a glance](#at-a-glance) · [Application systems](#application-systems) · [Steps you will have to do yourself](#steps-you-will-have-to-do-yourself) · [Questions that keep coming up](#questions-that-keep-coming-up) · [What to have ready](#what-to-have-ready) · [Changes made to the cards](#changes-made-to-the-cards) · [Strong fit](#strong-fit) · [Stretch jobs](#stretch-jobs) · [Degree bridge](#degree-bridge) · [Near misses](#near-misses) · [Cards added December 8, 2026](#cards-added-december-8-2026) · [Cards added December 12, 2026](#cards-added-december-12-2026) · [Cards added December 14, 2026](#cards-added-december-14-2026) · [Cards added December 15, 2026](#cards-added-december-15-2026) · [Cards added December 22, 2026](#cards-added-december-22-2026)
 
 ## At a glance
 
@@ -11725,3 +11727,3642 @@ Oak Park · Rush Oak Park Hospital (Patient Registration); overnight shift · $1
 - **Where the walk-through stopped**  Not walked through yet. This card was added on December 15, 2026 and its application has not been opened. Read the form before starting.
 
 **Application page**  [Open](<https://rushprod-lm01.cloud.infor.com:1444/lmghr/CandidateSelfService/controller.servlet?context.dataarea=lmghr&context.session.key.HROrganization=10&context.session.key.JobBoard=RUSHEXTERNAL&context.session.key.noheader=true>)
+
+## Cards added December 22, 2026
+
+Found on December 22 ([search log](search-2026-12-22.md)). The applications have not been opened. Where the posting page names the system it uses, that is noted; nothing was clicked past the posting.
+
+### Strong fit
+
+<a id="strong-v5"></a>
+
+#### Hunter Hamilton — Credit Analyst
+
+Addison · on-site (recruiter; employer not named) · $26–$29/hr · temp-to-hire, Monday to Friday, 8:00 a.m.–5:00 p.m. · S7 · Card `strong-V5`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502157365/>)
+
+<a id="strong-v2"></a>
+
+#### Robert Half — Accounts Receivable Specialist
+
+Downers Grove · work mode not stated (recruiter; employer not named) · $23–$30/hr plus bonus · full-time · S9 · Card `strong-V2`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503719072/>)
+
+<a id="strong-v3"></a>
+
+#### TOGA Technology — Accounting Clerk
+
+Naperville · work mode not stated · $55,000–$60,000/year (about $26–$29/hr) · full-time · S10 · Card `strong-V3`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504100842/>)
+
+<a id="strong-v4"></a>
+
+#### Sourcebooks — Accounts Receivable Specialist-SAP-S/4HANA
+
+Naperville or remote in Illinois · hybrid if in Naperville · $26–$27/hr · full-time, non-exempt · S11 · Card `strong-V4`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JazzHR (applytojob.com).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://sourcebooks.applytojob.com/apply/bS0vcewpTc/Accounts-Receivable-SpecialistSAPS4HANA>)
+
+<a id="strong-v52"></a>
+
+#### Motus — Accounts Receivable Analyst
+
+Remote (United States) · $28.85–$32.25/hr · hours not stated · S14 · Card `strong-V52`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-receivable-analyst-motus-united-states-gn289f16iio37uhe>)
+
+<a id="strong-v44"></a>
+
+#### Raco Steel Company (posted by Compass Business Solutions) — Sales Assistant (order entry and customer support)
+
+Markham · on-site · $23–$25/hr, with a possible year-end bonus · full-time · S16 · Card `strong-V44`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502940541/>)
+
+<a id="strong-v1"></a>
+
+#### Levata — Sales Support Specialist
+
+Remote to be confirmed (the posting says only “United States”) · $50,000/year (about $24/hr) plus a quarterly bonus · schedule not stated · S18 · Card `strong-V1`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Jobvite.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.jobvite.com/barcodesinc/job/ooe8Afw4>)
+
+<a id="strong-v24"></a>
+
+#### Intermedia — Credit & Collections Analyst
+
+Remote (United States) · $63,000–$74,000/year (about $30–$36/hr, Built In’s figure) · schedule not stated · A2 · Card `strong-V24`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/credit-collections-analyst/13670210>)
+
+<a id="strong-v25"></a>
+
+#### Claritev — Analyst, Accounts Receivable
+
+Remote (United States) · $23–$25/hr · full-time, remote · A3 · Card `strong-V25`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/analyst-accounts-receivable-multiplan-inc-d-b-a-claritev-mclean-jg7kaqen4crw7xqx>)
+
+<a id="strong-v27"></a>
+
+#### Flanagan | Bilton — Billing Specialist
+
+Chicago · on-site · $50,000–$55,000/year to start (about $24–$26/hr) · full-time, Monday to Friday, 9 a.m.–5 p.m. · A7 · Card `strong-V27`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/billing-specialist/13655766>)
+
+<a id="strong-v11"></a>
+
+#### O’Hagan Meyer — Cash Application Specialist
+
+Chicago · work mode not stated · $56,600–$65,000/year ($27–$31/hr) · full-time, Monday to Friday; must be available for overtime · A10 · Card `strong-V11`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503116067/>)
+
+<a id="strong-v7"></a>
+
+#### CDW — Order Management Specialist
+
+Remote (United States) · $22.47–$38.27/hr · full-time; some nights or weekends as needed · A12 · Card `strong-V7`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://cdw.wd5.myworkdayjobs.com/en-US/Careers/job/Order-Management-Specialist_R26_00003810>)
+
+<a id="strong-v23"></a>
+
+#### James Hardie Building Products — Customer Account Representative
+
+Chicago · work mode not stated · $22–$27/hr · schedule not stated · A15 · Card `strong-V23`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/oInIA9qJWnxfvtcQuU12Gna_Mp2tgP5EVeZr9p9f6fRFLpbTwU-rBA>)
+
+<a id="strong-v6"></a>
+
+#### Panduit — Product Support Specialist
+
+Tinley Park (in town) · hybrid · $22–$26/hr · full-time, days · A18 · Card `strong-V6`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://panduit.wd1.myworkdayjobs.com/en-US/International/job/Product-Support-Specialist_R-30556>)
+
+<a id="strong-v8"></a>
+
+#### Emery Jensen Distribution (Ace Hardware) — Key Account Support Associate
+
+Oak Brook · hybrid (at least 4 days a week in the office) · $55,000–$65,000/year (about $26–$31/hr) · full-time · A22 · Card `strong-V8`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://acehardware.wd1.myworkdayjobs.com/en-US/External/job/Key-Account-Support-Associate_REQ-35182-1>)
+
+<a id="strong-v42"></a>
+
+#### Fellowes — Senior Customer Service Specialist, Interiors
+
+Itasca · hybrid (Monday to Thursday in the office) · $27–$30/hr · eight-hour shifts between 7 a.m. and 6 p.m. · A23 · Card `strong-V42`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Fellowes careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.fellowes.com/jobs/18429890-senior-customer-service-specialist-interiors>)
+
+<a id="strong-v61"></a>
+
+#### STERIS — Fully Remote Region Specialist – Spanish/English Bilingual
+
+Remote (the posting is filed under Mentor, Ohio) · $52,250–$62,000/year (about $25–$30/hr) plus a possible bonus · full-time · A25 · Card `strong-V61`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/fully-remote-region-specialist-spanish-english-bilingual-57723-steris-dd6jo0y8n6i7iwa9>)
+
+<a id="strong-v46"></a>
+
+#### Crowell & Moring — Billing Coordinator
+
+Chicago · work mode not stated · $70,000–$110,000/year in Chicago (about $34–$53/hr) · hours not stated · A29 · Card `strong-V46`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/SFqF3jEEhlpNCIANo8mBf4CdV5jQkZD2Bzzx8HFxauFD-Xgq23X2Og>)
+
+<a id="strong-v62"></a>
+
+#### Jackson Lewis P.C. — Billing Appeals Specialist
+
+Chicago · work mode not stated · $33.41–$39/hr · full-time · A30 · Card `strong-V62`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4468148501/>)
+
+<a id="strong-v9"></a>
+
+#### Jones Day — Billing Assistant - Law Firm
+
+Chicago · work mode not stated · $60,000–$75,000/year (about $29–$36/hr) · full-time · A36 · Card `strong-V9`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504828102/>)
+
+<a id="strong-v10"></a>
+
+#### Polsinelli — Electronic Billing Operations Assistant
+
+Chicago · work mode not stated (some flexible arrangements) · $65,000–$75,000/year (about $31–$36/hr) · full-time · A37 · Card `strong-V10`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505111452/>)
+
+<a id="strong-v26"></a>
+
+#### Forbright Bank — Senior Associate, Servicing and Collections
+
+Remote (United States) · $62,000–$70,000/year (about $30–$34/hr) · schedule not stated · A39 · Card `strong-V26`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/senior-associate-servicing-and-collections/13683955>)
+
+<a id="strong-v16"></a>
+
+#### LaSalle Intelligent Solutions — Accounts Receivable Analyst
+
+Wood Dale · on-site (recruiter; employer not named) · $25–$30/hr · contract-to-hire · A42 · Card `strong-V16`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503711517/>)
+
+<a id="strong-v17"></a>
+
+#### Connect Search — Accounts Receivable Specialist (contract-to-hire)
+
+Wood Dale · hybrid (Monday to Thursday on-site; recruiter, employer not named) · $30–$35/hr, then $65,000–$70,000/year if hired · contract-to-hire, 3 months or more · A43 · Card `strong-V17`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502950393/>)
+
+<a id="strong-v14"></a>
+
+#### Robert Half — Accounts Receivable Clerk
+
+Westmont · work mode not stated (recruiter; employer not named) · $50,000–$60,000/year (about $24–$29/hr) · full-time · A50 · Card `strong-V14`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4397348351/>)
+
+<a id="strong-v15"></a>
+
+#### Robert Half — Accounts Receivable Specialist
+
+Oakbrook Terrace · on-site (recruiter; employer not named) · $60,000–$70,000/year (about $29–$34/hr) · full-time, Monday to Friday, 8:00 a.m.–5:00 p.m. · A51 · Card `strong-V15`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503271349/>)
+
+<a id="strong-v12"></a>
+
+#### Daniels Health — Accounts Receivable Specialist Call Center
+
+Chicago · work mode not stated · $55,000–$65,000/year (about $26–$31/hr) · full-time, by phone · A63 · Card `strong-V12`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503761637/>)
+
+<a id="strong-v13"></a>
+
+#### Nelson (architecture and design) — Accounts Receivable Specialist
+
+Chicago · Loop (30 W Monroe St), or the Itasca office · some work from home · $45,000–$55,000/year (about $22–$26/hr) · schedule not stated · A66 · Card `strong-V13`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/accounts-receivable-specialist/13667953>)
+
+<a id="strong-v63"></a>
+
+#### Lucas James Talent Partners — Accounts Receivable Specialist (lead level)
+
+Remote · Chicago listed (recruiter for Precision Point Metrics) · $70,000–$85,000/year (about $34–$41/hr) · full-time · A68 · Card `strong-V63`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4499042272/>)
+
+<a id="strong-v22"></a>
+
+#### LeadingIT — Billing & AR Administrator
+
+Chicago · work mode not stated · $55,000–$75,000/year by ability (about $26–$36/hr) · full-time · A70 · Card `strong-V22`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/hmMF-cVpsgPgSWDor3xNuaZ5ePq-nr9j02om_zHJUjSpFvmutc5A-A>)
+
+<a id="strong-v54"></a>
+
+#### LeadingIT — Office & Finance Administrator (billing and collections)
+
+Naperville · work mode not stated · $55,000–$75,000/year (about $26–$36/hr) · full-time; applications are reviewed as positions open · A71 · Card `strong-V54`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/5hoB9RnsVAREBw0a-JHBgq9wDkwI0_3G0SoXRCQKmITghO9nfeF4nQ>)
+
+<a id="strong-v45"></a>
+
+#### Patch My PC — Billing & Receivables Specialist
+
+Remote (Illinois is on the list) · $45,000–$60,000/year (about $22–$29/hr) · full-time, remote · A73 · Card `strong-V45`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/9CuhS3f-szsTy6CbPIbrxd2FrgPS9urX3Mpi9te1opq8m_VIRiSLlw>)
+
+<a id="strong-v21"></a>
+
+#### Aramark — Operations Finance Coordinator
+
+Naperville · work mode not stated · $25–$27/hr · hours not stated · A76 · Card `strong-V21`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503930242/>)
+
+<a id="strong-v18"></a>
+
+#### Darwill — Accounts Receivable Billing Specialist
+
+Hillside · 11900 W Roosevelt Rd · work mode not stated · $50,000–$55,000/year (about $24–$26/hr) · full-time · A81 · Card `strong-V18`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504452859/>)
+
+<a id="strong-v53"></a>
+
+#### Inspira Financial — Billing Analyst
+
+Remote (Illinois is on the list; the office is in Oak Brook) · $27.45–$31.00/hr · hours not stated · A83 · Card `strong-V53`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4480577375/>)
+
+<a id="strong-v19"></a>
+
+#### RelaDyne LLC — Specialized Billing
+
+Chicago Heights · work mode not stated · $22–$24/hr · full-time · A85 · Card `strong-V19`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502033905/>)
+
+<a id="strong-v20"></a>
+
+#### Hawk Chevrolet Cadillac of Joliet — License & Title Clerk-Biller
+
+Joliet · work mode not stated · $22–$26/hr · full-time · A86 · Card `strong-V20`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/ub9BZ1_JWH9pTjARjiZU6DkQ7MRif6_HdEv6e8dPhvimgSKIDY7ing>)
+
+<a id="strong-v64"></a>
+
+#### Choco — Customer Care Associate
+
+Chicago · work mode not stated · $60,000–$70,000/year (about $29–$34/hr) · full-time · B2 · Card `strong-V64`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502422645/>)
+
+<a id="strong-v29"></a>
+
+#### RRD (RR Donnelley) — Legal eBilling Analyst
+
+Warrenville · work mode not stated · $18.99–$26.59/hr · full-time, Monday to Friday, 9–6 · B4 · Card `strong-V29`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503207927/>)
+
+<a id="strong-v65"></a>
+
+#### Lendr — Third-Party Agency Specialist (collections)
+
+Chicago · 60654 · hybrid · $45,000–$55,000/year (about $22–$26/hr) plus uncapped commission · full-time · B5 · Card `strong-V65`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/Y1tuBU8Xq_xZpldjEfWx8PHsiufco83XALjPicZ-DcyCYaN8URsmQQ>)
+
+<a id="strong-v41"></a>
+
+#### Ricondo & Associates — Billing Associate
+
+Chicago · work mode not stated · $46,000–$66,000/year (about $22–$32/hr) · full-time · B7 · Card `strong-V41`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4497671568/>)
+
+<a id="strong-v47"></a>
+
+#### Deibel Laboratories — Cash Receipts Specialist
+
+Remote (the listing names Sarasota, Florida; the posting lists no states) · $22–$24/hr · full-time, Monday to Friday, 8:30 a.m.–5:30 p.m. · B15 · Card `strong-V47`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/XvrIpMx9SlZRlMvZdSikjdsASkZnEw8HpaXlMbw6J2Hpgn2Fms5fyw>)
+
+<a id="strong-v57"></a>
+
+#### Reyes Coca-Cola Bottling — Cash Applications Specialist
+
+Niles · on-site · $22.02–$27.52/hr · full-time, days (9 a.m. start) · B16 · Card `strong-V57`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to iCIMS.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/cash-applications-specialist-reyes-coca-cola-bottling-niles-illinois-o66vex01by6307gq>)
+
+<a id="strong-v58"></a>
+
+#### Healthcare Linen Services Group — Cash Application Specialist
+
+St. Charles · on-site · $50,000–$60,000/year (about $24–$29/hr) · full-time · B17 · Card `strong-V58`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/cash-application-specialist-healthcare-linen-services-group-st-bh1keewzb1n0pz5j>)
+
+<a id="strong-v30"></a>
+
+#### Canteen North America — Accounting Coordinator (A/R)
+
+Chicago · work mode not stated · $22–$25/hr · full-time · B19 · Card `strong-V30`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502050783/>)
+
+<a id="strong-v31"></a>
+
+#### Levy — Accounting Coordinator - AP/AR
+
+Chicago · 980 N Michigan Ave · on-site · $22–$25/hr as LinkedIn shows it (the posting text has no pay) · full-time · B21 · Card `strong-V31`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505604741/>)
+
+<a id="strong-v43"></a>
+
+#### The Cary Company — Customer Success Associate
+
+Addison · on-site · $45,000–$55,000/year (about $22–$26/hr) plus an incentive plan · full-time · B25 · Card `strong-V43`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JazzHR (applytojob.com).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://thecarycompany.applytojob.com/apply/XBL4fSf5Pd/Customer-Experience-Customer-Success-Associate>)
+
+<a id="strong-v59"></a>
+
+#### Abatix — Sales Support Specialist / Order Entry
+
+West Chicago · on-site · $24–$27/hr · full-time · B26 · Card `strong-V59`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/sales-support-specialist-order-entry-abatix-west-chicago-illinois-uibl2v2p4vnbm6sb>)
+
+<a id="strong-v32"></a>
+
+#### Steiner Industries (Bunzl) — Customer Service Representative
+
+Chicago · 5801 N Tripp Ave, far north side · hybrid (3 days on-site) · $23.50–$27.50/hr · full-time, Monday to Friday, 8:00 a.m.–5:00 p.m. · B28 · Card `strong-V32`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502956671/>)
+
+<a id="strong-v49"></a>
+
+#### Duraco Specialty Tapes and Liners — Customer Care Representative
+
+Forest Park · hybrid · $21–$26/hr · full-time · B29 · Card `strong-V49`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4482136440/>)
+
+<a id="strong-v55"></a>
+
+#### ProAmpac — Customer Service Assistant (order entry)
+
+Franklin Park · on-site · $22–$25/hr · full-time, 7:30 a.m.–3:30 p.m. · B30 · Card `strong-V55`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503107613/>)
+
+<a id="strong-v38"></a>
+
+#### The Davey Tree Expert Company — Client Experience Coordinator
+
+Lombard · on-site (the posting’s heading says Downers Grove) · $22–$26/hr · full-time · B32 · Card `strong-V38`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Davey careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.davey.com/job/Client-Experience-Coordinator-Downers-Grove%2C-IL/232143-en_US>)
+
+<a id="strong-v39"></a>
+
+#### Sonova — Customer Support Specialist
+
+Aurora · on-site · $24–$28/hr plus commission and bonus eligibility · Monday to Friday, 9:30 a.m.–6:00 p.m. · B33 · Card `strong-V39`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Sonova careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.sonova.com/job/Aurora-%28IL%29-Customer-Support-Specialist/1457439933/>)
+
+<a id="strong-v51"></a>
+
+#### Wantuck Comfort Solutions — Customer Service Representative
+
+Chicago · address not shown · work mode not stated · $21–$26/hr · full-time, Monday to Friday, 9 a.m.–5:30 p.m. · B34 · Card `strong-V51`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/0ze2Conie6yLHVhCdBF8SZ2Su2AFv6_qCuDnda4icMZxRgsNpd5T7g>)
+
+<a id="strong-v48"></a>
+
+#### ServiceMac — Collections Specialist
+
+Remote (the listing names Fort Mill, South Carolina; the posting lists no states) · $22–$24/hr · full-time, 10 a.m.–7 p.m. Central with a rotating Saturday · B37 · Card `strong-V48`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/lw99u5eBNHv3dqnOhpr67M-v0oZBYd7VIuunogVrErh4qwz2va77Nw>)
+
+<a id="strong-v36"></a>
+
+#### Bishop Lifting Products — E-Commerce CSR & Order Management Specialist
+
+Remote (United States; the ideal candidate is in Salem, Oregon) · $23–$27/hr · schedule not stated · B40 · Card `strong-V36`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/e-commerce-csr-order-management-specialist/13847735>)
+
+<a id="strong-v60"></a>
+
+#### Taconic Biosciences — Order Management Specialist II
+
+Remote (no states listed) · $23–$28/hr · full-time · B41 · Card `strong-V60`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/order-management-specialist-ii-taconic-biosciences-united-states-bpt75extqjhjmpbw>)
+
+<a id="strong-v34"></a>
+
+#### VSP Vision Care — Senior Accounts Receivable Specialist
+
+Remote (United States) · $17.85–$28.88/hr · schedule set by division hours · B43 · Card `strong-V34`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/senior-accounts-receivable-specialist/13350471>)
+
+<a id="strong-v35"></a>
+
+#### UNFI (United Natural Foods) — Accounts Receivable Representative II - Remote
+
+Remote (United States) · $18.46–$33.51/hr · full-time, remote · B44 · Card `strong-V35`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/gsbp0sJ1vfsUgafefu-KVZ82kY6tV5PfHfqCBXvTZg_lbjlHp6BRTQ>)
+
+<a id="strong-v33"></a>
+
+#### Lakeshore Recycling Systems (LRS) — Billing Specialist
+
+Rosemont · on-site · $22–$28/hr · full-time · B53 · Card `strong-V33`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/billing-specialist/13828250>)
+
+<a id="strong-v56"></a>
+
+#### DSV — Billing Assistant
+
+Itasca · work mode not stated · $20.75–$27.75/hr · full-time · B54 · Card `strong-V56`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.dsv.com/job/Itasca-Billing-Assistant-IL-60143/1387064733/>)
+
+<a id="strong-v37"></a>
+
+#### Ebco Inc — Accounts Receivable Specialist
+
+Elgin · on-site · $50,000–$65,000/year (about $24–$31/hr) · full-time · B57 · Card `strong-V37`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-receivable-specialist-ebco-inc-elgin-illinois-ogk3r8x5hswyvwek>)
+
+### Stretch jobs
+
+<a id="stretch-v1"></a>
+
+#### Panduit — Administrative Assistant
+
+Tinley Park (in town) · hybrid · $25–$30/hr · full-time, days · S4 · Card `stretch-V1`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://panduit.wd1.myworkdayjobs.com/en-US/International/job/Administrative-Assistant_R-30460-1>)
+
+<a id="stretch-v2"></a>
+
+#### Huntington Bank — Customer Experience Banker
+
+Lemont · on-site (branch) · $23–$26/hr · full-time · S10 · Card `stretch-V2`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Lemont-IL/Customer-Experience-Banker--Lemont--IL_R0078654-1>)
+
+<a id="stretch-v16"></a>
+
+#### Fellowes — Corporate Accounts Receivable Supervisor
+
+Itasca · on-site Monday to Thursday, optional remote Friday · $80,000–$90,000/year (about $38–$43/hr) · hours not stated · A4 · Card `stretch-V16`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Fellowes careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.fellowes.com/jobs/18455837-corporate-accounts-receivable-supervisor>)
+
+<a id="stretch-v15"></a>
+
+#### SS&C Technologies — Account Administrator
+
+Chicago · hybrid · $65,000–$80,000/year (about $31–$38/hr) plus a possible bonus · full-time · A8 · Card `stretch-V15`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504173814/>)
+
+<a id="stretch-v78"></a>
+
+#### Grant Thornton — Billing Senior Associate
+
+Downers Grove · hybrid (at least 3 days a week in person) · $68,000–$90,000/year (about $33–$43/hr) plus a possible bonus · full-time · A9 · Card `stretch-V78`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4469780782/>)
+
+<a id="stretch-v77"></a>
+
+#### Quarles & Brady — Senior Billing Coordinator
+
+Chicago · work mode not stated · $34.85–$52.27/hr · full-time · A11 · Card `stretch-V77`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4487063852/>)
+
+<a id="stretch-v73"></a>
+
+#### Jones Day — Billing Specialist
+
+Chicago · work mode not stated · $80,000–$95,000/year (about $38–$46/hr) · full-time · A15 · Card `stretch-V73`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504807950/>)
+
+<a id="stretch-v74"></a>
+
+#### Liberty Personnel Services — Billing Coordinator (law firm)
+
+Chicago · hybrid (recruiter; law firm not named) · $70,000–$80,000/year (about $34–$38/hr) · full-time · A16 · Card `stretch-V74`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4486547528/>)
+
+<a id="stretch-v91"></a>
+
+#### Plona Partners — Billing Specialist (law firm)
+
+Chicago · hybrid, 3 days on site (recruiter; law firm not named) · $85,000–$95,000/year (about $41–$46/hr) plus overtime and bonus · full-time · A17 · Card `stretch-V91`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Bullhorn (the recruiter’s own job list).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://plonapartners.com/wp-content/plugins/bullhorn-oscp/#/jobs/3846>)
+
+<a id="stretch-v75"></a>
+
+#### Greenberg Traurig — Legal Billing Specialist
+
+Chicago · on-site · $34.80–$39.54/hr · full-time, overtime as needed · A18 · Card `stretch-V75`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4436172501/>)
+
+<a id="stretch-v76"></a>
+
+#### AMS Staffing — Billing Coordinator (legal or professional services)
+
+Chicago · Loop (60601) · hybrid, 3 days in the office (recruiter; employer not named) · $85,000–$95,000/year (about $41–$46/hr) · full-time · A19 · Card `stretch-V76`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502558696/>)
+
+<a id="stretch-v8"></a>
+
+#### Calamos Investments — Accounts Payable Specialist
+
+Naperville · work mode not stated · $50,000–$60,000/year (about $24–$29/hr) plus a possible bonus · full-time · A25 · Card `stretch-V8`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503781222/>)
+
+<a id="stretch-v10"></a>
+
+#### Illinois Department of Human Services — Public Aid Eligibility Assistant (Spanish)
+
+Blue Island · 3301 Wireton Rd · hybrid · $4,144–$5,429/month (about $24–$31/hr) plus bilingual pay · full-time, Monday to Friday, 8:30 a.m.–5:00 p.m.; closes December 23 · A28 · Card `stretch-V10`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to State of Illinois careers site (illinois.jobs2web.com; online only).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Blue-Island-PUBLIC-AID-ELIGIBILITY-ASSISTANT-IL-60406/1456331100/>)
+
+<a id="stretch-v11"></a>
+
+#### Illinois Department of Children and Family Services — Team Clerical (Office Associate)
+
+Chicago Heights · 211 Dixie Hwy · hybrid · $4,144–$5,429/month (about $24–$31/hr) · full-time, Monday to Friday, 8:30 a.m.–5:00 p.m.; closes December 30 · A29 · Card `stretch-V11`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to State of Illinois careers site (illinois.jobs2web.com; online only).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Chicago-Heights-TEAM-CLERICAL-IL-60411/1458748600/>)
+
+<a id="stretch-v12"></a>
+
+#### Illinois Department of Labor — Office Specialist
+
+Chicago · 115 S LaSalle St · hybrid (4 or 5 days a week in the office) · $4,568–$6,133/month (about $26–$35/hr) · full-time, Monday to Friday, 8:30 a.m.–5:00 p.m.; closes January 7 · A31 · Card `stretch-V12`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to State of Illinois careers site (illinois.jobs2web.com; online only).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Chicago-OFFICE-SPECIALIST-IL-60603/1460714200/>)
+
+<a id="stretch-v86"></a>
+
+#### Loop — Client Operations Associate I
+
+Chicago · on-site (4 or more days a week) · $60,000–$70,000/year (about $29–$34/hr) plus equity · full-time · A44 · Card `stretch-V86`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4434023801/>)
+
+<a id="stretch-v5"></a>
+
+#### Addus HomeCare — Accounts Payable Specialist
+
+Lisle · 801 Warrenville Road · hybrid (Tuesdays in the office) · $23–$26/hr · hours not stated · A50 · Card `stretch-V5`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503294499/>)
+
+<a id="stretch-v6"></a>
+
+#### Robert Half — Accounts Payable Clerk
+
+Westmont · work mode not stated (recruiter; employer not named) · $50,000–$63,000/year (about $24–$30/hr) · full-time · A51 · Card `stretch-V6`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503088738/>)
+
+<a id="stretch-v7"></a>
+
+#### ALDI — Domestic Inbound Accounts Payable Assistant
+
+Batavia · 1200 N Kirk Rd · hybrid (at least 2 days a week in the office) · $27/hr to start, rising to $29.75/hr in year four · full-time · A52 · Card `stretch-V7`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ALDI careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.aldi.us/job/batavia/supply-chain-assistant-domestic-inbound-accounts-payable-assistant/61/104443769008>)
+
+<a id="stretch-v14"></a>
+
+#### Pinnacle Care Providers — Financial Operations Analyst
+
+Chicago · work mode not stated · $65,000–$75,000/year (about $31–$36/hr) · full-time · A59 · Card `stretch-V14`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504898676/>)
+
+<a id="stretch-v13"></a>
+
+#### CFS (Creative Financial Staffing) — Expense Reimbursement Analyst
+
+Carol Stream · work mode not stated (recruiter; employer not named) · $65,000–$70,000/year (about $31–$34/hr) plus bonus · full-time · A62 · Card `stretch-V13`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503347322/>)
+
+<a id="stretch-v44"></a>
+
+#### Law Firm of Chicago IL — AP/AR Accountant
+
+Chicago · work mode not stated (the firm is not named) · $65,000–$80,000/year (about $31–$38/hr) plus a possible bonus · hours not stated · A63 · Card `stretch-V44`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/H5cZqItGYuILHWehpZXZEgXZGKhgY4fjnZ8kPhquPEpnOaED5NS6rA>)
+
+<a id="stretch-v46"></a>
+
+#### Conagra Brands — Sales Support Coordinator
+
+Chicago · hybrid (3 days in the office) · $69,000–$92,000/year (about $33–$44/hr) · hours not stated · A67 · Card `stretch-V46`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504094196/>)
+
+<a id="stretch-v84"></a>
+
+#### NewCold — Junior Customer Service Specialist
+
+Chicago · work mode not stated · $60,000–$80,000/year (about $29–$38/hr) · full-time · A70 · Card `stretch-V84`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503037322/>)
+
+<a id="stretch-v9"></a>
+
+#### Catholic Order of Foresters — Customer Service Specialist
+
+Naperville · work mode not stated · $26.50–$30/hr · full-time, 36.25 hours a week · A72 · Card `stretch-V9`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503258892/>)
+
+<a id="stretch-v45"></a>
+
+#### CPH Insurance — Insurance Customer Service Representative
+
+Chicago · Printers Row (60605) · hybrid · $55,000–$60,000/year (about $26–$29/hr) · full-time · A73 · Card `stretch-V45`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/zPQ5HyI9QUoIT9vsRKdiPMG7b-q0z_pC1fGG7LpFDrwYoLExPY4lBA>)
+
+<a id="stretch-v59"></a>
+
+#### Honeycomb Insurance — Customer Success Representative
+
+Chicago · Loop · hybrid (Tuesday to Thursday in the office) · $55,000/year (about $26/hr) plus stock options · hours not stated · A74 · Card `stretch-V59`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4486065664/>)
+
+<a id="stretch-v3"></a>
+
+#### The Symicor Group — Loan Operations Specialist
+
+Hickory Hills · on-site (recruiter; bank not named) · Up to $60,000/year (about $29/hr) plus a bonus · full-time · A80 · Card `stretch-V3`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workable.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://apply.workable.com/the-symicor-group-1/j/B7F89E9E00/>)
+
+<a id="stretch-v4"></a>
+
+#### Fifth Third Bank — Personal Banker Associate II
+
+Mokena · on-site (branch) · $43,680–$69,900/year (about $21–$34/hr) · full-time, flexible schedule; closes December 28 · A82 · Card `stretch-V4`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Mokena-IL/Personal-Banker-Associate-ll---Mokena_R75692>)
+
+<a id="stretch-v43"></a>
+
+#### NuMark Credit Union — Member Advisor II
+
+New Lenox · 951 E Lincoln Hwy · on-site (branch) · $23.50–$25/hr plus incentives · full-time · A83 · Card `stretch-V43`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://numarkcu.applicantpro.com/jobs/4311643>)
+
+<a id="stretch-v69"></a>
+
+#### Will County Health Department — Customer Service Specialist, Community Health Center (CHC/031)
+
+Joliet · 501 Ella Ave (the health department’s address) · work mode not stated · $46,694–$65,977/year (about $22–$32/hr) · full-time, Monday to Thursday 8:30–4:30, Friday 8–4; apply by December 30, 4:30 p.m. · A87 · Card `stretch-V69`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://willcountyhealth.org/customer-service-specialist-chc-031-2/>)
+
+<a id="stretch-v47"></a>
+
+#### Levata — Client Experience Specialist
+
+Chicago · work mode not stated · $58,000–$70,000/year (about $28–$34/hr) plus a 10% bonus · full-time · A90 · Card `stretch-V47`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Jobvite.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.jobvite.com/barcodesinc/job/od9cBfwT>)
+
+<a id="stretch-v85"></a>
+
+#### Ally — Admin – Loan Closing
+
+Downers Grove · work mode not stated · $52,000–$62,732.80/year (about $25–$30/hr) plus incentive pay · full-time · B2 · Card `stretch-V85`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4488621702/>)
+
+<a id="stretch-v26"></a>
+
+#### Metropolitan Family Services — Registration and Billing Specialist
+
+Wheaton · DuPage and Palos centers · work mode not stated · $47,000–$55,000/year (about $23–$26/hr) · full-time · B6 · Card `stretch-V26`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502019525/>)
+
+<a id="stretch-v38"></a>
+
+#### Advocate Health — Patient Service Representative (Immediate Care)
+
+Orland Park · 9550 W 167th St · on-site · $19.80–$29.70/hr · full-time, days that vary, with some 12-hour weekend shifts · B11 · Card `stretch-V38`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Advocate Health careers site (Apply Now leads to Workday).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.advocatehealth.org/job/24335227/>)
+
+<a id="stretch-v52"></a>
+
+#### UChicago Medicine AdventHealth — Consumer Access Specialist (bilingual)
+
+Bolingbrook · work mode not stated · $18.17–$29.06/hr · full-time, days with some weekends · B12 · Card `stretch-V52`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504384355/>)
+
+<a id="stretch-v28"></a>
+
+#### SJH Derm — Insurance AR Specialist
+
+La Grange · hybrid · From $26/hr · full-time · B14 · Card `stretch-V28`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/crcgSrAj3hxID6AQnjQDdXQFQUs0fvENhO5WaNp3OrlqNvcvLAXLvQ>)
+
+<a id="stretch-v48"></a>
+
+#### Doctors of Physical Therapy — Medical Collections Specialist (Epic)
+
+Plainfield · work mode not stated · From $23/hr · full-time, Monday to Friday, 8 a.m.–4:30 p.m. · B16 · Card `stretch-V48`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/gXAtH8iRxIWLRq2zze-nxpA6POi48cCKT48o6UVZuXS3BkvodJ5eEQ>)
+
+<a id="stretch-v35"></a>
+
+#### UChicago Medicine — Customer Service Representative – Associate
+
+Burr Ridge · 7955 S Cass Ave, Darien · on-site · $22.72–$26.50/hr · full-time, 40 hours, days · B22 · Card `stretch-V35`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Oracle Recruiting Cloud (UChicago Medicine career site).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7494>)
+
+<a id="stretch-v36"></a>
+
+#### UChicago Medicine — Patient Appointment Coordinator
+
+Burr Ridge · 150 Harvester Dr · on-site · $22.31–$27.65/hr · full-time, 8:30 a.m.–5:00 p.m. · B23 · Card `stretch-V36`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Oracle Recruiting Cloud (UChicago Medicine career site).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/8117>)
+
+<a id="stretch-v37"></a>
+
+#### UChicago Medicine — Medicaid Redetermination Specialist
+
+Chicago · 5841 S Maryland Ave, Hyde Park (60637) · hybrid (one week a month from home) · $59,200–$69,100/year (about $28–$33/hr) · full-time, Monday to Friday, 8 a.m.–4 p.m. · B24 · Card `stretch-V37`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Oracle Recruiting Cloud (UChicago Medicine career site).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7836>)
+
+<a id="stretch-v57"></a>
+
+#### Advocate Health — Financial Advocate
+
+Park Ridge · Advocate Lutheran General Hospital · on-site · $22.90–$34.35/hr · full-time, Monday to Friday, 8 a.m.–5 p.m. · B28 · Card `stretch-V57`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Advocate Health careers site (Apply Now leads to Workday).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.advocatehealth.org/job/24298071/>)
+
+<a id="stretch-v27"></a>
+
+#### Addison Group — Reimbursement Specialist
+
+Westchester · hybrid (about twice a month in the office after training; recruiter, employer not named) · $22–$26/hr, up to $27/hr with experience · full-time, Monday to Friday, starting between 6:30 and 8:30 a.m. · B33 · Card `stretch-V27`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4487029335/>)
+
+<a id="stretch-v51"></a>
+
+#### Terex Corporation — Service Coordinator
+
+Addison · on-site (the description also says Chicago) · $26–$31/hr · hours not stated, with some overtime · B40 · Card `stretch-V51`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502440797/>)
+
+<a id="stretch-v33"></a>
+
+#### Inspira Financial — Sales Support Specialist, Retirement & Wealth
+
+Remote (Illinois is on the list; the office is in Oak Brook) · $26.19–$29.00/hr · full-time · B42 · Card `stretch-V33`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP (myjobs.adp.com).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://myjobs.adp.com/inspiracareers/cx/job-listing>)
+
+<a id="stretch-v34"></a>
+
+#### Inspira Financial — Associate Relationship Manager, Retirement & Wealth
+
+Remote (Illinois is on the list; the office is in Oak Brook) · $26.19–$30.00/hr · full-time · B43 · Card `stretch-V34`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP (myjobs.adp.com).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://myjobs.adp.com/inspiracareers/cx/job-listing>)
+
+<a id="stretch-v50"></a>
+
+#### NBCUniversal — Account Services Representative
+
+Chicago · hybrid (Monday to Thursday in the office) · $55,000–$58,000/year (about $26–$28/hr), overtime eligible · hours not stated · B44 · Card `stretch-V50`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503739036/>)
+
+<a id="stretch-v18"></a>
+
+#### JPMorganChase — Virtual Banker II
+
+Chicago · work mode not shown · $22.50–$31.00/hr · schedule not shown · B51 · Card `stretch-V18`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783920>)
+
+<a id="stretch-v89"></a>
+
+#### First Financial Group — Wealth Management Administrator
+
+Oak Brook · on-site · $45,000–$55,000/year (about $24–$29/hr at 36 hours a week); LinkedIn’s header says $55,000–$70,000 · full-time · B52 · Card `stretch-V89`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502136737/>)
+
+<a id="stretch-v17"></a>
+
+#### Fifth Third Bank — Personal Banker I (Spanish preferred)
+
+Chicago · S Pulaski Rd (60632) · on-site (branch) · $43,680–$69,900/year (about $21–$34/hr) · full-time, flexible schedule; closes December 31 · B57 · Card `stretch-V17`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Chicago-IL/Personal-Banker-I---CHICAGO--IL--S-PULASKI-RD---Spanish-Speaking-Preferred-_R73668>)
+
+<a id="stretch-v68"></a>
+
+#### U.S. Bank — Bilingual Relationship Banker 1 (Spanish)
+
+Chicago · Irving Park branch · on-site · $23.89–$29.19/hr · full-time · B58 · Card `stretch-V68`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Chicago-IL/Bilingual-Relationship-Banker-1---Spanish--Irving-Park_2026-0039126>)
+
+<a id="stretch-v30"></a>
+
+#### Liberty Mutual — Auto Claims Desk Adjuster
+
+Naperville · hybrid (must live within 50 miles of the office) · $50,000–$76,000/year (about $24–$37/hr) · starts February 8, 2027 · B60 · Card `stretch-V30`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/auto-claims-desk-adjuster-hybrid-naperville/13133939>)
+
+<a id="stretch-v29"></a>
+
+#### CSAA Insurance Group — Auto Claims Adjuster
+
+Remote (Illinois is on the list) · $25–$34/hr · full-time; shifts can fall at any hour · B62 · Card `stretch-V29`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/auto-claims-adjuster-remote/13788976>)
+
+<a id="stretch-v31"></a>
+
+#### Travelers — Auto Physical Damage Claim Representative
+
+Downers Grove · work mode not stated · $56,600–$93,400/year (about $27–$45/hr) · full-time · B63 · Card `stretch-V31`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503314125/>)
+
+<a id="stretch-v60"></a>
+
+#### Travelers — Inside Auto Claim Representative Associate
+
+Downers Grove · work mode not stated · $44,300–$73,100/year (nationwide range, about $21–$35/hr) · full-time training program of 9–12 months · B64 · Card `stretch-V60`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501842681/>)
+
+<a id="stretch-v62"></a>
+
+#### Warrior Insurance Network — Auto Property Damage Claims Specialist
+
+Bedford Park or Oak Brook · on-site (hybrid considered with 5 or more years of claims experience) · $41,600–$75,000/year (an estimate, about $20–$36/hr) · hours not stated · B65 · Card `stretch-V62`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504158278/>)
+
+<a id="stretch-v70"></a>
+
+#### Zurich North America — Claims Specialist I, Auto Property Damage
+
+Schaumburg · hybrid · $49,500–$81,000/year (about $24–$39/hr) plus a possible 10% bonus · full-time · B67 · Card `stretch-V70`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://zurichna.jobs/schaumburg-il/claims-specialist-i-auto-pd/FDD0B2795F4047DF9CAAAC3450C43A5D/job/>)
+
+<a id="stretch-v19"></a>
+
+#### JPMorganChase — Quality Control Specialist IV (lending deal setup)
+
+Chicago · work mode not shown · $26.39–$36.05/hr · schedule not shown · B70 · Card `stretch-V19`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813819>)
+
+<a id="stretch-v88"></a>
+
+#### Northern Trust — Client Servicing Development Associate
+
+Chicago · work mode not stated · $43,200–$64,800/year (about $21–$31/hr) plus a possible bonus · full-time · B73 · Card `stretch-V88`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4420134836/>)
+
+<a id="stretch-v20"></a>
+
+#### Wintrust Financial — Electronic Services Specialist
+
+Rosemont · hybrid · $21.16–$27.40/hr · full-time; asks for flexible hours · B87 · Card `stretch-V20`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Electronic-Services-Specialist_262377>)
+
+<a id="stretch-v21"></a>
+
+#### Wintrust Financial — Treasury Management Specialist – Support
+
+Rosemont · hybrid · $21.16–$27.40/hr · full-time · B88 · Card `stretch-V21`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Treasury-Mgmt-Specialist-Support_262301>)
+
+<a id="stretch-v22"></a>
+
+#### Rockefeller Capital Management — Client Operations Associate
+
+Chicago · work mode not stated · $45,000–$90,000/year (about $22–$43/hr) plus possible variable pay · full-time · B89 · Card `stretch-V22`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501853961/>)
+
+<a id="stretch-v56"></a>
+
+#### Wintrust Financial — Treasury Management Specialist – Solutions
+
+Rosemont · on-site · $20.20–$26.44/hr · full-time · B90 · Card `stretch-V56`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://wintrust.wd1.myworkdayjobs.com/en-US/Search/job/Treasury-Mgmt-Specialist---Solutions_262333>)
+
+<a id="stretch-v39"></a>
+
+#### Old Second National Bank — Electronic Payments Rep (Wires)
+
+Aurora · 37 S River Street · on-site · $20.50–$27.50/hr · hours not stated · B93 · Card `stretch-V39`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Greenhouse.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.oldsecond.com/resources-services/current-opportunities?gh_jid=8232195003>)
+
+<a id="stretch-v53"></a>
+
+#### Lakeshore Recycling Systems — Specialist, Accounts Payable
+
+Rosemont · on-site · $21–$26/hr · hours not stated · B101 · Card `stretch-V53`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/specialist-accounts-payable/13863284>)
+
+<a id="stretch-v54"></a>
+
+#### Learning Care Group — Accounts Payable Coordinator
+
+Remote (United States), or in the Chicago office · $19.94–$25.90/hr · hours not stated; closes January 8 · B102 · Card `stretch-V54`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/accounts-payable-coordinator/13864810>)
+
+<a id="stretch-v55"></a>
+
+#### Leidos — Accounts Payable Processor
+
+Remote (United States) · $42,850–$77,550/year (about $21–$37/hr) · hours not stated · B103 · Card `stretch-V55`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/accounts-payable-processor/13722814>)
+
+<a id="stretch-v72"></a>
+
+#### Liquidity Services (GovDeals) — Bilingual Operational Support Representative
+
+Remote (no states listed; up to 10% travel) · $21.20–$25.40/hr · full-time · B105 · Card `stretch-V72`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to iCIMS.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/bilingual-operational-support-representative-liquidity-services-twsz6hmi49ofsvwu>)
+
+<a id="stretch-v66"></a>
+
+#### Optum (UnitedHealth Group) — Collections Representative (pharmacy accounts)
+
+Remote (United States; the posting names Dallas) · $18–$32/hr · full-time, Monday to Friday, an 8-hour shift between 7:30 a.m. and 5 p.m. Central · B108 · Card `stretch-V66`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.unitedhealthgroup.com/job/dallas/collections-representative/34088/104777455936>)
+
+<a id="stretch-v61"></a>
+
+#### Duly Health and Care — Research Billing and Finance Specialist
+
+Downers Grove · work mode not stated · $58,253–$87,379/year (about $28–$42/hr) · full-time, Monday to Friday, 8 a.m.–4:30 p.m. · B112 · Card `stretch-V61`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://dulyhealthandcare.wd1.myworkdayjobs.com/en-US/Duly/job/Downers-Grove-Illinois/Research-Billing-and-Finance-Specialist_JR120723>)
+
+<a id="stretch-v63"></a>
+
+#### Blazar Technology Solutions — AR and Operations Specialist
+
+Remote (the posting lists no states) · $22–$36.15/hr · full-time or part-time, 40 hours a week expected · B113 · Card `stretch-V63`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/qVeItdpJZqFc9LB9LWeGJ3jQe4ezNk-2iI3ylfHLZ-GXNfxl75LmYw>)
+
+<a id="stretch-v65"></a>
+
+#### Advocate Health — Revenue Integrity Specialist, Professional Billing
+
+Remote (Illinois is on the list; the office is in Oak Brook) · $25.30–$37.95/hr · full-time, Monday to Friday, first shift · B114 · Card `stretch-V65`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Advocate Health careers site (Apply Now leads to Workday).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.advocatehealth.org/job/24332159/>)
+
+<a id="stretch-v67"></a>
+
+#### Optum (UnitedHealth Group) — Senior Billing Representative (hospital claims)
+
+Remote (United States; the posting names Dallas) · $20–$36/hr · full-time, Monday to Friday, 8 a.m.–4 p.m. Central · B116 · Card `stretch-V67`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to The employer’s own site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.unitedhealthgroup.com/job/dallas/senior-billing-representative/34088/104889863952>)
+
+<a id="stretch-v25"></a>
+
+#### Northwestern Medicine — Financial Clearance Specialist
+
+Chicago · work mode not stated · $21.93–$28.50/hr · full-time, days · B121 · Card `stretch-V25`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Northwestern Medicine careers site (jobs.nm.org).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.nm.org/job/chicago/financial-clearance-specialist/27763/104886669472>)
+
+<a id="stretch-v23"></a>
+
+#### Ovation Healthcare — Specialist, Cash Posting
+
+Remote (United States) · $40,994.80–$61,492.20/year (about $20–$30/hr) · full-time · B124 · Card `stretch-V23`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://ovationhealthcare.wd5.myworkdayjobs.com/en-US/ovationhealthcare/job/United-States-Remote/Specialist--Cash-Posting_R2972>)
+
+<a id="stretch-v24"></a>
+
+#### Ann & Robert H. Lurie Children's Hospital of Chicago — Clinical Trial Financial Specialist
+
+Chicago · River North · work mode not stated · $54,600–$89,273.60/year (about $26–$43/hr) · full-time · B125 · Card `stretch-V24`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Lurie careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.luriechildrens.org/us/en/job/JR2026-2479/Clinical-Trial-Financial-Specialist>)
+
+<a id="stretch-v49"></a>
+
+#### Atlas Healthcare Partners — Representative, Cash Posting L1
+
+Remote (the posting lists no states) · $19.23–$28.85/hr · full-time · B126 · Card `stretch-V49`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/82J-C97G3CWiHK2gV93uouIOylFTIEw8VOJiUV8ROEqbzhb9JBpXlg>)
+
+<a id="stretch-v64"></a>
+
+#### Ovation Healthcare — Specialist, Follow Up (medical claims)
+
+Remote (United States) · $40,994.80–$61,492.20/year (about $20–$30/hr) · full-time · B127 · Card `stretch-V64`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://ovationhealthcare.wd5.myworkdayjobs.com/en-US/ovationhealthcare/job/United-States-Remote/Specialist--Follow-Up_R2929>)
+
+<a id="stretch-v71"></a>
+
+#### Wheaton Eye Clinic — Payment Posting Specialist
+
+Wheaton · on-site · $22–$24/hr · full-time, Monday to Friday, 8 a.m.–5 p.m. · B128 · Card `stretch-V71`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/payment-posting-specialist-wheaton-eye-clinic-wheaton-illinois-mnb14toklpvo7jqo>)
+
+<a id="stretch-v82"></a>
+
+#### Belay Diagnostics — Reimbursement Specialist – Payment Posting
+
+Chicago · hybrid, 3 days in the office · $70,000–$85,000/year (about $34–$41/hr) plus bonus · full-time · B129 · Card `stretch-V82`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4481625058/>)
+
+<a id="stretch-v41"></a>
+
+#### Ovation Healthcare — Specialist, Revenue Recovery
+
+Remote (Central time) · $45,094.28–$67,641.42/year (about $22–$33/hr) · full-time · C2 · Card `stretch-V41`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://ovationhealthcare.wd5.myworkdayjobs.com/en-US/ovationhealthcare/job/Goshen-Health-Remote---CST/Specialist--Revenue-Recovery_R2965>)
+
+<a id="stretch-v79"></a>
+
+#### CFS (Creative Financial Staffing) — Senior Billing Analyst
+
+Chicago · Loop · work mode not stated (recruiter; employer not named) · $80,000–$90,000/year (about $38–$43/hr) plus bonus · full-time · C14 · Card `stretch-V79`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4493096222/>)
+
+<a id="stretch-v80"></a>
+
+#### Plona Partners — Senior Billing Coordinator (law firm)
+
+Chicago · hybrid (LinkedIn says Chicago, the text only “Midtown”; recruiter, law firm not named) · $80,000–$110,000/year (about $38–$53/hr) plus overtime and bonus · full-time · C16 · Card `stretch-V80`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504809331/>)
+
+<a id="stretch-v81"></a>
+
+#### SNI Financial — Senior Billing Specialist (law firm)
+
+Chicago · hybrid, 3 days in the office (recruiter; law firm not named) · $85,000–$95,000/year (about $41–$46/hr) plus a possible bonus · full-time, Monday to Friday · C17 · Card `stretch-V81`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502984846/>)
+
+<a id="stretch-v58"></a>
+
+#### Fellowes — Customer Service Supervisor, Business Products
+
+Itasca · work mode not stated · $65,000–$80,000/year (about $31–$38/hr) plus a possible incentive · hours not stated · C19 · Card `stretch-V58`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Fellowes careers site.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.fellowes.com/jobs/18549260-customer-service-supervisor-business-products>)
+
+<a id="stretch-v40"></a>
+
+#### CIBC — US Sanctions Analyst
+
+Chicago · hybrid (3 days in the office) · $64,000–$80,000/year (about $31–$38/hr) · full-time; closes January 18, 2027 · C21 · Card `stretch-V40`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/US-Sanctions-Analyst_2621129-1>)
+
+<a id="stretch-v42"></a>
+
+#### Confidential auto dealership — Automotive Warranty Administrator
+
+Joliet · on-site (dealership not named) · $76,460–$90,240/year (about $37–$43/hr) · full-time, Monday to Friday · C30 · Card `stretch-V42`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/EOwPc2hXR_ZdhLElm0NX2C3oLDkFIDiwjAnlu_vzY9APuUdk_dx03Q>)
+
+### Degree bridge
+
+<a id="bridge-v30"></a>
+
+#### CyberCoders — Staff Accountant – Manufacturing
+
+Woodridge · work mode not stated (recruiter; employer not named) · $75,000–$85,000/year (about $36–$41/hr) plus $10,000 in bonuses · full-time · A4 · Card `bridge-V30`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4485861983/>)
+
+<a id="bridge-v12"></a>
+
+#### Federal Signal — Buyer
+
+University Park · on-site · $60,841–$86,916/year (about $29–$42/hr) plus bonus · full-time · A6 · Card `bridge-V12`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502086374/>)
+
+<a id="bridge-v32"></a>
+
+#### dbHMS — Project Accountant
+
+Chicago · work mode not stated · $65,000–$80,000/year (about $31–$38/hr) · full-time · A8 · Card `bridge-V32`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/igBhsD1TYrhCv9ZDYqYo5T7qycOJY3rEZPO_ywkr2nIJEgY2e7SqHQ>)
+
+<a id="bridge-v21"></a>
+
+#### Creative Financial Staffing (CFS) — Payroll Coordinator
+
+Bridgeview · work mode not stated (recruiter; employer not named) · $55,000–$60,000/year (about $26–$29/hr) · full-time · A12 · Card `bridge-V21`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503333898/>)
+
+<a id="bridge-v3"></a>
+
+#### Grant Thornton — Payroll Coordinator
+
+Downers Grove · hybrid (at least 3 days a week in person) · $52,000–$65,000/year (about $25–$31/hr) · hours not stated · A14 · Card `bridge-V3`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503138207/>)
+
+<a id="bridge-v4"></a>
+
+#### CFS (Creative Financial Staffing) — Payroll Specialist
+
+Willowbrook · work mode not stated (recruiter; employer not named) · $50,000–$60,000/year (about $24–$29/hr) · full-time, some overtime · A15 · Card `bridge-V4`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503555466/>)
+
+<a id="bridge-v1"></a>
+
+#### Clyde’s Donuts — Specialist, Accounting (AR/AP)
+
+Glendale Heights · 85W Army Trail Road · on-site · $25–$30/hr plus a possible yearly bonus · hours not stated · A17 · Card `bridge-V1`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503316028/>)
+
+<a id="bridge-v13"></a>
+
+#### Culligan Ultrapure — Staff Accountant
+
+Lombard · on-site · $65,000/year (about $31/hr) · full-time · A18 · Card `bridge-V13`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to UKG (UltiPro).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/CUL1000CULL2/JobBoard/9217c0e2-98b3-4f21-948e-368c4434d618/OpportunityDetail?opportunityId=28ab759e-9dc1-4f20-863b-713d0713ea9c>)
+
+<a id="bridge-v22"></a>
+
+#### USA Logistics — Finance Associate (accounts payable and driver settlements)
+
+Woodridge · on-site · $52,000–$60,000/year (about $25–$29/hr) · full-time · A19 · Card `bridge-V22`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/JCJuDT9GMx-6wZeIoNeSwHQ6xIBHSYfdtKE04b0gzG1mx2LRMWRtjA>)
+
+<a id="bridge-v2"></a>
+
+#### Evergreen Park SD 124 — Business Office Specialist
+
+Evergreen Park · district business office · on-site · $50,000–$65,000/year (about $24–$31/hr) · hours not stated · A21 · Card `bridge-V2`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to AppliTrack.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.applitrack.com/d124/onlineapp/jobpostings/view.asp?AppliTrackJobId=1531&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="bridge-v20"></a>
+
+#### Burbank School District 111 — Finance & Accounting Service Coordinator
+
+Burbank · work mode not stated · $55,000–$65,000/year (about $26–$31/hr) · full-time; starts January 4 · A22 · Card `bridge-V20`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/M0epjnQ3thFqHuyDnbJxCme7YSC3vnlHlmi4u6leJ2Q9xH-vdHth6A>)
+
+<a id="bridge-v11"></a>
+
+#### HCSC (Blue Cross and Blue Shield) — General Accountant I
+
+Chicago · hybrid (3 days in the office) · $47,500–$86,000/year (about $23–$41/hr) plus a yearly bonus plan · full-time · A25 · Card `bridge-V11`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/IL---Chicago/General-Accountant-I_R0056896-1>)
+
+<a id="bridge-v6"></a>
+
+#### The University of Chicago — Accounting Equipment Analyst
+
+Chicago · Hyde Park (60637) · on-site · $55,000–$60,000/year (about $28–$31/hr at 37.5 hours) · full-time, 37.5 hours a week · A27 · Card `bridge-V6`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://uchicago.wd5.myworkdayjobs.com/en-US/External/job/Chicago-IL/Accounting-Equipment-Analyst_JR36291>)
+
+<a id="bridge-v5"></a>
+
+#### Hawk Chevrolet Cadillac of Joliet — Assistant Office Manager
+
+Joliet · on-site · $58,000–$62,000/year (about $28–$30/hr) · full-time · A32 · Card `bridge-V5`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/SL4Bohqsxzi1ij-odX5fESQ1wnJ6MpPi5DkAHHtu0baKDHzEBNjZbQ>)
+
+<a id="bridge-v24"></a>
+
+#### Equity Property Management — Property Accountant
+
+Merrillville, Indiana · on-site · $60,000–$65,000/year (about $29–$31/hr) · full-time, 37.5 hours a week · A33 · Card `bridge-V24`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/7jMYcQ7CtAMjQaVKgVt6Yhidzrd40A3uok1gnt2tXqTnx7bgwN0OVQ>)
+
+<a id="bridge-v23"></a>
+
+#### UCP Seguin of Greater Chicago — Accounting Clerk, Client Funds Specialist
+
+Cicero · work mode not stated · $21.50–$27.88/hr · full-time, Monday to Friday, 9 a.m.–5 p.m. · A37 · Card `bridge-V23`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/QEvU8g3084HQbhuTk82cfHTJl5YgCRzSKJ-GLHCFvGM6OJjyoD0uww>)
+
+<a id="bridge-v10"></a>
+
+#### Robert Half — Junior Accountant
+
+Chicago · work mode not stated (recruiter; employer not named) · $55,000–$60,000/year (about $26–$29/hr) · full-time · A42 · Card `bridge-V10`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503987887/>)
+
+<a id="bridge-v25"></a>
+
+#### Harrison LLP — Junior Accountant
+
+Chicago · on-site (five days a week) · $55,000–$65,000/year (about $26–$31/hr) plus a possible bonus · full-time · A43 · Card `bridge-V25`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/vHquKw0kayVBV8fBGUxp3zCFnum0TKCM-iQmgJMsgC-47WCXnLlAzA>)
+
+<a id="bridge-v7"></a>
+
+#### After School Matters — Accounting Clerk
+
+Chicago · work mode not stated · $48,000–$52,000/year (about $23–$25/hr) · full-time · A45 · Card `bridge-V7`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JazzHR (applytojob.com).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://afterschoolmatters.applytojob.com/apply/5vjRDIucoG/Accouting-Clerk>)
+
+<a id="bridge-v8"></a>
+
+#### LeadingIT — Accounting & Admin Assistant
+
+Chicago · hybrid (office days not stated) · $45,000–$55,000/year (about $22–$26/hr) · schedule not stated · A46 · Card `bridge-V8`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/accounting-admin-assistant/13675122>)
+
+<a id="bridge-v9"></a>
+
+#### AIDS Foundation of Chicago — Specialist, Grants & Contracts
+
+Chicago · downtown · hybrid (about 2 days a week in the office) · $50,000–$54,000/year (about $24–$26/hr) · full-time · A48 · Card `bridge-V9`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503514535/>)
+
+<a id="bridge-v26"></a>
+
+#### Made By The Water — Accounting Specialist
+
+Hinsdale · hybrid · $65,000–$70,000/year (about $31–$34/hr) · full-time · B3 · Card `bridge-V26`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/b31_aX29UBStjxebOPbycq5SrdMZKXrOEZiGBJorLoJfSmxtkvCxaA>)
+
+<a id="bridge-v17"></a>
+
+#### Corporate Resources of Illinois — Purchasing Specialist / Buyer
+
+Chicago · work mode not stated (recruiter; employer not named) · $80,000–$95,000/year (about $38–$46/hr) · full-time · B11 · Card `bridge-V17`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505459361/>)
+
+<a id="bridge-v29"></a>
+
+#### McHugh Construction — Project Accountant
+
+Chicago · work mode not stated · $75,000–$85,000/year (about $36–$41/hr) · full-time · B17 · Card `bridge-V29`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4492182336/>)
+
+<a id="bridge-v31"></a>
+
+#### Generations College — Senior Staff Accountant
+
+Chicago · Loop · hybrid (3 days on campus) · $57,000–$65,000/year (about $27–$31/hr) · full-time · B18 · Card `bridge-V31`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/H6nTKvbJbDpOaNzEwOUF6QSt3peCRQk5spMiq_SJkR2nwLtZzPVQ8Q>)
+
+<a id="bridge-v33"></a>
+
+#### EXP — Project Accountant
+
+Chicago · hybrid · $72,000–$75,000/year (about $35–$36/hr) · full-time · B19 · Card `bridge-V33`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/SMr59_O_KkOF0Xgu5LEpR6zSsYO1BXRAFp5PauipN7fOcs-lhBnkIQ>)
+
+<a id="bridge-v18"></a>
+
+#### JLL (Jones Lang LaSalle) — Property Associate
+
+Chicago · on-site · $27.18–$33.50/hr (the posting also says $55,000–$65,000 a year) · full-time, Monday to Friday, 8 a.m.–5 p.m. · B23 · Card `bridge-V18`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/y53G4FANjcqQJfzpWriEpe7o5KazNZoQMfj_TFRIg0FnOrXrGOtGQA>)
+
+<a id="bridge-v19"></a>
+
+#### Shorr Packaging — Data Coordinator I
+
+Aurora · hybrid (office days not stated) · $24–$26/hr · full-time · B24 · Card `bridge-V19`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Gem.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.gem.com/shorr-careers/am9icG9zdDocpBaukZkU6qhYEO8tfafH>)
+
+<a id="bridge-v34"></a>
+
+#### American Medical Association — Financial Analyst I
+
+Chicago · 330 N Wabash Ave · hybrid (3 days a week in the office) · $61,800–$82,025/year (about $30–$39/hr) · full-time · B27 · Card `bridge-V34`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503604552/>)
+
+<a id="bridge-v14"></a>
+
+#### Tyndale House Publishers — Associate Accountant
+
+Carol Stream · work mode not stated · $47,000–$55,000/year (about $23–$26/hr) · hours not stated · B30 · Card `bridge-V14`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505138611/>)
+
+<a id="bridge-v15"></a>
+
+#### SPR — Entry-Level Staff Accountant
+
+Chicago · on-site · $45,000–$55,000/year (about $22–$26/hr) · full-time · B31 · Card `bridge-V15`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/xovE0-pIWJA-I8c99FTWVGebLN98wG3KvfakS0Atcv1QZQj6cqMpmQ>)
+
+<a id="bridge-v27"></a>
+
+#### Storck USA — Accountant
+
+Chicago · downtown · hybrid (Tuesday to Thursday in the office) · $65,000–$85,000/year (about $31–$41/hr), bonus eligible · hours not stated · B32 · Card `bridge-V27`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4471149173/>)
+
+<a id="bridge-v28"></a>
+
+#### Sinistar — Staff Accountant
+
+Chicago · Loop · hybrid · $60,000–$70,000/year (about $29–$34/hr) · full-time · B33 · Card `bridge-V28`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505608115/>)
+
+<a id="bridge-v16"></a>
+
+#### Worldpac — Payroll Specialist – North America
+
+Oak Brook · work mode not stated · $61,000–$102,000/year (about $29–$49/hr) · full-time · B36 · Card `bridge-V16`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4495422626/>)
+
+<a id="bridge-v35"></a>
+
+#### LaSalle Intelligent Solutions (recruiter) — Payroll Specialist
+
+Remote (Chicago is the listed location) · $85,000–$95,000/year (about $41–$46/hr) plus a possible bonus · full-time · B38 · Card `bridge-V35`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503218887/>)
+
+<a id="bridge-v36"></a>
+
+#### Prairie Consulting Services (recruiter) — Payroll Specialist (contract to hire)
+
+Chicago · downtown · hybrid (3 days a week on-site) · $80,000/year (about $38/hr) once hired; contract rate not posted · contract to hire · B48 · Card `bridge-V36`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502442386/>)
+
+### Near misses
+
+<a id="near-v10"></a>
+
+#### Herc Rentals — Customer Accounts Specialist
+
+Remote (the posting lists Bonita Springs, Florida, and names no states) · Pay not posted (“market competitive”) · full-time, remote · Tier B · Card `near-V10`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501065630/>)
+
+<a id="near-v7"></a>
+
+#### Boostlingo — Accounts Receivable Specialist
+
+Remote (United States) · Pay not posted · standard U.S. business hours · Tier B · Card `near-V7`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/accounts-receivable-specialist/13753810>)
+
+<a id="near-v8"></a>
+
+#### Anchor Utility — Accounts Receivable & Collections Specialist
+
+Remote (Illinois is on the list) · Pay not posted · full-time, remote · Tier B · Card `near-V8`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-receivable-and-collections-specialist-remote-anchor-utility-gnltuve4uewu1oq6>)
+
+<a id="near-v35"></a>
+
+#### Digital Direction — Sales Support & Billing Specialist
+
+Remote (must live in the Chicago area) · Pay not posted · full-time, remote · Tier B · Card `near-V35`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/VzMG1MA788lTz_Aust8oY2v1f6910bMCLiy5kvE_2JF3cvh8iiXfSQ>)
+
+<a id="near-v55"></a>
+
+#### Stream Realty Partners — Accounts Receivable Billing Specialist
+
+Remote (the listing names Dallas, Texas; the posting lists no states) · Pay not posted · hours not stated · Tier B · Card `near-V55`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-receivable-billing-specialist-stream-realty-partners-dallas-398phx2judo26ohk>)
+
+<a id="near-v11"></a>
+
+#### WeatherTech — International Accounts Specialist
+
+Bolingbrook · work mode not stated · Pay not posted · hours not stated · Tier B · Card `near-V11`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP Workforce Now.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2299e664-7700-4f92-9ad0-9d358e3031db&ccId=19000101_000001&lang=en_US>)
+
+<a id="near-v40"></a>
+
+#### Holland Applied Technologies — Customer Service Representative
+
+Burr Ridge · on-site · Pay not posted · full-time · Tier B · Card `near-V40`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504458780/>)
+
+<a id="near-v41"></a>
+
+#### Mauser Packaging Solutions — Customer Service Representative
+
+Oak Brook · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V41`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503795469/>)
+
+<a id="near-v42"></a>
+
+#### Ohly — Customer Service Representative
+
+Westchester · work mode not stated (LinkedIn shows Villa Park) · Pay not posted · full-time · Tier B · Card `near-V42`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4486088730/>)
+
+<a id="near-v43"></a>
+
+#### Lift Solutions Holdings — Inside Sales
+
+East Hazel Crest · on-site · Pay not posted · full-time · Tier B · Card `near-V43`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4479619463/>)
+
+<a id="near-v56"></a>
+
+#### Spectra Gutter Systems — Customer Service Specialist
+
+Naperville · work mode not stated · Pay not posted · hours not stated · Tier B · Card `near-V56`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503029544/>)
+
+<a id="near-v77"></a>
+
+#### Easy Street JD&S — Forklift Sales Support Coordinator
+
+Carol Stream · on-site · Pay not posted (“competitive salary”) · full-time · Tier B · Card `near-V77`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504605037/>)
+
+<a id="near-v87"></a>
+
+#### IPG (Intertape Polymer Group) — Customer Sales Support Representative (Polyair)
+
+Chicago · work mode not stated · Pay not posted · full-time, hourly · Tier B · Card `near-V87`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/1UWBfXM_XlLAp8xc9r_0jIpVjqhVIx2r8n_0PEcjKTETssmkoksFlQ>)
+
+<a id="near-v89"></a>
+
+#### DNOW — Sales Service Representative (quotes and orders)
+
+Munster, Indiana · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V89`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504475494/>)
+
+<a id="near-v38"></a>
+
+#### Collabera — Billing Clerk
+
+Lombard · on-site (recruiter; employer not named) · Pay not posted · hours not stated · Tier B · Card `near-V38`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/billing-clerk/13662487>)
+
+<a id="near-v36"></a>
+
+#### National Material L.P. — Billing Specialist
+
+East Chicago, Indiana · work mode not stated · Pay not posted · full-time, salaried · Tier B · Card `near-V36`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/ou_o7JohiETB2axISP5Jf1vyYvLQFTLvfpT0QYsFVpbVFzm3na2XjA>)
+
+<a id="near-v37"></a>
+
+#### Central Rent-A-Crane — Accounting Associate
+
+Hammond, Indiana · 5725 Kennedy Ave · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V37`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/BUxxrUvBOrRXGvL4bM5b5zmCuxqqDkSKahO5WrCmaDwqiMfdH2Hpug>)
+
+<a id="near-v3"></a>
+
+#### Kensington School — Billing Secretary
+
+Burr Ridge · home office · on-site · Pay not posted · full-time, Monday to Friday, 10 a.m.–6 p.m. · Tier B · Card `near-V3`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/xpBMI5OnNpGxqy8e0ZZUKSkpvppiK2Vsk8nWaHgTTwnDABin9oeXGw>)
+
+<a id="near-v9"></a>
+
+#### Mobile Communications America — Collections Specialist
+
+Remote (United States) · Pay not posted (“competitive compensation”) · hours not stated · Tier B · Card `near-V9`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/collections-specialist/13789676>)
+
+<a id="near-v4"></a>
+
+#### Southwest Pediatric Dental — Billing Coordinator
+
+Orland Park · on-site · Pay not posted (“competitive compensation”) · hours not stated · Tier B · Card `near-V4`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/bI6YUjv1AaqrOtjHtNQpI546SfkcuMjSgd8QGrqsylaCS_Y1KxzQww>)
+
+<a id="near-v5"></a>
+
+#### Symbria Rx Services — Pharmacy Billing Technician
+
+Woodridge · on-site · Pay not posted · hours not stated · Tier B · Card `near-V5`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/pharmacy-billing-technician/13474032>)
+
+<a id="near-v6"></a>
+
+#### Powers Health — Collector – Self Pay Accounts
+
+Munster, Indiana · on-site · Pay not posted · full-time, Monday to Friday, days · Tier B · Card `near-V6`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/ek92OZhA0OaHJ62Q4S0cHfJ2OXiD65TT08i2H_xQsRDrs3xpRkAnEA>)
+
+<a id="near-v39"></a>
+
+#### Powers Health — Revenue Cycle Analyst
+
+Munster, Indiana · work mode not stated · Pay not posted · full-time, Monday to Friday, 8 a.m.–4:30 p.m. · Tier B · Card `near-V39`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/4J1977kkjd91yqkSvTuPx4j7OW-qKMSWorBsD3HDBLCh9PUKha7Qig>)
+
+<a id="near-v74"></a>
+
+#### Bank of America — Credit Support Associate – Commercial Credit
+
+Chicago · in office (days not stated) · Pay not posted · full-time, first shift, 40 hours · Tier B · Card `near-V74`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4505476859/>)
+
+<a id="near-v75"></a>
+
+#### Bank of America — Commercial Credit Analyst
+
+Chicago · in office (days not stated) · Pay not posted · full-time, first shift, 40 hours · Tier B · Card `near-V75`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504186532/>)
+
+<a id="near-v1"></a>
+
+#### UChicago Medicine AdventHealth — Financial Counselor I
+
+La Grange · 5101 Willow Springs Rd · on-site · Pay not posted · full-time, Monday to Friday, 8:00 a.m.–4:30 p.m. · Tier B · Card `near-V1`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502785680/>)
+
+<a id="near-v83"></a>
+
+#### CorroHealth — Customer Service Representative (patient accounts)
+
+Hammond, Indiana · on-site · Pay not posted · full-time · Tier B · Card `near-V83`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/1MwHsUFeOtT4YJynFOytxvn51ngqPkq0E4ycIXk4rDtOw3hpOz6E_Q>)
+
+<a id="near-v88"></a>
+
+#### Shriners Children’s — Patient Access Representative
+
+Chicago · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V88`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/zLCrDO7Hm4LjHmlLmziwyC9O2p-NEYI92d8oda2yMS3DE4NlS_beVQ>)
+
+<a id="near-v59"></a>
+
+#### Amerisure Insurance — Claims Adjuster Associate, Workers’ Compensation
+
+Lisle · work mode not stated · Pay not posted · hours not stated · Tier B · Card `near-V59`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503416029/>)
+
+<a id="near-v91"></a>
+
+#### USLI — Claims Examiner or Associate Claims Examiner (liability)
+
+Oak Brook · hybrid · Pay not posted · full-time · Tier B · Card `near-V91`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4482872791/>)
+
+<a id="near-v80"></a>
+
+#### NSI Group — Purchasing and Logistics Specialist
+
+Remote for people in the Chicago area (about 10% in person; office and plants near Glendale Heights) · Pay not posted · full-time · Tier B · Card `near-V80`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503934846/>)
+
+<a id="near-v81"></a>
+
+#### Follett Higher Education — Buyer Assistant
+
+Westchester · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V81`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503551449/>)
+
+<a id="near-v13"></a>
+
+#### Clearwater Analytics — Client Servicing Analyst
+
+Chicago · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V13`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4494598323/>)
+
+<a id="near-v57"></a>
+
+#### Creative Planning — Client Service Coordinator
+
+Oak Brook · on-site · Pay not posted · hours not stated · Tier B · Card `near-V57`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503915210/>)
+
+<a id="near-v66"></a>
+
+#### Centier Bank — Staff Accountant
+
+Merrillville, Indiana · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V66`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Staff-Accountant_R3038>)
+
+<a id="near-v2"></a>
+
+#### CB&I — Sr. Accounting Admin
+
+Plainfield · work mode not stated · Pay not posted · hours not stated · Tier B · Card `near-V2`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4461255260/>)
+
+<a id="near-v12"></a>
+
+#### Gotion — Accounts Receivable Accountant
+
+Manteno · work mode not stated · Pay not posted · full-time · Tier B · Card `near-V12`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4299107418/>)
+
+<a id="near-v24"></a>
+
+#### Joliet Junior College — Senior Administrative Assistant III
+
+Joliet · on-site · $23.96–$25.40/hr · part-time, 28 hours a week · Tier B · Card `near-V24`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jjc.wd1.myworkdayjobs.com/en-US/JJCHR/job/Main-Campus-Joliet-IL/Senior-Administrative-Assistant-III_REQ-2336-1>)
+
+<a id="near-v25"></a>
+
+#### City of Elmhurst — Part-Time Customer Service Representative
+
+Elmhurst · on-site · $25.48–$38.22/hr · part-time, up to 19 hours a week (Thursday, Friday and every other Wednesday, 8–5); closes January 7 · Tier B · Card `near-V25`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Paycor (city careers site).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://elmhurst.org/jobs>)
+
+<a id="near-v51"></a>
+
+#### exp Federal — Accounting Clerk (part time)
+
+Chicago · work mode not stated · $24–$28/hr · part-time, may become full-time; U.S. citizenship required · Tier B · Card `near-V51`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/T7fnkdsMBfGx0KS1AQMpqrkk7YpCTWbvp1tsZxei8Nf_1IfdxU9Pkg>)
+
+<a id="near-v52"></a>
+
+#### Let’s Pave — Accounting Assistant (part time)
+
+Lombard · on-site at first (hybrid possible later) · $24–$27/hr · part-time, 20–25 hours a week · Tier B · Card `near-V52`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/4DROyijRzFIzu1z37jPpryCBGDEpRuXnSl4Xy6UqgXONQe0V6qEtAA>)
+
+<a id="near-v53"></a>
+
+#### CYDI Charter High School — Nonprofit Accounting Clerk (part time)
+
+Chicago · on-site · $25–$35/hr · part-time, hours not stated · Tier B · Card `near-V53`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/jHTAyOlSNyuXFjntB_VjvWmbdikoUys-KXzOc4crR9Avg1T9MyGUSg>)
+
+<a id="near-v50"></a>
+
+#### Wicker Park Logistics — A/P & A/R Coordinator
+
+Chicago · on-site (five days a week) · From $30/hr · LinkedIn says part-time; confirm the hours · Tier B · Card `near-V50`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504051516/>)
+
+<a id="near-v26"></a>
+
+#### JPMorganChase — Associate Banker, 30 Hours (Spanish required)
+
+Crestwood · on-site (branch) · $22.50–$27.60/hr · part-time, 30 hours a week · Tier B · Card `near-V26`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to JPMorganChase careers (Oracle Candidate Experience).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818936>)
+
+<a id="near-v28"></a>
+
+#### Addison Group — Accounting Assistant
+
+Naperville · on-site (recruiter; employer not named) · $29–$31/hr · 3-month contract that may lead to a hire · Tier B · Card `near-V28`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503956054/>)
+
+<a id="near-v29"></a>
+
+#### O’Hagan Meyer — Accounts Payable Clerk (Temp)
+
+Chicago · Loop · on-site · $25–$30/hr · temporary, hours not stated · Tier B · Card `near-V29`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workable.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://apply.workable.com/ohagan-meyer/j/A832C9D256/>)
+
+<a id="near-v54"></a>
+
+#### Unilumin USA — Accounts Receivable Specialist (three-month project)
+
+Remote (the posting lists no states) · $20–$31/hr · three-month project, part-time or contract · Tier B · Card `near-V54`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/svI8DgKbTro30U4KxLox-D693jvypGcDnrHDUxMQo7_UnLNDgL3JIA>)
+
+<a id="near-v58"></a>
+
+#### LaSalle Intelligent Solutions (recruiter) — Medical Claims Adjudicator (contract)
+
+Oak Brook · on-site training, then remote · $22–$23/hr · ten-month contract, Monday to Friday · Tier B · Card `near-V58`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4496382927/>)
+
+<a id="near-v27"></a>
+
+#### UChicago Medicine — Patient Access Specialist, Medical Oncology (part time)
+
+Chicago · 5841 S Maryland Ave, Hyde Park (60637) · on-site for 90 days, then remote · $30.03–$35.03/hr · part-time, 20 hours a week, days · Tier B · Card `near-V27`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Oracle Recruiting Cloud (UChicago Medicine career site).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://fa-etnf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/8339>)
+
+<a id="near-v78"></a>
+
+#### Abbott — Sales Analyst II (Bilingual Spanish)
+
+Chicago · on-site · Pay not posted · 12-month contract · Tier B · Card `near-V78`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502043013/>)
+
+<a id="near-v49"></a>
+
+#### Robert Half — Payroll Specialist (contract to hire)
+
+Joliet · work mode not stated (recruiter; employer not named) · $28–$31/hr · contract that may become permanent · Tier B · Card `near-V49`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503492726/>)
+
+<a id="near-v34"></a>
+
+#### City of Highland Park — Finance and Customer Service Specialist
+
+Highland Park · 1707 St Johns Avenue · on-site · $24.12–$37.12/hr, with hiring expected near $29/hr · full-time · Tier B · Card `near-V34`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to GovernmentJobs (NEOGOV).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.governmentjobs.com/jobs/5583299-0/finance-and-customer-service-specialist>)
+
+<a id="near-v33"></a>
+
+#### Xylem — Export Customer Service Representative
+
+Morton Grove · on-site · $25–$27/hr · full-time · Tier B · Card `near-V33`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Morton-Grove-Illinois/Technical-Customer-Service-Rep_R50286>)
+
+<a id="near-v63"></a>
+
+#### Medical Express Ambulance Service (MedEx) — Ambulance Accounts Receivable Specialist
+
+Skokie · on-site · Pay not posted · full-time · Tier B · Card `near-V63`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/ambulance-accounts-receivable-specialist-medical-express-ambulance-dsu1yqe2qbvr9kmy>)
+
+<a id="near-v48"></a>
+
+#### U.S. Bank — Call Center Collector
+
+Remote (Central time) · $20–$23.17/hr · full-time shifts that include two evenings and some Saturdays · Tier C · Card `near-V48`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Remote-KS/Call-Center-Collector_2026-0038806>)
+
+<a id="near-v17"></a>
+
+#### Chicago Tube and Iron — Office Clerk
+
+Romeoville · on-site · $20–$22/hr · hours not stated · Tier C · Card `near-V17`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP Workforce Now.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e61775f-96da-4a3d-867b-554e53f4e3a7&jobId=610549>)
+
+<a id="near-v15"></a>
+
+#### CorVel — Medical Only Claims Specialist
+
+Remote (the office is in Downers Grove) · $16.74–$26.92/hr · hours not stated · Tier C · Card `near-V15`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to UKG (UltiPro).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://recruiting2.ultipro.com/COR1025CVEL/JobBoard/661856a2-40b3-49f9-ab1e-9845cfac508d/OpportunityDetail?opportunityId=71debf52-9b1c-4e0f-b0e0-c69e46ea850c>)
+
+<a id="near-v61"></a>
+
+#### HCSC (Luminare Health) — Claims Analyst
+
+Remote (open to Illinois) · $14.97–$28.12/hr · full-time; closes December 28 · Tier C · Card `near-V61`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/Work-From-Home-HB/Claims-Analyst---LHB_R0055979-1>)
+
+<a id="near-v92"></a>
+
+#### O’Hagan Meyer — Legal Billing Appeals Clerk
+
+Chicago · Loop · hybrid (3 days in the office after the first 90 days) · $20–$24/hr ($42,000–$50,000/year) · full-time · Tier C · Card `near-V92`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4494531922/>)
+
+<a id="near-v18"></a>
+
+#### Berwyn North SD 98 — Secretary
+
+Berwyn · on-site · $40,000–$45,000/year (about $19–$22/hr) · hours not stated · Tier C · Card `near-V18`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to AppliTrack.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.applitrack.com/d98/onlineapp/jobpostings/view.asp?AppliTrackJobId=1093&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1>)
+
+<a id="near-v19"></a>
+
+#### El Milagro — Accounts Payable Clerk
+
+Chicago · 2919 S Western Ave · on-site · $20/hr · a five-day week that can include Saturdays · Tier C · Card `near-V19`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Hireology.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://careers.hireology.com/el-milagroinc>)
+
+<a id="near-v72"></a>
+
+#### AEG Vision — RCM Billing & Collections Specialist
+
+Remote (operations center in Alton, Illinois) · $19.50–$22.50/hr · full-time · Tier C · Card `near-V72`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/rcm-billing-and-collections-specialist-aeg-vision-alton-illinois-bitkf1544p9rmh6l>)
+
+<a id="near-v64"></a>
+
+#### Wheaton Eye Clinic — Patient Billing, Entry Level
+
+Wheaton · on-site · $18–$21/hr · hours not stated · Tier C · Card `near-V64`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.builtinchicago.org/job/patient-billing-entry-level/13780829>)
+
+<a id="near-v82"></a>
+
+#### Chicago Pediatric Dentistry and Orthodontics — Dental Billing Specialist
+
+Chicago · on-site · $17–$30/hr · full-time · Tier C · Card `near-V82`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/pzT_sGadnRZXW35kW1AYqh1aL--HZURTn0pZVh5nYIpEZM9U-nDoXQ>)
+
+<a id="near-v68"></a>
+
+#### Quest Diagnostics — Customer Service Representative II – Bilingual (English/Spanish)
+
+Remote (United States) · $20–$23/hr · full-time, Monday to Friday, an 8.5-hour shift between 7:30 a.m. and 7 p.m. Central · Tier C · Card `near-V68`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/customer-service-representative-ii-bilingual-english-spanish-quest-1s7e7nbhm3748gst>)
+
+<a id="near-v86"></a>
+
+#### EssilorLuxottica — Customer Service Representative (1st shift)
+
+Shorewood · work mode not stated · $17.99–$24.91/hr · full-time, first shift · Tier C · Card `near-V86`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/IF7OrbS5oV19LKOFBqB4Qe2gy8paBMtpw7Sb9kAYo4iUKs6iJYylGg>)
+
+<a id="near-v69"></a>
+
+#### UniFirst — Customer Service Representative
+
+Melrose Park · on-site · $19.33–$25.72/hr (estimated) · full-time, five days a week, weekends off · Tier C · Card `near-V69`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/customer-service-representative-unifirst-unifirst-melrose-park-rkgv7xg7hrsxbrvt>)
+
+<a id="near-v47"></a>
+
+#### Plainfield Surgery Center — ASC Business Office Support
+
+Plainfield · on-site · $18–$24/hr · full-time · Tier C · Card `near-V47`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/riETYDWhqBSIRhq1sVQsBLEs7ccrlOZJx7YsMiev303d3t8lp5xavQ>)
+
+<a id="near-v14"></a>
+
+#### Northwestern Medicine — Patient Access Specialist
+
+Palos Heights · on-site · $18.40–$27.60/hr · full-time, days · Tier C · Card `near-V14`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Northwestern Medicine careers site (jobs.nm.org).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://jobs.nm.org/job/palos-heights/patient-access-specialist/27763/104681491424>)
+
+<a id="near-v46"></a>
+
+#### R1 RCM — Financial Counseling Representative
+
+Chicago · Presence Saint Joseph Hospital · on-site · $18.59–$25.44/hr · full-time, Monday to Friday, 8 a.m.–4:30 p.m. · Tier C · Card `near-V46`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503281914/>)
+
+<a id="near-v65"></a>
+
+#### Silver Cross Hospital — Patient Service Representative, Oncology
+
+New Lenox · Silver Cross cancer center · on-site · $17.99–$22.48/hr · full-time, Monday to Friday, days · Tier C · Card `near-V65`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://silvercross.wd5.myworkdayjobs.com/en-US/SilverCrossCareers/job/Pav-C/Patient-Service-Representative-Oncology_R-0012671>)
+
+<a id="near-v79"></a>
+
+#### Zenith American Solutions — Eligibility & Enrollment Processor 2
+
+Hinsdale · work mode not stated · $16.12–$22.52/hr · full-time · Tier C · Card `near-V79`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503161495/>)
+
+<a id="near-v20"></a>
+
+#### Empire Today — Area Accounting Associate
+
+Northlake · work mode not stated · $20–$23/hr plus bonus · full-time · Tier C · Card `near-V20`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4494229061/>)
+
+<a id="near-v71"></a>
+
+#### Transformations Care Network — Revenue Cycle Cash Application Specialist
+
+Remote (no states listed) · $20–$22/hr · full-time · Tier C · Card `near-V71`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/revenue-cycle-cash-application-specialist-transformations-care-bgm1cgsdn7a8hqc9>)
+
+<a id="near-v73"></a>
+
+#### Trusted Doctors — Medical Billing Insurance Specialist
+
+Remote (no states listed) · $21–$23/hr · full-time, Monday to Friday, 7 a.m.–3:30 p.m. Central · Tier C · Card `near-V73`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/medical-billing-insurance-specialist-trusted-doctors-united-states-45q1dp3cr89r24sp>)
+
+<a id="near-v22"></a>
+
+#### Quest Diagnostics — Billing Representative II
+
+Wood Dale · work mode not stated (the posting includes rules for working from home) · $20–$23/hr · full-time, Monday to Friday, 8 a.m.–5 p.m. · Tier C · Card `near-V22`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501610730/>)
+
+<a id="near-v62"></a>
+
+#### HCSC (Blue Cross and Blue Shield) — Customer Advocate I
+
+Chicago · hybrid (at least 3 days a week in the office) · $18–$31.11/hr · full-time, union job · Tier C · Card `near-V62`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/IL---Chicago/Customer-Advocate-I_R0056610>)
+
+<a id="near-v16"></a>
+
+#### Orbus — Customer Success Representative
+
+Woodridge · on-site · $22.00/hr · full-time, days · Tier C · Card `near-V16`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to ADP Workforce Now.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d79d195-432f-417f-8c3c-b5baad6f33a0&jobId=583228>)
+
+<a id="near-v23"></a>
+
+#### Saint Xavier University — Financial Aid Counselor
+
+Chicago · 3700 W 103rd St · on-site · $45,000/year (about $22/hr) · full-time · Tier C · Card `near-V23`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to GovernmentJobs (NEOGOV).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.governmentjobs.com/jobs/5580493-0/financial-aid-counselor>)
+
+<a id="near-v94"></a>
+
+#### Dexian — Disputes Specialist
+
+Chicago · work mode not stated (recruiter; employer not named) · $45,000–$49,000/year (about $22–$24/hr) · full-time · Tier C · Card `near-V94`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504487264/>)
+
+<a id="near-v93"></a>
+
+#### M.R. Lee Building Materials (GMS) — Inside Sales
+
+Alsip · 12630 S Hamlin Ct · on-site · $20–$25/hr (typical base) · full-time · Tier C · Card `near-V93`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501428066/>)
+
+<a id="near-v76"></a>
+
+#### DXP Enterprises — Customer Service Representative
+
+Addison · on-site · $20–$24/hr · full-time, Monday to Friday, 8 a.m.–5 p.m. · Tier C · Card `near-V76`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4467123600/>)
+
+<a id="near-v90"></a>
+
+#### Gypsum Management and Supply (GMS) — Inside Sales
+
+Joliet · 17254 New Lenox Rd · on-site · $20–$24/hr · full-time · Tier C · Card `near-V90`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4501409748/>)
+
+<a id="near-v44"></a>
+
+#### Berlin Packaging — Customer Care Advocate
+
+Lockport · work mode not stated · $21–$22/hr · full-time · Tier C · Card `near-V44`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502175095/>)
+
+<a id="near-v45"></a>
+
+#### Numotion — Service Coordinator, Order Experience I
+
+Lombard · 335 Eisenhower Ln S · on-site · $18.60–$24.18/hr · full-time · Tier C · Card `near-V45`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4502040483/>)
+
+<a id="near-v21"></a>
+
+#### Lithia Motors — Accounts Receivable Administrator
+
+Remote (United States) · $20–$21/hr · full-time, remote · Tier C · Card `near-V21`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/accounts-receivable-administrator-lithia-motors-united-states-5blfy0dfypgs6dff>)
+
+<a id="near-v70"></a>
+
+#### C.H. Robinson — Associate Commercial Invoicing Representative
+
+Des Plaines · on-site (the posting also says the Chicago warehouse) · $17.43–$25.74/hr · full-time, Monday to Friday · Tier C · Card `near-V70`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/associate-commercial-invoicing-represantative-c-h-robinson-des-wim67w91xewgscbu>)
+
+<a id="near-v67"></a>
+
+#### Corpay — Cash Application Specialist
+
+St. Charles · hybrid · $20–$22/hr · full-time · Tier C · Card `near-V67`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Not named on the posting (the application was not opened).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://hiringcafe.com/job/cash-application-specialist-corpay-st-charles-illinois-zvjoi4krxttlyino>)
+
+<a id="near-v31"></a>
+
+#### Illinois Department of Children and Family Services — After Hours Child Protection Team Clerical
+
+Chicago · a DCFS office in Cook County, to be confirmed (headquarters: 1911 S Indiana Ave) · hybrid · $4,144–$5,429/month (about $24–$31/hr) · full-time, Monday to Friday, 4 p.m.–midnight; closes January 4 · Tier B · Card `near-V31`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to State of Illinois careers site (illinois.jobs2web.com; online only).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://illinois.jobs2web.com/job/Chicago-AFTER-HOURS-CHILD-PROTECTION-TEAM-CLERICAL-IL-60616/1459551000/>)
+
+<a id="near-v60"></a>
+
+#### Cook County Health — Clerk V, Patient Access / Admissions
+
+Chicago · Provident Hospital, 500 E 51st St (60615) · on-site · Pay not posted · 3–11 p.m. shift · Tier B · Card `near-V60`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4503120765/>)
+
+<a id="near-v30"></a>
+
+#### Saddle Creek Logistics Services — Client Service Coordinator (second shift)
+
+Joliet · on-site · From $20.50/hr plus at least $1.50/hr for second shift · full-time, Monday to Friday, noon–8 p.m. · Tier B · Card `near-V30`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to Workday.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://sclogistics.wd501.myworkdayjobs.com/en-US/SCLS/job/Joliet-IL/Client-Service-Coordinator--Mon---Fri-12P-8P-_R29516>)
+
+<a id="near-v84"></a>
+
+#### Midwest Foods — Customer Service Representative, Evening Shift
+
+Chicago · on-site · $21/hr · full-time, Sunday to Thursday, 4 p.m.–12:30 a.m. · Tier B · Card `near-V84`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/_xZpjAv0P55iRi9BmrttT9aM61K7efC9-c9m8U3h_NRsGn6sOjAQwQ>)
+
+<a id="near-v85"></a>
+
+#### Kreg Therapeutics — Customer Service Representative (2nd shift)
+
+Melrose Park · work mode not stated · Pay not posted · 2 p.m.–11 p.m., Wednesdays and Saturdays off · Tier B · Card `near-V85`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to SimplyHired Apply button.
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.simplyhired.com/job/doArQGkyse5UlJ2m_y4VdWav_kCIIDoz6t9H0Jc1nxLQ-fpZ7Rrm8g>)
+
+<a id="near-v32"></a>
+
+#### Interactive Brokers — Funds & Banking Associate I
+
+Chicago · hybrid (4 days a week in the office) · Pay not posted · full-time, with rotating shifts that include nights · Tier B · Card `near-V32`
+
+**Application not walked through yet**
+
+- **Applies through**  Not checked yet. The posting page points to LinkedIn Apply button (leads to the employer’s form).
+- **Where the walk-through stopped**  Not walked through yet. This card was added on December 22, 2026 and its application has not been opened. Read the form before starting.
+
+**Application page**  [Open](<https://www.linkedin.com/jobs/view/4504894876/>)

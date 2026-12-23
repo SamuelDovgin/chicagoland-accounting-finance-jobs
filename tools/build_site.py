@@ -415,6 +415,7 @@ def main():
         'n_added12': sum(1 for c in new_cards if c.get('added') == '2026-12-12'),
         'n_added14': sum(1 for c in new_cards if c.get('added') == '2026-12-14'),
         'n_added15': sum(1 for c in new_cards if c.get('added') == '2026-12-15'),
+        'n_added22': sum(1 for c in new_cards if c.get('added') == '2026-12-22'),
         'n_strong': counts['strong'], 'n_stretch': counts['stretch'], 'n_bridge': counts['bridge'], 'n_near': counts['near'],
         'n_bilingual': counts['bilingual'], 'n_public': counts['public'], 'n_watch': counts['watch'], 'repo': REPO,
         'n_moved': sum(1 for i, v in info.items() if i.split('-')[0] in JOB_PANELS and i.split('-')[0] != v['group'].split('-')[0] and not any(c['id'] == i for c in new_cards)),
