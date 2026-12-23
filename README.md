@@ -22,7 +22,7 @@ Each location line, on the job cards and the watchlist, gives the rough straight
 
 The top row of an open job card also says how long the posting has been up, when the research recorded its date. A posting at most 7 days old gets an orange flame **New** badge; an older one gets a quiet “Open 24 days”, a range such as “Open 8–14 days” when the job board gave only a rough age, and “Reposted 4 days ago” when all that was seen was a repost. The page counts from the visitor’s own date, so the numbers stay current between checks, and hovering over the note shows the posting date and where it came from.
 
-The **Newest first** button beside the search box puts the most recently posted job at the top left of every tier. Cards stay in their tiers; jobs with no recorded date come last, and pressing the button again brings back the usual order.
+The lists open newest first: the most recently posted job is at the top left of every tier. Cards stay in their tiers, and jobs with no recorded date come last. The **Newest first** button beside the search box switches to the usual order, best match first, and back.
 
 ## Tailored résumés
 
@@ -107,7 +107,7 @@ On December 22 every open card’s posting was checked again: 689 in all. Employ
 
 Later on December 22 a new search looked for openings posted since the December 14 search: LinkedIn, SimplyHired, Built In Chicago, HiringCafe, public-sector job sites and the career pages of employers, health systems, banks and credit unions, and then the links those searches had saved without opening. 279 cards were added (62 Strong fit, 87 Stretch, 36 Degree bridge and 94 Near misses), each with a tailored résumé, a requirements entry and an application-audit entry marked “not walked”. As asked, no card already on the site changed tier or order: each new card was slotted in after the card most like it, and since no card id changed, every Applied checkmark stays on its card. The [search log](research/search-2026-12-22.md) lists what was searched, every new card and why it sits where it does.
 
-Also on December 22 the page gained a **Newest first** button, and every tailored résumé was reworded to speak only of experience and skills.
+Also on December 22 the page gained a **Newest first** button (on when the page opens, since December 23), and every tailored résumé was reworded to speak only of experience and skills.
 
 ## Research archive
 
